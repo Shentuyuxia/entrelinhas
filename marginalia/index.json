@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:50:51+00:00",
+ "updated": "2026-11-28T20:27:15+00:00",
  "days": [
   {
    "date": "2026-11-28",
@@ -8,6 +8,22 @@
      "i": 0,
      "lang": "fr",
      "title": "Boncana Maïga, la salsa qui a traversé l'Atlantique dans l'autre sens",
+     "kind": "feature",
+     "level": "B2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "pt",
+     "title": "Evidências: a canção do karaokê",
+     "kind": "feature",
+     "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "pt",
+     "title": "Evidências: a balada que o Brasil inteiro sabe de cor",
      "kind": "feature",
      "level": "B2",
      "hour": null

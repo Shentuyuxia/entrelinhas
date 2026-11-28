@@ -1,120 +1,344 @@
 {
-  "date": "2026-11-28",
-  "createdBy": "claude",
-  "items": [
+ "date": "2026-11-28",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "fr",
+   "level": "B2",
+   "kind": "feature",
+   "section": "Musique",
+   "title": "Boncana Maïga, la salsa qui a traversé l'Atlantique dans l'autre sens",
+   "dek": "Formé à La Havane, installé à Abidjan, le flûtiste malien disparu en février a construit un pont musical entre l'Afrique de l'Ouest et Cuba, loin des circuits du Nord.",
+   "tags": [
+    "Mali",
+    "Cuba",
+    "salsa africaine",
+    "gérondif"
+   ],
+   "paragraphs": [
+    "Le 28 février 2026, le flûtiste et compositeur malien Boncana Maïga est mort à Bamako, à l'âge de 77 ans, selon des médias citant son entourage et les autorités maliennes. Surnommé « le maestro », il laisse derrière lui une œuvre qui raconte une autre histoire de la mondialisation musicale : une histoire qui ne passe pas par Paris, Londres ou New York, mais par une ligne directe entre l'Afrique de l'Ouest et les Caraïbes.",
+    "Né à Gao, dans le nord du Mali, Boncana Maïga part étudier à La Havane dans les années 1960 grâce à une bourse. Le contexte compte : le Mali vient d'obtenir son indépendance, en 1960, et cherche des partenaires hors de l'ancienne puissance coloniale, notamment du côté des pays socialistes. À Cuba, le jeune homme reçoit une solide formation classique, apprend la flûte et l'harmonie, et découvre de près les rythmes afro-cubains, eux-mêmes nés en partie de musiques venues d'Afrique avec la traite esclavagiste.",
+    "C'est dans ce cadre qu'il participe à la fondation des Maravillas de Mali, un groupe d'étudiants maliens jouant de la musique cubaine. La boucle est fascinante : des sons partis d'Afrique dans la violence de l'esclavage reviennent, transformés, chez de jeunes Africains qui se les réapproprient en les mêlant à leur propre culture.",
+    "En 1973, il s'installe à Abidjan, qui devient alors l'une des capitales musicales du continent. Il dirige l'orchestre de la Radiodiffusion télévision ivoirienne (RTI), enseigne la musique et travaille comme producteur et arrangeur dans les studios JBZ. Selon le journaliste musical Mory Touré, c'est lui qui a arrangé les cinq premiers albums d'Alpha Blondy. La chanteuse ivoirienne Aïcha Koné, découverte dans les années 1970 au sein de l'orchestre de la RTI, le décrit comme une figure paternelle. Oumou Sangaré, Kandia Kouyaté ou encore Koffi Olomidé ont aussi croisé sa route.",
+    "Installé à Paris à la fin des années 1980, il rencontre le producteur sénégalais Ibrahim Sylla. Ensemble, ils lancent dans les années 1990 Africando, un projet qui associe des chanteurs ouest-africains à des musiciens de salsa. En chantant en wolof ou en mandingue sur des arrangements caribéens, le groupe montre que la salsa n'est pas une musique « étrangère » pour l'Afrique, mais une cousine. Boncana Maïga a aussi composé pour le cinéma, notamment la bande originale de « Bal poussière », du réalisateur ivoirien Henri Duparc, et présenté pendant plusieurs années l'émission « Stars Parade » sur TV5Monde.",
+    "Son parcours rappelle que les échanges Sud-Sud ont façonné une grande partie de la musique africaine moderne. Bien avant la « world music » vendue par les labels européens, des musiciens africains comme lui, formés à La Havane, inventaient déjà des sons hybrides. En honorant Boncana Maïga, c'est aussi cette mémoire, souvent oubliée dans les récits centrés sur l'Occident, que l'on peut faire revivre."
+   ],
+   "paragraphs_en": [
+    "On 28 February 2026, the Malian flautist and composer Boncana Maïga died in Bamako at the age of 77, according to media citing his family circle and the Malian authorities. Nicknamed 'the maestro', he leaves behind a body of work that tells another story of musical globalisation: one that does not run through Paris, London or New York, but along a direct line between West Africa and the Caribbean.",
+    "Born in Gao, in northern Mali, Boncana Maïga went to study in Havana in the 1960s on a scholarship. The context matters: Mali had just become independent, in 1960, and was looking for partners beyond the former colonial power, notably among the socialist countries. In Cuba, the young man received a solid classical training, learned the flute and harmony, and got to know Afro-Cuban rhythms up close – rhythms that themselves grew partly out of music brought from Africa by the slave trade.",
+    "It was in this setting that he helped found Las Maravillas de Mali, a group of Malian students playing Cuban music. The loop is fascinating: sounds that left Africa in the violence of slavery came back, transformed, to young Africans who made them their own by mixing them with their own culture.",
+    "In 1973 he settled in Abidjan, which was then becoming one of the continent's musical capitals. He led the orchestra of Ivorian state radio and television (RTI), taught music and worked as a producer and arranger at the JBZ studios. According to the music journalist Mory Touré, he arranged Alpha Blondy's first five albums. The Ivorian singer Aïcha Koné, discovered in the 1970s in the RTI orchestra, describes him as a father figure. Oumou Sangaré, Kandia Kouyaté and Koffi Olomidé also crossed his path.",
+    "Having moved to Paris at the end of the 1980s, he met the Senegalese producer Ibrahim Sylla. Together, in the 1990s, they launched Africando, a project bringing West African singers together with salsa musicians. By singing in Wolof or Mandinka over Caribbean arrangements, the group showed that salsa is not a 'foreign' music for Africa but a cousin. Boncana Maïga also composed for film, notably the soundtrack of 'Bal poussière' by the Ivorian director Henri Duparc, and for several years presented the programme 'Stars Parade' on TV5Monde.",
+    "His career is a reminder that South–South exchanges shaped much of modern African music. Long before the 'world music' sold by European labels, African musicians like him, trained in Havana, were already inventing hybrid sounds. By honouring Boncana Maïga, we can also bring back to life this memory, often forgotten in West-centred accounts."
+   ],
+   "paragraphs_de": [
+    "Am 28. Februar 2026 ist der malische Flötist und Komponist Boncana Maïga in Bamako im Alter von 77 Jahren gestorben, wie Medien unter Berufung auf sein Umfeld und die malischen Behörden berichteten. Der „Maestro“, wie man ihn nannte, hinterlässt ein Werk, das eine andere Geschichte der musikalischen Globalisierung erzählt: eine, die nicht über Paris, London oder New York führt, sondern auf direktem Weg zwischen Westafrika und der Karibik verläuft.",
+    "Geboren in Gao im Norden Malis, ging Boncana Maïga in den 1960er-Jahren mit einem Stipendium zum Studium nach Havanna. Der Kontext ist wichtig: Mali war gerade, 1960, unabhängig geworden und suchte Partner jenseits der ehemaligen Kolonialmacht, vor allem bei den sozialistischen Ländern. In Kuba erhielt der junge Mann eine solide klassische Ausbildung, lernte Flöte und Harmonielehre und lernte die afrokubanischen Rhythmen aus nächster Nähe kennen – Rhythmen, die selbst zum Teil aus Musik entstanden sind, die durch den Sklavenhandel aus Afrika kam.",
+    "In diesem Rahmen gründete er die Maravillas de Mali mit, eine Gruppe malischer Studenten, die kubanische Musik spielten. Der Kreis schließt sich auf faszinierende Weise: Klänge, die Afrika in der Gewalt der Sklaverei verlassen hatten, kehrten verwandelt zu jungen Afrikanern zurück, die sie sich aneigneten, indem sie sie mit ihrer eigenen Kultur mischten.",
+    "1973 ließ er sich in Abidjan nieder, das damals zu einer der musikalischen Hauptstädte des Kontinents wurde. Er leitete das Orchester des ivorischen Staatsrundfunks (RTI), unterrichtete Musik und arbeitete als Produzent und Arrangeur in den JBZ-Studios. Laut dem Musikjournalisten Mory Touré arrangierte er die ersten fünf Alben von Alpha Blondy. Die ivorische Sängerin Aïcha Koné, die in den 1970er-Jahren im RTI-Orchester entdeckt wurde, beschreibt ihn als Vaterfigur. Auch Oumou Sangaré, Kandia Kouyaté und Koffi Olomidé kreuzten seinen Weg.",
+    "Ende der 1980er-Jahre zog er nach Paris und lernte den senegalesischen Produzenten Ibrahim Sylla kennen. Gemeinsam starteten sie in den 1990er-Jahren Africando, ein Projekt, das westafrikanische Sänger mit Salsamusikern zusammenbrachte. Indem die Gruppe auf Wolof oder Mandinka über karibische Arrangements sang, zeigte sie, dass Salsa für Afrika keine „fremde“ Musik ist, sondern eine Verwandte. Boncana Maïga komponierte auch für den Film, etwa die Musik zu „Bal poussière“ des ivorischen Regisseurs Henri Duparc, und moderierte mehrere Jahre lang die Sendung „Stars Parade“ auf TV5Monde.",
+    "Sein Weg erinnert daran, dass der Süd-Süd-Austausch einen großen Teil der modernen afrikanischen Musik geprägt hat. Lange vor der von europäischen Labels verkauften „Weltmusik“ erfanden afrikanische Musiker wie er, ausgebildet in Havanna, bereits hybride Klänge. Wenn wir Boncana Maïga ehren, können wir auch diese Erinnerung wiederbeleben, die in westlich zentrierten Erzählungen oft vergessen wird."
+   ],
+   "glossary": [
     {
-      "lang": "fr",
-      "level": "B2",
-      "kind": "feature",
-      "section": "Musique",
-      "title": "Boncana Maïga, la salsa qui a traversé l'Atlantique dans l'autre sens",
-      "dek": "Formé à La Havane, installé à Abidjan, le flûtiste malien disparu en février a construit un pont musical entre l'Afrique de l'Ouest et Cuba, loin des circuits du Nord.",
-      "tags": [
-        "Mali",
-        "Cuba",
-        "salsa africaine",
-        "gérondif"
-      ],
-      "paragraphs": [
-        "Le 28 février 2026, le flûtiste et compositeur malien Boncana Maïga est mort à Bamako, à l'âge de 77 ans, selon des médias citant son entourage et les autorités maliennes. Surnommé « le maestro », il laisse derrière lui une œuvre qui raconte une autre histoire de la mondialisation musicale : une histoire qui ne passe pas par Paris, Londres ou New York, mais par une ligne directe entre l'Afrique de l'Ouest et les Caraïbes.",
-        "Né à Gao, dans le nord du Mali, Boncana Maïga part étudier à La Havane dans les années 1960 grâce à une bourse. Le contexte compte : le Mali vient d'obtenir son indépendance, en 1960, et cherche des partenaires hors de l'ancienne puissance coloniale, notamment du côté des pays socialistes. À Cuba, le jeune homme reçoit une solide formation classique, apprend la flûte et l'harmonie, et découvre de près les rythmes afro-cubains, eux-mêmes nés en partie de musiques venues d'Afrique avec la traite esclavagiste.",
-        "C'est dans ce cadre qu'il participe à la fondation des Maravillas de Mali, un groupe d'étudiants maliens jouant de la musique cubaine. La boucle est fascinante : des sons partis d'Afrique dans la violence de l'esclavage reviennent, transformés, chez de jeunes Africains qui se les réapproprient en les mêlant à leur propre culture.",
-        "En 1973, il s'installe à Abidjan, qui devient alors l'une des capitales musicales du continent. Il dirige l'orchestre de la Radiodiffusion télévision ivoirienne (RTI), enseigne la musique et travaille comme producteur et arrangeur dans les studios JBZ. Selon le journaliste musical Mory Touré, c'est lui qui a arrangé les cinq premiers albums d'Alpha Blondy. La chanteuse ivoirienne Aïcha Koné, découverte dans les années 1970 au sein de l'orchestre de la RTI, le décrit comme une figure paternelle. Oumou Sangaré, Kandia Kouyaté ou encore Koffi Olomidé ont aussi croisé sa route.",
-        "Installé à Paris à la fin des années 1980, il rencontre le producteur sénégalais Ibrahim Sylla. Ensemble, ils lancent dans les années 1990 Africando, un projet qui associe des chanteurs ouest-africains à des musiciens de salsa. En chantant en wolof ou en mandingue sur des arrangements caribéens, le groupe montre que la salsa n'est pas une musique « étrangère » pour l'Afrique, mais une cousine. Boncana Maïga a aussi composé pour le cinéma, notamment la bande originale de « Bal poussière », du réalisateur ivoirien Henri Duparc, et présenté pendant plusieurs années l'émission « Stars Parade » sur TV5Monde.",
-        "Son parcours rappelle que les échanges Sud-Sud ont façonné une grande partie de la musique africaine moderne. Bien avant la « world music » vendue par les labels européens, des musiciens africains comme lui, formés à La Havane, inventaient déjà des sons hybrides. En honorant Boncana Maïga, c'est aussi cette mémoire, souvent oubliée dans les récits centrés sur l'Occident, que l'on peut faire revivre."
-      ],
-      "paragraphs_en": [
-        "On 28 February 2026, the Malian flautist and composer Boncana Maïga died in Bamako at the age of 77, according to media citing his family circle and the Malian authorities. Nicknamed 'the maestro', he leaves behind a body of work that tells another story of musical globalisation: one that does not run through Paris, London or New York, but along a direct line between West Africa and the Caribbean.",
-        "Born in Gao, in northern Mali, Boncana Maïga went to study in Havana in the 1960s on a scholarship. The context matters: Mali had just become independent, in 1960, and was looking for partners beyond the former colonial power, notably among the socialist countries. In Cuba, the young man received a solid classical training, learned the flute and harmony, and got to know Afro-Cuban rhythms up close – rhythms that themselves grew partly out of music brought from Africa by the slave trade.",
-        "It was in this setting that he helped found Las Maravillas de Mali, a group of Malian students playing Cuban music. The loop is fascinating: sounds that left Africa in the violence of slavery came back, transformed, to young Africans who made them their own by mixing them with their own culture.",
-        "In 1973 he settled in Abidjan, which was then becoming one of the continent's musical capitals. He led the orchestra of Ivorian state radio and television (RTI), taught music and worked as a producer and arranger at the JBZ studios. According to the music journalist Mory Touré, he arranged Alpha Blondy's first five albums. The Ivorian singer Aïcha Koné, discovered in the 1970s in the RTI orchestra, describes him as a father figure. Oumou Sangaré, Kandia Kouyaté and Koffi Olomidé also crossed his path.",
-        "Having moved to Paris at the end of the 1980s, he met the Senegalese producer Ibrahim Sylla. Together, in the 1990s, they launched Africando, a project bringing West African singers together with salsa musicians. By singing in Wolof or Mandinka over Caribbean arrangements, the group showed that salsa is not a 'foreign' music for Africa but a cousin. Boncana Maïga also composed for film, notably the soundtrack of 'Bal poussière' by the Ivorian director Henri Duparc, and for several years presented the programme 'Stars Parade' on TV5Monde.",
-        "His career is a reminder that South–South exchanges shaped much of modern African music. Long before the 'world music' sold by European labels, African musicians like him, trained in Havana, were already inventing hybrid sounds. By honouring Boncana Maïga, we can also bring back to life this memory, often forgotten in West-centred accounts."
-      ],
-      "paragraphs_de": [
-        "Am 28. Februar 2026 ist der malische Flötist und Komponist Boncana Maïga in Bamako im Alter von 77 Jahren gestorben, wie Medien unter Berufung auf sein Umfeld und die malischen Behörden berichteten. Der „Maestro“, wie man ihn nannte, hinterlässt ein Werk, das eine andere Geschichte der musikalischen Globalisierung erzählt: eine, die nicht über Paris, London oder New York führt, sondern auf direktem Weg zwischen Westafrika und der Karibik verläuft.",
-        "Geboren in Gao im Norden Malis, ging Boncana Maïga in den 1960er-Jahren mit einem Stipendium zum Studium nach Havanna. Der Kontext ist wichtig: Mali war gerade, 1960, unabhängig geworden und suchte Partner jenseits der ehemaligen Kolonialmacht, vor allem bei den sozialistischen Ländern. In Kuba erhielt der junge Mann eine solide klassische Ausbildung, lernte Flöte und Harmonielehre und lernte die afrokubanischen Rhythmen aus nächster Nähe kennen – Rhythmen, die selbst zum Teil aus Musik entstanden sind, die durch den Sklavenhandel aus Afrika kam.",
-        "In diesem Rahmen gründete er die Maravillas de Mali mit, eine Gruppe malischer Studenten, die kubanische Musik spielten. Der Kreis schließt sich auf faszinierende Weise: Klänge, die Afrika in der Gewalt der Sklaverei verlassen hatten, kehrten verwandelt zu jungen Afrikanern zurück, die sie sich aneigneten, indem sie sie mit ihrer eigenen Kultur mischten.",
-        "1973 ließ er sich in Abidjan nieder, das damals zu einer der musikalischen Hauptstädte des Kontinents wurde. Er leitete das Orchester des ivorischen Staatsrundfunks (RTI), unterrichtete Musik und arbeitete als Produzent und Arrangeur in den JBZ-Studios. Laut dem Musikjournalisten Mory Touré arrangierte er die ersten fünf Alben von Alpha Blondy. Die ivorische Sängerin Aïcha Koné, die in den 1970er-Jahren im RTI-Orchester entdeckt wurde, beschreibt ihn als Vaterfigur. Auch Oumou Sangaré, Kandia Kouyaté und Koffi Olomidé kreuzten seinen Weg.",
-        "Ende der 1980er-Jahre zog er nach Paris und lernte den senegalesischen Produzenten Ibrahim Sylla kennen. Gemeinsam starteten sie in den 1990er-Jahren Africando, ein Projekt, das westafrikanische Sänger mit Salsamusikern zusammenbrachte. Indem die Gruppe auf Wolof oder Mandinka über karibische Arrangements sang, zeigte sie, dass Salsa für Afrika keine „fremde“ Musik ist, sondern eine Verwandte. Boncana Maïga komponierte auch für den Film, etwa die Musik zu „Bal poussière“ des ivorischen Regisseurs Henri Duparc, und moderierte mehrere Jahre lang die Sendung „Stars Parade“ auf TV5Monde.",
-        "Sein Weg erinnert daran, dass der Süd-Süd-Austausch einen großen Teil der modernen afrikanischen Musik geprägt hat. Lange vor der von europäischen Labels verkauften „Weltmusik“ erfanden afrikanische Musiker wie er, ausgebildet in Havanna, bereits hybride Klänge. Wenn wir Boncana Maïga ehren, können wir auch diese Erinnerung wiederbeleben, die in westlich zentrierten Erzählungen oft vergessen wird."
-      ],
-      "glossary": [
-        {
-          "w": "le flûtiste",
-          "fr": "musicien qui joue de la flûte",
-          "de": "der Flötist"
-        },
-        {
-          "w": "une bourse",
-          "fr": "argent donné à un étudiant pour payer ses études",
-          "de": "das Stipendium"
-        },
-        {
-          "w": "la traite esclavagiste",
-          "fr": "le commerce des personnes réduites en esclavage",
-          "de": "der Sklavenhandel"
-        },
-        {
-          "w": "se réapproprier",
-          "fr": "reprendre quelque chose et le faire sien",
-          "de": "sich (wieder) aneignen"
-        },
-        {
-          "w": "l'arrangeur",
-          "fr": "personne qui adapte une chanson pour les instruments et les voix",
-          "de": "der Arrangeur"
-        },
-        {
-          "w": "croiser la route de quelqu'un",
-          "fr": "rencontrer quelqu'un au cours de sa vie",
-          "de": "jemandem über den Weg laufen"
-        },
-        {
-          "w": "la bande originale",
-          "fr": "la musique écrite pour un film",
-          "de": "der Soundtrack, die Filmmusik"
-        },
-        {
-          "w": "façonner",
-          "fr": "donner une forme, influencer fortement",
-          "de": "prägen, formen"
-        },
-        {
-          "w": "hybride",
-          "fr": "fait de plusieurs éléments mélangés",
-          "de": "hybrid, gemischt"
-        },
-        {
-          "w": "l'entourage",
-          "fr": "les personnes proches de quelqu'un",
-          "de": "das Umfeld"
-        }
-      ],
-      "grammar": "The gérondif is en + present participle (-ant): « en chantant en wolof », « en les mêlant à leur propre culture », « en honorant Boncana Maïga ». It describes how something happens or what happens at the same time as the main verb, and its subject must be the same as the subject of the main clause. Object pronouns go between en and the participle: en les mêlant.",
-      "grammar_de": "Das gérondif besteht aus en + Partizip Präsens (-ant): « en chantant en wolof », « en les mêlant à leur propre culture », « en honorant Boncana Maïga ». Es drückt aus, wie etwas geschieht oder was gleichzeitig mit dem Hauptverb passiert, und hat dasselbe Subjekt wie der Hauptsatz. Objektpronomen stehen zwischen en und dem Partizip: en les mêlant. Im Deutschen entspricht es oft „indem …“ oder „wobei …“.",
-      "questions": [
-        "Pourquoi le contexte de l'indépendance du Mali explique-t-il en partie le séjour de Boncana Maïga à Cuba ?",
-        "Que veut dire l'article quand il parle d'une « boucle » entre l'Afrique et Cuba ?",
-        "Connaissez-vous d'autres exemples d'échanges culturels Sud-Sud, en musique ou ailleurs ?"
-      ],
-      "sources": [
-        {
-          "title": "Mali: Disparition du célèbre compositeur malien Boncana Maïga (Le Soleil, via allAfrica)",
-          "url": "https://fr.allafrica.com/stories/202602280207.html",
-          "license": "link only"
-        },
-        {
-          "title": "Boncana Maïga, flûtiste malien et figure majeure de la musique afro-cubaine, est décédé à Bamako (allAfrica)",
-          "url": "https://fr.allafrica.com/stories/202603010025.html",
-          "license": "link only"
-        },
-        {
-          "title": "Décès du « maestro » malien Boncana Maïga (allAfrica)",
-          "url": "https://fr.allafrica.com/stories/202602280202.html",
-          "license": "link only"
-        }
-      ]
+     "w": "le flûtiste",
+     "fr": "musicien qui joue de la flûte",
+     "de": "der Flötist"
+    },
+    {
+     "w": "une bourse",
+     "fr": "argent donné à un étudiant pour payer ses études",
+     "de": "das Stipendium"
+    },
+    {
+     "w": "la traite esclavagiste",
+     "fr": "le commerce des personnes réduites en esclavage",
+     "de": "der Sklavenhandel"
+    },
+    {
+     "w": "se réapproprier",
+     "fr": "reprendre quelque chose et le faire sien",
+     "de": "sich (wieder) aneignen"
+    },
+    {
+     "w": "l'arrangeur",
+     "fr": "personne qui adapte une chanson pour les instruments et les voix",
+     "de": "der Arrangeur"
+    },
+    {
+     "w": "croiser la route de quelqu'un",
+     "fr": "rencontrer quelqu'un au cours de sa vie",
+     "de": "jemandem über den Weg laufen"
+    },
+    {
+     "w": "la bande originale",
+     "fr": "la musique écrite pour un film",
+     "de": "der Soundtrack, die Filmmusik"
+    },
+    {
+     "w": "façonner",
+     "fr": "donner une forme, influencer fortement",
+     "de": "prägen, formen"
+    },
+    {
+     "w": "hybride",
+     "fr": "fait de plusieurs éléments mélangés",
+     "de": "hybrid, gemischt"
+    },
+    {
+     "w": "l'entourage",
+     "fr": "les personnes proches de quelqu'un",
+     "de": "das Umfeld"
     }
-  ]
+   ],
+   "grammar": "The gérondif is en + present participle (-ant): « en chantant en wolof », « en les mêlant à leur propre culture », « en honorant Boncana Maïga ». It describes how something happens or what happens at the same time as the main verb, and its subject must be the same as the subject of the main clause. Object pronouns go between en and the participle: en les mêlant.",
+   "grammar_de": "Das gérondif besteht aus en + Partizip Präsens (-ant): « en chantant en wolof », « en les mêlant à leur propre culture », « en honorant Boncana Maïga ». Es drückt aus, wie etwas geschieht oder was gleichzeitig mit dem Hauptverb passiert, und hat dasselbe Subjekt wie der Hauptsatz. Objektpronomen stehen zwischen en und dem Partizip: en les mêlant. Im Deutschen entspricht es oft „indem …“ oder „wobei …“.",
+   "questions": [
+    "Pourquoi le contexte de l'indépendance du Mali explique-t-il en partie le séjour de Boncana Maïga à Cuba ?",
+    "Que veut dire l'article quand il parle d'une « boucle » entre l'Afrique et Cuba ?",
+    "Connaissez-vous d'autres exemples d'échanges culturels Sud-Sud, en musique ou ailleurs ?"
+   ],
+   "sources": [
+    {
+     "title": "Mali: Disparition du célèbre compositeur malien Boncana Maïga (Le Soleil, via allAfrica)",
+     "url": "https://fr.allafrica.com/stories/202602280207.html",
+     "license": "link only"
+    },
+    {
+     "title": "Boncana Maïga, flûtiste malien et figure majeure de la musique afro-cubaine, est décédé à Bamako (allAfrica)",
+     "url": "https://fr.allafrica.com/stories/202603010025.html",
+     "license": "link only"
+    },
+    {
+     "title": "Décès du « maestro » malien Boncana Maïga (allAfrica)",
+     "url": "https://fr.allafrica.com/stories/202602280202.html",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "feature",
+   "section": "Histórias de canções",
+   "title": "Evidências: a canção do karaokê",
+   "dek": "Uma canção de 1989, uma dupla de irmãos e um país inteiro cantando junto.",
+   "tags": [
+    "Evidências",
+    "sertanejo",
+    "Paraná",
+    "anos (1989, 1990)"
+   ],
+   "paragraphs": [
+    "\"Evidências\" é uma canção de amor muito famosa no Brasil. Quem canta? A dupla Chitãozinho & Xororó. Eles são dois irmãos de Astorga, uma cidade pequena no Paraná.",
+    "A canção é de 1989. Os compositores são José Augusto e Paulo Sérgio Valle. Primeiro, um cantor chamado Leonardo Sullivan grava a música, mas ela não fica famosa no Brasil todo.",
+    "Em 1990, os dois irmãos gravam \"Evidências\" no disco \"Cowboy do Asfalto\". Agora sim! A música toca muito nas rádios.",
+    "Sobre o que é a canção? Uma pessoa diz que não ama mais, mas não é verdade. Tudo mostra o contrário: o amor ainda está ali. Por isso o título é \"Evidências\".",
+    "O estilo é sertanejo, uma música que vem do interior do Brasil, com duas vozes juntas. A canção é longa, quase cinco minutos, e muito dramática.",
+    "Hoje, \"Evidências\" é a música mais popular do karaokê no Brasil. Em festas, aniversários e bares, todo mundo canta junto, bem alto.",
+    "Por que as pessoas amam essa canção? Porque é fácil cantar com emoção. E porque quase todo mundo já teve um amor difícil de esconder."
+   ],
+   "paragraphs_en": [
+    "\"Evidências\" (Evidence) is a very famous love song in Brazil. Who sings it? The duo Chitãozinho & Xororó. They are two brothers from Astorga, a small town in Paraná.",
+    "The song is from 1989. The songwriters are José Augusto and Paulo Sérgio Valle. First a singer called Leonardo Sullivan records it, but it doesn't become famous across Brazil.",
+    "In 1990 the two brothers record \"Evidências\" on the album \"Cowboy do Asfalto\". Now it works! The song plays a lot on the radio.",
+    "What is the song about? Someone says they don't love anymore, but it isn't true. Everything shows the opposite: the love is still there. That's why the title is \"Evidence\".",
+    "The style is sertanejo, music that comes from the Brazilian countryside, with two voices together. The song is long, almost five minutes, and very dramatic.",
+    "Today \"Evidências\" is the most popular karaoke song in Brazil. At parties, birthdays and bars, everyone sings along, really loud.",
+    "Why do people love this song? Because it's easy to sing with emotion. And because almost everyone has had a love that was hard to hide."
+   ],
+   "paragraphs_zh": [
+    "《Evidências》（证据）是巴西一首非常有名的情歌。谁唱的？二人组 Chitãozinho & Xororó。他们是来自巴拉那州小城阿斯托加的两兄弟。",
+    "这首歌写于 1989 年。作者是 José Augusto 和 Paulo Sérgio Valle。最先录这首歌的是一位叫 Leonardo Sullivan 的歌手，但它没有在全巴西走红。",
+    "1990 年，兄弟俩在专辑《Cowboy do Asfalto》里录了《Evidências》。这下成了！电台里经常放这首歌。",
+    "这首歌讲什么？一个人说自己不再爱了，可那不是真的。一切都说明相反的事：爱还在那里。所以歌名叫《证据》。",
+    "它的风格是 sertanejo，一种来自巴西内陆的音乐，两个声部一起唱。这首歌很长，将近五分钟，而且非常戏剧化。",
+    "如今，《Evidências》是巴西卡拉 OK 里最受欢迎的歌。在聚会、生日和酒吧里，大家都一起大声唱。",
+    "人们为什么爱这首歌？因为很容易带着感情唱。也因为几乎每个人都有过一段难以藏住的爱。"
+   ],
+   "glossary": [
+    {
+     "w": "a dupla",
+     "en": "duo",
+     "zh": "二人组"
+    },
+    {
+     "w": "o irmão",
+     "en": "brother",
+     "zh": "兄弟"
+    },
+    {
+     "w": "o disco",
+     "en": "record, album",
+     "zh": "唱片；专辑"
+    },
+    {
+     "w": "a rádio",
+     "en": "radio (station)",
+     "zh": "电台"
+    },
+    {
+     "w": "a verdade",
+     "en": "truth",
+     "zh": "真相；真话"
+    },
+    {
+     "w": "longo",
+     "en": "long",
+     "zh": "长的"
+    },
+    {
+     "w": "alto",
+     "en": "loud; tall, high",
+     "zh": "大声的；高的"
+    },
+    {
+     "w": "esconder",
+     "en": "to hide",
+     "zh": "隐藏"
+    }
+   ],
+   "grammar": "Reading years: 1989 is \"mil novecentos e oitenta e nove\" — never \"um mil\", and no splitting into \"nineteen eighty-nine\" as in English. Put \"e\" before the last part: 1990 = \"mil novecentos e noventa\". \"In 1990\" is \"em 1990\".",
+   "grammar_zh": "年份的读法：1989 读作 \"mil novecentos e oitenta e nove\"——不说 \"um mil\"，也不像英语那样拆成两段。最后一部分前面加 \"e\"：1990 = \"mil novecentos e noventa\"。\"在 1990 年\" 说 \"em 1990\"。",
+   "questions": [
+    "Quem canta \"Evidências\"?",
+    "De que ano é a canção?",
+    "Onde as pessoas cantam essa música hoje?"
+   ],
+   "sources": [
+    {
+     "title": "Evidências (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Evid%C3%AAncias",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Chitãozinho & Xororó (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Chit%C3%A3ozinho_%26_Xoror%C3%B3",
+     "license": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "level": "B2",
+   "kind": "feature",
+   "section": "Histórias de canções",
+   "title": "Evidências: a balada que o Brasil inteiro sabe de cor",
+   "dek": "Escrita em 1989, quase esquecida numa primeira gravação, ela virou o hino informal de todo karaokê brasileiro.",
+   "tags": [
+    "Evidências",
+    "sertanejo romântico",
+    "Chitãozinho & Xororó",
+    "por mais que + subjuntivo"
+   ],
+   "paragraphs": [
+    "Há uma cena que se repete em qualquer canto do Brasil: é tarde, a festa já deu o que tinha de dar, alguém pega o microfone do karaokê e escolhe uma música de quase cinco minutos. Bastam os primeiros acordes para a sala inteira se levantar. Ninguém precisa perguntar qual é: é \"Evidências\", e daqui a pouco todos estarão cantando de olhos fechados, com a mão no peito, como se a dor de cotovelo fosse coletiva.",
+    "A canção nasceu em 1989, das mãos de José Augusto e Paulo Sérgio Valle, dois compositores acostumados a ver sucessos seus cantados por gente que nem sabe quem os escreveu. A primeira gravação foi de Leonardo Sullivan, no álbum \"Veneno, Mel e Sabor\", lançado naquele mesmo ano. O disco, porém, ficou restrito a um público regional, e a música passou praticamente despercebida.",
+    "A virada veio em 1990. José Augusto já tinha oferecido \"Página Virada\" a Chitãozinho & Xororó e mandou aos irmãos uma fita cassete com composições novas. \"Evidências\" estava ali. A dupla — José Lima Sobrinho e Durval de Lima, vindos de Astorga, no interior do Paraná, que começaram cantando em festas juninas como Irmãos Lima — gravou a faixa em outubro, e ela saiu em dezembro como single do álbum \"Cowboy do Asfalto\", pela PolyGram. Não demorou a tomar conta das rádios.",
+    "O momento ajudava. No fim dos anos 1980, o sertanejo deixava de ser visto como música \"da roça\" e conquistava a classe média das grandes cidades; um show da dupla no Palace, em São Paulo, em 1988, costuma ser lembrado como marco dessa mudança. Com os teclados e arranjos de Julinho Teixeira, \"Evidências\" mostrava que o gênero podia soar urbano e grandioso sem perder o sotaque do interior.",
+    "E a canção viajou. Em 1992, a mexicana Ana Gabriel gravou uma versão em espanhol que passou dez semanas no topo da parada latina da Billboard e foi a música latina de maior sucesso do ano nos Estados Unidos. Décadas depois, \"Evidências\" virou meme, inspirou o filme \"Evidências do Amor\" (2024), com Sandy e Fábio Porchat, e ganhou uma homenagem instrumental num show de Bruno Mars em São Paulo, em 2023. Até João Gordo, vocalista da banda punk Ratos de Porão, já disse que ela está entre suas músicas preferidas.",
+    "O tema explica boa parte do encanto: alguém tenta convencer o mundo — e a si mesmo — de que o amor acabou, mas cada gesto o denuncia. Por mais que a pessoa negue, as evidências falam mais alto. É um drama simples, quase de novela, em que todo mundo se reconhece um pouco.",
+    "Para ouvir com atenção: repare na introdução de teclado, que funciona como um sinal para o coro se preparar; na maneira como a melodia vai crescendo até o refrão; e no encontro das duas vozes, que tanta gente tenta imitar. E, da próxima vez que a cantar, lembre-se de José Augusto e Paulo Sérgio Valle. Eles já disseram que estão acostumados ao anonimato, mas que gostariam que o nome de quem compôs fosse citado quando a música toca."
+   ],
+   "paragraphs_en": [
+    "There's a scene that repeats itself in every corner of Brazil: it's late, the party has run its course, someone grabs the karaoke microphone and picks a song almost five minutes long. The first chords are enough to get the whole room on its feet. Nobody needs to ask which one it is: it's \"Evidências\", and soon everyone will be singing with eyes closed and a hand on their chest, as if heartache were a collective affair.",
+    "The song was born in 1989 at the hands of José Augusto and Paulo Sérgio Valle, two songwriters used to seeing their hits sung by people who don't even know who wrote them. The first recording was by Leonardo Sullivan, on the album \"Veneno, Mel e Sabor\", released that same year. That record, however, reached only a regional audience, and the song went practically unnoticed.",
+    "The turning point came in 1990. José Augusto had already offered \"Página Virada\" to Chitãozinho & Xororó, and he sent the brothers a cassette with new songs. \"Evidências\" was on it. The duo — José Lima Sobrinho and Durval de Lima, from Astorga in rural Paraná, who started out singing at festas juninas as the Irmãos Lima — recorded the track in October, and it came out in December as a single from the album \"Cowboy do Asfalto\" on PolyGram. It didn't take long to take over the radio.",
+    "The timing helped. In the late 1980s sertanejo was ceasing to be seen as music \"from the farm\" and was winning over the middle class of the big cities; the duo's 1988 concert at the Palace in São Paulo is often remembered as a landmark of that shift. With Julinho Teixeira's keyboards and arrangements, \"Evidências\" showed that the genre could sound urban and grand without losing its country accent.",
+    "And the song travelled. In 1992 the Mexican singer Ana Gabriel recorded a Spanish version that spent ten weeks at the top of Billboard's Latin chart and was the most successful Latin song of the year in the United States. Decades later \"Evidências\" became a meme, inspired the film \"Evidências do Amor\" (2024) with Sandy and Fábio Porchat, and received an instrumental tribute at a Bruno Mars concert in São Paulo in 2023. Even João Gordo, singer of the punk band Ratos de Porão, has said it's among his favourite songs.",
+    "The theme explains much of its charm: someone tries to convince the world — and themselves — that the love is over, but every gesture gives them away. However much the person denies it, the evidence speaks louder. It's a simple drama, almost like a telenovela, in which everyone recognises a bit of themselves.",
+    "What to listen for: notice the keyboard intro, which works as a signal for the chorus of singers to get ready; the way the melody keeps building up to the refrain; and the meeting of the two voices that so many people try to imitate. And next time you sing it, remember José Augusto and Paulo Sérgio Valle. They have said they're used to anonymity, but would like the songwriter's name to be mentioned when the song is played."
+   ],
+   "paragraphs_zh": [
+    "在巴西的任何角落，总有一个场景反复上演：夜深了，聚会已经热闹到了尾声，有人拿起卡拉 OK 的麦克风，点了一首将近五分钟的歌。只要前几个和弦一响，整个房间的人都站了起来。没人需要问是哪首：就是《Evidências》。不一会儿，所有人都会闭着眼、手按胸口地唱，仿佛失恋之痛是集体的事。",
+    "这首歌诞生于 1989 年，出自 José Augusto 和 Paulo Sérgio Valle 之手。这两位作曲家早已习惯看着自己的热门歌曲被一群根本不知道作者是谁的人传唱。最早的录音来自 Leonardo Sullivan，收在同年发行的专辑《Veneno, Mel e Sabor》里。不过那张唱片只在地方上流传，这首歌几乎无人注意。",
+    "转折出现在 1990 年。José Augusto 之前已经把《Página Virada》给了 Chitãozinho & Xororó，这次他又给兄弟俩寄去一盘装着新作品的磁带，《Evidências》就在里面。这对组合——José Lima Sobrinho 和 Durval de Lima，来自巴拉那州内陆的阿斯托加，最初以「Lima 兄弟」之名在六月节上演唱——在 10 月录下了这首歌，12 月它作为专辑《Cowboy do Asfalto》的单曲由 PolyGram 发行。没过多久，它就占领了电台。",
+    "时机也帮了忙。上世纪 80 年代末，sertanejo 不再被看作「乡下」音乐，开始赢得大城市中产阶级的喜爱；这对组合 1988 年在圣保罗 Palace 的演出常被视为这一转变的标志。凭借 Julinho Teixeira 的键盘和编曲，《Evidências》证明了这种曲风可以听起来既都市又宏大，同时不丢掉内陆的口音。",
+    "这首歌还走出了国门。1992 年，墨西哥歌手 Ana Gabriel 录了西班牙语版，在 Billboard 拉丁榜榜首停留了十周，成为当年美国最成功的拉丁歌曲。几十年后，《Evidências》成了网络梗，启发了由 Sandy 和 Fábio Porchat 主演的电影《Evidências do Amor》（2024），还在 2023 年 Bruno Mars 的圣保罗演唱会上得到了一段器乐致敬。就连朋克乐队 Ratos de Porão 的主唱 João Gordo 也说过，它是他最喜欢的歌之一。",
+    "主题本身就解释了它的大部分魅力：一个人试图让全世界——也让自己——相信爱已经结束，可每一个举动都出卖了他。无论这个人怎么否认，证据都说得更响。这是一出简单的、几乎像电视剧一样的戏，每个人都能从中看到一点自己。",
+    "听的时候可以留意：键盘前奏像是一个信号，提醒大家准备一起开唱；旋律如何一路推高到副歌；还有那两个声部的交汇，许多人都想模仿。下次你唱这首歌时，请想起 José Augusto 和 Paulo Sérgio Valle。他们说过自己已经习惯默默无闻，但希望歌曲播放时能提到作曲者的名字。"
+   ],
+   "glossary": [
+    {
+     "w": "saber de cor",
+     "en": "to know by heart",
+     "zh": "背得滚瓜烂熟"
+    },
+    {
+     "w": "já deu o que tinha de dar",
+     "en": "has run its course",
+     "zh": "已经到头了；该结束了"
+    },
+    {
+     "w": "a dor de cotovelo",
+     "en": "heartache, jealousy after a breakup (colloquial)",
+     "zh": "失恋的痛苦；醋意（口语）"
+    },
+    {
+     "w": "passar despercebido",
+     "en": "to go unnoticed",
+     "zh": "未被注意"
+    },
+    {
+     "w": "a fita cassete",
+     "en": "cassette tape",
+     "zh": "盒式磁带"
+    },
+    {
+     "w": "a faixa",
+     "en": "track (on an album)",
+     "zh": "（专辑里的）曲目"
+    },
+    {
+     "w": "tomar conta de",
+     "en": "to take over",
+     "zh": "占领；占据"
+    },
+    {
+     "w": "da roça",
+     "en": "from the countryside, rustic (often pejorative)",
+     "zh": "乡下的（常带贬义）"
+    },
+    {
+     "w": "a parada",
+     "en": "(music) chart",
+     "zh": "排行榜"
+    },
+    {
+     "w": "denunciar",
+     "en": "to give away, betray; to report",
+     "zh": "暴露；出卖；举报"
+    },
+    {
+     "w": "falar mais alto",
+     "en": "to speak louder, to prevail",
+     "zh": "占上风；更有分量"
+    },
+    {
+     "w": "o anonimato",
+     "en": "anonymity",
+     "zh": "匿名；默默无闻"
+    }
+   ],
+   "grammar": "\"Por mais que\" (however much, no matter how much) always takes the subjunctive: \"Por mais que a pessoa negue\", not \"nega\". In speech many people slip into the indicative, but in writing the subjunctive is required. The same goes for \"embora\" and \"ainda que\": \"embora ela negue\", \"ainda que ele saiba\".",
+   "grammar_zh": "\"Por mais que\"（无论多么……）后面一定接虚拟式：\"Por mais que a pessoa negue\"，而不是 \"nega\"。口语里很多人会顺口用陈述式，但书面语必须用虚拟式。\"embora\" 和 \"ainda que\" 也一样：\"embora ela negue\"、\"ainda que ele saiba\"。",
+   "questions": [
+    "Por que a primeira gravação de \"Evidências\" passou despercebida?",
+    "O que mudou no sertanejo no fim dos anos 1980, segundo o texto?",
+    "Você já cantou uma música assim num karaokê? Qual e por quê?"
+   ],
+   "sources": [
+    {
+     "title": "Evidências (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Evid%C3%AAncias",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Chitãozinho & Xororó (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Chit%C3%A3ozinho_%26_Xoror%C3%B3",
+     "license": "CC BY-SA 4.0"
+    }
+   ]
+  }
+ ]
 }
