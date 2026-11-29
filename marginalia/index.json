@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:24:20+00:00",
+ "updated": "2026-11-29T19:01:24+00:00",
  "days": [
   {
    "date": "2026-11-29",
@@ -10,6 +10,14 @@
      "title": "The heiress in the pickup truck",
      "kind": "essay",
      "level": "C2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "pt",
+     "title": "Água, bois e chapéus no Pantanal",
+     "kind": "feature",
+     "level": "A1",
      "hour": null
     }
    ]

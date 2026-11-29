@@ -115,6 +115,124 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "feature",
+   "section": "Lugares e gente",
+   "title": "Água, bois e chapéus no Pantanal",
+   "dek": "De novembro a março, a água cobre quase tudo. E os peões? Eles trabalham com os bois — e nunca sem o chapéu!",
+   "tags": [
+    "Mato Grosso do Sul",
+    "Pantanal",
+    "peões",
+    "preposições"
+   ],
+   "paragraphs": [
+    "O Pantanal fica no Centro-Oeste do Brasil, no Mato Grosso do Sul e no Mato Grosso. Uma parte pequena fica na Bolívia e no Paraguai. É a maior área alagada tropical do mundo.",
+    "De novembro a março, chove muito, e mais ou menos 80% do Pantanal fica embaixo da água.",
+    "No Pantanal tem muitos animais: capivaras, araras-azuis, onças e milhões de jacarés.",
+    "Quase toda a terra é de fazendas, com milhões de bois. Os peões trabalham com os bois e os cavalos. Uma comitiva é um grupo de peões: eles levam os bois de uma fazenda para outra, por rios e estradas.",
+    "Na comitiva, os peões acordam às quatro e meia da manhã. De noite, o cozinheiro faz arroz, feijão e linguiça para todos.",
+    "E um detalhe engraçado: muitos peões não saem sem o chapéu. O chapéu é o melhor amigo do peão — depois do cavalo, claro!"
+   ],
+   "paragraphs_en": [
+    "The Pantanal is in the Centre-West of Brazil, in Mato Grosso do Sul and Mato Grosso. A small part is in Bolivia and Paraguay. It is the largest tropical wetland in the world.",
+    "From November to March it rains a lot, and about 80% of the Pantanal is under water.",
+    "In the Pantanal there are many animals: capybaras, hyacinth macaws, jaguars and millions of caimans.",
+    "Almost all the land is ranches, with millions of cattle. The cowboys (peões) work with the cattle and the horses. A comitiva is a group of cowboys: they take the cattle from one ranch to another, through rivers and along roads.",
+    "On the comitiva, the cowboys wake up at half past four in the morning. At night, the cook makes rice, beans and sausage for everyone.",
+    "And a funny detail: many cowboys never go out without their hat. The hat is the cowboy's best friend — after the horse, of course!"
+   ],
+   "paragraphs_zh": [
+    "潘塔纳尔湿地位于巴西中西部，在南马托格罗索州和马托格罗索州。一小部分在玻利维亚和巴拉圭。它是世界上最大的热带湿地。",
+    "从十一月到三月，雨下得很多，潘塔纳尔大约80%的地方都在水下。",
+    "潘塔纳尔有很多动物：水豚、紫蓝金刚鹦鹉、美洲豹，还有几百万条凯门鳄。",
+    "几乎所有的土地都是农场，有几百万头牛。牛仔（peão）和牛、马一起工作。comitiva 是一群牛仔：他们把牛从一个农场赶到另一个农场，穿过河流，沿着道路走。",
+    "在 comitiva 里，牛仔们早上四点半就起床。晚上，厨师给大家做米饭、豆子和香肠。",
+    "还有一个有趣的细节：很多牛仔出门一定要戴帽子。帽子是牛仔最好的朋友——当然，排在马之后！"
+   ],
+   "paragraphs_de": [
+    "Das Pantanal liegt im Mittelwesten Brasiliens, in Mato Grosso do Sul und Mato Grosso. Ein kleiner Teil liegt in Bolivien und Paraguay. Es ist das größte tropische Feuchtgebiet der Welt.",
+    "Von November bis März regnet es viel, und ungefähr 80 % des Pantanal stehen unter Wasser.",
+    "Im Pantanal gibt es viele Tiere: Wasserschweine, Hyazinth-Aras, Jaguare und Millionen von Kaimanen.",
+    "Fast das ganze Land sind Farmen, mit Millionen von Rindern. Die Cowboys (peões) arbeiten mit den Rindern und den Pferden. Eine comitiva ist eine Gruppe von Cowboys: Sie bringen die Rinder von einer Farm zur anderen, durch Flüsse und über Straßen.",
+    "Auf der comitiva stehen die Cowboys um halb fünf morgens auf. Abends kocht der Koch Reis, Bohnen und Wurst für alle.",
+    "Und ein lustiges Detail: Viele Cowboys gehen nie ohne Hut aus dem Haus. Der Hut ist der beste Freund des Cowboys – nach dem Pferd, natürlich!"
+   ],
+   "glossary": [
+    {
+     "w": "alagado",
+     "en": "flooded, wet (land) — a maior área alagada = the largest wetland",
+     "zh": "被水淹的；湿地的",
+     "de": "überschwemmt; a área alagada = das Feuchtgebiet",
+     "pt": "com muita água em cima da terra"
+    },
+    {
+     "w": "o jacaré",
+     "en": "caiman — milhões de jacarés",
+     "zh": "凯门鳄",
+     "de": "der Kaiman",
+     "pt": "um animal comprido, verde ou marrom, com muitos dentes; mora na água"
+    },
+    {
+     "w": "a fazenda",
+     "en": "ranch, farm — de uma fazenda para outra",
+     "zh": "农场；庄园",
+     "de": "die Farm",
+     "pt": "uma casa no campo com terra e animais"
+    },
+    {
+     "w": "o boi (os bois)",
+     "en": "ox, (beef) cattle — milhões de bois",
+     "zh": "牛（肉牛）",
+     "de": "das Rind, der Ochse",
+     "pt": "um animal grande da fazenda; a gente come a carne dele"
+    },
+    {
+     "w": "o peão (os peões)",
+     "en": "cowboy, ranch hand — os peões trabalham com os bois",
+     "zh": "牛仔；农场工人",
+     "de": "der Cowboy, der Viehtreiber",
+     "pt": "um homem que trabalha na fazenda com os bois e os cavalos"
+    },
+    {
+     "w": "a comitiva",
+     "en": "cattle drive (a group of cowboys moving a herd)",
+     "zh": "赶牛队（一群赶牛的牛仔）",
+     "de": "der Viehtrieb (eine Gruppe von Viehtreibern)",
+     "pt": "um grupo de peões que leva os bois para outro lugar"
+    },
+    {
+     "w": "levar",
+     "en": "to take, carry (somewhere) — eles levam os bois",
+     "zh": "带走；运送",
+     "de": "bringen, mitnehmen",
+     "pt": "ir para outro lugar com uma coisa ou um animal"
+    }
+   ],
+   "grammar": "Prepositions show the route: de … a … / de … para … means from … to … (de novembro a março, de uma fazenda para outra), and por means through or along (por rios e estradas). Por + article joins into pelo, pela: pelo rio (along the river).",
+   "grammar_zh": "介词能说出“路线”：de … a … 或 de … para … 表示“从……到……”（de novembro a março 从十一月到三月；de uma fazenda para outra 从一个农场到另一个）；por 表示“穿过、沿着”（por rios e estradas 穿过河流、沿着道路）。por 和冠词会缩合成 pelo、pela：pelo rio（沿着河）。",
+   "grammar_de": "Präpositionen zeigen den Weg: de … a … / de … para … heißt von … bis/nach … (de novembro a março – von November bis März; de uma fazenda para outra – von einer Farm zur anderen), und por heißt durch oder entlang (por rios e estradas – durch Flüsse und über Straßen). Por + Artikel wird zu pelo, pela: pelo rio (den Fluss entlang).",
+   "grammar_pt": "As preposições mostram o caminho: de … a … e de … para … dizem o começo e o fim (de novembro a março, de uma fazenda para outra). Por diz o caminho no meio (por rios e estradas). Por + o = pelo, por + a = pela: pelo rio.",
+   "questions": [
+    "Onde fica o Pantanal? Em quais estados do Brasil?",
+    "O que os peões fazem numa comitiva? O que o cozinheiro faz de noite?",
+    "E você? Você gosta de animais? Qual animal do Pantanal você quer ver?"
+   ],
+   "sources": [
+    {
+     "title": "Pantanal (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Pantanal",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Canal Rural Estrada mostra como gado é conduzido por matas, rios e estradas do Pantanal (Canal Rural)",
+     "url": "https://www.canalrural.com.br/projetos/canal-rural-estrada-mostra-como-gado-conduzido-por-matas-rios-estradas-pantanal-54060/",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
