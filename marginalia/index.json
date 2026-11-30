@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:48:10+00:00",
+ "updated": "2026-11-30T18:54:27+00:00",
  "days": [
   {
    "date": "2026-11-30",
@@ -34,6 +34,14 @@
      "title": "Almendrones: los taxis de colores de La Habana",
      "kind": "feature",
      "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "A neta do Seu João",
+     "kind": "story",
+     "level": "A1",
      "hour": null
     }
    ]

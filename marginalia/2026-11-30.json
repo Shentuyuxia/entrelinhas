@@ -372,6 +372,110 @@
     "¿Y tú? ¿Cómo vas a tu trabajo o a tu escuela? ¿Es tan práctico como un almendrón?"
    ],
    "sources": []
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "story",
+   "section": "Diário",
+   "series": {
+    "name": "O diário da Ana",
+    "episode": 16
+   },
+   "title": "A neta do Seu João",
+   "dek": "Segunda-feira: o último dia de novembro, uma moça nova no balcão da padaria e muitas perguntas sobre estudos.",
+   "tags": [
+    "segunda-feira",
+    "estudos e profissão",
+    "horas",
+    "perguntas"
+   ],
+   "paragraphs": [
+    "Segunda-feira, 30 de novembro de 2026. Querido diário, hoje é o último dia de novembro. Amanhã é terça-feira, primeiro de dezembro. Que rápido!",
+    "Às sete e quinze da manhã, eu vou à padaria do Seu João. No balcão tem uma moça nova. Ela é jovem e simpática. — Bom dia! Eu sou a Júlia, a neta do Seu João.",
+    "— Prazer, Júlia! Você trabalha aqui? — Só de manhã. De tarde, eu estudo. — O que você estuda? — Engenharia. — Em que ano? — No segundo ano.",
+    "— E qual é o seu horário? — A aula começa à uma e meia e termina às seis. Hoje tem prova de matemática! — Que medo! — Que nada! Os números são meus amigos.",
+    "O Seu João chega com um pão de queijo quentinho: — Para você, Júlia. Boa prova! E para você, Ana? — Quatro pães, por favor.",
+    "Às oito, eu volto para casa. O Tito espera na janela. Ele não estuda e não trabalha. Qual é a profissão dele? Gato! Boa noite, diário. Amanhã é dezembro!"
+   ],
+   "paragraphs_en": [
+    "Monday, 30 November 2026. Dear diary, today is the last day of November. Tomorrow is Tuesday, the first of December. How fast!",
+    "At a quarter past seven in the morning, I go to Seu João's bakery. At the counter there is a new girl. She is young and friendly. \"Good morning! I'm Júlia, Seu João's granddaughter.\"",
+    "\"Nice to meet you, Júlia! Do you work here?\" \"Only in the morning. In the afternoon, I study.\" \"What do you study?\" \"Engineering.\" \"Which year?\" \"Second year.\"",
+    "\"And what's your timetable?\" \"Class starts at half past one and ends at six. Today there's a maths exam!\" \"Scary!\" \"Not at all! Numbers are my friends.\"",
+    "Seu João comes over with a warm pão de queijo: \"For you, Júlia. Good luck in the exam! And for you, Ana?\" \"Four rolls, please.\"",
+    "At eight, I go back home. Tito is waiting at the window. He doesn't study and he doesn't work. What's his job? Cat! Good night, diary. Tomorrow is December!"
+   ],
+   "paragraphs_zh": [
+    "2026年11月30日，星期一。亲爱的日记，今天是十一月的最后一天。明天是星期二，十二月一日。真快啊！",
+    "早上七点一刻，我去若昂先生的面包店。柜台后面有一个新来的姑娘。她很年轻，也很亲切。“早上好！我是茹莉亚，若昂先生的孙女。”",
+    "“很高兴认识你，茹莉亚！你在这里工作吗？”“只有上午。下午我上学。”“你学什么？”“工程。”“几年级？”“二年级。”",
+    "“那你的时间表是怎样的？”“课一点半开始，六点结束。今天有数学考试！”“好可怕！”“哪里！数字是我的朋友。”",
+    "若昂先生拿着一个热乎乎的奶酪面包过来：“给你，茹莉亚。考试顺利！安娜，你要什么？”“四个面包，谢谢。”",
+    "八点，我回家。蒂托在窗边等我。它不上学，也不工作。它的职业是什么？猫！晚安，日记。明天就是十二月了！"
+   ],
+   "paragraphs_de": [
+    "Montag, 30. November 2026. Liebes Tagebuch, heute ist der letzte Tag im November. Morgen ist Dienstag, der erste Dezember. Wie schnell!",
+    "Um Viertel nach sieben morgens gehe ich in die Bäckerei von Seu João. An der Theke steht ein neues Mädchen. Sie ist jung und nett. „Guten Morgen! Ich bin Júlia, die Enkelin von Seu João.“",
+    "„Freut mich, Júlia! Arbeitest du hier?“ „Nur vormittags. Nachmittags studiere ich.“ „Was studierst du?“ „Ingenieurwesen.“ „In welchem Jahr?“ „Im zweiten Jahr.“",
+    "„Und wie ist dein Stundenplan?“ „Die Vorlesung fängt um halb zwei an und endet um sechs. Heute gibt es eine Matheprüfung!“ „Oje!“ „Ach was! Zahlen sind meine Freunde.“",
+    "Seu João kommt mit einem warmen Pão de queijo: „Für dich, Júlia. Viel Glück bei der Prüfung! Und für dich, Ana?“ „Vier Brötchen, bitte.“",
+    "Um acht gehe ich nach Hause. Tito wartet am Fenster. Er studiert nicht und arbeitet nicht. Was ist sein Beruf? Katze! Gute Nacht, Tagebuch. Morgen ist Dezember!"
+   ],
+   "glossary": [
+    {
+     "w": "a neta / o neto",
+     "en": "granddaughter / grandson",
+     "zh": "孙女 / 孙子",
+     "de": "die Enkelin / der Enkel",
+     "pt": "A filha do seu filho ou da sua filha."
+    },
+    {
+     "w": "o balcão",
+     "en": "counter (in a shop)",
+     "zh": "柜台",
+     "de": "die Theke",
+     "pt": "A mesa comprida da padaria. O cliente fica de um lado, o padeiro do outro."
+    },
+    {
+     "w": "a engenharia",
+     "en": "engineering",
+     "zh": "工程（学）",
+     "de": "das Ingenieurwesen",
+     "pt": "Um curso da universidade. Os engenheiros estudam engenharia."
+    },
+    {
+     "w": "o horário",
+     "en": "timetable, schedule; time",
+     "zh": "时间表；时间",
+     "de": "der Stundenplan, die Uhrzeit",
+     "pt": "As horas das aulas ou do trabalho: começa às nove, termina às cinco."
+    },
+    {
+     "w": "a prova",
+     "en": "test, exam",
+     "zh": "考试",
+     "de": "die Prüfung",
+     "pt": "Na prova, o aluno responde perguntas do professor."
+    },
+    {
+     "w": "Que nada!",
+     "en": "Not at all! / Nonsense!",
+     "zh": "哪里！才不呢！",
+     "de": "Ach was!",
+     "pt": "Uma resposta para dizer: não, não é verdade!"
+    }
+   ],
+   "grammar": "To ask about someone's studies: O que você estuda? — Engenharia. Em que ano? — No segundo ano (em + o). For a timetable, ask Qual é o seu horário? and answer with clock times: à uma (at one, singular) but às seis, às duas (all the other hours).",
+   "grammar_zh": "问别人学什么：O que você estuda?（你学什么？）—— Engenharia.（工程。）Em que ano?（几年级？）—— No segundo ano.（二年级；no = em + o。）问时间表说 Qual é o seu horário?，用钟点回答：一点是 à uma（单数），其他钟点都用 às：às duas、às seis。",
+   "grammar_de": "So fragst du nach dem Studium: O que você estuda? (Was studierst du?) — Engenharia. Em que ano? (In welchem Jahr?) — No segundo ano (no = em + o). Nach dem Stundenplan fragst du mit Qual é o seu horário?, die Antwort sind Uhrzeiten: à uma (um eins, Singular), aber às duas, às seis (alle anderen Stunden).",
+   "grammar_pt": "Para perguntar sobre os estudos: O que você estuda? — Engenharia. Em que ano? — No segundo ano (em + o). Para o horário: Qual é o seu horário? Responda com as horas: à uma (uma hora só), mas às duas, às seis.",
+   "questions": [
+    "Quem é a Júlia? O que ela estuda?",
+    "A que horas começa a aula dela? E quando termina?",
+    "E você? O que você estuda? Qual é o seu horário?"
+   ],
+   "sources": []
   }
  ]
 }
