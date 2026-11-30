@@ -1,0 +1,84 @@
+{
+ "date": "2026-11-30",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "A2",
+   "kind": "story",
+   "section": "Diary",
+   "series": {
+    "name": "Mia's Diary",
+    "episode": 5
+   },
+   "title": "Mia's Diary 5: The prettiest lights on Park Street",
+   "dek": "Monday: Mia finds the best lights for the window, and Biscuit gets a very smart new coat.",
+   "paragraphs": [
+    "Monday, 30 November 2026. It is the last day of November, and it is colder than last week. I am sitting in bed with a hot water bottle. I am writing quickly because my fingers are cold.",
+    "On Saturday I went shopping for the window lights. The first shop was cheaper, but the lights were uglier. The second shop was more expensive, so I went to the market. There I found small white lights, and they are the prettiest lights I have ever seen.",
+    "Today Sam helped me put them up. He is taller than me, so he did the high part. “This is the best window on Park Street,” he said. Helen laughed. “It is better than last year's, but don't tell the other shops!”",
+    "At lunchtime I looked at the window from the street. In the dark, the lights were brighter than I thought. Three people stopped, and one boy said, “Mum, that is the nicest shop ever!”",
+    "After work I met Mr Patel and Biscuit. Biscuit now has a new red coat. “It was the most expensive coat in the shop,” said Mr Patel, “but he is the happiest dog in Bristol.” I think he is also the funniest one!",
+    "Now it is quiet, and my tea is nearly finished. Tomorrow is 1 December. My mum has sent me an advent calendar from Hamburg, so I will open the first little door in the morning. I hope it has chocolate!"
+   ],
+   "paragraphs_zh": [
+    "2026年11月30日，星期一。今天是十一月的最后一天，比上周更冷了。我坐在床上，抱着一个热水袋。我写得很快，因为手指很冰。",
+    "星期六，我去买橱窗的灯。第一家店比较便宜，但灯比较难看。第二家店更贵，所以我去了集市。我在那里找到了小小的白色灯串，它们是我见过的最漂亮的灯。",
+    "今天萨姆帮我把灯挂了起来。他比我高，所以高的地方由他来挂。“这是公园街上最好看的橱窗。”他说。海伦笑了。“比去年的好看，不过别告诉别的店！”",
+    "午饭时间，我站在街上看橱窗。天黑以后，灯比我想的更亮。有三个人停了下来，一个小男孩说：“妈妈，这是最棒的店！”",
+    "下班后，我遇到了帕特尔先生和饼干。饼干现在有一件新的红色外套。“那是店里最贵的一件外套，”帕特尔先生说，“不过它是布里斯托最开心的狗。”我觉得它也是最好笑的一只！",
+    "现在很安静，我的茶快喝完了。明天是12月1日。妈妈从汉堡给我寄来了一个降临节日历，所以明天早上我要打开第一扇小门。希望里面是巧克力！"
+   ],
+   "glossary": [
+    {
+     "w": "hot water bottle",
+     "en": "a rubber bag with hot water that keeps you warm in bed",
+     "zh": "热水袋"
+    },
+    {
+     "w": "put up",
+     "en": "to fix something in a high place or build it",
+     "zh": "挂起；搭起"
+    },
+    {
+     "w": "market",
+     "en": "a place with many small shops outside, where people buy and sell",
+     "zh": "集市"
+    },
+    {
+     "w": "pretty",
+     "en": "nice to look at",
+     "zh": "漂亮的"
+    },
+    {
+     "w": "bright",
+     "en": "giving a lot of light",
+     "zh": "明亮的"
+    },
+    {
+     "w": "coat",
+     "en": "a warm piece of clothing that you wear outside",
+     "zh": "外套"
+    },
+    {
+     "w": "expensive",
+     "en": "costing a lot of money",
+     "zh": "昂贵的"
+    },
+    {
+     "w": "advent calendar",
+     "en": "a card with 24 little doors; you open one each day before Christmas",
+     "zh": "降临节日历"
+    }
+   ],
+   "grammar": "Use a comparative to compare two things: short adjectives take -er (colder, taller, brighter) and long adjectives take more (more expensive). Use than after it: “The first shop was cheaper, but the lights were uglier.” Use a superlative for the top one in a group: the + -est or the most. “They are the prettiest lights I have ever seen.” Remember the irregular forms: good → better → the best.",
+   "grammar_zh": "比较级用来比较两个事物：短形容词加 -er（colder, taller, brighter），长形容词用 more（more expensive），后面常接 than：“The first shop was cheaper, but the lights were uglier.”（第一家店更便宜，但灯更难看。）最高级表示一组里最突出的：the + -est 或 the most，如 “the prettiest lights”（最漂亮的灯）、“the most expensive coat”（最贵的外套）。注意不规则形式：good → better → the best。这和汉语的“比……更……”“最……”很像，但英语要改变形容词的形式。",
+   "questions": [
+    "Why did Mia go to the market?",
+    "What does Mr Patel say about Biscuit?",
+    "And you? What is the nicest shop or café in your town, and why?"
+   ],
+   "sources": []
+  }
+ ]
+}
