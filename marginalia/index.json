@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:18:32+00:00",
+ "updated": "2026-12-01T10:54:51+00:00",
  "days": [
   {
    "date": "2026-12-01",
@@ -10,6 +10,14 @@
      "title": "Train, coach or plane?",
      "kind": "dialogue",
      "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "de",
+     "title": "Ein Haus, eine Buche und neun Familien",
+     "kind": "feature",
+     "level": "C1",
      "hour": null
     }
    ]
