@@ -197,6 +197,229 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "es",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En Oaxaca: ¿dónde queda el mercado?",
+   "dek": "Dos amigas le piden indicaciones a una señora en el centro de Oaxaca, México.",
+   "tags": [
+    "Oaxaca",
+    "direcciones",
+    "imperativo con ustedes"
+   ],
+   "paragraphs": [
+    "Julia: Disculpe, señora, ¿me podría decir dónde queda el Mercado 20 de Noviembre?",
+    "Rosa: Claro. Está muy cerca. Sigan derecho por esta calle dos cuadras.",
+    "Marta: ¿Y después?",
+    "Rosa: Doblen a la derecha en la esquina, donde está la farmacia. Luego caminen una cuadra más.",
+    "Julia: ¿Cuánto tiempo se hace a pie?",
+    "Rosa: Unos diez minutos. Pero tomen un taxi si están cansadas.",
+    "Marta: No, gracias, queremos caminar. ¿Y ahí venden tlayudas?",
+    "Rosa: Sí, claro. Pidan una con quesillo, ¡es muy rica!",
+    "Julia: Muchas gracias. ¿Usted es de Oaxaca?",
+    "Rosa: Sí, nací aquí. ¿Y ustedes? ¿De dónde son?",
+    "Marta: Somos de Alemania. Estamos de vacaciones.",
+    "Rosa: ¡Qué bien! Disfruten la ciudad y no se pierdan.",
+    "Julia: Gracias, señora. ¡Que tenga un buen día!",
+    "Rosa: Igualmente. ¡Buen viaje, muchachas!",
+    "Dato curioso: en México muchas personas llaman «camión» al autobús de la ciudad; en Argentina se dice «colectivo» y en Colombia «bus». Y el quesillo es el nombre oaxaqueño del queso en hebras."
+   ],
+   "paragraphs_en": [
+    "Julia: Excuse me, ma'am, could you tell me where the 20 de Noviembre Market is?",
+    "Rosa: Of course. It's very close. Keep going straight along this street for two blocks.",
+    "Marta: And then?",
+    "Rosa: Turn right at the corner, where the pharmacy is. Then walk one more block.",
+    "Julia: How long does it take on foot?",
+    "Rosa: About ten minutes. But take a taxi if you are tired.",
+    "Marta: No, thank you, we want to walk. And do they sell tlayudas there?",
+    "Rosa: Yes, of course. Order one with quesillo, it's delicious!",
+    "Julia: Thank you very much. Are you from Oaxaca?",
+    "Rosa: Yes, I was born here. And you? Where are you from?",
+    "Marta: We are from Germany. We are on vacation.",
+    "Rosa: How nice! Enjoy the city and don't get lost.",
+    "Julia: Thank you, ma'am. Have a nice day!",
+    "Rosa: Likewise. Have a good trip, girls!",
+    "Fun fact: in Mexico many people call the city bus «camión»; in Argentina it is «colectivo» and in Colombia «bus». And quesillo is the Oaxacan name for string cheese."
+   ],
+   "paragraphs_de": [
+    "Julia: Entschuldigen Sie, könnten Sie mir sagen, wo der Markt 20 de Noviembre ist?",
+    "Rosa: Natürlich. Er ist ganz in der Nähe. Gehen Sie auf dieser Straße zwei Häuserblocks geradeaus.",
+    "Marta: Und danach?",
+    "Rosa: Biegen Sie an der Ecke rechts ab, dort wo die Apotheke ist. Dann gehen Sie noch einen Block weiter.",
+    "Julia: Wie lange braucht man zu Fuß?",
+    "Rosa: Etwa zehn Minuten. Aber nehmen Sie ein Taxi, wenn Sie müde sind.",
+    "Marta: Nein, danke, wir wollen laufen. Und verkaufen sie dort Tlayudas?",
+    "Rosa: Ja, natürlich. Bestellen Sie eine mit Quesillo, die ist sehr lecker!",
+    "Julia: Vielen Dank. Sind Sie aus Oaxaca?",
+    "Rosa: Ja, ich bin hier geboren. Und Sie? Woher kommen Sie?",
+    "Marta: Wir kommen aus Deutschland. Wir machen Urlaub.",
+    "Rosa: Wie schön! Genießen Sie die Stadt und verlaufen Sie sich nicht.",
+    "Julia: Danke, Señora. Einen schönen Tag noch!",
+    "Rosa: Gleichfalls. Gute Reise, Mädels!",
+    "Dato curioso: In Mexiko nennen viele Leute den Stadtbus «camión»; in Argentinien heißt er «colectivo» und in Kolumbien «bus». Und Quesillo ist der Name des Fadenkäses in Oaxaca."
+   ],
+   "glossary": [
+    {
+     "w": "disculpe",
+     "en": "excuse me (polite, to one person)",
+     "de": "Entschuldigen Sie"
+    },
+    {
+     "w": "quedar (¿dónde queda…?)",
+     "en": "to be located (Latin America: where is it?)",
+     "de": "liegen, sich befinden"
+    },
+    {
+     "w": "la cuadra",
+     "en": "the block (distance between two corners)",
+     "de": "der Häuserblock"
+    },
+    {
+     "w": "seguir derecho",
+     "en": "to keep going straight",
+     "de": "geradeaus weitergehen"
+    },
+    {
+     "w": "doblar",
+     "en": "to turn (left/right)",
+     "de": "abbiegen"
+    },
+    {
+     "w": "la esquina",
+     "en": "the corner",
+     "de": "die Ecke"
+    },
+    {
+     "w": "cerca",
+     "en": "near, close",
+     "de": "nah, in der Nähe"
+    },
+    {
+     "w": "el quesillo",
+     "en": "Oaxacan string cheese",
+     "de": "der Fadenkäse (aus Oaxaca)"
+    }
+   ],
+   "grammar": "Giving directions to more than one person: use the ustedes imperative. For -ar verbs it ends in -en (caminen, doblen), for -er/-ir verbs in -an (sigan, pidan). It sounds polite and is the same in all Latin America (never vosotros). Example from the text: “Sigan derecho por esta calle dos cuadras.” Negative orders use the same form with no: “No se pierdan.”",
+   "grammar_de": "Wegbeschreibungen für mehrere Personen: Man benutzt den Imperativ der 2. Person Plural (ustedes). Bei -ar-Verben endet er auf -en (caminen, doblen), bei -er/-ir-Verben auf -an (sigan, pidan). Das klingt höflich und gilt in ganz Lateinamerika (nie vosotros). Beispiel aus dem Text: «Sigan derecho por esta calle dos cuadras.» Verbote bilden dieselbe Form mit no: «No se pierdan.»",
+   "questions": [
+    "¿Cómo piden las amigas la dirección del mercado?",
+    "¿Y tú? ¿Qué lugar de tu ciudad te gusta mostrar a los turistas y cómo se llega?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Cultura",
+   "title": "Mafalda: la niña que no soporta la sopa",
+   "dek": "Una niña de papel que lleva más de sesenta años haciendo preguntas difíciles en Argentina y en el mundo.",
+   "tags": [
+    "Argentina",
+    "historieta",
+    "hace + tiempo"
+   ],
+   "paragraphs": [
+    "Si caminas por el barrio de San Telmo, en Buenos Aires, es posible que veas a una niña sentada en un banco, con el pelo negro y un moño grande. No es una persona real: es una estatua de Mafalda, el personaje más famoso de la historieta argentina. Muchos turistas se sacan fotos con ella todos los días. Está en la esquina de dos calles tranquilas, y los niños se sientan a su lado.",
+    "Mafalda nació de la mano de Quino, un dibujante argentino cuyo nombre completo era Joaquín Salvador Lavado. Las primeras tiras aparecieron en 1964, es decir, hace más de sesenta años. Desde hace décadas, lectores de toda América Latina y de España siguen leyéndola, y sus historias se tradujeron a muchos idiomas.",
+    "Mafalda es una niña de unos seis años, curiosa y muy lista. Se preocupa por la paz del mundo, escucha las noticias en la radio y les hace a los adultos preguntas difíciles. Y hay algo que no soporta: la sopa. Muchas tiras muestran su pequeña guerra con el plato que su mamá le sirve.",
+    "Sus amigos son casi tan famosos como ella. Felipe es tímido y soñador. Manolito, cuya familia tiene un almacén, piensa sobre todo en el dinero y en el negocio. Susanita sueña con casarse y tener hijos. Libertad, la más pequeña del grupo, tiene opiniones muy firmes sobre la sociedad.",
+    "¿Por qué se sigue leyendo Mafalda? Porque habla de temas que no han desaparecido: la desigualdad, la política, la familia y el futuro. Las tiras son divertidas, pero también hacen pensar. Los personajes no siempre opinan lo mismo; por ejemplo, Mafalda y Susanita ven el futuro de manera muy diferente, y por eso sus conversaciones nunca son aburridas.",
+    "Quino dejó de publicar tiras de Mafalda hace más de cincuenta años y murió en 2020, pero su personaje sigue vivo en los libros, en las calles y en esa estatua de San Telmo. Para muchos lectores, Mafalda es la amiga que dice en voz alta lo que otros solo piensan.",
+    "Dato curioso: en Argentina las tiras cómicas se llaman «historietas». En España se dice «cómic» o «tebeo», y cada país tiene su propia palabra."
+   ],
+   "paragraphs_en": [
+    "If you walk through the San Telmo neighborhood in Buenos Aires, you may see a girl sitting on a bench, with black hair and a big bow. She is not a real person: it is a statue of Mafalda, the most famous character in Argentine comics. Many tourists take pictures with her every day. It stands on the corner of two quiet streets, and children sit down next to her.",
+    "Mafalda was born from the pen of Quino, an Argentine cartoonist whose full name was Joaquín Salvador Lavado. The first strips appeared in 1964, that is, more than sixty years ago. For decades, readers all over Latin America and Spain have kept reading her, and her stories were translated into many languages.",
+    "Mafalda is a girl of about six, curious and very clever. She worries about world peace, listens to the news on the radio and asks adults difficult questions. And there is one thing she cannot stand: soup. Many strips show her little war with the dish her mother serves her.",
+    "Her friends are almost as famous as she is. Felipe is shy and dreamy. Manolito, whose family owns a grocery store, thinks mostly about money and business. Susanita dreams of getting married and having children. Libertad, the smallest in the group, has very firm opinions about society.",
+    "Why do people keep reading Mafalda? Because she talks about topics that have not disappeared: inequality, politics, family and the future. The strips are funny, but they also make you think. The characters do not always agree; for example, Mafalda and Susanita see the future very differently, and that is why their conversations are never boring.",
+    "Quino stopped publishing Mafalda strips more than fifty years ago and died in 2020, but his character is still alive in books, in the streets and in that statue in San Telmo. For many readers, Mafalda is the friend who says out loud what others only think.",
+    "Fun fact: in Argentina, comic strips are called «historietas». In Spain people say «cómic» or «tebeo», and every country has its own word."
+   ],
+   "paragraphs_de": [
+    "Wenn du durch das Viertel San Telmo in Buenos Aires gehst, siehst du vielleicht ein Mädchen auf einer Bank sitzen, mit schwarzen Haaren und einer großen Schleife. Es ist keine echte Person, sondern eine Statue von Mafalda, der berühmtesten Figur der argentinischen Comics. Viele Touristen machen jeden Tag Fotos mit ihr. Sie steht an der Ecke zweier ruhiger Straßen, und Kinder setzen sich neben sie.",
+    "Mafalda stammt von Quino, einem argentinischen Zeichner, dessen voller Name Joaquín Salvador Lavado war. Die ersten Streifen erschienen 1964, also vor mehr als sechzig Jahren. Seit Jahrzehnten lesen Menschen in ganz Lateinamerika und Spanien sie weiter, und ihre Geschichten wurden in viele Sprachen übersetzt.",
+    "Mafalda ist ein Mädchen von etwa sechs Jahren, neugierig und sehr klug. Sie macht sich Sorgen um den Frieden der Welt, hört die Nachrichten im Radio und stellt Erwachsenen schwierige Fragen. Und etwas kann sie nicht ausstehen: Suppe. Viele Streifen zeigen ihren kleinen Krieg mit dem Teller, den ihre Mutter ihr serviert.",
+    "Ihre Freunde sind fast so berühmt wie sie. Felipe ist schüchtern und verträumt. Manolito, dessen Familie einen Laden hat, denkt vor allem an Geld und Geschäfte. Susanita träumt davon zu heiraten und Kinder zu haben. Libertad, die Kleinste der Gruppe, hat sehr feste Meinungen über die Gesellschaft.",
+    "Warum liest man Mafalda immer noch? Weil sie über Themen spricht, die nicht verschwunden sind: Ungleichheit, Politik, Familie und Zukunft. Die Streifen sind lustig, aber sie regen auch zum Nachdenken an. Die Figuren sind nicht immer einer Meinung; Mafalda und Susanita sehen die Zukunft zum Beispiel sehr unterschiedlich, und deshalb sind ihre Gespräche nie langweilig.",
+    "Quino hörte vor mehr als fünfzig Jahren auf, Mafalda-Streifen zu veröffentlichen, und starb 2020, doch seine Figur lebt weiter in Büchern, auf den Straßen und in dieser Statue in San Telmo. Für viele Leser ist Mafalda die Freundin, die laut sagt, was andere nur denken.",
+    "Dato curioso: In Argentinien nennt man Comicstrips «historietas». In Spanien sagt man «cómic» oder «tebeo», und jedes Land hat sein eigenes Wort."
+   ],
+   "glossary": [
+    {
+     "w": "la historieta",
+     "en": "comic strip, comic (Argentina)",
+     "de": "der Comicstrip"
+    },
+    {
+     "w": "el dibujante",
+     "en": "cartoonist, illustrator",
+     "de": "der Zeichner"
+    },
+    {
+     "w": "la tira",
+     "en": "comic strip (one short episode)",
+     "de": "der Comicstreifen"
+    },
+    {
+     "w": "el moño",
+     "en": "bow (hair); also “bun” in some countries",
+     "de": "die Schleife"
+    },
+    {
+     "w": "soportar",
+     "en": "to stand, to put up with",
+     "de": "ertragen, ausstehen"
+    },
+    {
+     "w": "la sopa",
+     "en": "soup",
+     "de": "die Suppe"
+    },
+    {
+     "w": "tímido/a",
+     "en": "shy",
+     "de": "schüchtern"
+    },
+    {
+     "w": "soñador/a",
+     "en": "dreamy, a dreamer",
+     "de": "verträumt"
+    },
+    {
+     "w": "el almacén",
+     "en": "small grocery store (Argentina, Chile)",
+     "de": "der Kramladen, Lebensmittelladen"
+    },
+    {
+     "w": "la desigualdad",
+     "en": "inequality",
+     "de": "die Ungleichheit"
+    },
+    {
+     "w": "firme",
+     "en": "firm, strong (opinion)",
+     "de": "fest, entschieden"
+    },
+    {
+     "w": "desaparecer",
+     "en": "to disappear",
+     "de": "verschwinden"
+    }
+   ],
+   "grammar": "Hace + time and desde hace (B1). To say how long ago something happened, use hace + period: “Las primeras tiras aparecieron hace más de sesenta años.” To say that something has been going on for a period and still continues, use desde hace + period with the present tense: “Desde hace décadas, los lectores siguen leyéndola.” Remember: hace + time for a finished moment, desde hace for an unfinished one.",
+   "grammar_de": "Hace + Zeitraum und desde hace (B1). Um zu sagen, wie lange etwas her ist, benutzt man hace + Zeitraum: «Las primeras tiras aparecieron hace más de sesenta años.» («vor mehr als sechzig Jahren»). Um zu sagen, dass etwas seit einem Zeitraum andauert, benutzt man desde hace + Zeitraum mit dem Präsens: «Desde hace décadas, los lectores siguen leyéndola.» («seit Jahrzehnten»). Merke: hace für einen abgeschlossenen Zeitpunkt, desde hace für etwas, das noch weitergeht.",
+   "questions": [
+    "¿Cómo es Mafalda y qué cosas le preocupan?",
+    "¿Por qué se sigue leyendo Mafalda hoy?",
+    "¿Y tú? ¿Hay un personaje de historieta o de dibujos animados que te gusta desde hace mucho tiempo? ¿Cuál?"
+   ],
+   "sources": []
   }
  ]
 }
