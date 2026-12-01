@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-01",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Dialogue",
+   "title": "Train, coach or plane?",
+   "dek": "Two friends plan a trip to Edinburgh and argue about the best way to get there.",
+   "paragraphs": [
+    "Leo: Ana, I'm looking at tickets to Edinburgh. The train is faster than the coach, but it's more expensive.",
+    "Ana: How much is the train?",
+    "Leo: It's £86 each. The coach is only £29.",
+    "Ana: Wow, that's much cheaper! How long does the coach take?",
+    "Leo: About ten hours. The train takes five.",
+    "Ana: Ten hours is too long. I get bored more quickly than you do.",
+    "Leo: Fair enough. What about a flight? It's the fastest way to go.",
+    "Ana: But it isn't the best way. The airport is farther from my flat than the station.",
+    "Leo: True. And the train seats are bigger and more comfortable.",
+    "Ana: Is there a cheaper train, maybe on a different day?",
+    "Leo: Yes! Wednesday is the cheapest day. Tickets are only £45.",
+    "Ana: Perfect. That's the best price so far. Can you take a day off work?",
+    "Leo: I think so. My boss is friendlier than she looks.",
+    "Ana: Then let's go on Wednesday. It'll be the best trip of the year!",
+    "Leo: Don't say that yet. We haven't seen the rain in Scotland!"
+   ],
+   "paragraphs_zh": [
+    "利奥：安娜，我正在看去爱丁堡的车票。火车比长途大巴快，但是更贵。",
+    "安娜：火车票多少钱？",
+    "利奥：每人86英镑。大巴只要29英镑。",
+    "安娜：哇，便宜多了！大巴要坐多久？",
+    "利奥：大约十个小时。火车要五个小时。",
+    "安娜：十个小时太长了。我比你更容易无聊。",
+    "利奥：有道理。那坐飞机呢？那是最快的方式。",
+    "安娜：但那不是最好的方式。机场离我家比火车站更远。",
+    "利奥：没错。而且火车的座位更大，也更舒服。",
+    "安娜：有没有更便宜的火车，比如换一天？",
+    "利奥：有！星期三是最便宜的一天。票价只要45英镑。",
+    "安娜：太好了。这是目前最好的价格。你能请一天假吗？",
+    "利奥：应该可以。我的老板比看上去友好。",
+    "安娜：那我们星期三去吧。这会是今年最棒的旅行！",
+    "利奥：先别这么说。我们还没见识过苏格兰的雨呢！"
+   ],
+   "glossary": [
+    {
+     "w": "cheap",
+     "en": "not costing much money",
+     "zh": "便宜的"
+    },
+    {
+     "w": "expensive",
+     "en": "costing a lot of money",
+     "zh": "贵的"
+    },
+    {
+     "w": "take (time)",
+     "en": "to need an amount of time",
+     "zh": "花（时间）"
+    },
+    {
+     "w": "get bored",
+     "en": "to feel that something is not interesting",
+     "zh": "感到无聊"
+    },
+    {
+     "w": "Fair enough.",
+     "en": "you say this when you agree with someone's reason",
+     "zh": "有道理；好吧"
+    },
+    {
+     "w": "comfortable",
+     "en": "nice to sit or lie on; giving no pain",
+     "zh": "舒服的"
+    },
+    {
+     "w": "take a day off",
+     "en": "to not go to work for one day",
+     "zh": "请一天假"
+    },
+    {
+     "w": "so far",
+     "en": "until now",
+     "zh": "到目前为止"
+    }
+   ],
+   "grammar": "We use comparatives to compare two things. Short adjectives take -er (cheap → cheaper, fast → faster); longer adjectives use more (more expensive, more comfortable). Use than after the comparative: “The train is faster than the coach.” For the number one of three or more things, use the superlative with the: the cheapest, the fastest, the best. Remember the irregular ones: good → better → the best.",
+   "grammar_zh": "比较级用来比较两个事物。短形容词加 -er（cheap → cheaper，fast → faster）；较长的形容词用 more（more expensive，more comfortable）。比较级后面用 than：“The train is faster than the coach.”（火车比大巴快）。三者或更多事物中的“第一”用最高级，前面加 the：the cheapest、the fastest、the best。注意不规则变化：good → better → the best。汉语常说“比……更……”，英语则要改变形容词的形式。",
+   "questions": [
+    "Why does Ana say no to the coach?",
+    "Which day is the cheapest for the train?",
+    "And you? Do you prefer trains, coaches or planes? Why?"
+   ],
+   "sources": []
+  }
+ ]
+}
