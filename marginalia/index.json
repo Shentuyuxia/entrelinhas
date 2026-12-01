@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:49:54+00:00",
+ "updated": "2026-12-01T18:54:26+00:00",
  "days": [
   {
    "date": "2026-12-01",
@@ -34,6 +34,14 @@
      "title": "Mafalda: la niña que no soporta la sopa",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "Uma árvore de Natal para o Tito",
+     "kind": "dialogue",
+     "level": "A1",
      "hour": null
     }
    ]

@@ -420,6 +420,115 @@
     "¿Y tú? ¿Hay un personaje de historieta o de dibujos animados que te gusta desde hace mucho tiempo? ¿Cuál?"
    ],
    "sources": []
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "dialogue",
+   "section": "Diálogo",
+   "title": "Uma árvore de Natal para o Tito",
+   "dek": "Primeiro de dezembro: a Ana compra uma árvore pequena e bolas de vidro. Boa ideia, com um gato em casa?",
+   "paragraphs": [
+    "Vendedora: Boa tarde! O que você quer?",
+    "Ana: Uma árvore de Natal pequena.",
+    "Vendedora: Qual? A verde ou a branca?",
+    "Ana: A verde. Quanto custa?",
+    "Vendedora: Oitenta reais. E os enfeites? De que cor?",
+    "Ana: Vermelhos e dourados. Bolas de vidro!",
+    "Vendedora: Quantas bolas? Seis ou doze?",
+    "Ana: Doze vermelhas. E uma estrela dourada.",
+    "Vendedora: Para quem é? Para os seus filhos?",
+    "Ana: Não! Para o Tito, o meu gato."
+   ],
+   "paragraphs_en": [
+    "Saleswoman: Good afternoon! What would you like?",
+    "Ana: A small Christmas tree.",
+    "Saleswoman: Which one? The green one or the white one?",
+    "Ana: The green one. How much is it?",
+    "Saleswoman: Eighty reais. And the decorations? What colour?",
+    "Ana: Red and gold. Glass baubles!",
+    "Saleswoman: How many baubles? Six or twelve?",
+    "Ana: Twelve red ones. And a golden star.",
+    "Saleswoman: Who is it for? For your children?",
+    "Ana: No! For Tito, my cat."
+   ],
+   "paragraphs_zh": [
+    "店员：下午好！你想要什么？",
+    "安娜：一棵小的圣诞树。",
+    "店员：哪一棵？绿色的还是白色的？",
+    "安娜：绿色的。多少钱？",
+    "店员：八十雷亚尔。装饰品呢？什么颜色的？",
+    "安娜：红色和金色的。玻璃球！",
+    "店员：几个球？六个还是十二个？",
+    "安娜：十二个红的。再要一颗金色的星星。",
+    "店员：是给谁的？给你的孩子们吗？",
+    "安娜：不是！给蒂托，我的猫。"
+   ],
+   "paragraphs_de": [
+    "Verkäuferin: Guten Tag! Was möchtest du?",
+    "Ana: Einen kleinen Weihnachtsbaum.",
+    "Verkäuferin: Welchen? Den grünen oder den weißen?",
+    "Ana: Den grünen. Was kostet er?",
+    "Verkäuferin: Achtzig Reais. Und der Schmuck? Welche Farbe?",
+    "Ana: Rot und golden. Glaskugeln!",
+    "Verkäuferin: Wie viele Kugeln? Sechs oder zwölf?",
+    "Ana: Zwölf rote. Und einen goldenen Stern.",
+    "Verkäuferin: Für wen ist er? Für deine Kinder?",
+    "Ana: Nein! Für Tito, meinen Kater."
+   ],
+   "glossary": [
+    {
+     "w": "a árvore de Natal",
+     "en": "Christmas tree",
+     "zh": "圣诞树",
+     "de": "der Weihnachtsbaum",
+     "pt": "uma árvore com luzes e enfeites, em dezembro"
+    },
+    {
+     "w": "o enfeite",
+     "en": "decoration, ornament — os enfeites de Natal",
+     "zh": "装饰品",
+     "de": "der Schmuck, die Dekoration",
+     "pt": "uma coisa bonita para a casa ou para a árvore"
+    },
+    {
+     "w": "dourado / dourada",
+     "en": "golden, gold-coloured — uma estrela dourada",
+     "zh": "金色的",
+     "de": "golden",
+     "pt": "da cor do ouro: amarelo e brilhante"
+    },
+    {
+     "w": "a bola de vidro",
+     "en": "glass ball, bauble",
+     "zh": "玻璃球",
+     "de": "die Glaskugel",
+     "pt": "uma bola pequena e bonita; cai no chão e quebra!"
+    },
+    {
+     "w": "a estrela",
+     "en": "star — a estrela no alto da árvore",
+     "zh": "星星",
+     "de": "der Stern",
+     "pt": "no céu, de noite; e no alto da árvore de Natal"
+    }
+   ],
+   "grammar": "With noun + de + noun, the adjective comes after the whole group and agrees with the first noun: uma árvore de Natal pequena, doze bolas de vidro vermelhas. Colours agree too: os enfeites vermelhos, as bolas vermelhas.",
+   "grammar_zh": "“名词 + de + 名词”的结构里，形容词放在整个词组后面，并和第一个名词保持一致：uma árvore de Natal pequena（一棵小圣诞树），doze bolas de vidro vermelhas（十二个红色玻璃球）。颜色词也要变化：os enfeites vermelhos，as bolas vermelhas。",
+   "grammar_de": "Bei Nomen + de + Nomen steht das Adjektiv nach der ganzen Gruppe und richtet sich nach dem ersten Nomen: uma árvore de Natal pequena (ein kleiner Weihnachtsbaum), doze bolas de vidro vermelhas (zwölf rote Glaskugeln). Auch Farben passen sich an: os enfeites vermelhos, as bolas vermelhas.",
+   "grammar_pt": "Com substantivo + de + substantivo, o adjetivo vem no fim e concorda com o primeiro substantivo: uma árvore de Natal pequena, doze bolas de vidro vermelhas. As cores também mudam: os enfeites vermelhos, as bolas vermelhas.",
+   "questions": [
+    "Quanto custa a árvore verde?",
+    "De que cor são as bolas de vidro? E a estrela?",
+    "E você? Você tem uma árvore de Natal? De que cor são os enfeites?"
+   ],
+   "sources": [],
+   "tags": [
+    "loja de Natal",
+    "perguntas",
+    "adjetivos",
+    "cores"
+   ]
   }
  ]
 }
