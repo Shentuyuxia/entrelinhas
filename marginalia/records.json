@@ -189,6 +189,17 @@
    "pt": "Um documentário bonito sobre música e cultura negra no Brasil."
   },
   {
+   "kind": "song",
+   "artist": "Daniela Mercury",
+   "title": "O Canto da Cidade",
+   "tag": "Axé · 1992",
+   "url": "https://www.youtube.com/results?search_query=Daniela+Mercury+O+Canto+da+Cidade",
+   "en": "The title track and first single of Daniela Mercury's second album, written by Mercury and Tote Gira. It spent 12 weeks at number one in Brazil in 1992, a year of political and economic turmoil, and is often credited with lifting the national mood. It is axé from Bahia: bright, percussion-driven and made for dancing. Fast, but the chorus is easy to follow, so it is a fun pick for a beginner.",
+   "zh": "这是 Daniela Mercury 第二张专辑的同名主打歌，也是首支单曲，由 Mercury 与 Tote Gira 共同创作。1992 年巴西政治和经济动荡，这首歌在巴西榜单上连续 12 周排名第一，常被认为提振了全国的情绪。它属于来自巴伊亚的 axé 音乐：明亮、以打击乐为主、适合跳舞。节奏较快，但副歌容易跟上，对初学者来说很有趣。",
+   "de": "Titelsong und erste Single von Daniela Mercurys zweitem Album, geschrieben von Mercury und Tote Gira. 1992, in einem Jahr politischer und wirtschaftlicher Unruhe, stand er zwölf Wochen auf Platz eins in Brasilien und gilt oft als Stimmungsaufheller für das ganze Land. Es ist Axé aus Bahia: hell, perkussiv und zum Tanzen gemacht. Schnell, aber der Refrain ist leicht zu folgen – eine unterhaltsame Wahl für Anfänger.",
+   "pt": "Uma música alegre da Bahia, boa para dançar."
+  },
+  {
    "kind": "podcast",
    "artist": "Carioca Connection",
    "title": "Carioca Connection",
@@ -569,6 +580,26 @@
    "en": "Cuarón's black-and-white film about Cleo, an Indigenous domestic worker in 1970s Mexico City, and the women of the family she works for. Quiet, everyday, deeply feminist; it won the Golden Lion in Venice.",
    "de": "Cuaróns Schwarzweißfilm über Cleo, eine indigene Hausangestellte im Mexiko-Stadt der 1970er, und die Frauen der Familie, für die sie arbeitet. Leise, alltäglich, zutiefst feministisch; Goldener Löwe in Venedig.",
    "pt": "O filme de Cuarón sobre Cleo, empregada doméstica indígena na Cidade do México dos anos 1970."
+  },
+  {
+   "kind": "song",
+   "artist": "Celia Cruz",
+   "title": "La vida es un carnaval",
+   "tag": "Salsa · Cuba · 1998",
+   "url": "https://www.youtube.com/results?search_query=Celia+Cruz+La+vida+es+un+carnaval",
+   "en": "Written by Víctor Daniel and sung by the Cuban 'Queen of Salsa' Celia Cruz, it was the lead single of her 1998 album Mi vida es cantar. It won Tropical Song of the Year at the 2003 Lo Nuestro Awards and appears in the films Amores perros and Antwone Fisher. Upbeat salsa with a very clear voice and a catchy chorus: a good song for an A2 learner.",
+   "de": "Geschrieben von Víctor Daniel und gesungen von der kubanischen „Königin der Salsa“ Celia Cruz, war es die erste Single ihres Albums Mi vida es cantar (1998). 2003 gewann es bei den Lo Nuestro Awards den Preis als Tropical Song of the Year und ist in den Filmen Amores perros und Antwone Fisher zu hören. Fröhliche Salsa mit sehr klarer Stimme und eingängigem Refrain – gut für Lernende auf A2.",
+   "pt": "Escrita por Víctor Daniel e cantada pela cubana Celia Cruz, a \"Rainha da Salsa\", foi o primeiro single do álbum Mi vida es cantar (1998). Ganhou Canção Tropical do Ano no Lo Nuestro de 2003 e aparece nos filmes Amores perros e Antwone Fisher. Salsa animada, voz bem clara e refrão fácil: boa para quem está no A2."
+  },
+  {
+   "kind": "song",
+   "artist": "Juan Luis Guerra 4.40",
+   "title": "Burbujas de amor",
+   "tag": "Bachata · bolero · República Dominicana · 1990",
+   "url": "https://www.youtube.com/results?search_query=Juan+Luis+Guerra+Burbujas+de+amor",
+   "en": "A love song by Juan Luis Guerra from the Dominican Republic, the third single from the album Bachata Rosa (1990). It was marketed as bachata, though its musical form is closer to a bolero. It was Billboard's Latin Song of the Year for 1990 and reached number 2 on the US Hot Latin Songs chart. Slow and romantic, so easy to follow for an A2 learner.",
+   "de": "Ein Liebeslied von Juan Luis Guerra aus der Dominikanischen Republik, dritte Single des Albums Bachata Rosa (1990). Es wurde als Bachata vermarktet, hat aber musikalisch eher die Form eines Boleros. Billboard kürte es zum Latin Song of the Year 1990; in den US Hot Latin Songs erreichte es Platz 2. Langsam und romantisch, also gut zu verstehen auf A2.",
+   "pt": "Uma canção de amor de Juan Luis Guerra, da República Dominicana, terceiro single do álbum Bachata Rosa (1990). Foi vendida como bachata, mas a forma musical é mais de bolero. Foi a Canção Latina do Ano da Billboard em 1990 e chegou ao 2º lugar nas Hot Latin Songs dos EUA. Lenta e romântica, fácil de acompanhar no nível A2."
   },
   {
    "kind": "podcast",
