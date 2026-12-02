@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:50:44+00:00",
+ "updated": "2026-12-02T16:43:56+00:00",
  "days": [
   {
    "date": "2026-12-02",
@@ -18,6 +18,22 @@
      "title": "Dak'Art 2026 : l'art de recoudre un monde abîmé",
      "kind": "feature",
      "level": "C1",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En Sucre: tengo hambre, tengo sed",
+     "kind": "dialogue",
+     "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "Cecilia Grierson: la primera médica de Argentina",
+     "kind": "feature",
+     "level": "B1",
      "hour": null
     }
    ]

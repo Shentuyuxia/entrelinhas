@@ -217,6 +217,224 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "es",
+   "level": "A1",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En Sucre: tengo hambre, tengo sed",
+   "dek": "Situación: dos amigos piden la comida en un restaurante de Sucre, Bolivia.",
+   "tags": [
+    "Sucre",
+    "en el restaurante",
+    "tener + hambre/sed"
+   ],
+   "paragraphs": [
+    "Pablo: Buenas tardes. ¿Mesa para dos?",
+    "Diego: Sí, por favor. ¡Tenemos mucha hambre!",
+    "Pablo: Aquí está el menú. ¿Qué quieren tomar?",
+    "Anna: Yo tengo sed. Un jugo de naranja, por favor.",
+    "Diego: Para mí, un vaso de agua.",
+    "Pablo: Muy bien. ¿Y para comer?",
+    "Anna: ¿Qué me recomienda?",
+    "Pablo: La sopa de maní es muy rica.",
+    "Anna: Perfecto. Quiero la sopa de maní.",
+    "Diego: Yo quiero pollo con arroz. Y después, la cuenta, por favor.",
+    "Pablo: Ahora se los traigo. ¿Algo más?",
+    "Dato curioso: en Latinoamérica se dice «jugo»; en España dicen «zumo». Y a la persona que atiende en el restaurante se le dice «mesero» o «mesera» en muchos países, «mozo» en Argentina y «camarero» en España."
+   ],
+   "paragraphs_en": [
+    "Pablo: Good afternoon. A table for two?",
+    "Diego: Yes, please. We are very hungry!",
+    "Pablo: Here is the menu. What would you like to drink?",
+    "Anna: I'm thirsty. An orange juice, please.",
+    "Diego: For me, a glass of water.",
+    "Pablo: Very good. And to eat?",
+    "Anna: What do you recommend?",
+    "Pablo: The peanut soup is very tasty.",
+    "Anna: Perfect. I want the peanut soup.",
+    "Diego: I want chicken with rice. And afterwards, the bill, please.",
+    "Pablo: I'll bring them to you now. Anything else?",
+    "Fun fact: in Latin America people say “jugo”; in Spain they say “zumo”. And the person who serves you in a restaurant is called “mesero/mesera” in many countries, “mozo” in Argentina and “camarero” in Spain."
+   ],
+   "paragraphs_de": [
+    "Pablo: Guten Tag. Ein Tisch für zwei?",
+    "Diego: Ja, bitte. Wir haben großen Hunger!",
+    "Pablo: Hier ist die Speisekarte. Was möchten Sie trinken?",
+    "Anna: Ich habe Durst. Einen Orangensaft, bitte.",
+    "Diego: Für mich ein Glas Wasser.",
+    "Pablo: Sehr gut. Und zum Essen?",
+    "Anna: Was empfehlen Sie mir?",
+    "Pablo: Die Erdnusssuppe ist sehr lecker.",
+    "Anna: Perfekt. Ich möchte die Erdnusssuppe.",
+    "Diego: Ich möchte Hähnchen mit Reis. Und danach die Rechnung, bitte.",
+    "Pablo: Ich bringe es Ihnen gleich. Noch etwas?",
+    "Kleine Kuriosität: In Lateinamerika sagt man „jugo“, in Spanien „zumo“. Und die Person, die im Restaurant bedient, heißt in vielen Ländern „mesero/mesera“, in Argentinien „mozo“ und in Spanien „camarero“."
+   ],
+   "glossary": [
+    {
+     "w": "tener hambre",
+     "en": "to be hungry (literally: to have hunger)",
+     "de": "Hunger haben"
+    },
+    {
+     "w": "tener sed",
+     "en": "to be thirsty (literally: to have thirst)",
+     "de": "Durst haben"
+    },
+    {
+     "w": "el jugo",
+     "en": "juice",
+     "de": "der Saft"
+    },
+    {
+     "w": "el vaso",
+     "en": "glass (for drinking)",
+     "de": "das Glas"
+    },
+    {
+     "w": "la sopa",
+     "en": "soup",
+     "de": "die Suppe"
+    },
+    {
+     "w": "el pollo",
+     "en": "chicken",
+     "de": "das Hähnchen"
+    },
+    {
+     "w": "el arroz",
+     "en": "rice",
+     "de": "der Reis"
+    },
+    {
+     "w": "la cuenta",
+     "en": "the bill (in a restaurant)",
+     "de": "die Rechnung"
+    }
+   ],
+   "grammar": "In Spanish, hunger and thirst are things you have, so you use tener, not “to be”: tengo hambre, tengo sed, tenemos hambre. To make it stronger, use mucho/mucha with the noun: “Tenemos mucha hambre.” The same idea works for calor (hot) and frío (cold): tengo calor, tengo frío.",
+   "grammar_de": "Auf Spanisch hat man Hunger und Durst, deshalb benutzt man tener und nicht „sein“: tengo hambre, tengo sed, tenemos hambre. Zur Verstärkung nimmt man mucho/mucha vor dem Nomen: „Tenemos mucha hambre.“ Dasselbe gilt für calor (heiß) und frío (kalt): tengo calor, tengo frío.",
+   "questions": [
+    "¿Y tú? ¿Tienes hambre ahora?",
+    "¿Qué quieres tomar hoy: jugo, agua o café?",
+    "¿Qué plato de tu país recomiendas?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Mujeres y feminismo",
+   "title": "Cecilia Grierson: la primera médica de Argentina",
+   "dek": "Una maestra de Buenos Aires estudió medicina cuando casi ninguna mujer podía hacerlo.",
+   "tags": [
+    "Argentina",
+    "mujeres pioneras",
+    "no podía / no pudo"
+   ],
+   "paragraphs": [
+    "Cecilia Grierson nació en Buenos Aires en 1859, en una familia de origen irlandés y escocés. Cuando era joven, su familia vivió en Entre Ríos y también en Uruguay. Después de la muerte de su padre, Cecilia empezó a trabajar como maestra. Le gustaba enseñar, pero su vida cambió cuando una amiga suya murió por una enfermedad y ella decidió estudiar medicina.",
+    "En esa época, las mujeres casi no podían entrar a la universidad en Argentina, y la medicina era una carrera solo para hombres. Aun así, Cecilia entró en la Facultad de Ciencias Médicas de Buenos Aires en 1883. No era un camino fácil, pero ella no se rindió. Seis años después, en 1889, se graduó con 30 años. Así se convirtió en la primera mujer médica de Argentina.",
+    "Como médica, trabajó sobre todo en obstetricia y ginecología. También quería hacer cirugías, pero no se lo permitieron porque era mujer. Sin embargo, no se quedó quieta. Creó una escuela de enfermeras, con un programa de estudios claro, y la dirigió hasta 1913. En 1892 fundó la Sociedad Argentina de Primeros Auxilios, que más tarde se unió a la Cruz Roja Argentina. Además, dio clases a niños con dificultades para aprender y hablar.",
+    "Cecilia también se interesó por los derechos de las mujeres. En 1889 asistió a un congreso internacional de mujeres en Londres y, poco después, ayudó a crear el Consejo Nacional de Mujeres en Argentina. Según una de las fuentes, estudió el Código Civil argentino y su trabajo llevó a un cambio en la ley que dio más derechos a las mujeres casadas. Para ella, estudiar y trabajar eran una forma de abrir puertas a otras.",
+    "Cecilia Grierson murió el 10 de abril de 1934. Hoy hay calles, escuelas y un hospital con su nombre, y su cara aparece en un billete argentino. Su historia nos recuerda que muchas puertas solo se abren cuando alguien insiste en llamar, una y otra vez, aunque le digan que no.",
+    "Dato curioso: en el barrio de San Telmo, en Buenos Aires, hay una plaza con su nombre, la Plaza Cecilia Grierson."
+   ],
+   "paragraphs_en": [
+    "Cecilia Grierson was born in Buenos Aires in 1859, into a family of Irish and Scottish origin. When she was young, her family lived in Entre Ríos and also in Uruguay. After her father's death, Cecilia began working as a teacher. She liked teaching, but her life changed when a friend of hers died of an illness and she decided to study medicine.",
+    "At that time, women could hardly enter university in Argentina, and medicine was a career only for men. Even so, Cecilia entered the Faculty of Medical Sciences in Buenos Aires in 1883. It was not an easy path, but she did not give up. Six years later, in 1889, she graduated at the age of 30. In this way she became the first woman doctor in Argentina.",
+    "As a doctor, she worked mostly in obstetrics and gynecology. She also wanted to perform surgery, but she was not allowed to because she was a woman. Still, she did not sit still. She created a school for nurses, with a clear curriculum, and directed it until 1913. In 1892 she founded the Argentine Society of First Aid, which later merged with the Argentine Red Cross. She also taught children who had difficulties learning and speaking.",
+    "Cecilia was also interested in women's rights. In 1889 she attended an international women's congress in London and, soon afterwards, helped create the National Council of Women in Argentina. According to one of the sources, she studied the Argentine Civil Code and her work led to a change in the law that gave more rights to married women. For her, studying and working were a way of opening doors for others.",
+    "Cecilia Grierson died on 10 April 1934. Today there are streets, schools and a hospital with her name, and her face appears on an Argentine banknote. Her story reminds us that many doors only open when someone keeps knocking, again and again, even if they are told no.",
+    "Fun fact: in the San Telmo neighborhood of Buenos Aires there is a square named after her, the Plaza Cecilia Grierson."
+   ],
+   "paragraphs_de": [
+    "Cecilia Grierson wurde 1859 in Buenos Aires geboren, in einer Familie irischer und schottischer Herkunft. Als sie jung war, lebte ihre Familie in Entre Ríos und auch in Uruguay. Nach dem Tod ihres Vaters begann Cecilia als Lehrerin zu arbeiten. Sie unterrichtete gern, aber ihr Leben änderte sich, als eine Freundin an einer Krankheit starb und sie beschloss, Medizin zu studieren.",
+    "Damals konnten Frauen in Argentinien kaum an die Universität, und Medizin war ein Beruf nur für Männer. Trotzdem begann Cecilia 1883 ihr Studium an der Medizinischen Fakultät in Buenos Aires. Der Weg war nicht leicht, aber sie gab nicht auf. Sechs Jahre später, 1889, schloss sie mit 30 Jahren ab. So wurde sie die erste Ärztin Argentiniens.",
+    "Als Ärztin arbeitete sie vor allem in der Geburtshilfe und Gynäkologie. Sie wollte auch operieren, aber das erlaubte man ihr nicht, weil sie eine Frau war. Trotzdem blieb sie nicht untätig. Sie gründete eine Krankenpflegeschule mit einem klaren Lehrplan und leitete sie bis 1913. 1892 gründete sie die Argentinische Gesellschaft für Erste Hilfe, die sich später mit dem Argentinischen Roten Kreuz vereinigte. Außerdem unterrichtete sie Kinder mit Schwierigkeiten beim Lernen und Sprechen.",
+    "Cecilia interessierte sich auch für die Rechte der Frauen. 1889 nahm sie in London an einem internationalen Frauenkongress teil und half kurz danach, den Nationalen Frauenrat in Argentinien zu gründen. Laut einer der Quellen untersuchte sie das argentinische Zivilgesetzbuch, und ihre Arbeit führte zu einer Gesetzesänderung, die verheirateten Frauen mehr Rechte gab. Für sie waren Studieren und Arbeiten eine Möglichkeit, anderen Türen zu öffnen.",
+    "Cecilia Grierson starb am 10. April 1934. Heute tragen Straßen, Schulen und ein Krankenhaus ihren Namen, und ihr Gesicht ist auf einem argentinischen Geldschein zu sehen. Ihre Geschichte erinnert uns daran, dass sich viele Türen erst öffnen, wenn jemand immer wieder anklopft, auch wenn man ihm Nein sagt.",
+    "Kleine Kuriosität: Im Stadtviertel San Telmo in Buenos Aires gibt es einen Platz mit ihrem Namen, die Plaza Cecilia Grierson."
+   ],
+   "glossary": [
+    {
+     "w": "la médica",
+     "en": "woman doctor",
+     "de": "die Ärztin"
+    },
+    {
+     "w": "graduarse",
+     "en": "to graduate",
+     "de": "seinen Abschluss machen"
+    },
+    {
+     "w": "la carrera",
+     "en": "university degree, career path",
+     "de": "das Studium, die Laufbahn"
+    },
+    {
+     "w": "rendirse",
+     "en": "to give up",
+     "de": "aufgeben"
+    },
+    {
+     "w": "la cirugía",
+     "en": "surgery",
+     "de": "die Chirurgie"
+    },
+    {
+     "w": "la enfermera",
+     "en": "nurse",
+     "de": "die Krankenschwester"
+    },
+    {
+     "w": "los primeros auxilios",
+     "en": "first aid",
+     "de": "die Erste Hilfe"
+    },
+    {
+     "w": "el derecho",
+     "en": "right (legal)",
+     "de": "das Recht"
+    },
+    {
+     "w": "la ley",
+     "en": "law",
+     "de": "das Gesetz"
+    },
+    {
+     "w": "insistir",
+     "en": "to insist, to keep trying",
+     "de": "nicht lockerlassen"
+    },
+    {
+     "w": "aun así",
+     "en": "even so, still",
+     "de": "trotzdem"
+    }
+   ],
+   "grammar": "Poder in the imperfect or the pretérito. The imperfect describes a general situation in the past: “las mujeres casi no podían entrar a la universidad” (it was not generally possible). The pretérito talks about one specific moment: “no pudo operar ese día” would mean she tried once and failed. For being allowed, “no se lo permitieron” is the pretérito of one concrete refusal.",
+   "grammar_de": "Poder im Imperfekt oder im Pretérito. Das Imperfekt beschreibt eine allgemeine Situation in der Vergangenheit: „las mujeres casi no podían entrar a la universidad“ (es war im Allgemeinen nicht möglich). Das Pretérito spricht von einem einzelnen Moment: „no pudo operar ese día“ hieße, sie hat es einmal versucht und es hat nicht geklappt. Für eine konkrete Ablehnung steht „no se lo permitieron“ im Pretérito.",
+   "questions": [
+    "¿Por qué decidió Cecilia estudiar medicina?",
+    "¿Qué instituciones creó o ayudó a crear?",
+    "¿Qué profesión era difícil para las mujeres en la historia de tu país? ¿Cómo cambió?"
+   ],
+   "sources": [
+    {
+     "title": "¿Quién fue Cecilia Grierson? (La Nación)",
+     "url": "https://www.lanacion.com.ar/sociedad/quien-fue-cecilia-grierson-primera-medica-argentina-nid2366149",
+     "license": "link only"
+    },
+    {
+     "title": "Cecilia Grierson, la primera médica argentina (Billiken)",
+     "url": "https://billiken.lat/interesante/cecilia-grierson-la-primera-medica-argentina-ejercio-la-docencia-y-lucho-por-los-derechos-de-las-mujeres/",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
