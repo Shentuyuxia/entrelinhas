@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-01T18:54:26+00:00",
+ "updated": "2026-12-02T05:24:12+00:00",
  "days": [
+  {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "i": 0,
+     "lang": "en",
+     "title": "Kimjang: the Korean season of making and sharing kimchi",
+     "kind": "feature",
+     "level": "B1",
+     "hour": null
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "items": [
