@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:24:12+00:00",
+ "updated": "2026-12-02T15:50:44+00:00",
  "days": [
   {
    "date": "2026-12-02",
@@ -10,6 +10,14 @@
      "title": "Kimjang: the Korean season of making and sharing kimchi",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "fr",
+     "title": "Dak'Art 2026 : l'art de recoudre un monde abîmé",
+     "kind": "feature",
+     "level": "C1",
      "hour": null
     }
    ]
