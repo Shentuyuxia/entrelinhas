@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:55:15+00:00",
+ "updated": "2026-12-02T20:25:14+00:00",
  "days": [
   {
    "date": "2026-12-02",
@@ -42,6 +42,14 @@
      "title": "Aceita um cafezinho?",
      "kind": "feature",
      "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 5,
+     "lang": "pt",
+     "title": "O goleiro da família",
+     "kind": "essay",
+     "level": "B1",
      "hour": null
     }
    ]
