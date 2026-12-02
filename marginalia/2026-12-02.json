@@ -435,6 +435,116 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "feature",
+   "section": "Cultura",
+   "title": "Aceita um cafezinho?",
+   "dek": "Pequeno, forte e quente: no Brasil, um cafezinho nunca é só um café.",
+   "tags": [
+    "cafezinho",
+    "comida e bebida",
+    "números"
+   ],
+   "paragraphs": [
+    "No Brasil, o café é a bebida número dois. E a número um? A água! Muitos brasileiros tomam três ou quatro xícaras de café por dia.",
+    "O cafezinho é um café pequeno, forte e quente, numa xícara pequena. Muita gente toma com açúcar.",
+    "Quando é a hora do cafezinho? De manhã, no café da manhã. Depois do almoço. À tarde, com um pedaço de bolo. Na padaria, no trabalho, na casa da avó.",
+    "Quando uma visita chega em casa, a primeira pergunta é: \"Aceita um cafezinho?\" A resposta certa é fácil: \"Aceito, obrigada!\"",
+    "O Brasil é o maior produtor de café do mundo. Quase a metade do café brasileiro é de Minas Gerais, a terra do pão de queijo.",
+    "E o café tem até um dia: 24 de maio, o Dia Nacional do Café. Nessa época começa a colheita. Um cafezinho? Sim — e uma conversa também!"
+   ],
+   "paragraphs_en": [
+    "In Brazil, coffee is drink number two. And number one? Water! Many Brazilians drink three or four cups of coffee a day.",
+    "The cafezinho is a small, strong, hot coffee in a small cup. Lots of people drink it with sugar.",
+    "When is cafezinho time? In the morning, at breakfast. After lunch. In the afternoon, with a piece of cake. At the bakery, at work, at grandma's house.",
+    "When a visitor arrives at your home, the first question is: \"Would you like a cafezinho?\" The right answer is easy: \"Yes please, thank you!\"",
+    "Brazil is the biggest coffee producer in the world. Almost half of Brazilian coffee comes from Minas Gerais, the land of pão de queijo.",
+    "And coffee even has its own day: 24 May, National Coffee Day. That is when the harvest begins. A cafezinho? Yes — and a chat too!"
+   ],
+   "paragraphs_zh": [
+    "在巴西，咖啡是排名第二的饮料。那第一呢？是水！很多巴西人每天喝三四杯咖啡。",
+    "cafezinho 是一小杯又浓又热的咖啡，装在小杯子里。很多人加糖喝。",
+    "什么时候喝 cafezinho？早上，吃早餐的时候。午饭以后。下午，配一块蛋糕。在面包店，在单位，在外婆家。",
+    "家里来了客人，第一个问题就是：“来杯 cafezinho 吗？”正确答案很简单：“好的，谢谢！”",
+    "巴西是世界上最大的咖啡生产国。巴西的咖啡差不多一半产自米纳斯吉拉斯州——奶酪面包的家乡。",
+    "咖啡甚至有自己的节日：5月24日，全国咖啡日。这个时候咖啡开始收获。来杯 cafezinho？好啊——再聊聊天！"
+   ],
+   "paragraphs_de": [
+    "In Brasilien ist Kaffee das Getränk Nummer zwei. Und Nummer eins? Wasser! Viele Brasilianer trinken drei oder vier Tassen Kaffee am Tag.",
+    "Der Cafezinho ist ein kleiner, starker, heißer Kaffee in einer kleinen Tasse. Viele trinken ihn mit Zucker.",
+    "Wann ist Cafezinho-Zeit? Morgens, beim Frühstück. Nach dem Mittagessen. Nachmittags, mit einem Stück Kuchen. In der Bäckerei, bei der Arbeit, bei Oma zu Hause.",
+    "Wenn Besuch kommt, ist die erste Frage: „Möchtest du einen Cafezinho?“ Die richtige Antwort ist leicht: „Gern, danke!“",
+    "Brasilien ist der größte Kaffeeproduzent der Welt. Fast die Hälfte des brasilianischen Kaffees kommt aus Minas Gerais, dem Land des Pão de Queijo.",
+    "Und der Kaffee hat sogar einen eigenen Tag: den 24. Mai, den Nationalen Tag des Kaffees. Dann beginnt die Ernte. Ein Cafezinho? Ja — und ein Gespräch dazu!"
+   ],
+   "glossary": [
+    {
+     "w": "o cafezinho",
+     "en": "small (strong) coffee; a coffee break",
+     "zh": "小杯咖啡",
+     "de": "kleiner (starker) Kaffee",
+     "pt": "um café pequeno e forte, numa xícara pequena"
+    },
+    {
+     "w": "a xícara",
+     "en": "cup — três xícaras de café",
+     "zh": "（带把的）杯子",
+     "de": "die Tasse",
+     "pt": "um copo pequeno com uma \"orelha\", para café ou chá"
+    },
+    {
+     "w": "aceitar",
+     "en": "to accept; Aceita…? = would you like…?",
+     "zh": "接受；要不要……",
+     "de": "annehmen; Möchten Sie …?",
+     "pt": "dizer sim a uma coisa: Aceita um café? — Aceito!"
+    },
+    {
+     "w": "o produtor",
+     "en": "producer — o maior produtor de café",
+     "zh": "生产者；生产国",
+     "de": "der Produzent, der Erzeuger",
+     "pt": "quem faz ou planta uma coisa para vender"
+    },
+    {
+     "w": "a metade",
+     "en": "half — quase a metade",
+     "zh": "一半",
+     "de": "die Hälfte",
+     "pt": "uma de duas partes iguais: 50%"
+    },
+    {
+     "w": "a colheita",
+     "en": "harvest",
+     "zh": "收获；收成",
+     "de": "die Ernte",
+     "pt": "a época de tirar o café, as frutas ou o milho da planta"
+    }
+   ],
+   "grammar": "Number + por + time says how often: três xícaras por dia (three cups a day), duas vezes por semana (twice a week). Watch the feminine: uma xícara, duas xícaras — but um café, dois cafés.",
+   "grammar_zh": "数字 + por + 时间表示频率：três xícaras por dia（每天三杯），duas vezes por semana（每周两次）。注意阴性：uma xícara, duas xícaras——但 um café, dois cafés。",
+   "grammar_de": "Zahl + por + Zeitangabe sagt, wie oft: três xícaras por dia (drei Tassen am Tag), duas vezes por semana (zweimal pro Woche). Achtung, weiblich: uma xícara, duas xícaras — aber um café, dois cafés.",
+   "grammar_pt": "Número + por + tempo diz quantas vezes: três xícaras por dia, duas vezes por semana. Atenção ao feminino: uma xícara, duas xícaras — mas um café, dois cafés.",
+   "questions": [
+    "Quantas xícaras de café muitos brasileiros tomam por dia?",
+    "Quando é o Dia Nacional do Café?",
+    "E você? Você toma café? Quantas xícaras por dia?"
+   ],
+   "sources": [
+    {
+     "title": "TudoGostoso — A instituição do cafezinho brasileiro",
+     "url": "https://www.tudogostoso.com.br/noticias/instituicao-do-cafezinho-brasileiro-por-que-tomar-essa-bebida-e-um-habito-tao-comum-que-temos-ate-um-dia-nacional-do-cafe-a8661.htm",
+     "license": "link only"
+    },
+    {
+     "title": "CNN Brasil — Dia Nacional do Café",
+     "url": "https://www.cnnbrasil.com.br/agro/dia-nacional-do-cafe-brasil-consome-14-mil-xicaras-por-pessoa-ao-ano/",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }

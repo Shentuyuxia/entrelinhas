@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:43:56+00:00",
+ "updated": "2026-12-02T18:55:15+00:00",
  "days": [
   {
    "date": "2026-12-02",
@@ -34,6 +34,14 @@
      "title": "Cecilia Grierson: la primera médica de Argentina",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "Aceita um cafezinho?",
+     "kind": "feature",
+     "level": "A1",
      "hour": null
     }
    ]
