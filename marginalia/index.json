@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:25:04+00:00",
+ "updated": "2026-12-03T16:49:04+00:00",
  "days": [
   {
    "date": "2026-12-03",
@@ -18,6 +18,22 @@
      "title": "Epicurus: is a simple meal the happiest one?",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En Valparaíso: ¿qué haces para relajarte?",
+     "kind": "dialogue",
+     "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "La tanda: ahorrar entre amigas, sin banco",
+     "kind": "feature",
+     "level": "B2",
      "hour": null
     }
    ]

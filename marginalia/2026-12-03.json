@@ -189,6 +189,241 @@
           "license": "link only"
         }
       ]
+    },
+    {
+      "lang": "es",
+      "level": "A2",
+      "kind": "dialogue",
+      "section": "Conversación",
+      "title": "En Valparaíso: ¿qué haces para relajarte?",
+      "dek": "Jana conoce a su vecina en un cerro de Valparaíso y hablan del trabajo, del tiempo libre y de un plan para el sábado.",
+      "tags": [
+        "Valparaíso",
+        "small talk: tiempo libre",
+        "verbos reflexivos"
+      ],
+      "paragraphs": [
+        "Camila: ¡Hola! Tú eres nueva en el cerro, ¿verdad?",
+        "Jana: Sí, me llamo Jana. Soy de Alemania y me quedo un mes en Valparaíso.",
+        "Camila: ¡Qué bueno! Yo soy Camila, tu vecina. ¿Y cómo lo estás pasando?",
+        "Jana: Muy bien, pero me canso con tantas escaleras.",
+        "Camila: Te acostumbras rápido. Además, puedes subir en ascensor.",
+        "Jana: ¿A qué te dedicas, Camila?",
+        "Camila: Soy profesora. Me levanto a las seis y media, así que en la tarde necesito relajarme.",
+        "Jana: ¿Y qué haces para relajarte?",
+        "Camila: Pinto, y los sábados me junto con unas amigas para caminar por los cerros. ¿Y a ti qué te gusta hacer?",
+        "Jana: Me encanta sacar fotos. Aquí hay colores por todas partes.",
+        "Camila: Entonces ven con nosotras este sábado. Nos encontramos a las diez en la plaza.",
+        "Jana: ¡Me encantaría! ¿Tengo que llevar algo?",
+        "Camila: Agua, un gorro y bloqueador. En diciembre el sol está fuerte.",
+        "Jana: Perfecto. ¡Nos vemos el sábado!",
+        "Camila: ¡Ya, nos vemos! Cualquier cosa, me avisas y voy al tiro.",
+        "Dato curioso: en Chile, «al tiro» significa «enseguida». En otros países se dice «ahora mismo»."
+      ],
+      "paragraphs_en": [
+        "Camila: Hi! You're new on the hill, aren't you?",
+        "Jana: Yes, my name is Jana. I'm from Germany and I'm staying in Valparaíso for a month.",
+        "Camila: How nice! I'm Camila, your neighbour. And how are you enjoying it?",
+        "Jana: Very much, but all these stairs make me tired.",
+        "Camila: You get used to it quickly. Besides, you can go up by funicular.",
+        "Jana: What do you do for a living, Camila?",
+        "Camila: I'm a teacher. I get up at half past six, so in the afternoon I need to relax.",
+        "Jana: And what do you do to relax?",
+        "Camila: I paint, and on Saturdays I meet up with some friends to walk around the hills. And what do you like doing?",
+        "Jana: I love taking photos. There are colours everywhere here.",
+        "Camila: Then come with us this Saturday. We're meeting at ten in the square.",
+        "Jana: I'd love to! Do I have to bring anything?",
+        "Camila: Water, a hat and sunscreen. In December the sun is strong.",
+        "Jana: Perfect. See you on Saturday!",
+        "Camila: Okay, see you! If you need anything, let me know and I'll come right away.",
+        "Fun fact: in Chile, “al tiro” means “right away”. In other countries people say “ahora mismo”."
+      ],
+      "paragraphs_de": [
+        "Camila: Hallo! Du bist neu hier auf dem Hügel, oder?",
+        "Jana: Ja, ich heiße Jana. Ich komme aus Deutschland und bleibe einen Monat in Valparaíso.",
+        "Camila: Wie schön! Ich bin Camila, deine Nachbarin. Und wie gefällt es dir?",
+        "Jana: Sehr gut, aber die vielen Treppen machen mich müde.",
+        "Camila: Du gewöhnst dich schnell daran. Außerdem kannst du mit der Standseilbahn hochfahren.",
+        "Jana: Was machst du beruflich, Camila?",
+        "Camila: Ich bin Lehrerin. Ich stehe um halb sieben auf, deshalb muss ich mich am Nachmittag entspannen.",
+        "Jana: Und was machst du, um dich zu entspannen?",
+        "Camila: Ich male, und samstags treffe ich mich mit ein paar Freundinnen zum Spazieren über die Hügel. Und was machst du gern?",
+        "Jana: Ich fotografiere sehr gern. Hier gibt es überall Farben.",
+        "Camila: Dann komm diesen Samstag mit uns. Wir treffen uns um zehn auf dem Platz.",
+        "Jana: Sehr gern! Muss ich etwas mitbringen?",
+        "Camila: Wasser, eine Kopfbedeckung und Sonnencreme. Im Dezember ist die Sonne stark.",
+        "Jana: Perfekt. Bis Samstag!",
+        "Camila: Okay, bis dann! Wenn etwas ist, sag Bescheid, und ich komme sofort.",
+        "Wissenswert: In Chile bedeutet „al tiro“ „sofort“. In anderen Ländern sagt man „ahora mismo“."
+      ],
+      "glossary": [
+        {
+          "w": "el cerro",
+          "en": "hill",
+          "de": "der Hügel"
+        },
+        {
+          "w": "el ascensor",
+          "en": "here: funicular (usually: lift)",
+          "de": "hier: die Standseilbahn (sonst: der Aufzug)"
+        },
+        {
+          "w": "acostumbrarse",
+          "en": "to get used to",
+          "de": "sich gewöhnen"
+        },
+        {
+          "w": "¿A qué te dedicas?",
+          "en": "What do you do (for work)?",
+          "de": "Was machst du beruflich?"
+        },
+        {
+          "w": "relajarse",
+          "en": "to relax",
+          "de": "sich entspannen"
+        },
+        {
+          "w": "juntarse",
+          "en": "to meet up, get together",
+          "de": "sich treffen"
+        },
+        {
+          "w": "el bloqueador",
+          "en": "sunscreen",
+          "de": "die Sonnencreme"
+        },
+        {
+          "w": "al tiro",
+          "en": "right away (Chile)",
+          "de": "sofort (Chile)"
+        }
+      ],
+      "grammar": "Reflexive verbs take a small pronoun that matches the person: me, te, se, nos, se. It goes before the conjugated verb (“Me levanto a las seis y media”, “Te acostumbras rápido”) or can be attached to an infinitive (“necesito relajarme”). With nosotras it is nos: “Nos encontramos a las diez”.",
+      "grammar_de": "Reflexive Verben haben ein kleines Pronomen, das zur Person passt: me, te, se, nos, se. Es steht vor dem konjugierten Verb („Me levanto a las seis y media“, „Te acostumbras rápido“) oder wird an den Infinitiv angehängt („necesito relajarme“). Bei nosotras heißt es nos: „Nos encontramos a las diez“.",
+      "questions": [
+        "¿Dónde se encuentran Camila y sus amigas el sábado, y a qué hora?",
+        "¿Qué tiene que llevar Jana?",
+        "¿Y tú? ¿Qué haces para relajarte después del trabajo?"
+      ],
+      "sources": []
+    },
+    {
+      "lang": "es",
+      "level": "B2",
+      "kind": "feature",
+      "section": "Día a día",
+      "title": "La tanda: ahorrar entre amigas, sin banco",
+      "dek": "Un grupo, una cuota fija y turnos para cobrar: cómo funciona un sistema de ahorro basado en la confianza, y qué conviene preguntar antes de entrar.",
+      "tags": [
+        "México",
+        "ahorro y dinero",
+        "a menos que / con tal de que + subjuntivo"
+      ],
+      "paragraphs": [
+        "Imagina que diez compañeras de trabajo quieren juntar dinero, pero a todas les cuesta ahorrar solas. Entonces acuerdan que cada una pondrá la misma cantidad cada mes y que, por turnos, una de ellas recibirá todo. Si cada una aporta 1.000 pesos, la persona a la que le toca se lleva 10.000. Al cabo de diez meses, todas habrán pagado y cobrado exactamente lo mismo. En México esto se llama tanda, y es mucho más que una operación matemática.",
+        "Casi siempre hay una organizadora. Ella reúne a la gente, anota quién ha pagado, recuerda las fechas y entrega el dinero. El orden de los turnos se decide por sorteo o de común acuerdo, antes de que empiece la primera ronda. Quien cobra al principio recibe, en la práctica, un préstamo sin intereses; quien cobra al final ha ahorrado poco a poco, casi sin darse cuenta. Por eso mucha gente pide un turno concreto: para pagar los útiles escolares, arreglar el techo o celebrar una fiesta.",
+        "¿Por qué sigue siendo tan popular, si existen los bancos? Para empezar, no hace falta tener cuenta ni historial de crédito, y nadie tiene que llenar formularios. Además, la presión del grupo funciona: es fácil dejar para mañana un depósito en una alcancía, pero da mucha vergüenza fallarle a la vecina o a la prima. La tanda también crea lazos. El día de pago es una buena excusa para tomar un café, enterarse de las novedades y preguntar cómo está la familia.",
+        "Sin embargo, todo depende de la confianza, y los riesgos son reales. Basta con que una persona deje de pagar para que aparezcan los problemas, y puede ocurrir que la organizadora desaparezca con el dinero. No hay un seguro que proteja a las participantes, y reclamar resulta difícil, sobre todo sin pruebas. Tampoco se ganan intereses: si los precios suben, los 10.000 pesos del último mes compran menos que los del primero. Así que conviene entrar solo con gente conocida, a menos que quieras llevarte una sorpresa desagradable.",
+        "Antes de decir que sí, vale la pena hacer algunas preguntas: ¿quién organiza?, ¿cuándo me toca?, ¿qué pasa si alguien no paga? También es buena idea apuntar las reglas por escrito y guardar los comprobantes de cada pago, para que nadie tenga que confiar solo en su memoria. No es desconfianza: es una forma de cuidar el dinero y, de paso, la amistad. Con tal de que las cuentas estén claras, la tanda puede ser una herramienta útil para alcanzar una meta pequeña.",
+        "Dato curioso: este sistema cambia de nombre según el lugar. En algunas regiones de México se dice «cundina»; en Perú, «junta»; en Bolivia, «pasanaku», una palabra de origen quechua; y en la República Dominicana, «san». Si alguien te pregunta si quieres entrar en un san, no te está hablando de ningún santo."
+      ],
+      "paragraphs_en": [
+        "Imagine that ten women who work together want to put money by, but all of them find it hard to save on their own. So they agree that each will put in the same amount every month and that, in turns, one of them will receive it all. If each contributes 1,000 pesos, the person whose turn it is takes home 10,000. After ten months, all of them will have paid in and received exactly the same. In Mexico this is called a tanda, and it is much more than a piece of arithmetic.",
+        "There is almost always a woman who organises it. She brings people together, notes who has paid, reminds everyone of the dates and hands over the money. The order of turns is decided by drawing lots or by mutual agreement, before the first round begins. Whoever collects at the start receives, in practice, an interest-free loan; whoever collects at the end has saved little by little, almost without noticing. That is why many people ask for a particular turn: to pay for school supplies, fix the roof or throw a party.",
+        "Why is it still so popular when there are banks? To begin with, you don't need an account or a credit history, and nobody has to fill in forms. Also, group pressure works: it is easy to put off dropping money into a piggy bank until tomorrow, but letting down your neighbour or your cousin is very embarrassing. The tanda also creates bonds. Payment day is a good excuse to have a coffee, catch up on news and ask how the family is.",
+        "However, everything depends on trust, and the risks are real. One person only has to stop paying for problems to appear, and it can happen that the organiser disappears with the money. There is no insurance to protect the participants, and claiming the money back is difficult, especially without proof. Nor do you earn interest: if prices rise, the 10,000 pesos of the last month buy less than those of the first. So it is wise to join only with people you know, unless you want a nasty surprise.",
+        "Before saying yes, it is worth asking a few questions: who is organising it? When is my turn? What happens if someone doesn't pay? It is also a good idea to put the rules in writing and keep the receipts for every payment, so that nobody has to rely on memory alone. This isn't distrust: it is a way of looking after the money and, along the way, the friendship. As long as the accounts are clear, the tanda can be a useful tool for reaching a small goal.",
+        "Fun fact: this system changes its name from place to place. In some regions of Mexico it is called “cundina”; in Peru, “junta”; in Bolivia, “pasanaku”, a word of Quechua origin; and in the Dominican Republic, “san”. If someone asks whether you want to join a san, they are not talking about any saint."
+      ],
+      "paragraphs_de": [
+        "Stell dir vor, zehn Kolleginnen möchten Geld zusammenbekommen, aber allen fällt es schwer, allein zu sparen. Also vereinbaren sie, dass jede jeden Monat denselben Betrag einzahlt und dass reihum eine von ihnen alles bekommt. Wenn jede 1.000 Pesos beiträgt, nimmt diejenige, die an der Reihe ist, 10.000 mit. Nach zehn Monaten haben alle genau gleich viel eingezahlt und bekommen. In Mexiko heißt das tanda, und es ist viel mehr als eine Rechenaufgabe.",
+        "Fast immer gibt es eine Organisatorin. Sie bringt die Leute zusammen, notiert, wer bezahlt hat, erinnert an die Termine und übergibt das Geld. Die Reihenfolge wird ausgelost oder gemeinsam festgelegt, bevor die erste Runde beginnt. Wer am Anfang kassiert, erhält praktisch ein zinsloses Darlehen; wer am Ende kassiert, hat nach und nach gespart, fast ohne es zu merken. Deshalb bitten viele um einen bestimmten Platz: um Schulsachen zu bezahlen, das Dach zu reparieren oder ein Fest zu feiern.",
+        "Warum ist sie immer noch so beliebt, wo es doch Banken gibt? Zunächst braucht man weder ein Konto noch eine Kreditgeschichte, und niemand muss Formulare ausfüllen. Außerdem wirkt der Gruppendruck: Das Geld fürs Sparschwein verschiebt man leicht auf morgen, aber die Nachbarin oder die Cousine hängen zu lassen, ist sehr peinlich. Die tanda schafft auch Verbundenheit. Der Zahltag ist ein guter Anlass, einen Kaffee zu trinken, Neuigkeiten zu erfahren und zu fragen, wie es der Familie geht.",
+        "Allerdings hängt alles vom Vertrauen ab, und die Risiken sind real. Es genügt, dass eine Person nicht mehr zahlt, damit Probleme entstehen, und es kann passieren, dass die Organisatorin mit dem Geld verschwindet. Keine Versicherung schützt die Teilnehmerinnen, und das Geld zurückzufordern ist schwierig, vor allem ohne Beweise. Zinsen gibt es auch nicht: Wenn die Preise steigen, kann man mit den 10.000 Pesos des letzten Monats weniger kaufen als mit denen des ersten. Man sollte also nur mit Bekannten mitmachen, es sei denn, man will eine böse Überraschung erleben.",
+        "Bevor man zusagt, lohnen sich ein paar Fragen: Wer organisiert? Wann bin ich dran? Was passiert, wenn jemand nicht zahlt? Es ist auch eine gute Idee, die Regeln schriftlich festzuhalten und die Belege jeder Zahlung aufzubewahren, damit sich niemand nur auf sein Gedächtnis verlassen muss. Das ist kein Misstrauen, sondern eine Art, auf das Geld und nebenbei auf die Freundschaft zu achten. Solange die Abrechnung klar ist, kann die tanda ein nützliches Mittel sein, um ein kleines Ziel zu erreichen.",
+        "Wissenswert: Dieses System heißt je nach Ort anders. In manchen Regionen Mexikos sagt man „cundina“, in Peru „junta“, in Bolivien „pasanaku“, ein Wort aus dem Quechua, und in der Dominikanischen Republik „san“. Wenn dich jemand fragt, ob du in einen san einsteigen willst, ist von keinem Heiligen die Rede."
+      ],
+      "glossary": [
+        {
+          "w": "ahorrar",
+          "en": "to save (money)",
+          "de": "sparen"
+        },
+        {
+          "w": "por turnos",
+          "en": "in turns",
+          "de": "reihum"
+        },
+        {
+          "w": "aportar",
+          "en": "to contribute",
+          "de": "beitragen"
+        },
+        {
+          "w": "le toca",
+          "en": "it is her/his turn",
+          "de": "sie/er ist an der Reihe"
+        },
+        {
+          "w": "el sorteo",
+          "en": "drawing of lots, draw",
+          "de": "die Auslosung"
+        },
+        {
+          "w": "el préstamo",
+          "en": "loan",
+          "de": "das Darlehen"
+        },
+        {
+          "w": "la alcancía",
+          "en": "piggy bank, money box",
+          "de": "die Spardose"
+        },
+        {
+          "w": "fallarle a alguien",
+          "en": "to let someone down",
+          "de": "jemanden im Stich lassen"
+        },
+        {
+          "w": "el comprobante",
+          "en": "receipt, proof of payment",
+          "de": "der Beleg"
+        },
+        {
+          "w": "a menos que",
+          "en": "unless",
+          "de": "es sei denn"
+        },
+        {
+          "w": "con tal de que",
+          "en": "as long as, provided that",
+          "de": "vorausgesetzt, dass"
+        },
+        {
+          "w": "la meta",
+          "en": "goal",
+          "de": "das Ziel"
+        }
+      ],
+      "grammar": "Some connectors of condition always take the subjunctive: a menos que (unless), con tal de que (provided that), sin que (without), antes de que (before). Examples from the text: “a menos que quieras llevarte una sorpresa” and “Con tal de que las cuentas estén claras”. Note also “antes de que empiece la primera ronda”, where the event has not happened yet from that point of view.",
+      "grammar_de": "Einige Konjunktionen, die eine Bedingung oder Voraussetzung ausdrücken, verlangen immer den Subjuntivo: a menos que (es sei denn), con tal de que (vorausgesetzt, dass), sin que (ohne dass), antes de que (bevor). Beispiele aus dem Text: „a menos que quieras llevarte una sorpresa“ und „Con tal de que las cuentas estén claras“. Beachte auch „antes de que empiece la primera ronda“: Von diesem Zeitpunkt aus ist das Ereignis noch nicht eingetreten.",
+      "questions": [
+        "¿Qué ventajas tiene cobrar al principio y cuáles tiene cobrar al final?",
+        "¿Qué riesgos menciona el texto y cómo se pueden reducir?",
+        "¿Participarías en una tanda? ¿Con quién, y con qué condiciones?"
+      ],
+      "sources": [
+        {
+          "title": "Piensa antes de entrar a una tanda (BBVA México)",
+          "url": "https://www.bbva.mx/educacion-financiera/blog/piensa-antes-de-entrar-a-una-tanda.html",
+          "license": "link only"
+        },
+        {
+          "title": "Qué es una tanda de dinero en México y cómo funciona (Financera)",
+          "url": "https://financera.mx/finanzas-personales/que-es-una-tanda-de-dinero/",
+          "license": "link only"
+        }
+      ]
     }
   ]
 }
