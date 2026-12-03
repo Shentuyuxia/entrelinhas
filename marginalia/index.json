@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:15:14+00:00",
+ "updated": "2026-12-03T05:25:04+00:00",
  "days": [
   {
    "date": "2026-12-03",
@@ -10,6 +10,14 @@
      "title": "A century of the imprisoned brain",
      "kind": "essay",
      "level": "C2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "en",
+     "title": "Epicurus: is a simple meal the happiest one?",
+     "kind": "feature",
+     "level": "B1",
      "hour": null
     }
    ]

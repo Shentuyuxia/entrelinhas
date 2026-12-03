@@ -94,6 +94,101 @@
           "license": "link only"
         }
       ]
+    },
+    {
+      "lang": "en",
+      "level": "B1",
+      "kind": "feature",
+      "section": "Ideas",
+      "title": "Epicurus: is a simple meal the happiest one?",
+      "dek": "More than two thousand years ago, a Greek thinker said that pleasure is the aim of life. His idea of pleasure was much quieter than you might expect.",
+      "paragraphs": [
+        "Think of the best thing you ate last month. Was it the most expensive one? Perhaps not. It may have been a bowl of soup after a long, cold walk, or fresh bread when you were really hungry. A Greek philosopher called Epicurus, who lived from 341 to 270 BCE, would have understood this very well.",
+        "Around 307 BCE, Epicurus settled in Athens. There he bought a property which became known as the Garden, and this name was later used for his school too. His main idea sounds surprisingly modern, and a little dangerous: pleasure is the goal of a good life. Some people thought that he meant wild parties and rich food. He didn't.",
+        "For Epicurus, the greatest pleasure was something calmer: no pain in the body and no trouble in the mind. In a letter to a man called Menoeceus, he wrote that he did not mean endless drinking or expensive dishes. Clear thinking was more useful than any party, because it could free people from their worries.",
+        "He also sorted our wishes into groups. Some are natural and necessary, such as the wish for food when we are hungry. Others are natural but not necessary, like the wish for a finer meal. The rest are empty, for example the wish for enormous wealth or for statues in our honour. Natural needs are easier to satisfy than empty ones, which may never end. Plain food, he said, can give as much pleasure as a costly diet when it takes away the pain of hunger.",
+        "What made life happier than money? One of his best answers was friendship. Epicurus valued it very highly. He thought that friendship may begin because friends are useful, but that we should choose it for its own sake. A wise person, in his view, feels a friend's pain as if it were their own.",
+        "He even tried to make the biggest fear smaller. Death, he argued, is nothing to us: while we are here, death is not, and when death comes, we are no longer here. You may not agree. Still, his question is as fresh as ever. Do we need more things, or do we need to enjoy the simpler ones better?"
+      ],
+      "paragraphs_zh": [
+        "想一想上个月你吃过的最好吃的东西。它是最贵的那一样吗？也许不是。它可能是在寒风中走了很久之后的一碗汤，或者是你非常饿时的新鲜面包。希腊哲学家伊壁鸠鲁（Epicurus，公元前341年至前270年）一定很能理解这一点。",
+        "大约在公元前307年，伊壁鸠鲁在雅典定居下来。他在那里买下一处产业，后来人们称之为“花园”，这个名字也成了他学派的名称。他的核心思想听起来出奇地现代，还有点危险：快乐是美好生活的目标。有些人以为他指的是狂欢派对和丰盛的美食。其实不是。",
+        "对伊壁鸠鲁来说，最大的快乐是一种更平静的东西：身体没有痛苦，心里没有烦扰。他在写给一位名叫美诺寇（Menoeceus）的人的信中说，他指的不是没完没了地喝酒，也不是昂贵的菜肴。清醒的思考比任何派对都更有用，因为它能让人从忧虑中解脱出来。",
+        "他还把我们的愿望分成几类。有些是自然而且必要的，比如饿了想吃东西。有些是自然但不必要的，比如想吃更精美的一餐。其余的则是空虚的，例如想要巨大的财富，或者想让人为自己立雕像。自然的需要比空虚的欲望更容易满足，而空虚的欲望可能永无止境。他说，当粗茶淡饭消除了饥饿之苦时，它带来的快乐可以和昂贵的饮食一样多。",
+        "什么比金钱更能让生活快乐？他最好的答案之一是友谊。伊壁鸠鲁非常看重友谊。他认为，友谊也许是因为朋友有用而开始的，但我们应该为了友谊本身而选择它。在他看来，智慧的人会把朋友的痛苦当作自己的痛苦来感受。",
+        "他甚至试图让人最大的恐惧变得小一些。他认为，死亡与我们无关：我们在的时候，死亡还没有来；死亡来临时，我们已经不在了。你也许不同意。不过，他的问题至今仍然新鲜：我们需要更多的东西，还是需要更好地享受那些简单的东西？"
+      ],
+      "glossary": [
+        {
+          "w": "philosopher",
+          "en": "a person who thinks deeply about life, knowledge and right and wrong",
+          "zh": "哲学家"
+        },
+        {
+          "w": "property",
+          "en": "a building or piece of land that someone owns",
+          "zh": "房产；产业"
+        },
+        {
+          "w": "goal",
+          "en": "something that you want to reach or achieve",
+          "zh": "目标"
+        },
+        {
+          "w": "worry",
+          "en": "a problem or thought that makes you feel anxious",
+          "zh": "忧虑；烦恼"
+        },
+        {
+          "w": "necessary",
+          "en": "that you really need",
+          "zh": "必要的"
+        },
+        {
+          "w": "satisfy",
+          "en": "to give someone what they want or need",
+          "zh": "满足"
+        },
+        {
+          "w": "wealth",
+          "en": "a large amount of money and valuable things",
+          "zh": "财富"
+        },
+        {
+          "w": "costly",
+          "en": "expensive",
+          "zh": "昂贵的"
+        },
+        {
+          "w": "for its own sake",
+          "en": "because it is good in itself, not for what you get from it",
+          "zh": "为了它本身"
+        },
+        {
+          "w": "in someone's view",
+          "en": "according to what someone thinks",
+          "zh": "在某人看来"
+        }
+      ],
+      "grammar": "We use comparatives to compare two things and superlatives to say which one is top of a group. Short adjectives take -er / the -est (“calmer”, “the biggest fear”), longer ones take more / the most (“more useful than any party”, “the most expensive one”), and good is irregular (“the best”). To say two things are equal, use as … as: “Plain food … can give as much pleasure as a costly diet.”",
+      "grammar_zh": "比较级用来比较两样东西，最高级表示某物在一组中居首位。短形容词用 -er / the -est（如 “calmer”、“the biggest fear”），长形容词用 more / the most（如 “more useful than any party”、“the most expensive one”）；good 的最高级是不规则的 the best。表示两者相当用 as … as：“Plain food … can give as much pleasure as a costly diet.” 汉语用“比”“最”“和……一样”，形容词本身不变，英语则常要改变词形。",
+      "questions": [
+        "What did Epicurus mean by pleasure?",
+        "Which three kinds of wishes does the text describe? Give an example of each.",
+        "And you? What is a simple thing that makes you happier than something expensive?"
+      ],
+      "sources": [
+        {
+          "title": "Epicurus, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/epicurus/",
+          "license": "link only"
+        },
+        {
+          "title": "Epicurus, Letter to Menoeceus (trans. R. D. Hicks), Internet Classics Archive",
+          "url": "https://classics.mit.edu/Epicurus/menoec.html",
+          "license": "link only"
+        }
+      ]
     }
   ]
 }
