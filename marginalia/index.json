@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:49:04+00:00",
+ "updated": "2026-12-03T18:54:45+00:00",
  "days": [
   {
    "date": "2026-12-03",
@@ -34,6 +34,14 @@
      "title": "La tanda: ahorrar entre amigas, sin banco",
      "kind": "feature",
      "level": "B2",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "Aviso na padaria: de quem é?",
+     "kind": "brief",
+     "level": "A1",
      "hour": null
     }
    ]

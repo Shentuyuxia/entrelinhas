@@ -1,429 +1,533 @@
 {
-  "date": "2026-12-03",
-  "createdBy": "claude",
-  "items": [
+ "date": "2026-12-03",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "C2",
+   "kind": "essay",
+   "section": "Books & Ideas",
+   "title": "A century of the imprisoned brain",
+   "dek": "A hundred years after Mussolini's police came for Antonio Gramsci, a Public Books roundtable asks what his prison writing can still teach a left that quotes him more than it reads him.",
+   "tags": [
+    "books & ideas",
+    "Public Books",
+    "Gramsci",
+    "cleft with 'it is … that'"
+   ],
+   "paragraphs": [
+    "On the evening of 8 November 1926, Fascist police in Rome arrested Antonio Gramsci, the leader of the Communist Party of Italy, and the regime outlawed the party along with him. The prosecutor reportedly wanted his brain stopped from working for twenty years. Gramsci died on 27 April 1937, after close to a decade behind bars and two further years in a Roman clinic, but the intended silence never arrived: what he left instead were thirty-three prison notebooks, among the most fertile works of twentieth-century political thought.",
+    "To mark the centenary, Public Books has assembled a virtual roundtable, edited by David Kalman, with contributions from Nikhil Pal Singh, Robyn Marasco, Alberto Toscano, Sara Salem and Sharad Chari. Kalman takes his cue from Stuart Hall, who insisted that Gramsci offers no off-the-shelf concepts, only a way of thinking problems through. The fragmentary, unfinished form of the notebooks, on this reading, is not a defect born of censorship and illness but the very thing that keeps them usable.",
+    "It is the popularity of Gramsci, oddly, that worries several contributors most. Marasco notes that he has become a favourite bogeyman of the American right, and argues that the slogan most often pinned on him, the 'long march through the institutions', was in fact coined by the West German student leader Rudi Dutschke in 1967. Her larger target is the comfortable assumption, shared across the spectrum, that politics simply flows downstream from culture. Gramsci, she suggests, was a far harder-nosed analyst of power than the culture warriors on either side allow.",
+    "Singh pushes the point further. Hegemony, the leadership that wins consent rather than merely commanding obedience, has historically been the exception rather than the rule, and a 'vulgar' Gramscianism forgets the patient analysis of relations of force that made the concept meaningful. What we are living through, he proposes, looks less like a slide into fascism than like rule without hegemony at all. Toscano, reading the famous passage on the interregnum, in which the old order is dying and the new cannot yet be born, warns against trimming it into a slogan about monsters; in his account the stopgap answer to such crises tends to be Caesarism, and its everyday face is policing.",
+    "The roundtable's most original moves come from outside Europe. Salem stages an imagined conversation between Gramsci and Frantz Fanon, using Nasser's Egypt to show how hegemony could emerge from anticolonial struggle and also curdle into new exclusions, as with the Nubian communities displaced by the Aswan Dam. Chari, whose book Gramsci at Sea appeared in 2023, turns to ports and dockworkers, citing the Genoa dockers who refused to handle arms bound for Gaza as a form of praxis that links Gramsci's Sardinian, Mediterranean horizon to present-day internationalism.",
+    "What unites these very different essays is a refusal to treat Gramsci as a quotation bank. Read at a hundred years' distance, the prison notebooks look less like a doctrine than like a discipline: a demand to map the forces actually in play before reaching for the comfort of analogy. That the regime which jailed him could not stop his mind is, by now, a familiar consolation; whether his readers can match his rigour is the more uncomfortable question the roundtable leaves open."
+   ],
+   "glossary": [
     {
-      "lang": "en",
-      "level": "C2",
-      "kind": "essay",
-      "section": "Books & Ideas",
-      "title": "A century of the imprisoned brain",
-      "dek": "A hundred years after Mussolini's police came for Antonio Gramsci, a Public Books roundtable asks what his prison writing can still teach a left that quotes him more than it reads him.",
-      "tags": [
-        "books & ideas",
-        "Public Books",
-        "Gramsci",
-        "cleft with 'it is … that'"
-      ],
-      "paragraphs": [
-        "On the evening of 8 November 1926, Fascist police in Rome arrested Antonio Gramsci, the leader of the Communist Party of Italy, and the regime outlawed the party along with him. The prosecutor reportedly wanted his brain stopped from working for twenty years. Gramsci died on 27 April 1937, after close to a decade behind bars and two further years in a Roman clinic, but the intended silence never arrived: what he left instead were thirty-three prison notebooks, among the most fertile works of twentieth-century political thought.",
-        "To mark the centenary, Public Books has assembled a virtual roundtable, edited by David Kalman, with contributions from Nikhil Pal Singh, Robyn Marasco, Alberto Toscano, Sara Salem and Sharad Chari. Kalman takes his cue from Stuart Hall, who insisted that Gramsci offers no off-the-shelf concepts, only a way of thinking problems through. The fragmentary, unfinished form of the notebooks, on this reading, is not a defect born of censorship and illness but the very thing that keeps them usable.",
-        "It is the popularity of Gramsci, oddly, that worries several contributors most. Marasco notes that he has become a favourite bogeyman of the American right, and argues that the slogan most often pinned on him, the 'long march through the institutions', was in fact coined by the West German student leader Rudi Dutschke in 1967. Her larger target is the comfortable assumption, shared across the spectrum, that politics simply flows downstream from culture. Gramsci, she suggests, was a far harder-nosed analyst of power than the culture warriors on either side allow.",
-        "Singh pushes the point further. Hegemony, the leadership that wins consent rather than merely commanding obedience, has historically been the exception rather than the rule, and a 'vulgar' Gramscianism forgets the patient analysis of relations of force that made the concept meaningful. What we are living through, he proposes, looks less like a slide into fascism than like rule without hegemony at all. Toscano, reading the famous passage on the interregnum, in which the old order is dying and the new cannot yet be born, warns against trimming it into a slogan about monsters; in his account the stopgap answer to such crises tends to be Caesarism, and its everyday face is policing.",
-        "The roundtable's most original moves come from outside Europe. Salem stages an imagined conversation between Gramsci and Frantz Fanon, using Nasser's Egypt to show how hegemony could emerge from anticolonial struggle and also curdle into new exclusions, as with the Nubian communities displaced by the Aswan Dam. Chari, whose book Gramsci at Sea appeared in 2023, turns to ports and dockworkers, citing the Genoa dockers who refused to handle arms bound for Gaza as a form of praxis that links Gramsci's Sardinian, Mediterranean horizon to present-day internationalism.",
-        "What unites these very different essays is a refusal to treat Gramsci as a quotation bank. Read at a hundred years' distance, the prison notebooks look less like a doctrine than like a discipline: a demand to map the forces actually in play before reaching for the comfort of analogy. That the regime which jailed him could not stop his mind is, by now, a familiar consolation; whether his readers can match his rigour is the more uncomfortable question the roundtable leaves open."
-      ],
-      "glossary": [
-        {
-          "w": "centenary",
-          "en": "the hundredth anniversary of an event",
-          "zh": "百年纪念"
-        },
-        {
-          "w": "to take one's cue from",
-          "en": "to follow someone's example or lead",
-          "zh": "以……为依据；效仿"
-        },
-        {
-          "w": "off-the-shelf",
-          "en": "ready-made, usable without adaptation",
-          "zh": "现成的"
-        },
-        {
-          "w": "bogeyman",
-          "en": "a figure used to frighten or rally people against a supposed threat",
-          "zh": "吓人的怪物；假想敌"
-        },
-        {
-          "w": "hard-nosed",
-          "en": "realistic and unsentimental",
-          "zh": "务实冷静的；不感情用事的"
-        },
-        {
-          "w": "hegemony",
-          "en": "leadership or dominance secured largely through consent rather than force",
-          "zh": "霸权；领导权"
-        },
-        {
-          "w": "interregnum",
-          "en": "a period between two regimes or orders when normal authority is suspended",
-          "zh": "过渡期；空位期"
-        },
-        {
-          "w": "stopgap",
-          "en": "a temporary measure used until something better is available",
-          "zh": "权宜之计"
-        },
-        {
-          "w": "to curdle into",
-          "en": "to turn sour and become something worse",
-          "zh": "变质为"
-        },
-        {
-          "w": "praxis",
-          "en": "practice informed by theory, especially political action",
-          "zh": "实践"
-        },
-        {
-          "w": "quotation bank",
-          "en": "a stock of phrases drawn on without engaging the ideas behind them",
-          "zh": "语录库"
-        }
-      ],
-      "grammar": "Paragraph three opens with an it-cleft: 'It is the popularity of Gramsci, oddly, that worries several contributors most.' The structure 'It is X that …' moves X into focus position, signalling that this, and not something the reader might expect (such as neglect), is the real concern. The final paragraph uses a related device, a that-clause as subject ('That the regime … could not stop his mind is … a familiar consolation'), which keeps the known fact up front and saves the evaluation for the end.",
-      "grammar_zh": "第三段开头用了 it 强调句：「It is the popularity of Gramsci, oddly, that worries …」。「It is X that …」把 X 放到焦点位置，强调让人担心的恰恰是「流行」，而不是读者可能预想的「被遗忘」。最后一段用 that 从句作主语（That the regime … could not stop his mind is …），先摆出已知事实，把评价留到句末。",
-      "questions": [
-        "Why might the unfinished form of the prison notebooks make them more, not less, useful today?",
-        "What does Singh mean by 'rule without hegemony', and does it describe a society you know?",
-        "Is it fair to say that politics flows downstream from culture? Argue with or against Marasco."
-      ],
-      "sources": [
-        {
-          "title": "Gramsci's Imprisonment @ 100 (Public Books, 9 November 2026)",
-          "url": "https://www.publicbooks.org/gramscis-imprisonment-100/",
-          "license": "link only"
-        }
-      ]
+     "w": "centenary",
+     "en": "the hundredth anniversary of an event",
+     "zh": "百年纪念"
     },
     {
-      "lang": "en",
-      "level": "B1",
-      "kind": "feature",
-      "section": "Ideas",
-      "title": "Epicurus: is a simple meal the happiest one?",
-      "dek": "More than two thousand years ago, a Greek thinker said that pleasure is the aim of life. His idea of pleasure was much quieter than you might expect.",
-      "paragraphs": [
-        "Think of the best thing you ate last month. Was it the most expensive one? Perhaps not. It may have been a bowl of soup after a long, cold walk, or fresh bread when you were really hungry. A Greek philosopher called Epicurus, who lived from 341 to 270 BCE, would have understood this very well.",
-        "Around 307 BCE, Epicurus settled in Athens. There he bought a property which became known as the Garden, and this name was later used for his school too. His main idea sounds surprisingly modern, and a little dangerous: pleasure is the goal of a good life. Some people thought that he meant wild parties and rich food. He didn't.",
-        "For Epicurus, the greatest pleasure was something calmer: no pain in the body and no trouble in the mind. In a letter to a man called Menoeceus, he wrote that he did not mean endless drinking or expensive dishes. Clear thinking was more useful than any party, because it could free people from their worries.",
-        "He also sorted our wishes into groups. Some are natural and necessary, such as the wish for food when we are hungry. Others are natural but not necessary, like the wish for a finer meal. The rest are empty, for example the wish for enormous wealth or for statues in our honour. Natural needs are easier to satisfy than empty ones, which may never end. Plain food, he said, can give as much pleasure as a costly diet when it takes away the pain of hunger.",
-        "What made life happier than money? One of his best answers was friendship. Epicurus valued it very highly. He thought that friendship may begin because friends are useful, but that we should choose it for its own sake. A wise person, in his view, feels a friend's pain as if it were their own.",
-        "He even tried to make the biggest fear smaller. Death, he argued, is nothing to us: while we are here, death is not, and when death comes, we are no longer here. You may not agree. Still, his question is as fresh as ever. Do we need more things, or do we need to enjoy the simpler ones better?"
-      ],
-      "paragraphs_zh": [
-        "想一想上个月你吃过的最好吃的东西。它是最贵的那一样吗？也许不是。它可能是在寒风中走了很久之后的一碗汤，或者是你非常饿时的新鲜面包。希腊哲学家伊壁鸠鲁（Epicurus，公元前341年至前270年）一定很能理解这一点。",
-        "大约在公元前307年，伊壁鸠鲁在雅典定居下来。他在那里买下一处产业，后来人们称之为“花园”，这个名字也成了他学派的名称。他的核心思想听起来出奇地现代，还有点危险：快乐是美好生活的目标。有些人以为他指的是狂欢派对和丰盛的美食。其实不是。",
-        "对伊壁鸠鲁来说，最大的快乐是一种更平静的东西：身体没有痛苦，心里没有烦扰。他在写给一位名叫美诺寇（Menoeceus）的人的信中说，他指的不是没完没了地喝酒，也不是昂贵的菜肴。清醒的思考比任何派对都更有用，因为它能让人从忧虑中解脱出来。",
-        "他还把我们的愿望分成几类。有些是自然而且必要的，比如饿了想吃东西。有些是自然但不必要的，比如想吃更精美的一餐。其余的则是空虚的，例如想要巨大的财富，或者想让人为自己立雕像。自然的需要比空虚的欲望更容易满足，而空虚的欲望可能永无止境。他说，当粗茶淡饭消除了饥饿之苦时，它带来的快乐可以和昂贵的饮食一样多。",
-        "什么比金钱更能让生活快乐？他最好的答案之一是友谊。伊壁鸠鲁非常看重友谊。他认为，友谊也许是因为朋友有用而开始的，但我们应该为了友谊本身而选择它。在他看来，智慧的人会把朋友的痛苦当作自己的痛苦来感受。",
-        "他甚至试图让人最大的恐惧变得小一些。他认为，死亡与我们无关：我们在的时候，死亡还没有来；死亡来临时，我们已经不在了。你也许不同意。不过，他的问题至今仍然新鲜：我们需要更多的东西，还是需要更好地享受那些简单的东西？"
-      ],
-      "glossary": [
-        {
-          "w": "philosopher",
-          "en": "a person who thinks deeply about life, knowledge and right and wrong",
-          "zh": "哲学家"
-        },
-        {
-          "w": "property",
-          "en": "a building or piece of land that someone owns",
-          "zh": "房产；产业"
-        },
-        {
-          "w": "goal",
-          "en": "something that you want to reach or achieve",
-          "zh": "目标"
-        },
-        {
-          "w": "worry",
-          "en": "a problem or thought that makes you feel anxious",
-          "zh": "忧虑；烦恼"
-        },
-        {
-          "w": "necessary",
-          "en": "that you really need",
-          "zh": "必要的"
-        },
-        {
-          "w": "satisfy",
-          "en": "to give someone what they want or need",
-          "zh": "满足"
-        },
-        {
-          "w": "wealth",
-          "en": "a large amount of money and valuable things",
-          "zh": "财富"
-        },
-        {
-          "w": "costly",
-          "en": "expensive",
-          "zh": "昂贵的"
-        },
-        {
-          "w": "for its own sake",
-          "en": "because it is good in itself, not for what you get from it",
-          "zh": "为了它本身"
-        },
-        {
-          "w": "in someone's view",
-          "en": "according to what someone thinks",
-          "zh": "在某人看来"
-        }
-      ],
-      "grammar": "We use comparatives to compare two things and superlatives to say which one is top of a group. Short adjectives take -er / the -est (“calmer”, “the biggest fear”), longer ones take more / the most (“more useful than any party”, “the most expensive one”), and good is irregular (“the best”). To say two things are equal, use as … as: “Plain food … can give as much pleasure as a costly diet.”",
-      "grammar_zh": "比较级用来比较两样东西，最高级表示某物在一组中居首位。短形容词用 -er / the -est（如 “calmer”、“the biggest fear”），长形容词用 more / the most（如 “more useful than any party”、“the most expensive one”）；good 的最高级是不规则的 the best。表示两者相当用 as … as：“Plain food … can give as much pleasure as a costly diet.” 汉语用“比”“最”“和……一样”，形容词本身不变，英语则常要改变词形。",
-      "questions": [
-        "What did Epicurus mean by pleasure?",
-        "Which three kinds of wishes does the text describe? Give an example of each.",
-        "And you? What is a simple thing that makes you happier than something expensive?"
-      ],
-      "sources": [
-        {
-          "title": "Epicurus, Stanford Encyclopedia of Philosophy",
-          "url": "https://plato.stanford.edu/entries/epicurus/",
-          "license": "link only"
-        },
-        {
-          "title": "Epicurus, Letter to Menoeceus (trans. R. D. Hicks), Internet Classics Archive",
-          "url": "https://classics.mit.edu/Epicurus/menoec.html",
-          "license": "link only"
-        }
-      ]
+     "w": "to take one's cue from",
+     "en": "to follow someone's example or lead",
+     "zh": "以……为依据；效仿"
     },
     {
-      "lang": "es",
-      "level": "A2",
-      "kind": "dialogue",
-      "section": "Conversación",
-      "title": "En Valparaíso: ¿qué haces para relajarte?",
-      "dek": "Jana conoce a su vecina en un cerro de Valparaíso y hablan del trabajo, del tiempo libre y de un plan para el sábado.",
-      "tags": [
-        "Valparaíso",
-        "small talk: tiempo libre",
-        "verbos reflexivos"
-      ],
-      "paragraphs": [
-        "Camila: ¡Hola! Tú eres nueva en el cerro, ¿verdad?",
-        "Jana: Sí, me llamo Jana. Soy de Alemania y me quedo un mes en Valparaíso.",
-        "Camila: ¡Qué bueno! Yo soy Camila, tu vecina. ¿Y cómo lo estás pasando?",
-        "Jana: Muy bien, pero me canso con tantas escaleras.",
-        "Camila: Te acostumbras rápido. Además, puedes subir en ascensor.",
-        "Jana: ¿A qué te dedicas, Camila?",
-        "Camila: Soy profesora. Me levanto a las seis y media, así que en la tarde necesito relajarme.",
-        "Jana: ¿Y qué haces para relajarte?",
-        "Camila: Pinto, y los sábados me junto con unas amigas para caminar por los cerros. ¿Y a ti qué te gusta hacer?",
-        "Jana: Me encanta sacar fotos. Aquí hay colores por todas partes.",
-        "Camila: Entonces ven con nosotras este sábado. Nos encontramos a las diez en la plaza.",
-        "Jana: ¡Me encantaría! ¿Tengo que llevar algo?",
-        "Camila: Agua, un gorro y bloqueador. En diciembre el sol está fuerte.",
-        "Jana: Perfecto. ¡Nos vemos el sábado!",
-        "Camila: ¡Ya, nos vemos! Cualquier cosa, me avisas y voy al tiro.",
-        "Dato curioso: en Chile, «al tiro» significa «enseguida». En otros países se dice «ahora mismo»."
-      ],
-      "paragraphs_en": [
-        "Camila: Hi! You're new on the hill, aren't you?",
-        "Jana: Yes, my name is Jana. I'm from Germany and I'm staying in Valparaíso for a month.",
-        "Camila: How nice! I'm Camila, your neighbour. And how are you enjoying it?",
-        "Jana: Very much, but all these stairs make me tired.",
-        "Camila: You get used to it quickly. Besides, you can go up by funicular.",
-        "Jana: What do you do for a living, Camila?",
-        "Camila: I'm a teacher. I get up at half past six, so in the afternoon I need to relax.",
-        "Jana: And what do you do to relax?",
-        "Camila: I paint, and on Saturdays I meet up with some friends to walk around the hills. And what do you like doing?",
-        "Jana: I love taking photos. There are colours everywhere here.",
-        "Camila: Then come with us this Saturday. We're meeting at ten in the square.",
-        "Jana: I'd love to! Do I have to bring anything?",
-        "Camila: Water, a hat and sunscreen. In December the sun is strong.",
-        "Jana: Perfect. See you on Saturday!",
-        "Camila: Okay, see you! If you need anything, let me know and I'll come right away.",
-        "Fun fact: in Chile, “al tiro” means “right away”. In other countries people say “ahora mismo”."
-      ],
-      "paragraphs_de": [
-        "Camila: Hallo! Du bist neu hier auf dem Hügel, oder?",
-        "Jana: Ja, ich heiße Jana. Ich komme aus Deutschland und bleibe einen Monat in Valparaíso.",
-        "Camila: Wie schön! Ich bin Camila, deine Nachbarin. Und wie gefällt es dir?",
-        "Jana: Sehr gut, aber die vielen Treppen machen mich müde.",
-        "Camila: Du gewöhnst dich schnell daran. Außerdem kannst du mit der Standseilbahn hochfahren.",
-        "Jana: Was machst du beruflich, Camila?",
-        "Camila: Ich bin Lehrerin. Ich stehe um halb sieben auf, deshalb muss ich mich am Nachmittag entspannen.",
-        "Jana: Und was machst du, um dich zu entspannen?",
-        "Camila: Ich male, und samstags treffe ich mich mit ein paar Freundinnen zum Spazieren über die Hügel. Und was machst du gern?",
-        "Jana: Ich fotografiere sehr gern. Hier gibt es überall Farben.",
-        "Camila: Dann komm diesen Samstag mit uns. Wir treffen uns um zehn auf dem Platz.",
-        "Jana: Sehr gern! Muss ich etwas mitbringen?",
-        "Camila: Wasser, eine Kopfbedeckung und Sonnencreme. Im Dezember ist die Sonne stark.",
-        "Jana: Perfekt. Bis Samstag!",
-        "Camila: Okay, bis dann! Wenn etwas ist, sag Bescheid, und ich komme sofort.",
-        "Wissenswert: In Chile bedeutet „al tiro“ „sofort“. In anderen Ländern sagt man „ahora mismo“."
-      ],
-      "glossary": [
-        {
-          "w": "el cerro",
-          "en": "hill",
-          "de": "der Hügel"
-        },
-        {
-          "w": "el ascensor",
-          "en": "here: funicular (usually: lift)",
-          "de": "hier: die Standseilbahn (sonst: der Aufzug)"
-        },
-        {
-          "w": "acostumbrarse",
-          "en": "to get used to",
-          "de": "sich gewöhnen"
-        },
-        {
-          "w": "¿A qué te dedicas?",
-          "en": "What do you do (for work)?",
-          "de": "Was machst du beruflich?"
-        },
-        {
-          "w": "relajarse",
-          "en": "to relax",
-          "de": "sich entspannen"
-        },
-        {
-          "w": "juntarse",
-          "en": "to meet up, get together",
-          "de": "sich treffen"
-        },
-        {
-          "w": "el bloqueador",
-          "en": "sunscreen",
-          "de": "die Sonnencreme"
-        },
-        {
-          "w": "al tiro",
-          "en": "right away (Chile)",
-          "de": "sofort (Chile)"
-        }
-      ],
-      "grammar": "Reflexive verbs take a small pronoun that matches the person: me, te, se, nos, se. It goes before the conjugated verb (“Me levanto a las seis y media”, “Te acostumbras rápido”) or can be attached to an infinitive (“necesito relajarme”). With nosotras it is nos: “Nos encontramos a las diez”.",
-      "grammar_de": "Reflexive Verben haben ein kleines Pronomen, das zur Person passt: me, te, se, nos, se. Es steht vor dem konjugierten Verb („Me levanto a las seis y media“, „Te acostumbras rápido“) oder wird an den Infinitiv angehängt („necesito relajarme“). Bei nosotras heißt es nos: „Nos encontramos a las diez“.",
-      "questions": [
-        "¿Dónde se encuentran Camila y sus amigas el sábado, y a qué hora?",
-        "¿Qué tiene que llevar Jana?",
-        "¿Y tú? ¿Qué haces para relajarte después del trabajo?"
-      ],
-      "sources": []
+     "w": "off-the-shelf",
+     "en": "ready-made, usable without adaptation",
+     "zh": "现成的"
     },
     {
-      "lang": "es",
-      "level": "B2",
-      "kind": "feature",
-      "section": "Día a día",
-      "title": "La tanda: ahorrar entre amigas, sin banco",
-      "dek": "Un grupo, una cuota fija y turnos para cobrar: cómo funciona un sistema de ahorro basado en la confianza, y qué conviene preguntar antes de entrar.",
-      "tags": [
-        "México",
-        "ahorro y dinero",
-        "a menos que / con tal de que + subjuntivo"
-      ],
-      "paragraphs": [
-        "Imagina que diez compañeras de trabajo quieren juntar dinero, pero a todas les cuesta ahorrar solas. Entonces acuerdan que cada una pondrá la misma cantidad cada mes y que, por turnos, una de ellas recibirá todo. Si cada una aporta 1.000 pesos, la persona a la que le toca se lleva 10.000. Al cabo de diez meses, todas habrán pagado y cobrado exactamente lo mismo. En México esto se llama tanda, y es mucho más que una operación matemática.",
-        "Casi siempre hay una organizadora. Ella reúne a la gente, anota quién ha pagado, recuerda las fechas y entrega el dinero. El orden de los turnos se decide por sorteo o de común acuerdo, antes de que empiece la primera ronda. Quien cobra al principio recibe, en la práctica, un préstamo sin intereses; quien cobra al final ha ahorrado poco a poco, casi sin darse cuenta. Por eso mucha gente pide un turno concreto: para pagar los útiles escolares, arreglar el techo o celebrar una fiesta.",
-        "¿Por qué sigue siendo tan popular, si existen los bancos? Para empezar, no hace falta tener cuenta ni historial de crédito, y nadie tiene que llenar formularios. Además, la presión del grupo funciona: es fácil dejar para mañana un depósito en una alcancía, pero da mucha vergüenza fallarle a la vecina o a la prima. La tanda también crea lazos. El día de pago es una buena excusa para tomar un café, enterarse de las novedades y preguntar cómo está la familia.",
-        "Sin embargo, todo depende de la confianza, y los riesgos son reales. Basta con que una persona deje de pagar para que aparezcan los problemas, y puede ocurrir que la organizadora desaparezca con el dinero. No hay un seguro que proteja a las participantes, y reclamar resulta difícil, sobre todo sin pruebas. Tampoco se ganan intereses: si los precios suben, los 10.000 pesos del último mes compran menos que los del primero. Así que conviene entrar solo con gente conocida, a menos que quieras llevarte una sorpresa desagradable.",
-        "Antes de decir que sí, vale la pena hacer algunas preguntas: ¿quién organiza?, ¿cuándo me toca?, ¿qué pasa si alguien no paga? También es buena idea apuntar las reglas por escrito y guardar los comprobantes de cada pago, para que nadie tenga que confiar solo en su memoria. No es desconfianza: es una forma de cuidar el dinero y, de paso, la amistad. Con tal de que las cuentas estén claras, la tanda puede ser una herramienta útil para alcanzar una meta pequeña.",
-        "Dato curioso: este sistema cambia de nombre según el lugar. En algunas regiones de México se dice «cundina»; en Perú, «junta»; en Bolivia, «pasanaku», una palabra de origen quechua; y en la República Dominicana, «san». Si alguien te pregunta si quieres entrar en un san, no te está hablando de ningún santo."
-      ],
-      "paragraphs_en": [
-        "Imagine that ten women who work together want to put money by, but all of them find it hard to save on their own. So they agree that each will put in the same amount every month and that, in turns, one of them will receive it all. If each contributes 1,000 pesos, the person whose turn it is takes home 10,000. After ten months, all of them will have paid in and received exactly the same. In Mexico this is called a tanda, and it is much more than a piece of arithmetic.",
-        "There is almost always a woman who organises it. She brings people together, notes who has paid, reminds everyone of the dates and hands over the money. The order of turns is decided by drawing lots or by mutual agreement, before the first round begins. Whoever collects at the start receives, in practice, an interest-free loan; whoever collects at the end has saved little by little, almost without noticing. That is why many people ask for a particular turn: to pay for school supplies, fix the roof or throw a party.",
-        "Why is it still so popular when there are banks? To begin with, you don't need an account or a credit history, and nobody has to fill in forms. Also, group pressure works: it is easy to put off dropping money into a piggy bank until tomorrow, but letting down your neighbour or your cousin is very embarrassing. The tanda also creates bonds. Payment day is a good excuse to have a coffee, catch up on news and ask how the family is.",
-        "However, everything depends on trust, and the risks are real. One person only has to stop paying for problems to appear, and it can happen that the organiser disappears with the money. There is no insurance to protect the participants, and claiming the money back is difficult, especially without proof. Nor do you earn interest: if prices rise, the 10,000 pesos of the last month buy less than those of the first. So it is wise to join only with people you know, unless you want a nasty surprise.",
-        "Before saying yes, it is worth asking a few questions: who is organising it? When is my turn? What happens if someone doesn't pay? It is also a good idea to put the rules in writing and keep the receipts for every payment, so that nobody has to rely on memory alone. This isn't distrust: it is a way of looking after the money and, along the way, the friendship. As long as the accounts are clear, the tanda can be a useful tool for reaching a small goal.",
-        "Fun fact: this system changes its name from place to place. In some regions of Mexico it is called “cundina”; in Peru, “junta”; in Bolivia, “pasanaku”, a word of Quechua origin; and in the Dominican Republic, “san”. If someone asks whether you want to join a san, they are not talking about any saint."
-      ],
-      "paragraphs_de": [
-        "Stell dir vor, zehn Kolleginnen möchten Geld zusammenbekommen, aber allen fällt es schwer, allein zu sparen. Also vereinbaren sie, dass jede jeden Monat denselben Betrag einzahlt und dass reihum eine von ihnen alles bekommt. Wenn jede 1.000 Pesos beiträgt, nimmt diejenige, die an der Reihe ist, 10.000 mit. Nach zehn Monaten haben alle genau gleich viel eingezahlt und bekommen. In Mexiko heißt das tanda, und es ist viel mehr als eine Rechenaufgabe.",
-        "Fast immer gibt es eine Organisatorin. Sie bringt die Leute zusammen, notiert, wer bezahlt hat, erinnert an die Termine und übergibt das Geld. Die Reihenfolge wird ausgelost oder gemeinsam festgelegt, bevor die erste Runde beginnt. Wer am Anfang kassiert, erhält praktisch ein zinsloses Darlehen; wer am Ende kassiert, hat nach und nach gespart, fast ohne es zu merken. Deshalb bitten viele um einen bestimmten Platz: um Schulsachen zu bezahlen, das Dach zu reparieren oder ein Fest zu feiern.",
-        "Warum ist sie immer noch so beliebt, wo es doch Banken gibt? Zunächst braucht man weder ein Konto noch eine Kreditgeschichte, und niemand muss Formulare ausfüllen. Außerdem wirkt der Gruppendruck: Das Geld fürs Sparschwein verschiebt man leicht auf morgen, aber die Nachbarin oder die Cousine hängen zu lassen, ist sehr peinlich. Die tanda schafft auch Verbundenheit. Der Zahltag ist ein guter Anlass, einen Kaffee zu trinken, Neuigkeiten zu erfahren und zu fragen, wie es der Familie geht.",
-        "Allerdings hängt alles vom Vertrauen ab, und die Risiken sind real. Es genügt, dass eine Person nicht mehr zahlt, damit Probleme entstehen, und es kann passieren, dass die Organisatorin mit dem Geld verschwindet. Keine Versicherung schützt die Teilnehmerinnen, und das Geld zurückzufordern ist schwierig, vor allem ohne Beweise. Zinsen gibt es auch nicht: Wenn die Preise steigen, kann man mit den 10.000 Pesos des letzten Monats weniger kaufen als mit denen des ersten. Man sollte also nur mit Bekannten mitmachen, es sei denn, man will eine böse Überraschung erleben.",
-        "Bevor man zusagt, lohnen sich ein paar Fragen: Wer organisiert? Wann bin ich dran? Was passiert, wenn jemand nicht zahlt? Es ist auch eine gute Idee, die Regeln schriftlich festzuhalten und die Belege jeder Zahlung aufzubewahren, damit sich niemand nur auf sein Gedächtnis verlassen muss. Das ist kein Misstrauen, sondern eine Art, auf das Geld und nebenbei auf die Freundschaft zu achten. Solange die Abrechnung klar ist, kann die tanda ein nützliches Mittel sein, um ein kleines Ziel zu erreichen.",
-        "Wissenswert: Dieses System heißt je nach Ort anders. In manchen Regionen Mexikos sagt man „cundina“, in Peru „junta“, in Bolivien „pasanaku“, ein Wort aus dem Quechua, und in der Dominikanischen Republik „san“. Wenn dich jemand fragt, ob du in einen san einsteigen willst, ist von keinem Heiligen die Rede."
-      ],
-      "glossary": [
-        {
-          "w": "ahorrar",
-          "en": "to save (money)",
-          "de": "sparen"
-        },
-        {
-          "w": "por turnos",
-          "en": "in turns",
-          "de": "reihum"
-        },
-        {
-          "w": "aportar",
-          "en": "to contribute",
-          "de": "beitragen"
-        },
-        {
-          "w": "le toca",
-          "en": "it is her/his turn",
-          "de": "sie/er ist an der Reihe"
-        },
-        {
-          "w": "el sorteo",
-          "en": "drawing of lots, draw",
-          "de": "die Auslosung"
-        },
-        {
-          "w": "el préstamo",
-          "en": "loan",
-          "de": "das Darlehen"
-        },
-        {
-          "w": "la alcancía",
-          "en": "piggy bank, money box",
-          "de": "die Spardose"
-        },
-        {
-          "w": "fallarle a alguien",
-          "en": "to let someone down",
-          "de": "jemanden im Stich lassen"
-        },
-        {
-          "w": "el comprobante",
-          "en": "receipt, proof of payment",
-          "de": "der Beleg"
-        },
-        {
-          "w": "a menos que",
-          "en": "unless",
-          "de": "es sei denn"
-        },
-        {
-          "w": "con tal de que",
-          "en": "as long as, provided that",
-          "de": "vorausgesetzt, dass"
-        },
-        {
-          "w": "la meta",
-          "en": "goal",
-          "de": "das Ziel"
-        }
-      ],
-      "grammar": "Some connectors of condition always take the subjunctive: a menos que (unless), con tal de que (provided that), sin que (without), antes de que (before). Examples from the text: “a menos que quieras llevarte una sorpresa” and “Con tal de que las cuentas estén claras”. Note also “antes de que empiece la primera ronda”, where the event has not happened yet from that point of view.",
-      "grammar_de": "Einige Konjunktionen, die eine Bedingung oder Voraussetzung ausdrücken, verlangen immer den Subjuntivo: a menos que (es sei denn), con tal de que (vorausgesetzt, dass), sin que (ohne dass), antes de que (bevor). Beispiele aus dem Text: „a menos que quieras llevarte una sorpresa“ und „Con tal de que las cuentas estén claras“. Beachte auch „antes de que empiece la primera ronda“: Von diesem Zeitpunkt aus ist das Ereignis noch nicht eingetreten.",
-      "questions": [
-        "¿Qué ventajas tiene cobrar al principio y cuáles tiene cobrar al final?",
-        "¿Qué riesgos menciona el texto y cómo se pueden reducir?",
-        "¿Participarías en una tanda? ¿Con quién, y con qué condiciones?"
-      ],
-      "sources": [
-        {
-          "title": "Piensa antes de entrar a una tanda (BBVA México)",
-          "url": "https://www.bbva.mx/educacion-financiera/blog/piensa-antes-de-entrar-a-una-tanda.html",
-          "license": "link only"
-        },
-        {
-          "title": "Qué es una tanda de dinero en México y cómo funciona (Financera)",
-          "url": "https://financera.mx/finanzas-personales/que-es-una-tanda-de-dinero/",
-          "license": "link only"
-        }
-      ]
+     "w": "bogeyman",
+     "en": "a figure used to frighten or rally people against a supposed threat",
+     "zh": "吓人的怪物；假想敌"
+    },
+    {
+     "w": "hard-nosed",
+     "en": "realistic and unsentimental",
+     "zh": "务实冷静的；不感情用事的"
+    },
+    {
+     "w": "hegemony",
+     "en": "leadership or dominance secured largely through consent rather than force",
+     "zh": "霸权；领导权"
+    },
+    {
+     "w": "interregnum",
+     "en": "a period between two regimes or orders when normal authority is suspended",
+     "zh": "过渡期；空位期"
+    },
+    {
+     "w": "stopgap",
+     "en": "a temporary measure used until something better is available",
+     "zh": "权宜之计"
+    },
+    {
+     "w": "to curdle into",
+     "en": "to turn sour and become something worse",
+     "zh": "变质为"
+    },
+    {
+     "w": "praxis",
+     "en": "practice informed by theory, especially political action",
+     "zh": "实践"
+    },
+    {
+     "w": "quotation bank",
+     "en": "a stock of phrases drawn on without engaging the ideas behind them",
+     "zh": "语录库"
     }
-  ]
+   ],
+   "grammar": "Paragraph three opens with an it-cleft: 'It is the popularity of Gramsci, oddly, that worries several contributors most.' The structure 'It is X that …' moves X into focus position, signalling that this, and not something the reader might expect (such as neglect), is the real concern. The final paragraph uses a related device, a that-clause as subject ('That the regime … could not stop his mind is … a familiar consolation'), which keeps the known fact up front and saves the evaluation for the end.",
+   "grammar_zh": "第三段开头用了 it 强调句：「It is the popularity of Gramsci, oddly, that worries …」。「It is X that …」把 X 放到焦点位置，强调让人担心的恰恰是「流行」，而不是读者可能预想的「被遗忘」。最后一段用 that 从句作主语（That the regime … could not stop his mind is …），先摆出已知事实，把评价留到句末。",
+   "questions": [
+    "Why might the unfinished form of the prison notebooks make them more, not less, useful today?",
+    "What does Singh mean by 'rule without hegemony', and does it describe a society you know?",
+    "Is it fair to say that politics flows downstream from culture? Argue with or against Marasco."
+   ],
+   "sources": [
+    {
+     "title": "Gramsci's Imprisonment @ 100 (Public Books, 9 November 2026)",
+     "url": "https://www.publicbooks.org/gramscis-imprisonment-100/",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Ideas",
+   "title": "Epicurus: is a simple meal the happiest one?",
+   "dek": "More than two thousand years ago, a Greek thinker said that pleasure is the aim of life. His idea of pleasure was much quieter than you might expect.",
+   "paragraphs": [
+    "Think of the best thing you ate last month. Was it the most expensive one? Perhaps not. It may have been a bowl of soup after a long, cold walk, or fresh bread when you were really hungry. A Greek philosopher called Epicurus, who lived from 341 to 270 BCE, would have understood this very well.",
+    "Around 307 BCE, Epicurus settled in Athens. There he bought a property which became known as the Garden, and this name was later used for his school too. His main idea sounds surprisingly modern, and a little dangerous: pleasure is the goal of a good life. Some people thought that he meant wild parties and rich food. He didn't.",
+    "For Epicurus, the greatest pleasure was something calmer: no pain in the body and no trouble in the mind. In a letter to a man called Menoeceus, he wrote that he did not mean endless drinking or expensive dishes. Clear thinking was more useful than any party, because it could free people from their worries.",
+    "He also sorted our wishes into groups. Some are natural and necessary, such as the wish for food when we are hungry. Others are natural but not necessary, like the wish for a finer meal. The rest are empty, for example the wish for enormous wealth or for statues in our honour. Natural needs are easier to satisfy than empty ones, which may never end. Plain food, he said, can give as much pleasure as a costly diet when it takes away the pain of hunger.",
+    "What made life happier than money? One of his best answers was friendship. Epicurus valued it very highly. He thought that friendship may begin because friends are useful, but that we should choose it for its own sake. A wise person, in his view, feels a friend's pain as if it were their own.",
+    "He even tried to make the biggest fear smaller. Death, he argued, is nothing to us: while we are here, death is not, and when death comes, we are no longer here. You may not agree. Still, his question is as fresh as ever. Do we need more things, or do we need to enjoy the simpler ones better?"
+   ],
+   "paragraphs_zh": [
+    "想一想上个月你吃过的最好吃的东西。它是最贵的那一样吗？也许不是。它可能是在寒风中走了很久之后的一碗汤，或者是你非常饿时的新鲜面包。希腊哲学家伊壁鸠鲁（Epicurus，公元前341年至前270年）一定很能理解这一点。",
+    "大约在公元前307年，伊壁鸠鲁在雅典定居下来。他在那里买下一处产业，后来人们称之为“花园”，这个名字也成了他学派的名称。他的核心思想听起来出奇地现代，还有点危险：快乐是美好生活的目标。有些人以为他指的是狂欢派对和丰盛的美食。其实不是。",
+    "对伊壁鸠鲁来说，最大的快乐是一种更平静的东西：身体没有痛苦，心里没有烦扰。他在写给一位名叫美诺寇（Menoeceus）的人的信中说，他指的不是没完没了地喝酒，也不是昂贵的菜肴。清醒的思考比任何派对都更有用，因为它能让人从忧虑中解脱出来。",
+    "他还把我们的愿望分成几类。有些是自然而且必要的，比如饿了想吃东西。有些是自然但不必要的，比如想吃更精美的一餐。其余的则是空虚的，例如想要巨大的财富，或者想让人为自己立雕像。自然的需要比空虚的欲望更容易满足，而空虚的欲望可能永无止境。他说，当粗茶淡饭消除了饥饿之苦时，它带来的快乐可以和昂贵的饮食一样多。",
+    "什么比金钱更能让生活快乐？他最好的答案之一是友谊。伊壁鸠鲁非常看重友谊。他认为，友谊也许是因为朋友有用而开始的，但我们应该为了友谊本身而选择它。在他看来，智慧的人会把朋友的痛苦当作自己的痛苦来感受。",
+    "他甚至试图让人最大的恐惧变得小一些。他认为，死亡与我们无关：我们在的时候，死亡还没有来；死亡来临时，我们已经不在了。你也许不同意。不过，他的问题至今仍然新鲜：我们需要更多的东西，还是需要更好地享受那些简单的东西？"
+   ],
+   "glossary": [
+    {
+     "w": "philosopher",
+     "en": "a person who thinks deeply about life, knowledge and right and wrong",
+     "zh": "哲学家"
+    },
+    {
+     "w": "property",
+     "en": "a building or piece of land that someone owns",
+     "zh": "房产；产业"
+    },
+    {
+     "w": "goal",
+     "en": "something that you want to reach or achieve",
+     "zh": "目标"
+    },
+    {
+     "w": "worry",
+     "en": "a problem or thought that makes you feel anxious",
+     "zh": "忧虑；烦恼"
+    },
+    {
+     "w": "necessary",
+     "en": "that you really need",
+     "zh": "必要的"
+    },
+    {
+     "w": "satisfy",
+     "en": "to give someone what they want or need",
+     "zh": "满足"
+    },
+    {
+     "w": "wealth",
+     "en": "a large amount of money and valuable things",
+     "zh": "财富"
+    },
+    {
+     "w": "costly",
+     "en": "expensive",
+     "zh": "昂贵的"
+    },
+    {
+     "w": "for its own sake",
+     "en": "because it is good in itself, not for what you get from it",
+     "zh": "为了它本身"
+    },
+    {
+     "w": "in someone's view",
+     "en": "according to what someone thinks",
+     "zh": "在某人看来"
+    }
+   ],
+   "grammar": "We use comparatives to compare two things and superlatives to say which one is top of a group. Short adjectives take -er / the -est (“calmer”, “the biggest fear”), longer ones take more / the most (“more useful than any party”, “the most expensive one”), and good is irregular (“the best”). To say two things are equal, use as … as: “Plain food … can give as much pleasure as a costly diet.”",
+   "grammar_zh": "比较级用来比较两样东西，最高级表示某物在一组中居首位。短形容词用 -er / the -est（如 “calmer”、“the biggest fear”），长形容词用 more / the most（如 “more useful than any party”、“the most expensive one”）；good 的最高级是不规则的 the best。表示两者相当用 as … as：“Plain food … can give as much pleasure as a costly diet.” 汉语用“比”“最”“和……一样”，形容词本身不变，英语则常要改变词形。",
+   "questions": [
+    "What did Epicurus mean by pleasure?",
+    "Which three kinds of wishes does the text describe? Give an example of each.",
+    "And you? What is a simple thing that makes you happier than something expensive?"
+   ],
+   "sources": [
+    {
+     "title": "Epicurus, Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/epicurus/",
+     "license": "link only"
+    },
+    {
+     "title": "Epicurus, Letter to Menoeceus (trans. R. D. Hicks), Internet Classics Archive",
+     "url": "https://classics.mit.edu/Epicurus/menoec.html",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "es",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En Valparaíso: ¿qué haces para relajarte?",
+   "dek": "Jana conoce a su vecina en un cerro de Valparaíso y hablan del trabajo, del tiempo libre y de un plan para el sábado.",
+   "tags": [
+    "Valparaíso",
+    "small talk: tiempo libre",
+    "verbos reflexivos"
+   ],
+   "paragraphs": [
+    "Camila: ¡Hola! Tú eres nueva en el cerro, ¿verdad?",
+    "Jana: Sí, me llamo Jana. Soy de Alemania y me quedo un mes en Valparaíso.",
+    "Camila: ¡Qué bueno! Yo soy Camila, tu vecina. ¿Y cómo lo estás pasando?",
+    "Jana: Muy bien, pero me canso con tantas escaleras.",
+    "Camila: Te acostumbras rápido. Además, puedes subir en ascensor.",
+    "Jana: ¿A qué te dedicas, Camila?",
+    "Camila: Soy profesora. Me levanto a las seis y media, así que en la tarde necesito relajarme.",
+    "Jana: ¿Y qué haces para relajarte?",
+    "Camila: Pinto, y los sábados me junto con unas amigas para caminar por los cerros. ¿Y a ti qué te gusta hacer?",
+    "Jana: Me encanta sacar fotos. Aquí hay colores por todas partes.",
+    "Camila: Entonces ven con nosotras este sábado. Nos encontramos a las diez en la plaza.",
+    "Jana: ¡Me encantaría! ¿Tengo que llevar algo?",
+    "Camila: Agua, un gorro y bloqueador. En diciembre el sol está fuerte.",
+    "Jana: Perfecto. ¡Nos vemos el sábado!",
+    "Camila: ¡Ya, nos vemos! Cualquier cosa, me avisas y voy al tiro.",
+    "Dato curioso: en Chile, «al tiro» significa «enseguida». En otros países se dice «ahora mismo»."
+   ],
+   "paragraphs_en": [
+    "Camila: Hi! You're new on the hill, aren't you?",
+    "Jana: Yes, my name is Jana. I'm from Germany and I'm staying in Valparaíso for a month.",
+    "Camila: How nice! I'm Camila, your neighbour. And how are you enjoying it?",
+    "Jana: Very much, but all these stairs make me tired.",
+    "Camila: You get used to it quickly. Besides, you can go up by funicular.",
+    "Jana: What do you do for a living, Camila?",
+    "Camila: I'm a teacher. I get up at half past six, so in the afternoon I need to relax.",
+    "Jana: And what do you do to relax?",
+    "Camila: I paint, and on Saturdays I meet up with some friends to walk around the hills. And what do you like doing?",
+    "Jana: I love taking photos. There are colours everywhere here.",
+    "Camila: Then come with us this Saturday. We're meeting at ten in the square.",
+    "Jana: I'd love to! Do I have to bring anything?",
+    "Camila: Water, a hat and sunscreen. In December the sun is strong.",
+    "Jana: Perfect. See you on Saturday!",
+    "Camila: Okay, see you! If you need anything, let me know and I'll come right away.",
+    "Fun fact: in Chile, “al tiro” means “right away”. In other countries people say “ahora mismo”."
+   ],
+   "paragraphs_de": [
+    "Camila: Hallo! Du bist neu hier auf dem Hügel, oder?",
+    "Jana: Ja, ich heiße Jana. Ich komme aus Deutschland und bleibe einen Monat in Valparaíso.",
+    "Camila: Wie schön! Ich bin Camila, deine Nachbarin. Und wie gefällt es dir?",
+    "Jana: Sehr gut, aber die vielen Treppen machen mich müde.",
+    "Camila: Du gewöhnst dich schnell daran. Außerdem kannst du mit der Standseilbahn hochfahren.",
+    "Jana: Was machst du beruflich, Camila?",
+    "Camila: Ich bin Lehrerin. Ich stehe um halb sieben auf, deshalb muss ich mich am Nachmittag entspannen.",
+    "Jana: Und was machst du, um dich zu entspannen?",
+    "Camila: Ich male, und samstags treffe ich mich mit ein paar Freundinnen zum Spazieren über die Hügel. Und was machst du gern?",
+    "Jana: Ich fotografiere sehr gern. Hier gibt es überall Farben.",
+    "Camila: Dann komm diesen Samstag mit uns. Wir treffen uns um zehn auf dem Platz.",
+    "Jana: Sehr gern! Muss ich etwas mitbringen?",
+    "Camila: Wasser, eine Kopfbedeckung und Sonnencreme. Im Dezember ist die Sonne stark.",
+    "Jana: Perfekt. Bis Samstag!",
+    "Camila: Okay, bis dann! Wenn etwas ist, sag Bescheid, und ich komme sofort.",
+    "Wissenswert: In Chile bedeutet „al tiro“ „sofort“. In anderen Ländern sagt man „ahora mismo“."
+   ],
+   "glossary": [
+    {
+     "w": "el cerro",
+     "en": "hill",
+     "de": "der Hügel"
+    },
+    {
+     "w": "el ascensor",
+     "en": "here: funicular (usually: lift)",
+     "de": "hier: die Standseilbahn (sonst: der Aufzug)"
+    },
+    {
+     "w": "acostumbrarse",
+     "en": "to get used to",
+     "de": "sich gewöhnen"
+    },
+    {
+     "w": "¿A qué te dedicas?",
+     "en": "What do you do (for work)?",
+     "de": "Was machst du beruflich?"
+    },
+    {
+     "w": "relajarse",
+     "en": "to relax",
+     "de": "sich entspannen"
+    },
+    {
+     "w": "juntarse",
+     "en": "to meet up, get together",
+     "de": "sich treffen"
+    },
+    {
+     "w": "el bloqueador",
+     "en": "sunscreen",
+     "de": "die Sonnencreme"
+    },
+    {
+     "w": "al tiro",
+     "en": "right away (Chile)",
+     "de": "sofort (Chile)"
+    }
+   ],
+   "grammar": "Reflexive verbs take a small pronoun that matches the person: me, te, se, nos, se. It goes before the conjugated verb (“Me levanto a las seis y media”, “Te acostumbras rápido”) or can be attached to an infinitive (“necesito relajarme”). With nosotras it is nos: “Nos encontramos a las diez”.",
+   "grammar_de": "Reflexive Verben haben ein kleines Pronomen, das zur Person passt: me, te, se, nos, se. Es steht vor dem konjugierten Verb („Me levanto a las seis y media“, „Te acostumbras rápido“) oder wird an den Infinitiv angehängt („necesito relajarme“). Bei nosotras heißt es nos: „Nos encontramos a las diez“.",
+   "questions": [
+    "¿Dónde se encuentran Camila y sus amigas el sábado, y a qué hora?",
+    "¿Qué tiene que llevar Jana?",
+    "¿Y tú? ¿Qué haces para relajarte después del trabajo?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B2",
+   "kind": "feature",
+   "section": "Día a día",
+   "title": "La tanda: ahorrar entre amigas, sin banco",
+   "dek": "Un grupo, una cuota fija y turnos para cobrar: cómo funciona un sistema de ahorro basado en la confianza, y qué conviene preguntar antes de entrar.",
+   "tags": [
+    "México",
+    "ahorro y dinero",
+    "a menos que / con tal de que + subjuntivo"
+   ],
+   "paragraphs": [
+    "Imagina que diez compañeras de trabajo quieren juntar dinero, pero a todas les cuesta ahorrar solas. Entonces acuerdan que cada una pondrá la misma cantidad cada mes y que, por turnos, una de ellas recibirá todo. Si cada una aporta 1.000 pesos, la persona a la que le toca se lleva 10.000. Al cabo de diez meses, todas habrán pagado y cobrado exactamente lo mismo. En México esto se llama tanda, y es mucho más que una operación matemática.",
+    "Casi siempre hay una organizadora. Ella reúne a la gente, anota quién ha pagado, recuerda las fechas y entrega el dinero. El orden de los turnos se decide por sorteo o de común acuerdo, antes de que empiece la primera ronda. Quien cobra al principio recibe, en la práctica, un préstamo sin intereses; quien cobra al final ha ahorrado poco a poco, casi sin darse cuenta. Por eso mucha gente pide un turno concreto: para pagar los útiles escolares, arreglar el techo o celebrar una fiesta.",
+    "¿Por qué sigue siendo tan popular, si existen los bancos? Para empezar, no hace falta tener cuenta ni historial de crédito, y nadie tiene que llenar formularios. Además, la presión del grupo funciona: es fácil dejar para mañana un depósito en una alcancía, pero da mucha vergüenza fallarle a la vecina o a la prima. La tanda también crea lazos. El día de pago es una buena excusa para tomar un café, enterarse de las novedades y preguntar cómo está la familia.",
+    "Sin embargo, todo depende de la confianza, y los riesgos son reales. Basta con que una persona deje de pagar para que aparezcan los problemas, y puede ocurrir que la organizadora desaparezca con el dinero. No hay un seguro que proteja a las participantes, y reclamar resulta difícil, sobre todo sin pruebas. Tampoco se ganan intereses: si los precios suben, los 10.000 pesos del último mes compran menos que los del primero. Así que conviene entrar solo con gente conocida, a menos que quieras llevarte una sorpresa desagradable.",
+    "Antes de decir que sí, vale la pena hacer algunas preguntas: ¿quién organiza?, ¿cuándo me toca?, ¿qué pasa si alguien no paga? También es buena idea apuntar las reglas por escrito y guardar los comprobantes de cada pago, para que nadie tenga que confiar solo en su memoria. No es desconfianza: es una forma de cuidar el dinero y, de paso, la amistad. Con tal de que las cuentas estén claras, la tanda puede ser una herramienta útil para alcanzar una meta pequeña.",
+    "Dato curioso: este sistema cambia de nombre según el lugar. En algunas regiones de México se dice «cundina»; en Perú, «junta»; en Bolivia, «pasanaku», una palabra de origen quechua; y en la República Dominicana, «san». Si alguien te pregunta si quieres entrar en un san, no te está hablando de ningún santo."
+   ],
+   "paragraphs_en": [
+    "Imagine that ten women who work together want to put money by, but all of them find it hard to save on their own. So they agree that each will put in the same amount every month and that, in turns, one of them will receive it all. If each contributes 1,000 pesos, the person whose turn it is takes home 10,000. After ten months, all of them will have paid in and received exactly the same. In Mexico this is called a tanda, and it is much more than a piece of arithmetic.",
+    "There is almost always a woman who organises it. She brings people together, notes who has paid, reminds everyone of the dates and hands over the money. The order of turns is decided by drawing lots or by mutual agreement, before the first round begins. Whoever collects at the start receives, in practice, an interest-free loan; whoever collects at the end has saved little by little, almost without noticing. That is why many people ask for a particular turn: to pay for school supplies, fix the roof or throw a party.",
+    "Why is it still so popular when there are banks? To begin with, you don't need an account or a credit history, and nobody has to fill in forms. Also, group pressure works: it is easy to put off dropping money into a piggy bank until tomorrow, but letting down your neighbour or your cousin is very embarrassing. The tanda also creates bonds. Payment day is a good excuse to have a coffee, catch up on news and ask how the family is.",
+    "However, everything depends on trust, and the risks are real. One person only has to stop paying for problems to appear, and it can happen that the organiser disappears with the money. There is no insurance to protect the participants, and claiming the money back is difficult, especially without proof. Nor do you earn interest: if prices rise, the 10,000 pesos of the last month buy less than those of the first. So it is wise to join only with people you know, unless you want a nasty surprise.",
+    "Before saying yes, it is worth asking a few questions: who is organising it? When is my turn? What happens if someone doesn't pay? It is also a good idea to put the rules in writing and keep the receipts for every payment, so that nobody has to rely on memory alone. This isn't distrust: it is a way of looking after the money and, along the way, the friendship. As long as the accounts are clear, the tanda can be a useful tool for reaching a small goal.",
+    "Fun fact: this system changes its name from place to place. In some regions of Mexico it is called “cundina”; in Peru, “junta”; in Bolivia, “pasanaku”, a word of Quechua origin; and in the Dominican Republic, “san”. If someone asks whether you want to join a san, they are not talking about any saint."
+   ],
+   "paragraphs_de": [
+    "Stell dir vor, zehn Kolleginnen möchten Geld zusammenbekommen, aber allen fällt es schwer, allein zu sparen. Also vereinbaren sie, dass jede jeden Monat denselben Betrag einzahlt und dass reihum eine von ihnen alles bekommt. Wenn jede 1.000 Pesos beiträgt, nimmt diejenige, die an der Reihe ist, 10.000 mit. Nach zehn Monaten haben alle genau gleich viel eingezahlt und bekommen. In Mexiko heißt das tanda, und es ist viel mehr als eine Rechenaufgabe.",
+    "Fast immer gibt es eine Organisatorin. Sie bringt die Leute zusammen, notiert, wer bezahlt hat, erinnert an die Termine und übergibt das Geld. Die Reihenfolge wird ausgelost oder gemeinsam festgelegt, bevor die erste Runde beginnt. Wer am Anfang kassiert, erhält praktisch ein zinsloses Darlehen; wer am Ende kassiert, hat nach und nach gespart, fast ohne es zu merken. Deshalb bitten viele um einen bestimmten Platz: um Schulsachen zu bezahlen, das Dach zu reparieren oder ein Fest zu feiern.",
+    "Warum ist sie immer noch so beliebt, wo es doch Banken gibt? Zunächst braucht man weder ein Konto noch eine Kreditgeschichte, und niemand muss Formulare ausfüllen. Außerdem wirkt der Gruppendruck: Das Geld fürs Sparschwein verschiebt man leicht auf morgen, aber die Nachbarin oder die Cousine hängen zu lassen, ist sehr peinlich. Die tanda schafft auch Verbundenheit. Der Zahltag ist ein guter Anlass, einen Kaffee zu trinken, Neuigkeiten zu erfahren und zu fragen, wie es der Familie geht.",
+    "Allerdings hängt alles vom Vertrauen ab, und die Risiken sind real. Es genügt, dass eine Person nicht mehr zahlt, damit Probleme entstehen, und es kann passieren, dass die Organisatorin mit dem Geld verschwindet. Keine Versicherung schützt die Teilnehmerinnen, und das Geld zurückzufordern ist schwierig, vor allem ohne Beweise. Zinsen gibt es auch nicht: Wenn die Preise steigen, kann man mit den 10.000 Pesos des letzten Monats weniger kaufen als mit denen des ersten. Man sollte also nur mit Bekannten mitmachen, es sei denn, man will eine böse Überraschung erleben.",
+    "Bevor man zusagt, lohnen sich ein paar Fragen: Wer organisiert? Wann bin ich dran? Was passiert, wenn jemand nicht zahlt? Es ist auch eine gute Idee, die Regeln schriftlich festzuhalten und die Belege jeder Zahlung aufzubewahren, damit sich niemand nur auf sein Gedächtnis verlassen muss. Das ist kein Misstrauen, sondern eine Art, auf das Geld und nebenbei auf die Freundschaft zu achten. Solange die Abrechnung klar ist, kann die tanda ein nützliches Mittel sein, um ein kleines Ziel zu erreichen.",
+    "Wissenswert: Dieses System heißt je nach Ort anders. In manchen Regionen Mexikos sagt man „cundina“, in Peru „junta“, in Bolivien „pasanaku“, ein Wort aus dem Quechua, und in der Dominikanischen Republik „san“. Wenn dich jemand fragt, ob du in einen san einsteigen willst, ist von keinem Heiligen die Rede."
+   ],
+   "glossary": [
+    {
+     "w": "ahorrar",
+     "en": "to save (money)",
+     "de": "sparen"
+    },
+    {
+     "w": "por turnos",
+     "en": "in turns",
+     "de": "reihum"
+    },
+    {
+     "w": "aportar",
+     "en": "to contribute",
+     "de": "beitragen"
+    },
+    {
+     "w": "le toca",
+     "en": "it is her/his turn",
+     "de": "sie/er ist an der Reihe"
+    },
+    {
+     "w": "el sorteo",
+     "en": "drawing of lots, draw",
+     "de": "die Auslosung"
+    },
+    {
+     "w": "el préstamo",
+     "en": "loan",
+     "de": "das Darlehen"
+    },
+    {
+     "w": "la alcancía",
+     "en": "piggy bank, money box",
+     "de": "die Spardose"
+    },
+    {
+     "w": "fallarle a alguien",
+     "en": "to let someone down",
+     "de": "jemanden im Stich lassen"
+    },
+    {
+     "w": "el comprobante",
+     "en": "receipt, proof of payment",
+     "de": "der Beleg"
+    },
+    {
+     "w": "a menos que",
+     "en": "unless",
+     "de": "es sei denn"
+    },
+    {
+     "w": "con tal de que",
+     "en": "as long as, provided that",
+     "de": "vorausgesetzt, dass"
+    },
+    {
+     "w": "la meta",
+     "en": "goal",
+     "de": "das Ziel"
+    }
+   ],
+   "grammar": "Some connectors of condition always take the subjunctive: a menos que (unless), con tal de que (provided that), sin que (without), antes de que (before). Examples from the text: “a menos que quieras llevarte una sorpresa” and “Con tal de que las cuentas estén claras”. Note also “antes de que empiece la primera ronda”, where the event has not happened yet from that point of view.",
+   "grammar_de": "Einige Konjunktionen, die eine Bedingung oder Voraussetzung ausdrücken, verlangen immer den Subjuntivo: a menos que (es sei denn), con tal de que (vorausgesetzt, dass), sin que (ohne dass), antes de que (bevor). Beispiele aus dem Text: „a menos que quieras llevarte una sorpresa“ und „Con tal de que las cuentas estén claras“. Beachte auch „antes de que empiece la primera ronda“: Von diesem Zeitpunkt aus ist das Ereignis noch nicht eingetreten.",
+   "questions": [
+    "¿Qué ventajas tiene cobrar al principio y cuáles tiene cobrar al final?",
+    "¿Qué riesgos menciona el texto y cómo se pueden reducir?",
+    "¿Participarías en una tanda? ¿Con quién, y con qué condiciones?"
+   ],
+   "sources": [
+    {
+     "title": "Piensa antes de entrar a una tanda (BBVA México)",
+     "url": "https://www.bbva.mx/educacion-financiera/blog/piensa-antes-de-entrar-a-una-tanda.html",
+     "license": "link only"
+    },
+    {
+     "title": "Qué es una tanda de dinero en México y cómo funciona (Financera)",
+     "url": "https://financera.mx/finanzas-personales/que-es-una-tanda-de-dinero/",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "brief",
+   "section": "Textinho",
+   "title": "Aviso na padaria: de quem é?",
+   "dek": "Na porta da padaria do Seu João tem um aviso novo: um guarda-chuva, uma bolsa, um boné… e uma chave com um gato laranja. De quem será?",
+   "paragraphs": [
+    "PADARIA DO SEU JOÃO · Achados e perdidos: de quem é?",
+    "Um guarda-chuva verde, da mesa 2. É seu?",
+    "Uma bolsa pequena e marrom. É sua?",
+    "Óculos de sol, pretos. São seus?",
+    "Um boné azul. É do Lucas, né?",
+    "Uma chave com um chaveiro de gato laranja. Ana, é sua? 😉",
+    "Tudo está no balcão, das 7h às 19h. — Seu João"
+   ],
+   "paragraphs_en": [
+    "SEU JOÃO'S BAKERY · Lost and found: whose is it?",
+    "A green umbrella, from table 2. Is it yours?",
+    "A small brown handbag. Is it yours?",
+    "Sunglasses, black. Are they yours?",
+    "A blue cap. It's Lucas's, right?",
+    "A key with an orange cat keyring. Ana, is it yours? 😉",
+    "Everything is at the counter, from 7 a.m. to 7 p.m. — Seu João"
+   ],
+   "paragraphs_zh": [
+    "若昂先生的面包店 · 失物招领：这是谁的？",
+    "一把绿色的雨伞，在2号桌。是您的吗？",
+    "一个棕色的小包。是您的吗？",
+    "太阳镜，黑色的。是您的吗？",
+    "一顶蓝色的鸭舌帽。是卢卡斯的吧？",
+    "一把钥匙，挂着一个橙色小猫钥匙扣。安娜，是你的吗？😉",
+    "东西都在柜台，7点到19点。——若昂先生"
+   ],
+   "paragraphs_de": [
+    "BÄCKEREI VON SEU JOÃO · Fundsachen: Wem gehört das?",
+    "Ein grüner Regenschirm, von Tisch 2. Gehört er Ihnen?",
+    "Eine kleine braune Handtasche. Gehört sie Ihnen?",
+    "Eine Sonnenbrille, schwarz. Gehört sie Ihnen?",
+    "Eine blaue Kappe. Die ist von Lucas, oder?",
+    "Ein Schlüssel mit einem Schlüsselanhänger in Form einer orangen Katze. Ana, ist das deiner? 😉",
+    "Alles liegt an der Theke, von 7 bis 19 Uhr. — Seu João"
+   ],
+   "glossary": [
+    {
+     "w": "os achados e perdidos",
+     "en": "lost and found",
+     "zh": "失物招领（处）",
+     "de": "die Fundsachen, das Fundbüro",
+     "pt": "O lugar das coisas que as pessoas esquecem."
+    },
+    {
+     "w": "a bolsa",
+     "en": "handbag, bag",
+     "zh": "（手）包",
+     "de": "die Handtasche",
+     "pt": "Na bolsa a gente leva a chave e o celular."
+    },
+    {
+     "w": "os óculos de sol",
+     "en": "sunglasses",
+     "zh": "太阳镜，墨镜",
+     "de": "die Sonnenbrille",
+     "pt": "Óculos escuros para os dias de sol. Atenção: sempre no plural!"
+    },
+    {
+     "w": "o boné",
+     "en": "cap (baseball cap)",
+     "zh": "鸭舌帽，棒球帽",
+     "de": "die Kappe, die Schirmmütze",
+     "pt": "Um chapéu pequeno e esportivo."
+    },
+    {
+     "w": "o chaveiro",
+     "en": "keyring, key chain",
+     "zh": "钥匙扣",
+     "de": "der Schlüsselanhänger",
+     "pt": "Uma coisa pequena e bonita na chave."
+    },
+    {
+     "w": "o balcão",
+     "en": "counter",
+     "zh": "柜台",
+     "de": "die Theke, der Tresen",
+     "pt": "A mesa comprida da padaria. O pão está no balcão."
+    }
+   ],
+   "grammar": "Seu / sua / seus / suas agree with the thing owned, not with the owner: o guarda-chuva → É seu? · a bolsa → É sua? · os óculos → São seus? To name a third person, Brazilians prefer de + name or dele/dela: É do Lucas? = É dele?",
+   "grammar_zh": "seu / sua / seus / suas 的阴阳性和单复数跟着“被拥有的东西”变，而不是跟着“主人”：o guarda-chuva → É seu? · a bolsa → É sua? · os óculos → São seus? 说第三个人的东西，巴西人更常用 de + 名字 或 dele/dela：É do Lucas? = É dele?",
+   "grammar_de": "Seu / sua / seus / suas richten sich nach dem Besitz, nicht nach dem Besitzer: o guarda-chuva → É seu? · a bolsa → É sua? · os óculos → São seus? Für eine dritte Person sagt man in Brasilien lieber de + Name oder dele/dela: É do Lucas? = É dele?",
+   "grammar_pt": "Seu, sua, seus, suas combinam com a coisa, não com a pessoa: o guarda-chuva → É seu? A bolsa → É sua? Os óculos → São seus? Para outra pessoa: É do Lucas? = É dele?",
+   "questions": [
+    "De quem é a chave com o chaveiro de gato?",
+    "Onde estão as coisas? Até que horas?",
+    "E você? De que cor é o seu guarda-chuva?"
+   ],
+   "tags": [
+    "aviso",
+    "padaria",
+    "possessivos",
+    "de quem é?"
+   ],
+   "sources": []
+  }
+ ]
 }
