@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-03",
+  "createdBy": "claude",
+  "items": [
+    {
+      "lang": "en",
+      "level": "C2",
+      "kind": "essay",
+      "section": "Books & Ideas",
+      "title": "A century of the imprisoned brain",
+      "dek": "A hundred years after Mussolini's police came for Antonio Gramsci, a Public Books roundtable asks what his prison writing can still teach a left that quotes him more than it reads him.",
+      "tags": [
+        "books & ideas",
+        "Public Books",
+        "Gramsci",
+        "cleft with 'it is … that'"
+      ],
+      "paragraphs": [
+        "On the evening of 8 November 1926, Fascist police in Rome arrested Antonio Gramsci, the leader of the Communist Party of Italy, and the regime outlawed the party along with him. The prosecutor reportedly wanted his brain stopped from working for twenty years. Gramsci died on 27 April 1937, after close to a decade behind bars and two further years in a Roman clinic, but the intended silence never arrived: what he left instead were thirty-three prison notebooks, among the most fertile works of twentieth-century political thought.",
+        "To mark the centenary, Public Books has assembled a virtual roundtable, edited by David Kalman, with contributions from Nikhil Pal Singh, Robyn Marasco, Alberto Toscano, Sara Salem and Sharad Chari. Kalman takes his cue from Stuart Hall, who insisted that Gramsci offers no off-the-shelf concepts, only a way of thinking problems through. The fragmentary, unfinished form of the notebooks, on this reading, is not a defect born of censorship and illness but the very thing that keeps them usable.",
+        "It is the popularity of Gramsci, oddly, that worries several contributors most. Marasco notes that he has become a favourite bogeyman of the American right, and argues that the slogan most often pinned on him, the 'long march through the institutions', was in fact coined by the West German student leader Rudi Dutschke in 1967. Her larger target is the comfortable assumption, shared across the spectrum, that politics simply flows downstream from culture. Gramsci, she suggests, was a far harder-nosed analyst of power than the culture warriors on either side allow.",
+        "Singh pushes the point further. Hegemony, the leadership that wins consent rather than merely commanding obedience, has historically been the exception rather than the rule, and a 'vulgar' Gramscianism forgets the patient analysis of relations of force that made the concept meaningful. What we are living through, he proposes, looks less like a slide into fascism than like rule without hegemony at all. Toscano, reading the famous passage on the interregnum, in which the old order is dying and the new cannot yet be born, warns against trimming it into a slogan about monsters; in his account the stopgap answer to such crises tends to be Caesarism, and its everyday face is policing.",
+        "The roundtable's most original moves come from outside Europe. Salem stages an imagined conversation between Gramsci and Frantz Fanon, using Nasser's Egypt to show how hegemony could emerge from anticolonial struggle and also curdle into new exclusions, as with the Nubian communities displaced by the Aswan Dam. Chari, whose book Gramsci at Sea appeared in 2023, turns to ports and dockworkers, citing the Genoa dockers who refused to handle arms bound for Gaza as a form of praxis that links Gramsci's Sardinian, Mediterranean horizon to present-day internationalism.",
+        "What unites these very different essays is a refusal to treat Gramsci as a quotation bank. Read at a hundred years' distance, the prison notebooks look less like a doctrine than like a discipline: a demand to map the forces actually in play before reaching for the comfort of analogy. That the regime which jailed him could not stop his mind is, by now, a familiar consolation; whether his readers can match his rigour is the more uncomfortable question the roundtable leaves open."
+      ],
+      "glossary": [
+        {
+          "w": "centenary",
+          "en": "the hundredth anniversary of an event",
+          "zh": "百年纪念"
+        },
+        {
+          "w": "to take one's cue from",
+          "en": "to follow someone's example or lead",
+          "zh": "以……为依据；效仿"
+        },
+        {
+          "w": "off-the-shelf",
+          "en": "ready-made, usable without adaptation",
+          "zh": "现成的"
+        },
+        {
+          "w": "bogeyman",
+          "en": "a figure used to frighten or rally people against a supposed threat",
+          "zh": "吓人的怪物；假想敌"
+        },
+        {
+          "w": "hard-nosed",
+          "en": "realistic and unsentimental",
+          "zh": "务实冷静的；不感情用事的"
+        },
+        {
+          "w": "hegemony",
+          "en": "leadership or dominance secured largely through consent rather than force",
+          "zh": "霸权；领导权"
+        },
+        {
+          "w": "interregnum",
+          "en": "a period between two regimes or orders when normal authority is suspended",
+          "zh": "过渡期；空位期"
+        },
+        {
+          "w": "stopgap",
+          "en": "a temporary measure used until something better is available",
+          "zh": "权宜之计"
+        },
+        {
+          "w": "to curdle into",
+          "en": "to turn sour and become something worse",
+          "zh": "变质为"
+        },
+        {
+          "w": "praxis",
+          "en": "practice informed by theory, especially political action",
+          "zh": "实践"
+        },
+        {
+          "w": "quotation bank",
+          "en": "a stock of phrases drawn on without engaging the ideas behind them",
+          "zh": "语录库"
+        }
+      ],
+      "grammar": "Paragraph three opens with an it-cleft: 'It is the popularity of Gramsci, oddly, that worries several contributors most.' The structure 'It is X that …' moves X into focus position, signalling that this, and not something the reader might expect (such as neglect), is the real concern. The final paragraph uses a related device, a that-clause as subject ('That the regime … could not stop his mind is … a familiar consolation'), which keeps the known fact up front and saves the evaluation for the end.",
+      "grammar_zh": "第三段开头用了 it 强调句：「It is the popularity of Gramsci, oddly, that worries …」。「It is X that …」把 X 放到焦点位置，强调让人担心的恰恰是「流行」，而不是读者可能预想的「被遗忘」。最后一段用 that 从句作主语（That the regime … could not stop his mind is …），先摆出已知事实，把评价留到句末。",
+      "questions": [
+        "Why might the unfinished form of the prison notebooks make them more, not less, useful today?",
+        "What does Singh mean by 'rule without hegemony', and does it describe a society you know?",
+        "Is it fair to say that politics flows downstream from culture? Argue with or against Marasco."
+      ],
+      "sources": [
+        {
+          "title": "Gramsci's Imprisonment @ 100 (Public Books, 9 November 2026)",
+          "url": "https://www.publicbooks.org/gramscis-imprisonment-100/",
+          "license": "link only"
+        }
+      ]
+    }
+  ]
+}
