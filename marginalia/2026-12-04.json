@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-04",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Places",
+   "title": "Lake Baikal: the deepest lake on Earth",
+   "dek": "In Siberia lies a lake that is deeper than any other and holds more fresh water. It has its own seal, very clear water and winter ice up to two metres thick.",
+   "paragraphs": [
+    "Imagine a lake so long that the journey from one end to the other is more than 600 kilometres. This is Lake Baikal, in southern Siberia. It is shaped like a thin, curved moon, and from the shore it can look more like a sea. In fact, one of its nicknames is the \"Sacred Sea\".",
+    "Baikal is a lake of records. It is the deepest lake in the world: at its lowest point, the water is more than 1,600 metres deep. It is also thought to be the oldest, at least 20 million years old. And although some lakes cover a larger area, no freshwater lake holds more water. Baikal contains about as much as all five Great Lakes of North America together, or roughly one-fifth of the fresh water on the Earth's surface.",
+    "Why is it so deep? Baikal lies in a rift, a place where the land is slowly pulling apart. The two shores move about two centimetres further from each other every year. This is slower than your fingernails grow, but over millions of years it makes a very big difference. Small earthquakes are common here.",
+    "More than 300 rivers and streams flow into the lake, but only one, the Angara, flows out. The water is unusually clear. In some conditions, you can see about 40 metres down, which is deeper than a ten-storey building is tall.",
+    "Many of the animals here live nowhere else. The most charming is the nerpa, or Baikal seal, the only seal that lives entirely in fresh water. A seal in the middle of Asia, so far from the ocean, is a stranger sight than you might expect. There is also the golomyanka, an oily fish without scales, which gives birth to live young instead of laying eggs.",
+    "Winter is the most dramatic season. The average air temperature is about minus 21°C, and the lake usually freezes in January. The ice can be up to two metres thick, and it may not melt until May or June. Summer is much gentler, but the water stays cold: around 10°C in August.",
+    "People live beside the lake, and on it too. Olkhon, the largest island, has several villages and about 1,500 residents. In 1996 Baikal became a UNESCO World Heritage Site. Records are fun to repeat, but perhaps the most impressive thing is simpler: this water was here long before the first human looked at it."
+   ],
+   "paragraphs_zh": [
+    "想象一下，有这样一个长长的湖，从一头到另一头要走 600 多公里。这就是西伯利亚南部的贝加尔湖。它的形状像一弯细长的月牙，从岸边看去，更像是一片海。事实上，它的别称之一就是“圣海”。",
+    "贝加尔湖是一个充满纪录的湖。它是世界上最深的湖：最深处的水深超过 1600 米。人们认为它也是最古老的湖，至少有 2000 万年历史。虽然有些湖的面积更大，但没有哪个淡水湖的水量比它多。贝加尔湖的水量大约相当于北美五大湖的总和，约占地球表面淡水的五分之一。",
+    "它为什么这么深？贝加尔湖位于一条裂谷中，那里的陆地正在慢慢地向两边分开。两岸每年相互远离大约两厘米。这比你指甲长得还慢，但经过几百万年，就会带来非常大的变化。这里小地震很常见。",
+    "有 300 多条大小河流注入湖中，但流出去的只有一条——安加拉河。湖水格外清澈。在某些条件下，你能看到大约 40 米深处，这比一栋十层楼的高度还要深。",
+    "这里的很多动物在别处都找不到。最可爱的是贝加尔海豹（nerpa），它是唯一完全生活在淡水中的海豹。在亚洲中部、离海洋那么远的地方看到海豹，这景象比你想象的更奇特。还有胎生贝湖鱼（golomyanka），这是一种没有鳞片、富含油脂的鱼，它不产卵，而是直接生下小鱼。",
+    "冬天是最壮观的季节。平均气温约为零下 21 摄氏度，湖面通常在一月结冰。冰层可厚达两米，可能要到五月或六月才会融化。夏天温和得多，但湖水依然很凉：八月时大约 10 摄氏度。",
+    "人们生活在湖边，也生活在湖上。最大的岛奥利洪岛上有几个村庄，约有 1500 名居民。1996 年，贝加尔湖成为联合国教科文组织世界遗产。这些纪录说起来很有趣，但也许最令人赞叹的是一件更简单的事：早在第一个人看到它之前很久，这片水就已经在这里了。"
+   ],
+   "glossary": [
+    {
+     "w": "shore",
+     "en": "the land along the edge of a lake or sea",
+     "zh": "岸；湖岸"
+    },
+    {
+     "w": "sacred",
+     "en": "very special for religious or spiritual reasons",
+     "zh": "神圣的"
+    },
+    {
+     "w": "rift",
+     "en": "a long deep opening where the land is splitting apart",
+     "zh": "裂谷；裂缝"
+    },
+    {
+     "w": "pull apart",
+     "en": "to move away from each other",
+     "zh": "分开；拉开"
+    },
+    {
+     "w": "flow into",
+     "en": "(of a river) to move into a lake or sea",
+     "zh": "流入；注入"
+    },
+    {
+     "w": "ancestor",
+     "en": "a family member or animal that lived long ago",
+     "zh": "祖先"
+    },
+    {
+     "w": "scales",
+     "en": "the small flat pieces that cover a fish's skin",
+     "zh": "鳞片"
+    },
+    {
+     "w": "give birth to",
+     "en": "to have a baby that comes out of the mother's body",
+     "zh": "生下；产下"
+    },
+    {
+     "w": "melt",
+     "en": "to change from ice into water",
+     "zh": "融化"
+    },
+    {
+     "w": "resident",
+     "en": "a person who lives in a place",
+     "zh": "居民"
+    }
+   ],
+   "grammar": "We use comparatives to compare two things and superlatives to say which one is first in a group. Short adjectives take -er and -est: \"the deepest lake in the world\", \"the oldest\". Long adjectives take more and the most: \"the most charming\", \"the most dramatic season\". One-syllable adjectives like strange only add -r: \"a stranger sight than you might expect\". We can also compare amounts with \"as much as\": \"Baikal contains about as much as all five Great Lakes of North America together.\"",
+   "grammar_zh": "比较级用来比较两者，最高级用来说某个事物在一组中位居第一。短形容词加 -er / -est：\"the deepest lake in the world\"（世界上最深的湖）、\"the oldest\"（最古老的）。长形容词用 more / the most：\"the most charming\"（最可爱的）、\"the most dramatic season\"（最壮观的季节）。比较数量相等时可用 as much as（和……一样多）。中文用“比”和“最”，形容词本身不变；英语的形容词则常常要变形，后面用 than。",
+   "questions": [
+    "Why is Lake Baikal so deep?",
+    "Which fact about the lake surprised you most, and why?",
+    "And you? What is the most beautiful lake, river or sea you have ever visited?"
+   ],
+   "sources": [
+    {
+     "title": "Lake Baikal – Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/place/Lake-Baikal",
+     "license": "link only"
+    },
+    {
+     "title": "Lake Baikal: World's Largest, Deepest Lake – Live Science",
+     "url": "https://www.livescience.com/57653-lake-baikal-facts.html",
+     "license": "link only"
+    }
+   ]
+  }
+ ]
+}
