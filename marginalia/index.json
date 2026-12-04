@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:24:23+00:00",
+ "updated": "2026-12-04T10:53:59+00:00",
  "days": [
   {
    "date": "2026-12-04",
@@ -10,6 +10,14 @@
      "title": "Lake Baikal: the deepest lake on Earth",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "de",
+     "title": "Kirschblüten unterm Weihnachtsbaum",
+     "kind": "brief",
+     "level": "B2",
      "hour": null
     }
    ]
