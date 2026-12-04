@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:48:50+00:00",
+ "updated": "2026-12-04T18:54:28+00:00",
  "days": [
   {
    "date": "2026-12-04",
@@ -34,6 +34,14 @@
      "title": "Día de las Velitas: la noche en que Colombia se ilumina",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "Cadê a bola número doze?",
+     "kind": "story",
+     "level": "A1",
      "hour": null
     }
    ]

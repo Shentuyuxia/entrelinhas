@@ -423,6 +423,118 @@
           "license": "CC BY-SA 4.0"
         }
       ]
+    },
+    {
+      "lang": "pt",
+      "level": "A1",
+      "kind": "story",
+      "section": "Diário",
+      "series": {
+        "name": "O diário da Ana",
+        "episode": 17
+      },
+      "title": "Cadê a bola número doze?",
+      "dek": "Sexta-feira: doze bolas vermelhas, uma árvore de Natal pequena e um ajudante laranja muito curioso.",
+      "tags": [
+        "sexta-feira",
+        "perguntas",
+        "cadê?",
+        "ser / estar",
+        "Natal"
+      ],
+      "paragraphs": [
+        "Sexta-feira, 4 de dezembro de 2026. Querido diário, hoje é dia de enfeitar a árvore de Natal! Às seis da tarde, eu abro a caixa: doze bolas vermelhas e uma estrela dourada.",
+        "O Tito é pequeno, mas muito curioso. Quem ajuda? O Tito, claro! Uma bola para a árvore, uma bola para a pata do Tito…",
+        "Às sete, eu conto as bolas: uma, duas, três… onze! Onze? Cadê a bola número doze?",
+        "Onde está? Na caixa? Não. Na cozinha? Também não. Aí eu olho para cima. Perto da estrela tem uma coisa laranja. O que é? É o Tito, com a bola vermelha!",
+        "Agora a árvore está torta, e eu estou cansada. E o Tito? Ele está muito feliz.",
+        "Boa noite, diário. Amanhã é sábado, dia 5. Quem enfeita a árvore amanhã? Eu. Só eu!"
+      ],
+      "paragraphs_en": [
+        "Friday, 4 December 2026. Dear diary, today is the day to decorate the Christmas tree! At six in the evening, I open the box: twelve red baubles and a golden star.",
+        "Tito is small, but very curious. Who helps? Tito, of course! One bauble for the tree, one bauble for Tito's paw…",
+        "At seven, I count the baubles: one, two, three… eleven! Eleven? Where's bauble number twelve?",
+        "Where is it? In the box? No. In the kitchen? No, not there either. Then I look up. Near the star there is something orange. What is it? It's Tito, with the red bauble!",
+        "Now the tree is crooked, and I am tired. And Tito? He is very happy.",
+        "Good night, diary. Tomorrow is Saturday, the 5th. Who decorates the tree tomorrow? Me. Only me!"
+      ],
+      "paragraphs_zh": [
+        "2026年12月4日，星期五。亲爱的日记，今天要装饰圣诞树！傍晚六点，我打开盒子：十二个红色的圣诞球，还有一颗金色的星星。",
+        "蒂托个子小，可是非常好奇。谁来帮忙？当然是蒂托！一个球给圣诞树，一个球给蒂托的爪子……",
+        "七点，我数一数球：一个、两个、三个……十一个！十一个？第十二个球去哪儿了？",
+        "它在哪儿？在盒子里？不在。在厨房？也不在。这时我往上看。星星旁边有一个橙色的东西。是什么？是蒂托，抱着那个红色的球！",
+        "现在圣诞树歪了，我也累了。那蒂托呢？他非常开心。",
+        "晚安，日记。明天是星期六，5号。明天谁来装饰圣诞树？我。只有我！"
+      ],
+      "paragraphs_de": [
+        "Freitag, 4. Dezember 2026. Liebes Tagebuch, heute wird der Weihnachtsbaum geschmückt! Um sechs Uhr abends öffne ich die Kiste: zwölf rote Kugeln und ein goldener Stern.",
+        "Tito ist klein, aber sehr neugierig. Wer hilft? Tito, natürlich! Eine Kugel für den Baum, eine Kugel für Titos Pfote …",
+        "Um sieben zähle ich die Kugeln: eins, zwei, drei … elf! Elf? Wo ist Kugel Nummer zwölf?",
+        "Wo ist sie? In der Kiste? Nein. In der Küche? Auch nicht. Dann schaue ich nach oben. Neben dem Stern ist etwas Oranges. Was ist das? Es ist Tito, mit der roten Kugel!",
+        "Jetzt ist der Baum schief, und ich bin müde. Und Tito? Er ist sehr glücklich.",
+        "Gute Nacht, Tagebuch. Morgen ist Samstag, der 5. Wer schmückt morgen den Baum? Ich. Nur ich!"
+      ],
+      "glossary": [
+        {
+          "w": "cadê?",
+          "en": "where is…? / where are…? (informal)",
+          "zh": "……在哪儿？（口语）",
+          "de": "wo ist …? (umgangssprachlich)",
+          "pt": "Cadê? = Onde está? Cadê o Tito? = Onde está o Tito?"
+        },
+        {
+          "w": "enfeitar",
+          "en": "to decorate",
+          "zh": "装饰，布置",
+          "de": "schmücken, dekorieren",
+          "pt": "Colocar enfeites: bolas e uma estrela na árvore de Natal."
+        },
+        {
+          "w": "curioso / curiosa",
+          "en": "curious",
+          "zh": "好奇的",
+          "de": "neugierig",
+          "pt": "Quem quer ver e saber tudo, como o Tito."
+        },
+        {
+          "w": "a pata",
+          "en": "paw",
+          "zh": "（动物的）爪子，脚掌",
+          "de": "die Pfote",
+          "pt": "O pé do gato ou do cachorro. O Tito tem quatro patas."
+        },
+        {
+          "w": "para cima",
+          "en": "up, upwards",
+          "zh": "往上，向上",
+          "de": "nach oben",
+          "pt": "Olhar para cima: olhar para o alto, para o céu."
+        },
+        {
+          "w": "torto / torta",
+          "en": "crooked, lopsided",
+          "zh": "歪的，不直的",
+          "de": "schief",
+          "pt": "Não está reto: a árvore está torta."
+        },
+        {
+          "w": "cansado / cansada",
+          "en": "tired",
+          "zh": "累的",
+          "de": "müde",
+          "pt": "Quando você precisa dormir ou descansar, você está cansada."
+        }
+      ],
+      "grammar": "Cadê…? is the everyday Brazilian way to say Onde está…? (Where is…?), and it needs no verb: Cadê a bola? = Onde está a bola? · Cadê o Tito? = Onde está o Tito? Prévia: next you will learn ser vs estar — notice \"O Tito é pequeno\" (what he is like) but \"a árvore está torta\" and \"eu estou cansada\" (how things are right now).",
+      "grammar_zh": "Cadê…? 是巴西人日常说“……在哪儿？”的方式，等于 Onde está…?，后面不用动词：Cadê a bola?（球在哪儿？）= Onde está a bola? · Cadê o Tito? = Onde está o Tito? 预告：接下来你会学 ser 和 estar —— 注意 “O Tito é pequeno”（蒂托个子小：他本来的样子），但 “a árvore está torta”（树歪了）和 “eu estou cansada”（我累了）说的是现在的状态。",
+      "grammar_de": "Cadê…? ist die brasilianische Alltagsform für Onde está…? (Wo ist …?) und braucht kein Verb: Cadê a bola? = Onde está a bola? (Wo ist die Kugel?) · Cadê o Tito? = Onde está o Tito? Vorschau: Als Nächstes lernst du ser und estar – achte auf „O Tito é pequeno“ (wie er ist), aber „a árvore está torta“ und „eu estou cansada“ (wie es gerade jetzt ist).",
+      "grammar_pt": "Cadê…? é o jeito do dia a dia de perguntar Onde está…?, sem verbo: Cadê a bola? = Onde está a bola? Cadê o Tito? = Onde está o Tito? Prévia: depois você vai aprender ser e estar — veja \"O Tito é pequeno\" (como ele é) e \"a árvore está torta\", \"eu estou cansada\" (como está agora).",
+      "questions": [
+        "Quantas bolas vermelhas tem na caixa? Cadê a bola número doze?",
+        "Quem está perto da estrela? Como está a árvore agora?",
+        "E você? Quem enfeita a árvore de Natal na sua casa?"
+      ],
+      "sources": []
     }
   ]
 }
