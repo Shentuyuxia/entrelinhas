@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:53:59+00:00",
+ "updated": "2026-12-04T16:48:50+00:00",
  "days": [
   {
    "date": "2026-12-04",
@@ -18,6 +18,22 @@
      "title": "Kirschblüten unterm Weihnachtsbaum",
      "kind": "brief",
      "level": "B2",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En Granada: ¿cómo llego al lago?",
+     "kind": "dialogue",
+     "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "Día de las Velitas: la noche en que Colombia se ilumina",
+     "kind": "feature",
+     "level": "B1",
      "hour": null
     }
    ]

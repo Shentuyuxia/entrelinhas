@@ -204,6 +204,225 @@
           "license": "link only"
         }
       ]
+    },
+    {
+      "lang": "es",
+      "level": "A2",
+      "kind": "dialogue",
+      "section": "Conversación",
+      "title": "En Granada: ¿cómo llego al lago?",
+      "dek": "Julia está en el Parque Central de Granada, Nicaragua, y pide ayuda a un señor para llegar al lago.",
+      "tags": [
+        "Granada",
+        "direcciones",
+        "pronombres de objeto"
+      ],
+      "paragraphs": [
+        "Julia: Buenos días. Disculpe, ¿le puedo hacer una pregunta?",
+        "Don Ernesto: Claro que sí. Dígame.",
+        "Julia: Quiero ir al lago. ¿Me puede decir cómo llego?",
+        "Don Ernesto: Es fácil. ¿Ve la catedral, allí en el Parque Central? Al lado empieza la calle La Calzada.",
+        "Don Ernesto: Tómela y siga derecho, siempre derecho, hasta el muelle.",
+        "Julia: Perdón, no lo entendí bien. ¿Me lo puede repetir más despacio?",
+        "Don Ernesto: Con gusto. Primero va a la catedral. Después camina por La Calzada hasta el final.",
+        "Julia: Ah, ahora sí. ¿Está muy lejos? ¿Puedo ir a pie?",
+        "Don Ernesto: Sí, se puede ir caminando. Pero hace mucho calor. Lleve agua.",
+        "Julia: Buena idea. ¿Dónde la puedo comprar?",
+        "Don Ernesto: Allí en la esquina la venden bien fría.",
+        "Julia: ¡Muchísimas gracias! Usted es muy amable.",
+        "Don Ernesto: Para servirle. ¡Que le vaya bien!",
+        "Dato curioso: el lago de Nicaragua también se llama Cocibolca. Y en Nicaragua mucha gente usa «vos» en lugar de «tú» cuando habla con amigos."
+      ],
+      "paragraphs_en": [
+        "Julia: Good morning. Excuse me, may I ask you a question?",
+        "Don Ernesto: Of course. Go ahead.",
+        "Julia: I want to go to the lake. Can you tell me how to get there?",
+        "Don Ernesto: It's easy. Do you see the cathedral, there on the Central Park? La Calzada street starts next to it.",
+        "Don Ernesto: Take it and go straight ahead, always straight, as far as the pier.",
+        "Julia: Sorry, I didn't quite understand that. Can you repeat it for me more slowly?",
+        "Don Ernesto: With pleasure. First you go to the cathedral. Then you walk along La Calzada to the end.",
+        "Julia: Ah, now I get it. Is it very far? Can I walk there?",
+        "Don Ernesto: Yes, you can walk. But it's very hot. Take some water.",
+        "Julia: Good idea. Where can I buy it?",
+        "Don Ernesto: They sell it nice and cold there on the corner.",
+        "Julia: Thank you so much! You're very kind.",
+        "Don Ernesto: At your service. Have a good one!",
+        "Fun fact: Lake Nicaragua is also called Cocibolca. And in Nicaragua many people say “vos” instead of “tú” when talking with friends."
+      ],
+      "paragraphs_de": [
+        "Julia: Guten Morgen. Entschuldigen Sie, darf ich Sie etwas fragen?",
+        "Don Ernesto: Natürlich. Bitte, fragen Sie.",
+        "Julia: Ich möchte zum See. Können Sie mir sagen, wie ich dorthin komme?",
+        "Don Ernesto: Ganz einfach. Sehen Sie die Kathedrale dort am Parque Central? Daneben beginnt die Straße La Calzada.",
+        "Don Ernesto: Nehmen Sie diese Straße und gehen Sie geradeaus, immer geradeaus, bis zur Anlegestelle.",
+        "Julia: Verzeihung, ich habe das nicht ganz verstanden. Können Sie es mir langsamer wiederholen?",
+        "Don Ernesto: Gern. Zuerst gehen Sie zur Kathedrale. Danach laufen Sie La Calzada bis zum Ende.",
+        "Julia: Ah, jetzt habe ich es. Ist es sehr weit? Kann ich zu Fuß gehen?",
+        "Don Ernesto: Ja, man kann zu Fuß gehen. Aber es ist sehr heiß. Nehmen Sie Wasser mit.",
+        "Julia: Gute Idee. Wo kann ich welches kaufen?",
+        "Don Ernesto: Dort an der Ecke verkauft man es schön kalt.",
+        "Julia: Vielen herzlichen Dank! Sie sind sehr freundlich.",
+        "Don Ernesto: Gern geschehen. Alles Gute!",
+        "Wissenswertes: Der Nicaraguasee heißt auch Cocibolca. Und in Nicaragua sagen viele Leute unter Freunden „vos“ statt „tú“."
+      ],
+      "glossary": [
+        {
+          "w": "el lago",
+          "en": "lake",
+          "de": "der See"
+        },
+        {
+          "w": "el muelle",
+          "en": "pier, dock",
+          "de": "die Anlegestelle"
+        },
+        {
+          "w": "siga derecho",
+          "en": "go straight ahead",
+          "de": "gehen Sie geradeaus"
+        },
+        {
+          "w": "al lado",
+          "en": "next to it",
+          "de": "daneben"
+        },
+        {
+          "w": "despacio",
+          "en": "slowly",
+          "de": "langsam"
+        },
+        {
+          "w": "a pie",
+          "en": "on foot",
+          "de": "zu Fuß"
+        },
+        {
+          "w": "la esquina",
+          "en": "corner",
+          "de": "die Ecke"
+        },
+        {
+          "w": "para servirle",
+          "en": "you're welcome, at your service",
+          "de": "gern geschehen"
+        }
+      ],
+      "grammar": "Small object pronouns go before a conjugated verb: me / le say to whom (“¿Me puede decir…?”, “¿Le puedo hacer una pregunta?”), and lo / la replace a thing (“¿Dónde la puedo comprar?” = el agua). With two of them, me comes first: “¿Me lo puede repetir?”. With a positive command they are attached to the end: “Dígame”, “Tómela”.",
+      "grammar_de": "Die kurzen Objektpronomen stehen vor dem konjugierten Verb: me / le sagen, wem (“¿Me puede decir…?”, “¿Le puedo hacer una pregunta?”), und lo / la ersetzen eine Sache (“¿Dónde la puedo comprar?” = el agua). Bei zwei Pronomen steht me zuerst: “¿Me lo puede repetir?”. An einen bejahten Imperativ werden sie angehängt: “Dígame”, “Tómela”.",
+      "questions": [
+        "¿Adónde quiere ir Julia?",
+        "¿Qué dice Julia cuando no entiende?",
+        "¿Y tú? Cuando visitas una ciudad nueva, ¿pides ayuda o usas el celular?"
+      ],
+      "sources": []
+    },
+    {
+      "lang": "es",
+      "level": "B1",
+      "kind": "feature",
+      "section": "Cultura",
+      "title": "Día de las Velitas: la noche en que Colombia se ilumina",
+      "dek": "El 7 de diciembre, velas y faroles anuncian la Navidad en las calles colombianas.",
+      "tags": [
+        "Colombia",
+        "Día de las Velitas",
+        "pretérito vs imperfecto"
+      ],
+      "paragraphs": [
+        "La noche del 7 de diciembre, muchas calles de Colombia se llenan de pequeñas luces. Es el Día de las Velitas. Las familias ponen velas y faroles en las aceras, en las ventanas y en los balcones. Para muchas personas, esa noche empieza de verdad la Navidad. Este año cae lunes, así que faltan solo tres días.",
+        "La tradición tiene un origen religioso. En diciembre de 1854, el papa Pío IX proclamó el dogma de la Inmaculada Concepción de la Virgen María. Muchos católicos esperaban ese momento y encendieron velas para celebrarlo. En Colombia la costumbre continuó año tras año. Por eso el 8 de diciembre es feriado en el país.",
+        "Hoy la fiesta es religiosa para algunos y, sobre todo, familiar y de barrio para otros. Los niños ayudan a encender las velitas, los vecinos salen a la calle y conversan, y en muchas casas hay música y comida de Navidad. No hace falta tener una casa grande: basta con un pedazo de acera, unas velas y ganas de compartir. Si estás en Colombia esa noche, sal a caminar después de la cena: es un buen momento para saludar, preguntar y conversar con la gente.",
+        "Un lugar famoso para vivir esta fecha es Quimbaya, un pueblo del departamento del Quindío, en la zona cafetera. Allí, en 1982, un club de jardinería invitó a los habitantes a diseñar y fabricar faroles. Al principio eran muy sencillos: usaban cartulina y papel de seda de colores. La idea gustó tanto que se convirtió en un festival.",
+        "Ahora los vecinos se organizan por grupos y preparan sus diseños durante meses. Cada cuadra quiere sorprender a las demás, porque hay un concurso que premia la creatividad. Las noches del 7 y del 8 de diciembre, la gente camina despacio por las calles iluminadas y mira los faroles uno por uno.",
+        "Dato curioso: en Colombia, a la gente de la región de Antioquia y del Eje Cafetero se le llama «paisa». Y una palabra útil para esa noche: la «cuadra» es el tramo de calle entre dos esquinas. En muchos países de América Latina las distancias se explican así: «Está a dos cuadras»."
+      ],
+      "paragraphs_en": [
+        "On the night of 7 December, many streets in Colombia fill with little lights. It is the Day of the Little Candles. Families put candles and lanterns on the pavements, in the windows and on the balconies. For many people, that night is when Christmas really begins. This year it falls on a Monday, so there are only three days to go.",
+        "The tradition has a religious origin. In December 1854, Pope Pius IX proclaimed the dogma of the Immaculate Conception of the Virgin Mary. Many Catholics were waiting for that moment and lit candles to celebrate it. In Colombia the custom continued year after year. That is why 8 December is a public holiday in the country.",
+        "Today the celebration is religious for some and, above all, a family and neighbourhood event for others. Children help light the candles, neighbours come out into the street and chat, and in many homes there is music and Christmas food. You don't need a big house: a bit of pavement, a few candles and the wish to share are enough. If you are in Colombia that night, go for a walk after dinner: it is a good moment to say hello, ask questions and chat with people.",
+        "A famous place to experience this date is Quimbaya, a town in the department of Quindío, in the coffee region. There, in 1982, a gardening club invited residents to design and make lanterns. At first they were very simple: people used thin cardboard and coloured tissue paper. The idea was so popular that it turned into a festival.",
+        "Now neighbours organise themselves in groups and prepare their designs for months. Each block wants to surprise the others, because there is a competition that rewards creativity. On the nights of 7 and 8 December, people walk slowly through the illuminated streets and look at the lanterns one by one.",
+        "Fun fact: in Colombia, people from the Antioquia region and the Coffee Axis are called “paisa”. And a useful word for that night: a “cuadra” is the stretch of street between two corners. In many Latin American countries distances are explained this way: “It's two blocks away.”"
+      ],
+      "paragraphs_de": [
+        "Am Abend des 7. Dezember füllen sich viele Straßen in Kolumbien mit kleinen Lichtern. Es ist der Tag der Kerzchen. Die Familien stellen Kerzen und Laternen auf die Gehwege, in die Fenster und auf die Balkone. Für viele Menschen beginnt an diesem Abend erst richtig die Weihnachtszeit. Dieses Jahr fällt er auf einen Montag, es sind also nur noch drei Tage.",
+        "Die Tradition hat einen religiösen Ursprung. Im Dezember 1854 verkündete Papst Pius IX. das Dogma der Unbefleckten Empfängnis der Jungfrau Maria. Viele Katholiken warteten auf diesen Moment und zündeten Kerzen an, um ihn zu feiern. In Kolumbien blieb der Brauch Jahr für Jahr erhalten. Deshalb ist der 8. Dezember im Land ein Feiertag.",
+        "Heute ist das Fest für manche religiös und für andere vor allem ein Familien- und Nachbarschaftsfest. Die Kinder helfen beim Anzünden der Kerzen, die Nachbarn gehen auf die Straße und unterhalten sich, und in vielen Häusern gibt es Musik und Weihnachtsessen. Man braucht kein großes Haus: Ein Stück Gehweg, ein paar Kerzen und Lust am Teilen genügen. Wenn du an diesem Abend in Kolumbien bist, geh nach dem Abendessen spazieren: Das ist ein guter Moment, um zu grüßen, Fragen zu stellen und mit den Leuten zu plaudern.",
+        "Ein berühmter Ort, um diesen Tag zu erleben, ist Quimbaya, eine Kleinstadt im Departamento Quindío in der Kaffeeregion. Dort lud 1982 ein Gartenklub die Einwohner ein, Laternen zu entwerfen und zu basteln. Anfangs waren sie sehr einfach: Man verwendete dünnen Karton und buntes Seidenpapier. Die Idee kam so gut an, dass daraus ein Festival wurde.",
+        "Heute organisieren sich die Nachbarn in Gruppen und bereiten ihre Entwürfe monatelang vor. Jeder Häuserblock will die anderen überraschen, denn es gibt einen Wettbewerb, der Kreativität auszeichnet. An den Abenden des 7. und 8. Dezember spazieren die Menschen langsam durch die beleuchteten Straßen und schauen sich eine Laterne nach der anderen an.",
+        "Wissenswertes: In Kolumbien nennt man die Menschen aus der Region Antioquia und der Kaffeeregion „paisa“. Und ein nützliches Wort für diesen Abend: Die „cuadra“ ist das Stück Straße zwischen zwei Ecken. In vielen Ländern Lateinamerikas erklärt man Entfernungen so: „Es ist zwei Blocks entfernt.“"
+      ],
+      "glossary": [
+        {
+          "w": "la vela",
+          "en": "candle",
+          "de": "die Kerze"
+        },
+        {
+          "w": "el farol",
+          "en": "lantern",
+          "de": "die Laterne"
+        },
+        {
+          "w": "la acera",
+          "en": "pavement, sidewalk",
+          "de": "der Gehweg"
+        },
+        {
+          "w": "encender",
+          "en": "to light",
+          "de": "anzünden"
+        },
+        {
+          "w": "el feriado",
+          "en": "public holiday",
+          "de": "der Feiertag"
+        },
+        {
+          "w": "el barrio",
+          "en": "neighbourhood",
+          "de": "das Viertel"
+        },
+        {
+          "w": "basta con",
+          "en": "… is enough",
+          "de": "es genügt"
+        },
+        {
+          "w": "la cartulina",
+          "en": "thin cardboard",
+          "de": "der dünne Karton"
+        },
+        {
+          "w": "el concurso",
+          "en": "competition",
+          "de": "der Wettbewerb"
+        },
+        {
+          "w": "la cuadra",
+          "en": "city block",
+          "de": "der Häuserblock"
+        }
+      ],
+      "grammar": "Pretérito or imperfecto? The pretérito reports single, completed events: “el papa Pío IX proclamó el dogma”, “un club de jardinería invitó a los habitantes”. The imperfecto describes the background or how things were: “Muchos católicos esperaban ese momento”, “Al principio eran muy sencillos”.",
+      "grammar_de": "Pretérito oder Imperfecto? Das Pretérito berichtet von einmaligen, abgeschlossenen Ereignissen: “el papa Pío IX proclamó el dogma”, “un club de jardinería invitó a los habitantes”. Das Imperfecto beschreibt den Hintergrund oder wie etwas war: “Muchos católicos esperaban ese momento”, “Al principio eran muy sencillos”.",
+      "questions": [
+        "¿Qué hacen las familias colombianas la noche del 7 de diciembre?",
+        "¿Cómo eran los primeros faroles de Quimbaya?",
+        "¿Y tú? ¿Hay una noche especial de luces en tu país o en tu familia? ¿Qué hacías en ella cuando eras niña?"
+      ],
+      "sources": [
+        {
+          "title": "Radio Nacional de Colombia: Día de Velitas, el Festival de Velas y Faroles de Quimbaya",
+          "url": "https://radionacional.co/cultura/tradiciones/dia-de-velitas-el-festival-de-velas-y-faroles-de-quimbaya-quindio",
+          "license": "link only"
+        },
+        {
+          "title": "Wikipedia: Day of the Little Candles",
+          "url": "https://en.wikipedia.org/wiki/Day_of_the_Little_Candles",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
     }
   ]
 }
