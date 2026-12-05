@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-05",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "fr",
+   "level": "A2",
+   "kind": "feature",
+   "section": "Philosophie",
+   "title": "Le premier mot : « brique »",
+   "dek": "En 1963, au Brésil, Paulo Freire a appris à lire à 300 travailleurs en quarante heures. Sa méthode commence par un mot de leur vie.",
+   "tags": [
+    "Brésil",
+    "Paulo Freire",
+    "éducation",
+    "passé composé avec être"
+   ],
+   "paragraphs": [
+    "Nous sommes en 1963, à Angicos, une petite ville pauvre du nord-est du Brésil. Trois cents adultes vont apprendre à lire et à écrire. Ce sont des travailleurs : beaucoup n'ont jamais tenu un livre. Leur professeur s'appelle Paulo Freire.",
+    "Freire n'utilise pas de livre pour enfants. Il commence avec des mots de la vie des élèves. Un de ces mots, c'est « tijolo » : en portugais, cela veut dire « brique ». Le professeur pose des questions : qui fabrique les briques ? Combien coûte une brique ? Et qui gagne de l'argent avec ? Les élèves lisent un mot, puis ils parlent de leur travail et de leurs droits.",
+    "Le cours a duré quarante heures en tout. Le dernier jour, le président du Brésil, João Goulart, est venu à Angicos. Il a demandé à une petite fille de lire, et elle a lu. Mais en 1964, l'armée a pris le pouvoir. Paulo Freire est resté soixante-dix jours en prison, puis il est parti de son pays.",
+    "En exil, au Chili, il a écrit un livre célèbre : « Pédagogie des opprimés ». Son idée est simple : apprendre à lire, c'est aussi apprendre à lire le monde. Aujourd'hui, des enseignants de beaucoup de pays lisent encore ce livre. Et vous ? Quel mot allez-vous choisir pour commencer ?"
+   ],
+   "paragraphs_en": [
+    "It is 1963, in Angicos, a small, poor town in north-eastern Brazil. Three hundred adults are going to learn to read and write. They are workers: many have never held a book. Their teacher is called Paulo Freire.",
+    "Freire does not use a children's book. He starts with words from the learners' lives. One of these words is “tijolo”: in Portuguese it means “brick”. The teacher asks questions: who makes the bricks? How much does a brick cost? And who earns money from it? The learners read a word, then they talk about their work and their rights.",
+    "The course lasted forty hours in total. On the last day, the president of Brazil, João Goulart, came to Angicos. He asked a little girl to read, and she read. But in 1964 the army took power. Paulo Freire spent seventy days in prison, then he left his country.",
+    "In exile, in Chile, he wrote a famous book: “Pedagogy of the Oppressed”. His idea is simple: learning to read is also learning to read the world. Today, teachers in many countries still read this book. And you? Which word are you going to choose to begin?"
+   ],
+   "paragraphs_de": [
+    "Wir sind im Jahr 1963 in Angicos, einer kleinen, armen Stadt im Nordosten Brasiliens. Dreihundert Erwachsene werden lesen und schreiben lernen. Es sind Arbeiterinnen und Arbeiter: Viele haben noch nie ein Buch in der Hand gehabt. Ihr Lehrer heißt Paulo Freire.",
+    "Freire benutzt kein Kinderbuch. Er beginnt mit Wörtern aus dem Leben der Lernenden. Eines dieser Wörter ist „tijolo“: Auf Portugiesisch bedeutet es „Ziegelstein“. Der Lehrer stellt Fragen: Wer stellt die Ziegel her? Wie viel kostet ein Ziegel? Und wer verdient Geld damit? Die Lernenden lesen ein Wort, dann sprechen sie über ihre Arbeit und ihre Rechte.",
+    "Der Kurs hat insgesamt vierzig Stunden gedauert. Am letzten Tag ist der Präsident Brasiliens, João Goulart, nach Angicos gekommen. Er hat ein kleines Mädchen gebeten zu lesen, und es hat gelesen. Aber 1964 hat die Armee die Macht übernommen. Paulo Freire war siebzig Tage im Gefängnis, dann hat er sein Land verlassen.",
+    "Im Exil, in Chile, hat er ein berühmtes Buch geschrieben: „Pädagogik der Unterdrückten“. Seine Idee ist einfach: Lesen lernen heißt auch, die Welt lesen lernen. Heute lesen Lehrkräfte in vielen Ländern dieses Buch noch immer. Und Sie? Welches Wort werden Sie wählen, um anzufangen?"
+   ],
+   "glossary": [
+    {
+     "w": "une brique",
+     "fr": "un bloc de terre cuite pour construire les murs",
+     "de": "der Ziegelstein"
+    },
+    {
+     "w": "un travailleur",
+     "fr": "une personne qui travaille, souvent avec ses mains",
+     "de": "der Arbeiter"
+    },
+    {
+     "w": "fabriquer",
+     "fr": "faire un objet, produire",
+     "de": "herstellen"
+    },
+    {
+     "w": "gagner de l'argent",
+     "fr": "recevoir de l'argent pour un travail ou une vente",
+     "de": "Geld verdienen"
+    },
+    {
+     "w": "un droit",
+     "fr": "une chose que la loi permet ou protège",
+     "de": "das Recht"
+    },
+    {
+     "w": "prendre le pouvoir",
+     "fr": "commencer à diriger un pays, souvent par la force",
+     "de": "die Macht übernehmen"
+    },
+    {
+     "w": "l'exil",
+     "fr": "la vie loin de son pays quand on ne peut pas rentrer",
+     "de": "das Exil"
+    },
+    {
+     "w": "les opprimés",
+     "fr": "les personnes qui vivent sous la domination des autres",
+     "de": "die Unterdrückten"
+    }
+   ],
+   "grammar": "The passé composé of most verbs uses avoir: il a demandé, elle a lu, l'armée a pris. Verbs of movement such as venir, partir and rester use être, and the past participle agrees with the subject like an adjective: le président est venu, Freire est resté, il est parti (but: elle est venue, elle est partie).",
+   "grammar_de": "Das passé composé bildet man meist mit avoir: il a demandé, elle a lu, l'armée a pris. Verben der Bewegung wie venir, partir und rester bilden es mit être, und das Partizip richtet sich wie ein Adjektiv nach dem Subjekt: le président est venu, Freire est resté, il est parti (aber: elle est venue, elle est partie).",
+   "questions": [
+    "Pourquoi Paulo Freire commence-t-il avec le mot « brique » et pas avec un livre pour enfants ?",
+    "Qu'est-ce qui s'est passé pour Paulo Freire en 1964 ?",
+    "Pour vous, que veut dire « apprendre à lire le monde » ?"
+   ],
+   "sources": [
+    {
+     "title": "Criticada pelo governo, metodologia Paulo Freire revolucionou povoado no sertão (Repórter Brasil, via CUT)",
+     "url": "https://www.cut.org.br/noticias/criticada-pelo-governo-metodologia-paulo-freire-revolucionou-povoado-no-sertao-ae0b/amp",
+     "license": "link only"
+    }
+   ]
+  }
+ ]
+}

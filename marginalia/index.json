@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-04T18:54:28+00:00",
+ "updated": "2026-12-05T15:48:53+00:00",
  "days": [
+  {
+   "date": "2026-12-05",
+   "items": [
+    {
+     "i": 0,
+     "lang": "fr",
+     "title": "Le premier mot : « brique »",
+     "kind": "feature",
+     "level": "A2",
+     "hour": null
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "items": [
