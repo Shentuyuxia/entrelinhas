@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:48:53+00:00",
+ "updated": "2026-12-05T20:26:04+00:00",
  "days": [
   {
    "date": "2026-12-05",
@@ -10,6 +10,22 @@
      "title": "Le premier mot : « brique »",
      "kind": "feature",
      "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "pt",
+     "title": "Águas de Março: uma canção de chuva",
+     "kind": "feature",
+     "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "pt",
+     "title": "Águas de Março: a chuva que virou a canção do Brasil",
+     "kind": "feature",
+     "level": "B1",
      "hour": null
     }
    ]

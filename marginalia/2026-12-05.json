@@ -89,6 +89,227 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "feature",
+   "section": "Histórias de canções",
+   "title": "Águas de Março: uma canção de chuva",
+   "dek": "Uma canção sobre a chuva, as coisas pequenas e a vida.",
+   "tags": [
+    "Águas de Março",
+    "bossa nova / MPB",
+    "Rio de Janeiro",
+    "chove (verbo sem sujeito)"
+   ],
+   "paragraphs": [
+    "“Águas de Março” é uma canção brasileira muito famosa. Tom Jobim escreve a música e a letra em 1972. Ele é do Rio de Janeiro.",
+    "Em março, chove muito no Rio. É o fim do verão. A chuva é forte e rápida, e a água corre na rua. A canção fala dessa chuva.",
+    "A canção não conta uma história. Ela é uma lista. Quase toda frase começa com a palavra “é”. Tom fala de coisas pequenas: uma pedra, um peixe, o fim do caminho.",
+    "Em 1974, Tom Jobim canta a canção com Elis Regina. O disco se chama “Elis & Tom”. Eles gravam o disco em Los Angeles, nos Estados Unidos.",
+    "Quem é Elis Regina? Ela é uma grande cantora brasileira. Ela é do Sul do Brasil, de Porto Alegre. Ela nasce em 1945.",
+    "Por que as pessoas amam esta canção? Ela é simples, alegre e bonita. Em 2001, o jornal Folha de S.Paulo pergunta a mais de 200 músicos e jornalistas: qual é a melhor canção brasileira? A resposta é “Águas de Março”.",
+    "Tom Jobim também escreve uma versão em inglês: “Waters of March”. Hoje, a canção tem versões em muitas línguas."
+   ],
+   "paragraphs_en": [
+    "“Águas de Março” (Waters of March) is a very famous Brazilian song. Tom Jobim writes the music and the lyrics in 1972. He is from Rio de Janeiro.",
+    "In March it rains a lot in Rio. It is the end of summer. The rain is strong and fast, and the water runs down the street. The song talks about this rain.",
+    "The song doesn't tell a story. It is a list. Almost every line starts with the word “é” (it is). Tom talks about small things: a stone, a fish, the end of the road.",
+    "In 1974 Tom Jobim sings the song with Elis Regina. The album is called “Elis & Tom”. They record the album in Los Angeles, in the United States.",
+    "Who is Elis Regina? She is a great Brazilian singer. She is from the South of Brazil, from Porto Alegre. She is born in 1945.",
+    "Why do people love this song? It is simple, cheerful and beautiful. In 2001 the newspaper Folha de S.Paulo asks more than 200 musicians and journalists: what is the best Brazilian song? The answer is “Águas de Março”.",
+    "Tom Jobim also writes an English version: “Waters of March”. Today the song has versions in many languages."
+   ],
+   "paragraphs_zh": [
+    "《三月之水》（Águas de Março）是一首非常有名的巴西歌曲。汤姆·若宾在 1972 年写了曲和词。他来自里约热内卢。",
+    "三月，里约雨很多。这是夏天的尾声。雨又大又急，水在街上流。这首歌讲的就是这场雨。",
+    "这首歌不讲故事。它是一张清单。几乎每一句都以“é”（是）这个词开头。汤姆讲的是一些小东西：一块石头、一条鱼、路的尽头。",
+    "1974 年，汤姆·若宾和埃莉斯·雷吉娜一起唱这首歌。专辑叫《Elis & Tom》。他们在美国洛杉矶录制这张专辑。",
+    "埃莉斯·雷吉娜是谁？她是一位伟大的巴西女歌手。她来自巴西南部的阿雷格里港。她生于 1945 年。",
+    "人们为什么爱这首歌？它简单、欢快又美丽。2001 年，《圣保罗页报》问了 200 多位音乐人和记者：最好的巴西歌曲是哪一首？答案是《三月之水》。",
+    "汤姆·若宾还写了一个英文版：《Waters of March》。今天，这首歌有许多种语言的版本。"
+   ],
+   "glossary": [
+    {
+     "w": "a canção",
+     "en": "song",
+     "zh": "歌曲"
+    },
+    {
+     "w": "a chuva",
+     "en": "rain",
+     "zh": "雨"
+    },
+    {
+     "w": "chover (chove)",
+     "en": "to rain (it rains)",
+     "zh": "下雨"
+    },
+    {
+     "w": "o verão",
+     "en": "summer",
+     "zh": "夏天"
+    },
+    {
+     "w": "a pedra",
+     "en": "stone",
+     "zh": "石头"
+    },
+    {
+     "w": "o caminho",
+     "en": "way, road, path",
+     "zh": "路，道路"
+    },
+    {
+     "w": "gravar",
+     "en": "to record",
+     "zh": "录制，录音"
+    },
+    {
+     "w": "a resposta",
+     "en": "answer",
+     "zh": "答案，回答"
+    }
+   ],
+   "grammar": "Weather verbs have no subject in Portuguese: “Chove muito no Rio” = “It rains a lot in Rio”. There is no word for “it” — the verb is simply in the third person singular. The same works for “Neva” (it snows) and “Faz calor” (it is hot).",
+   "grammar_zh": "葡萄牙语里表示天气的动词没有主语：“Chove muito no Rio” = 里约雨很多。不需要像英语那样加 “it”，动词直接用第三人称单数。同样的还有 “Neva”（下雪）和 “Faz calor”（天气热）。",
+   "questions": [
+    "Em que ano Tom Jobim escreve a canção?",
+    "Quando chove muito no Rio?",
+    "Com quem Tom Jobim canta em 1974?"
+   ],
+   "sources": [
+    {
+     "title": "Waters of March – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Waters_of_March",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "O que são as “Águas de março” da música de Elis e Tom? – NSC Total",
+     "url": "https://www.nsctotal.com.br/noticias/o-que-sao-as-aguas-de-marco-da-musica-de-elis-e-tom",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Histórias de canções",
+   "title": "Águas de Março: a chuva que virou a canção do Brasil",
+   "dek": "Como Tom Jobim transformou as tempestades do fim do verão numa lista de coisas miúdas — e numa das canções mais amadas do país.",
+   "tags": [
+    "Águas de Março",
+    "Tom Jobim e Elis Regina",
+    "MPB / bossa nova",
+    "há × a (tempo)"
+   ],
+   "paragraphs": [
+    "Quem já passou um março no Rio de Janeiro sabe: o céu fecha de repente, a chuva desaba sem aviso e, em poucos minutos, a rua vira rio. É o jeito carioca de dizer adeus ao verão. Há mais de cinquenta anos, Tom Jobim transformou essas tempestades numa das canções mais amadas do país.",
+    "Antônio Carlos Jobim (1927–1994) já era, no início dos anos 1970, um nome conhecido no mundo inteiro graças à bossa nova. Mesmo assim, “Águas de Março”, composta em 1972, não se parece com nada do que ele tinha feito antes. Jobim escreveu a música e a letra. Segundo o músico Oscar Castro-Neves, o próprio Tom dizia que escrever assim, deixando uma imagem puxar a outra, era a sua forma de terapia — e que aquilo lhe tinha poupado um bom dinheiro com psicanálise.",
+    "A canção não conta uma história. É uma colagem: quase todos os versos começam com “é” e apontam para uma coisa pequena — um pedaço de pau, uma pedra, um caco de vidro, um peixe, o fim do caminho. Letra e melodia vão descendo sem parar, como a enxurrada que escorre pela sarjeta. No meio de tantos objetos miúdos aparece a promessa de vida, e o ouvinte percebe que a lista fala, na verdade, do tempo que passa.",
+    "Elis Regina (1945–1982) gravou a canção ainda em 1972, no disco “Elis”. Mas a versão que ficou na memória do Brasil é outra: em 1974, a cantora gaúcha e Jobim se encontraram em Los Angeles para gravar o álbum “Elis & Tom”, e “Águas de Março” abre o disco. Os dois cantam em diálogo, revezando-se nos versos, com a leveza de uma conversa entre amigos.",
+    "A canção também atravessou fronteiras. O próprio Jobim escreveu a letra em inglês, “Waters of March”, na qual março já não é o fim do verão, mas o degelo do hemisfério norte. Art Garfunkel gravou essa versão em 1975, e nos anos 1980 a melodia chegou a embalar comerciais de refrigerante. Em 2001, uma enquete da Folha de S.Paulo com mais de duzentos jornalistas, músicos e artistas a escolheu como a melhor canção brasileira de todos os tempos.",
+    "Para ouvir hoje, preste atenção ao violão, que não para de andar, e ao modo como as vozes de Elis e Tom se completam. E, se daqui a alguns meses você estiver no Rio em março, debaixo de um toldo, esperando a chuva passar, talvez entenda por que uma simples lista de coisas pode soar como o resumo de uma vida inteira."
+   ],
+   "paragraphs_en": [
+    "Anyone who has spent a March in Rio de Janeiro knows: the sky closes in suddenly, the rain pours down without warning and, within minutes, the street turns into a river. It is Rio's way of saying goodbye to summer. More than fifty years ago, Tom Jobim turned these storms into one of the country's best-loved songs.",
+    "By the early 1970s Antônio Carlos Jobim (1927–1994) was already a name known all over the world thanks to bossa nova. Even so, “Águas de Março”, composed in 1972, is unlike anything he had done before. Jobim wrote both the music and the lyrics. According to the musician Oscar Castro-Neves, Tom himself said that writing like this, letting one image pull the next, was his form of therapy — and that it had saved him a good deal of money on psychoanalysis.",
+    "The song tells no story. It is a collage: almost every line begins with “é” (it is) and points to some small thing — a piece of wood, a stone, a shard of glass, a fish, the end of the road. Lyrics and melody keep going down without stopping, like the floodwater running along the gutter. Amid so many tiny objects comes the promise of life, and the listener realises that the list is really about time passing.",
+    "Elis Regina (1945–1982) recorded the song that same year, 1972, on her album “Elis”. But the version that stayed in Brazil's memory is another: in 1974 the singer from Rio Grande do Sul and Jobim met in Los Angeles to record the album “Elis & Tom”, and “Águas de Março” opens the record. The two sing in dialogue, taking turns with the lines, with the lightness of a conversation between friends.",
+    "The song also crossed borders. Jobim himself wrote the English lyrics, “Waters of March”, in which March is no longer the end of summer but the thaw of the northern hemisphere. Art Garfunkel recorded that version in 1975, and in the 1980s the melody even accompanied soft-drink commercials. In 2001 a Folha de S.Paulo poll of more than two hundred journalists, musicians and artists chose it as the best Brazilian song of all time.",
+    "Listening today, pay attention to the guitar, which never stops moving, and to the way Elis's and Tom's voices complete each other. And if, a few months from now, you find yourself in Rio in March, under an awning, waiting for the rain to stop, you may understand why a simple list of things can sound like the summary of an entire life."
+   ],
+   "paragraphs_zh": [
+    "在三月去过里约热内卢的人都知道：天空会突然阴下来，大雨毫无预兆地倾泻而下，几分钟之内街道就变成了河。这是里约人告别夏天的方式。五十多年前，汤姆·若宾把这些暴雨变成了巴西最受喜爱的歌曲之一。",
+    "到 1970 年代初，安东尼奥·卡洛斯·若宾（1927–1994）已经因为波萨诺瓦而闻名世界。即便如此，1972 年创作的《三月之水》也和他以前的作品都不一样。若宾自己写了曲和词。据音乐人奥斯卡·卡斯特罗-内维斯说，汤姆本人常说，这样写作——让一个意象牵出下一个——是他的一种心理治疗，还帮他省下了一大笔看精神分析的钱。",
+    "这首歌不讲故事，而是一幅拼贴：几乎每一句都以“é”（是）开头，指向一件小东西——一截木棍、一块石头、一片碎玻璃、一条鱼、路的尽头。歌词和旋律不停地向下走，就像沿着排水沟流淌的雨水。在这么多细小的物件之间，出现了生命的许诺，听的人这才明白，这张清单其实讲的是流逝的时间。",
+    "埃莉斯·雷吉娜（1945–1982）在 1972 年当年就在专辑《Elis》中录了这首歌。但留在巴西人记忆里的是另一个版本：1974 年，这位来自南大河州的歌手和若宾在洛杉矶会合，录制专辑《Elis & Tom》，而《三月之水》正是专辑的开篇曲。两人以对唱的方式轮流唱各句，轻松得像朋友间的聊天。",
+    "这首歌也跨越了国界。若宾亲自写了英文歌词《Waters of March》，在那里，三月不再是夏天的结束，而是北半球的冰雪消融。艺术·加芬克尔在 1975 年录了这个版本；1980 年代，这段旋律甚至成了汽水广告的配乐。2001 年，《圣保罗页报》对两百多位记者、音乐人和艺术家进行调查，把它选为有史以来最好的巴西歌曲。",
+    "今天听这首歌时，请留意不停行进的吉他，以及埃莉斯和汤姆的声音如何彼此补全。如果几个月后的三月你正好在里约，站在遮阳棚下等雨停，也许就会明白，为什么一张简单的物品清单，听起来却像是一整个人生的总结。"
+   ],
+   "glossary": [
+    {
+     "w": "desabar",
+     "en": "to pour down (rain); to collapse",
+     "zh": "（雨）倾泻；倒塌"
+    },
+    {
+     "w": "a enxurrada",
+     "en": "torrent of rainwater, flash flood",
+     "zh": "暴雨形成的急流"
+    },
+    {
+     "w": "a sarjeta",
+     "en": "gutter (by the curb)",
+     "zh": "路边排水沟"
+    },
+    {
+     "w": "o caco de vidro",
+     "en": "shard of glass",
+     "zh": "碎玻璃片"
+    },
+    {
+     "w": "miúdo",
+     "en": "tiny, small",
+     "zh": "细小的"
+    },
+    {
+     "w": "poupar",
+     "en": "to save, to spare",
+     "zh": "节省；使免于"
+    },
+    {
+     "w": "gaúcho / gaúcha",
+     "en": "from Rio Grande do Sul",
+     "zh": "南大河州的（人）"
+    },
+    {
+     "w": "revezar-se",
+     "en": "to take turns",
+     "zh": "轮流"
+    },
+    {
+     "w": "atravessar fronteiras",
+     "en": "to cross borders",
+     "zh": "跨越国界"
+    },
+    {
+     "w": "o degelo",
+     "en": "thaw",
+     "zh": "解冻，冰雪消融"
+    },
+    {
+     "w": "embalar",
+     "en": "to accompany (with music); to lull",
+     "zh": "（音乐）伴随；哄（入睡）"
+    },
+    {
+     "w": "o toldo",
+     "en": "awning",
+     "zh": "遮阳棚，雨篷"
+    }
+   ],
+   "grammar": "Time expressions: “há” (from haver, with h) points to the past — “Há mais de cinquenta anos” = more than fifty years ago. “A” without h points to the future or to distance — “daqui a alguns meses” = a few months from now. In speech they sound the same, so in writing ask yourself: past → há; future → a.",
+   "grammar_zh": "时间表达：“há”（来自动词 haver，带 h）指过去——“Há mais de cinquenta anos” = 五十多年前。不带 h 的 “a” 指将来或距离——“daqui a alguns meses” = 从现在起几个月后。两者读音相同，所以书写时问问自己：过去 → há；将来 → a。",
+   "questions": [
+    "Por que, segundo o texto, Jobim dizia que escrever essa canção era uma forma de terapia?",
+    "O que muda na versão em inglês em relação ao mês de março?",
+    "Qual é a sua imagem preferida de “fim de estação” — no Brasil ou na Alemanha?"
+   ],
+   "sources": [
+    {
+     "title": "Waters of March – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Waters_of_March",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "O que são as “Águas de março” da música de Elis e Tom? – NSC Total",
+     "url": "https://www.nsctotal.com.br/noticias/o-que-sao-as-aguas-de-marco-da-musica-de-elis-e-tom",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
