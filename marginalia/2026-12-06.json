@@ -1,94 +1,205 @@
 {
-  "date": "2026-12-06",
-  "createdBy": "claude",
-  "items": [
+ "date": "2026-12-06",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "C2",
+   "kind": "essay",
+   "section": "Humanities, nature & science",
+   "title": "The boy who arrives at Christmas",
+   "dek": "In a new Aeon essay, the environmental historian Dagomar Degroot argues that El Niño has always been as much a social event as an oceanic one, and that who suffers from it is decided on land.",
+   "tags": [
+    "climate history",
+    "Aeon",
+    "El Niño",
+    "participle clauses"
+   ],
+   "paragraphs": [
+    "Long before it became a fixture of weather bulletins, El Niño was a local nuisance with a devotional name. Fishermen on the Peruvian coast, living under Spanish rule after the fall of the Inka Empire, called the warm current that spoiled their catch around Christmas 'the boy', after the Christ Child. Only in 1892 did the Peruvian geographer Camilo Carrillo carry the term into science, and only later did researchers grasp that the coastal current was one face of a basin-wide oscillation recurring every two to seven years.",
+    "That history of the word is the quiet hinge of a recent essay in Aeon by Dagomar Degroot, an environmental historian at Georgetown University. Writing as central and eastern Pacific waters warm towards what forecasters fear could be an exceptionally strong event, he turns to the deep past, to archaeology, archives and climate reconstructions, for a sense of what is coming. The physics he sketches is familiar: when the trade winds slacken, warm water sloshes eastward, rains drench parts of the Americas and drought settles over Australasia. Why the system tips when it does, he notes, is still not settled among scientists.",
+    "His first lesson is that El Niño rearranges water, and that societies built around one distribution of rain struggle when it shifts. Around four thousand years ago, the phenomenon seems to have grown more frequent and intense, and temple mounds in Peru were abandoned; in Vanuatu, a settlement at Teouma that had lasted for centuries went into decline. Degroot is careful to present these links as probable rather than proven, a caution worth keeping in an age that likes its climate parables neat.",
+    "The second lesson is sharper and more political. A drought is never evenly shared: when El Niño years brought famine to late nineteenth-century India under the British Raj, tens of millions died, while American wheat farmers did well out of the same disruption. In the case of Ming China, Degroot suggests, drought in the north and kinder rains in the Jurchen lands to the northeast may have helped tilt power towards the rising Manchu state. Read this way, climate does not so much cause catastrophe as expose, and often deepen, the inequalities already in place.",
+    "The third claim is the most provocative: El Niño as a global, forecastable menace is itself a twentieth-century invention. Cold War budgets for oceanography, the International Geophysical Year of 1957–58 and later networks of ocean buoys turned a regional anomaly into a planetary object, and the brutal event of 1982–83 made it a household word. By 1997, warnings from American agencies had spawned a media habit of blaming El Niño for almost everything.",
+    "None of this is a denial that the ocean matters. Degroot's point, reinforced by roughly 1.5°C of warming since the late nineteenth century, is that a hotter world amplifies every heatwave and downpour, which makes the social side of the story more decisive, not less. Whether the coming El Niño kills in large numbers will depend on grain reserves, aid and cooperation between rival powers, choices that no buoy can measure and no model can make for us."
+   ],
+   "glossary": [
     {
-      "lang": "en",
-      "level": "C2",
-      "kind": "essay",
-      "section": "Humanities, nature & science",
-      "title": "The boy who arrives at Christmas",
-      "dek": "In a new Aeon essay, the environmental historian Dagomar Degroot argues that El Niño has always been as much a social event as an oceanic one, and that who suffers from it is decided on land.",
-      "tags": [
-        "climate history",
-        "Aeon",
-        "El Niño",
-        "participle clauses"
-      ],
-      "paragraphs": [
-        "Long before it became a fixture of weather bulletins, El Niño was a local nuisance with a devotional name. Fishermen on the Peruvian coast, living under Spanish rule after the fall of the Inka Empire, called the warm current that spoiled their catch around Christmas 'the boy', after the Christ Child. Only in 1892 did the Peruvian geographer Camilo Carrillo carry the term into science, and only later did researchers grasp that the coastal current was one face of a basin-wide oscillation recurring every two to seven years.",
-        "That history of the word is the quiet hinge of a recent essay in Aeon by Dagomar Degroot, an environmental historian at Georgetown University. Writing as central and eastern Pacific waters warm towards what forecasters fear could be an exceptionally strong event, he turns to the deep past, to archaeology, archives and climate reconstructions, for a sense of what is coming. The physics he sketches is familiar: when the trade winds slacken, warm water sloshes eastward, rains drench parts of the Americas and drought settles over Australasia. Why the system tips when it does, he notes, is still not settled among scientists.",
-        "His first lesson is that El Niño rearranges water, and that societies built around one distribution of rain struggle when it shifts. Around four thousand years ago, the phenomenon seems to have grown more frequent and intense, and temple mounds in Peru were abandoned; in Vanuatu, a settlement at Teouma that had lasted for centuries went into decline. Degroot is careful to present these links as probable rather than proven, a caution worth keeping in an age that likes its climate parables neat.",
-        "The second lesson is sharper and more political. A drought is never evenly shared: when El Niño years brought famine to late nineteenth-century India under the British Raj, tens of millions died, while American wheat farmers did well out of the same disruption. In the case of Ming China, Degroot suggests, drought in the north and kinder rains in the Jurchen lands to the northeast may have helped tilt power towards the rising Manchu state. Read this way, climate does not so much cause catastrophe as expose, and often deepen, the inequalities already in place.",
-        "The third claim is the most provocative: El Niño as a global, forecastable menace is itself a twentieth-century invention. Cold War budgets for oceanography, the International Geophysical Year of 1957–58 and later networks of ocean buoys turned a regional anomaly into a planetary object, and the brutal event of 1982–83 made it a household word. By 1997, warnings from American agencies had spawned a media habit of blaming El Niño for almost everything.",
-        "None of this is a denial that the ocean matters. Degroot's point, reinforced by roughly 1.5°C of warming since the late nineteenth century, is that a hotter world amplifies every heatwave and downpour, which makes the social side of the story more decisive, not less. Whether the coming El Niño kills in large numbers will depend on grain reserves, aid and cooperation between rival powers, choices that no buoy can measure and no model can make for us."
-      ],
-      "glossary": [
-        {
-          "w": "devotional",
-          "en": "relating to religious worship or piety",
-          "zh": "宗教虔敬的"
-        },
-        {
-          "w": "hinge",
-          "en": "the point on which an argument or outcome turns",
-          "zh": "关键、枢纽"
-        },
-        {
-          "w": "slacken",
-          "en": "to become weaker, slower or less tight",
-          "zh": "减弱、放缓"
-        },
-        {
-          "w": "slosh",
-          "en": "(of liquid) to move about heavily and noisily in a mass",
-          "zh": "（液体）晃荡、涌动"
-        },
-        {
-          "w": "climate reconstruction",
-          "en": "an estimate of past climate built from proxies such as tree rings or sediments",
-          "zh": "古气候重建"
-        },
-        {
-          "w": "parable",
-          "en": "a simple story told to illustrate a moral lesson",
-          "zh": "寓言、喻世故事"
-        },
-        {
-          "w": "tilt power towards",
-          "en": "to shift the balance of advantage in someone's favour",
-          "zh": "使权力向……倾斜"
-        },
-        {
-          "w": "forecastable",
-          "en": "able to be predicted in advance",
-          "zh": "可预报的"
-        },
-        {
-          "w": "spawn",
-          "en": "to give rise to, often in large numbers",
-          "zh": "催生、引发"
-        },
-        {
-          "w": "amplify",
-          "en": "to make stronger or more intense",
-          "zh": "放大、加剧"
-        }
-      ],
-      "grammar": "Notice the participle clauses that open sentences: 'Writing as central and eastern Pacific waters warm…, he turns to the deep past' and 'Read this way, climate does not so much cause catastrophe as expose… the inequalities'. A present participle ('Writing') describes what the subject is doing at the same time; a past participle ('Read') has a passive sense and its understood subject must be the subject of the main clause, here 'climate', read as the essay suggests. The same sentence also uses 'not so much X as Y', which rejects a first description in favour of a more accurate one.",
-      "grammar_zh": "注意句首的分词短语：'Writing as … , he turns …' 用现在分词表示主语同时进行的动作；'Read this way, climate …' 用过去分词，带被动含义，其逻辑主语必须与主句主语一致（这里是 climate，“按这种方式理解的气候”）。同一句还用了 'not so much X as Y'，意为“与其说是X，不如说是Y”，用来纠正第一印象、给出更准确的说法。",
-      "questions": [
-        "Degroot treats El Niño as partly a human creation. What does he gain, and what might he risk, by stressing the social side over the physical one?",
-        "How does the history of famine under the British Raj support the idea that climate exposes existing inequalities rather than creating new ones?",
-        "Why might Degroot insist that the ancient links between El Niño and collapse are only 'probable'? What would be lost if historians told neater stories?"
-      ],
-      "sources": [
-        {
-          "title": "Dagomar Degroot, 'A colossal oscillation' (What can we learn from the past experience of El Niño?), Aeon, 23 November 2026",
-          "url": "https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino",
-          "license": "link only"
-        }
-      ]
+     "w": "devotional",
+     "en": "relating to religious worship or piety",
+     "zh": "宗教虔敬的"
+    },
+    {
+     "w": "hinge",
+     "en": "the point on which an argument or outcome turns",
+     "zh": "关键、枢纽"
+    },
+    {
+     "w": "slacken",
+     "en": "to become weaker, slower or less tight",
+     "zh": "减弱、放缓"
+    },
+    {
+     "w": "slosh",
+     "en": "(of liquid) to move about heavily and noisily in a mass",
+     "zh": "（液体）晃荡、涌动"
+    },
+    {
+     "w": "climate reconstruction",
+     "en": "an estimate of past climate built from proxies such as tree rings or sediments",
+     "zh": "古气候重建"
+    },
+    {
+     "w": "parable",
+     "en": "a simple story told to illustrate a moral lesson",
+     "zh": "寓言、喻世故事"
+    },
+    {
+     "w": "tilt power towards",
+     "en": "to shift the balance of advantage in someone's favour",
+     "zh": "使权力向……倾斜"
+    },
+    {
+     "w": "forecastable",
+     "en": "able to be predicted in advance",
+     "zh": "可预报的"
+    },
+    {
+     "w": "spawn",
+     "en": "to give rise to, often in large numbers",
+     "zh": "催生、引发"
+    },
+    {
+     "w": "amplify",
+     "en": "to make stronger or more intense",
+     "zh": "放大、加剧"
     }
-  ]
+   ],
+   "grammar": "Notice the participle clauses that open sentences: 'Writing as central and eastern Pacific waters warm…, he turns to the deep past' and 'Read this way, climate does not so much cause catastrophe as expose… the inequalities'. A present participle ('Writing') describes what the subject is doing at the same time; a past participle ('Read') has a passive sense and its understood subject must be the subject of the main clause, here 'climate', read as the essay suggests. The same sentence also uses 'not so much X as Y', which rejects a first description in favour of a more accurate one.",
+   "grammar_zh": "注意句首的分词短语：'Writing as … , he turns …' 用现在分词表示主语同时进行的动作；'Read this way, climate …' 用过去分词，带被动含义，其逻辑主语必须与主句主语一致（这里是 climate，“按这种方式理解的气候”）。同一句还用了 'not so much X as Y'，意为“与其说是X，不如说是Y”，用来纠正第一印象、给出更准确的说法。",
+   "questions": [
+    "Degroot treats El Niño as partly a human creation. What does he gain, and what might he risk, by stressing the social side over the physical one?",
+    "How does the history of famine under the British Raj support the idea that climate exposes existing inequalities rather than creating new ones?",
+    "Why might Degroot insist that the ancient links between El Niño and collapse are only 'probable'? What would be lost if historians told neater stories?"
+   ],
+   "sources": [
+    {
+     "title": "Dagomar Degroot, 'A colossal oscillation' (What can we learn from the past experience of El Niño?), Aeon, 23 November 2026",
+     "url": "https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "feature",
+   "section": "Lugares e gente",
+   "title": "Uma cuia para todos no pampa",
+   "dek": "Campos verdes, céu enorme, frio no inverno — e um chá quente que passa de mão em mão. Mas cuidado: água fria? Isso não é chimarrão!",
+   "tags": [
+    "Rio Grande do Sul",
+    "pampa",
+    "chimarrão",
+    "preposições"
+   ],
+   "paragraphs": [
+    "O pampa fica no sul do Brasil, no Rio Grande do Sul, perto do Uruguai e da Argentina. O pampa é mais da metade do estado.",
+    "No pampa tem campos verdes e grandes, com poucas árvores. No inverno, faz frio.",
+    "Nos campos tem muitos bois e cavalos. O gaúcho é a pessoa do Rio Grande do Sul.",
+    "Os gaúchos adoram chimarrão. É um chá de erva-mate, sem açúcar. A gente bebe o chimarrão numa cuia, com uma bomba de metal. A água é quente, mas não muito: de 70 a 85 graus.",
+    "Uma pessoa coloca a água e passa a cuia para um amigo. Ele bebe tudo e passa a cuia de volta. Depois, a cuia vai para outro amigo. Todos usam a mesma cuia.",
+    "Um detalhe engraçado: chimarrão com água não muito quente? Para muitos gaúchos, isso é “tererê” — o mate com água fria!"
+   ],
+   "paragraphs_en": [
+    "The pampa is in the south of Brazil, in Rio Grande do Sul, near Uruguay and Argentina. The pampa is more than half of the state.",
+    "In the pampa there are big green grasslands with few trees. In winter it is cold.",
+    "On the grasslands there are many cattle and horses. A gaúcho is a person from Rio Grande do Sul.",
+    "Gaúchos love chimarrão. It is a tea made of yerba mate, without sugar. People drink chimarrão from a gourd (cuia), with a metal straw (bomba). The water is hot, but not too hot: from 70 to 85 degrees.",
+    "One person pours the water and passes the gourd to a friend. He drinks it all and passes the gourd back. Then the gourd goes to another friend. Everyone uses the same gourd.",
+    "A funny detail: chimarrão with water that isn't hot enough? For many gaúchos, that's “tererê” — mate with cold water!"
+   ],
+   "paragraphs_zh": [
+    "潘帕草原在巴西南部，在南里奥格兰德州，靠近乌拉圭和阿根廷。潘帕草原占了这个州的一半以上。",
+    "潘帕草原上有又绿又大的草地，树很少。冬天很冷。",
+    "草地上有很多牛和马。“高乔人”（gaúcho）就是南里奥格兰德州的人。",
+    "高乔人特别喜欢喝 chimarrão（马黛茶）。这是用马黛茶叶泡的茶，不加糖。大家用葫芦杯（cuia）和金属吸管（bomba）来喝。水是热的，但不能太烫：70 到 85 度。",
+    "一个人倒好水，把葫芦杯递给一个朋友。他全部喝完，再把杯子递回来。然后，杯子传给另一个朋友。大家用同一个杯子。",
+    "一个有趣的细节：水不够热的马黛茶？对很多高乔人来说，那就是“tererê”——用冷水泡的马黛茶！"
+   ],
+   "paragraphs_de": [
+    "Die Pampa liegt im Süden Brasiliens, in Rio Grande do Sul, in der Nähe von Uruguay und Argentinien. Die Pampa ist mehr als die Hälfte des Bundesstaates.",
+    "In der Pampa gibt es große grüne Wiesen mit wenigen Bäumen. Im Winter ist es kalt.",
+    "Auf den Wiesen gibt es viele Rinder und Pferde. Ein Gaúcho ist ein Mensch aus Rio Grande do Sul.",
+    "Die Gaúchos lieben Chimarrão. Das ist ein Tee aus Mate, ohne Zucker. Man trinkt den Chimarrão aus einer Kalebasse (cuia), mit einem Metallröhrchen (bomba). Das Wasser ist heiß, aber nicht zu heiß: 70 bis 85 Grad.",
+    "Eine Person gießt das Wasser auf und reicht die Kalebasse einem Freund. Er trinkt alles aus und reicht die Kalebasse zurück. Dann geht sie zu einem anderen Freund. Alle benutzen dieselbe Kalebasse.",
+    "Ein lustiges Detail: Chimarrão mit Wasser, das nicht heiß genug ist? Für viele Gaúchos ist das „Tererê“ – Mate mit kaltem Wasser!"
+   ],
+   "glossary": [
+    {
+     "w": "o pampa",
+     "en": "the pampa (wide grassland in the far south)",
+     "zh": "潘帕草原",
+     "de": "die Pampa",
+     "pt": "uma terra grande e verde, com muito campo, no sul do Brasil"
+    },
+    {
+     "w": "o campo",
+     "en": "field, grassland; countryside — campos verdes",
+     "zh": "田野；草地；乡下",
+     "de": "das Feld, die Wiese; das Land",
+     "pt": "uma terra grande com grama, fora da cidade"
+    },
+    {
+     "w": "o gaúcho / a gaúcha",
+     "en": "person from Rio Grande do Sul; cowboy of the pampa",
+     "zh": "高乔人（南里奥格兰德州的人）",
+     "de": "der Gaúcho (Mensch aus Rio Grande do Sul)",
+     "pt": "uma pessoa do Rio Grande do Sul"
+    },
+    {
+     "w": "o chimarrão",
+     "en": "hot mate tea, drunk from a gourd (southern Brazil)",
+     "zh": "马黛茶（巴西南部的热饮）",
+     "de": "der Chimarrão (heißer Mate-Tee)",
+     "pt": "um chá quente de erva-mate; a gente bebe numa cuia"
+    },
+    {
+     "w": "a cuia",
+     "en": "gourd (cup for mate)",
+     "zh": "葫芦杯（喝马黛茶用）",
+     "de": "die Kalebasse (Mate-Becher)",
+     "pt": "o copo do chimarrão; é de uma fruta seca"
+    },
+    {
+     "w": "a bomba",
+     "en": "metal straw for mate (also: pump; bomb)",
+     "zh": "（喝马黛茶的）金属吸管",
+     "de": "das Mate-Röhrchen (Bombilla)",
+     "pt": "um canudo de metal para beber o chimarrão"
+    }
+   ],
+   "grammar": "In and from + the article become one word: em + o = no, em + a = na, em + os = nos, em + uma = numa (no sul, nas fazendas, numa cuia); de + o = do, de + a = da (perto do Uruguai e da Argentina). Para shows where something goes: passa a cuia para um amigo.",
+   "grammar_zh": "介词 em（在）、de（的；从）和冠词合成一个词：em + o = no，em + a = na，em + os = nos，em + uma = numa（no sul 在南部，nas fazendas 在农场里，numa cuia 用一个葫芦杯）；de + o = do，de + a = da（perto do Uruguai e da Argentina 靠近乌拉圭和阿根廷）。para 表示东西去哪里：passa a cuia para um amigo（把杯子递给一个朋友）。",
+   "grammar_de": "Em (in) und de (von) verschmelzen mit dem Artikel: em + o = no, em + a = na, em + os = nos, em + uma = numa (no sul – im Süden, nas fazendas – auf den Farmen, numa cuia – aus einer Kalebasse); de + o = do, de + a = da (perto do Uruguai e da Argentina – in der Nähe von Uruguay und Argentinien). Para zeigt, wohin etwas geht: passa a cuia para um amigo (reicht die Kalebasse einem Freund).",
+   "grammar_pt": "Em e de juntam com o artigo: em + o = no, em + a = na, em + os = nos, em + uma = numa (no sul, nas fazendas, numa cuia); de + o = do, de + a = da (perto do Uruguai e da Argentina). Para mostra aonde a coisa vai: passa a cuia para um amigo.",
+   "questions": [
+    "Onde fica o pampa? Perto de quais países?",
+    "Como os amigos bebem o chimarrão? Quantas cuias eles usam?",
+    "E você? Você bebe chá quente ou frio? Com quem?"
+   ],
+   "sources": [
+    {
+     "title": "Mate (drink) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Mate_(drink)",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Bioma Pampa: identidade que nos define (Governo do Estado do Rio Grande do Sul)",
+     "url": "https://estado.rs.gov.br/bioma-pampa-identidade-que-nos-define",
+     "license": "link only"
+    }
+   ]
+  }
+ ]
 }

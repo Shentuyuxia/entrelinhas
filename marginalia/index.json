@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:20:01+00:00",
+ "updated": "2026-12-06T18:54:45+00:00",
  "days": [
   {
    "date": "2026-12-06",
@@ -10,6 +10,14 @@
      "title": "The boy who arrives at Christmas",
      "kind": "essay",
      "level": "C2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "pt",
+     "title": "Uma cuia para todos no pampa",
+     "kind": "feature",
+     "level": "A1",
      "hour": null
     }
    ]
