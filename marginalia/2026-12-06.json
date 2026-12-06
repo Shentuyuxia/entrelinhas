@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-06",
+  "createdBy": "claude",
+  "items": [
+    {
+      "lang": "en",
+      "level": "C2",
+      "kind": "essay",
+      "section": "Humanities, nature & science",
+      "title": "The boy who arrives at Christmas",
+      "dek": "In a new Aeon essay, the environmental historian Dagomar Degroot argues that El Niño has always been as much a social event as an oceanic one, and that who suffers from it is decided on land.",
+      "tags": [
+        "climate history",
+        "Aeon",
+        "El Niño",
+        "participle clauses"
+      ],
+      "paragraphs": [
+        "Long before it became a fixture of weather bulletins, El Niño was a local nuisance with a devotional name. Fishermen on the Peruvian coast, living under Spanish rule after the fall of the Inka Empire, called the warm current that spoiled their catch around Christmas 'the boy', after the Christ Child. Only in 1892 did the Peruvian geographer Camilo Carrillo carry the term into science, and only later did researchers grasp that the coastal current was one face of a basin-wide oscillation recurring every two to seven years.",
+        "That history of the word is the quiet hinge of a recent essay in Aeon by Dagomar Degroot, an environmental historian at Georgetown University. Writing as central and eastern Pacific waters warm towards what forecasters fear could be an exceptionally strong event, he turns to the deep past, to archaeology, archives and climate reconstructions, for a sense of what is coming. The physics he sketches is familiar: when the trade winds slacken, warm water sloshes eastward, rains drench parts of the Americas and drought settles over Australasia. Why the system tips when it does, he notes, is still not settled among scientists.",
+        "His first lesson is that El Niño rearranges water, and that societies built around one distribution of rain struggle when it shifts. Around four thousand years ago, the phenomenon seems to have grown more frequent and intense, and temple mounds in Peru were abandoned; in Vanuatu, a settlement at Teouma that had lasted for centuries went into decline. Degroot is careful to present these links as probable rather than proven, a caution worth keeping in an age that likes its climate parables neat.",
+        "The second lesson is sharper and more political. A drought is never evenly shared: when El Niño years brought famine to late nineteenth-century India under the British Raj, tens of millions died, while American wheat farmers did well out of the same disruption. In the case of Ming China, Degroot suggests, drought in the north and kinder rains in the Jurchen lands to the northeast may have helped tilt power towards the rising Manchu state. Read this way, climate does not so much cause catastrophe as expose, and often deepen, the inequalities already in place.",
+        "The third claim is the most provocative: El Niño as a global, forecastable menace is itself a twentieth-century invention. Cold War budgets for oceanography, the International Geophysical Year of 1957–58 and later networks of ocean buoys turned a regional anomaly into a planetary object, and the brutal event of 1982–83 made it a household word. By 1997, warnings from American agencies had spawned a media habit of blaming El Niño for almost everything.",
+        "None of this is a denial that the ocean matters. Degroot's point, reinforced by roughly 1.5°C of warming since the late nineteenth century, is that a hotter world amplifies every heatwave and downpour, which makes the social side of the story more decisive, not less. Whether the coming El Niño kills in large numbers will depend on grain reserves, aid and cooperation between rival powers, choices that no buoy can measure and no model can make for us."
+      ],
+      "glossary": [
+        {
+          "w": "devotional",
+          "en": "relating to religious worship or piety",
+          "zh": "宗教虔敬的"
+        },
+        {
+          "w": "hinge",
+          "en": "the point on which an argument or outcome turns",
+          "zh": "关键、枢纽"
+        },
+        {
+          "w": "slacken",
+          "en": "to become weaker, slower or less tight",
+          "zh": "减弱、放缓"
+        },
+        {
+          "w": "slosh",
+          "en": "(of liquid) to move about heavily and noisily in a mass",
+          "zh": "（液体）晃荡、涌动"
+        },
+        {
+          "w": "climate reconstruction",
+          "en": "an estimate of past climate built from proxies such as tree rings or sediments",
+          "zh": "古气候重建"
+        },
+        {
+          "w": "parable",
+          "en": "a simple story told to illustrate a moral lesson",
+          "zh": "寓言、喻世故事"
+        },
+        {
+          "w": "tilt power towards",
+          "en": "to shift the balance of advantage in someone's favour",
+          "zh": "使权力向……倾斜"
+        },
+        {
+          "w": "forecastable",
+          "en": "able to be predicted in advance",
+          "zh": "可预报的"
+        },
+        {
+          "w": "spawn",
+          "en": "to give rise to, often in large numbers",
+          "zh": "催生、引发"
+        },
+        {
+          "w": "amplify",
+          "en": "to make stronger or more intense",
+          "zh": "放大、加剧"
+        }
+      ],
+      "grammar": "Notice the participle clauses that open sentences: 'Writing as central and eastern Pacific waters warm…, he turns to the deep past' and 'Read this way, climate does not so much cause catastrophe as expose… the inequalities'. A present participle ('Writing') describes what the subject is doing at the same time; a past participle ('Read') has a passive sense and its understood subject must be the subject of the main clause, here 'climate', read as the essay suggests. The same sentence also uses 'not so much X as Y', which rejects a first description in favour of a more accurate one.",
+      "grammar_zh": "注意句首的分词短语：'Writing as … , he turns …' 用现在分词表示主语同时进行的动作；'Read this way, climate …' 用过去分词，带被动含义，其逻辑主语必须与主句主语一致（这里是 climate，“按这种方式理解的气候”）。同一句还用了 'not so much X as Y'，意为“与其说是X，不如说是Y”，用来纠正第一印象、给出更准确的说法。",
+      "questions": [
+        "Degroot treats El Niño as partly a human creation. What does he gain, and what might he risk, by stressing the social side over the physical one?",
+        "How does the history of famine under the British Raj support the idea that climate exposes existing inequalities rather than creating new ones?",
+        "Why might Degroot insist that the ancient links between El Niño and collapse are only 'probable'? What would be lost if historians told neater stories?"
+      ],
+      "sources": [
+        {
+          "title": "Dagomar Degroot, 'A colossal oscillation' (What can we learn from the past experience of El Niño?), Aeon, 23 November 2026",
+          "url": "https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino",
+          "license": "link only"
+        }
+      ]
+    }
+  ]
+}

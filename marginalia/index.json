@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-05T20:26:04+00:00",
+ "updated": "2026-12-06T05:20:01+00:00",
  "days": [
+  {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "i": 0,
+     "lang": "en",
+     "title": "The boy who arrives at Christmas",
+     "kind": "essay",
+     "level": "C2",
+     "hour": null
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "items": [
