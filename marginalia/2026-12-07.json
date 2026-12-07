@@ -41,6 +41,89 @@
       "sources": [
         {"title": "Rich Maroko, \"The Ballot Box and the Bargaining Table\", The Nation, 4 December 2026", "url": "https://www.thenation.com/article/politics/htc-new-york-organizing-elections/", "license": "link only"}
       ]
+    },
+    {
+      "lang": "en",
+      "level": "A2",
+      "kind": "story",
+      "section": "Diary",
+      "series": {
+        "name": "Mia's Diary",
+        "episode": 6
+      },
+      "title": "Mia's Diary 6: Cinnamon stars and a polar bear",
+      "dek": "Monday: the bookshop is planning a story evening, and Mia has to read aloud in English.",
+      "paragraphs": [
+        "Monday, 7 December 2026. I have opened seven little doors on my advent calendar, and I have eaten seven chocolates. I also have big news. On Thursday the bookshop is having its first winter story evening!",
+        "Helen told us this morning. “We're opening again at seven,” she said. “Sam is playing the guitar, and Mia is reading a story.” “Me?” I said. “In English?” “Of course,” said Helen. “Don't worry. You'll be great.”",
+        "I'm going to read the polar bear story. It is short, and I love the ending. I'm going to practise every evening. My first listener will be my teapot, because it never laughs.",
+        "I'm also going to bake cinnamon stars, like my mum's in Hamburg. After work I met Mr Patel on the stairs. “I want to bake on Wednesday,” I told him, “but I haven't got a baking tray.” “No problem,” he said. “I'll lend you mine.”",
+        "“Are you going to invite Biscuit on Thursday?” he asked. “Of course!” I said. “Will he be quiet?” Mr Patel thought for a long time. “No,” he said. “I think he's going to bark at the polar bear.”",
+        "I'm phoning Mum at eight, because I need her recipe. I know she will ask, “Are you eating well?” She always does. Then I'm going to read her my story, very slowly. Wish me luck, diary!"
+      ],
+      "paragraphs_zh": [
+        "2026年12月7日，星期一。我已经打开了降临节日历上的七扇小门，也吃掉了七颗巧克力。我还有一个大消息：星期四，书店要举办第一场冬日故事晚会！",
+        "今天早上海伦告诉了我们。“我们七点再开门，”她说，“萨姆弹吉他，米娅读一个故事。”“我？”我说，“用英语读？”“当然，”海伦说，“别担心，你会很棒的。”",
+        "我打算读那个北极熊的故事。它很短，我很喜欢结尾。我准备每天晚上都练习。我的第一个听众将是我的茶壶，因为它从来不会笑我。",
+        "我还打算烤肉桂星星饼干，就像我妈妈在汉堡做的那种。下班后，我在楼梯上遇到了帕特尔先生。“我想星期三烤饼干，”我告诉他，“可是我没有烤盘。”“没问题，”他说，“我把我的借给你。”",
+        "“星期四你要邀请饼干吗？”他问。“当然！”我说，“它会安静吗？”帕特尔先生想了很久。“不会，”他说，“我看它要对着北极熊汪汪叫。”",
+        "我八点要给妈妈打电话，因为我需要她的食谱。我知道她一定会问：“你有好好吃饭吗？”她每次都问。然后我要很慢很慢地把故事读给她听。日记，祝我好运吧！"
+      ],
+      "glossary": [
+        {
+          "w": "story evening",
+          "en": "an evening when people meet to listen to stories",
+          "zh": "故事晚会"
+        },
+        {
+          "w": "practise",
+          "en": "to do something many times so that you get better",
+          "zh": "练习"
+        },
+        {
+          "w": "cinnamon",
+          "en": "a sweet brown spice, often used in cakes and biscuits",
+          "zh": "肉桂"
+        },
+        {
+          "w": "baking tray",
+          "en": "a flat piece of metal that you put food on in the oven",
+          "zh": "烤盘"
+        },
+        {
+          "w": "lend",
+          "en": "to give something to someone for a short time",
+          "zh": "借给"
+        },
+        {
+          "w": "invite",
+          "en": "to ask someone to come to an event",
+          "zh": "邀请"
+        },
+        {
+          "w": "bark",
+          "en": "to make the loud, short sound that a dog makes",
+          "zh": "（狗）叫"
+        },
+        {
+          "w": "recipe",
+          "en": "a list of food and steps that tells you how to cook something",
+          "zh": "食谱"
+        }
+      ],
+      "grammar": "We can talk about the future in three ways. Use the present continuous for arrangements with a time: “I'm phoning Mum at eight.” Use going to for plans and intentions: “I'm going to read the polar bear story.” Use will for a decision made at that moment, a promise or a prediction: “I'll lend you mine.” “You'll be great.”",
+      "grammar_zh": "英语谈将来常用三种方式。现在进行时表示已经安排好、常带时间的事：“I'm phoning Mum at eight.”（我八点给妈妈打电话。）be going to 表示打算：“I'm going to read the polar bear story.”（我打算读北极熊的故事。）will 表示当场做的决定、承诺或预测：“I'll lend you mine.”（我把我的借给你吧。）汉语常用“要”“会”和时间词表示将来，动词不变；英语则要根据情况选择不同的动词形式。",
+      "questions": [
+        "What is Mia going to do on Thursday?",
+        "What does Mr Patel say he will lend Mia?",
+        "And you? What are you doing this weekend, and what are you going to do at the end of the year?"
+      ],
+      "sources": [],
+      "tags": [
+        "Bristol",
+        "story evening and baking",
+        "future: will / going to / present continuous"
+      ]
     }
   ]
 }
