@@ -250,6 +250,110 @@
         {"title": "Rigoberta Menchú Tum – Biographical (NobelPrize.org)", "url": "https://nobelprize.org/prizes/peace/1992/tum/biographical", "license": "link only"},
         {"title": "Rigoberta Menchú Tum – Facts (NobelPrize.org)", "url": "https://www.nobelprize.org/prizes/peace/1992/tum/facts/", "license": "link only"}
       ]
+    },
+    {
+      "lang": "pt",
+      "level": "A1",
+      "kind": "story",
+      "section": "Diário",
+      "series": {
+        "name": "O diário da Ana",
+        "episode": 18
+      },
+      "title": "Um bombeiro na livraria",
+      "dek": "Segunda-feira: um cliente alto de camiseta vermelha, um livro amarelo e uma profissão com árvores e gatos.",
+      "tags": [
+        "segunda-feira",
+        "estudos e profissão",
+        "perguntas",
+        "o senhor / a senhora"
+      ],
+      "paragraphs": [
+        "Segunda-feira, 7 de dezembro de 2026. Querido diário, em dezembro a livraria tem muitos clientes. Todo mundo quer presentes de Natal!",
+        "Às dez e quinze, entra um homem alto, com uma camiseta vermelha. — Bom dia! Vocês têm livros de gatos? — Temos, sim! Para quem é? — Para a minha filha. Ela tem seis anos.",
+        "— Quando é o aniversário dela? — Na quinta-feira, dia 10. — E o que o senhor faz? — Sou bombeiro. — Onde o senhor trabalha? — No quartel do centro.",
+        "Eu mostro um livro pequeno e amarelo: “Um gato na árvore”. O bombeiro ri: — Toda semana, eu subo numa árvore para ajudar um gato!",
+        "— Quanto custa? — Trinta e cinco reais. — Obrigado! Boa semana!",
+        "Às dez e meia da noite, eu volto da aula. — Tito, tem um bombeiro amigo dos gatos! O Tito olha para a árvore de Natal. Eu olho para o Tito. Ah, não! Boa noite, diário."
+      ],
+      "paragraphs_en": [
+        "Monday, 7 December 2026. Dear diary, in December the bookshop has lots of customers. Everybody wants Christmas presents!",
+        "At a quarter past ten, a tall man in a red T-shirt comes in. \"Good morning! Do you have books about cats?\" \"We do! Who is it for?\" \"For my daughter. She is six.\"",
+        "\"When is her birthday?\" \"On Thursday, the 10th.\" \"And what do you do, sir?\" \"I'm a firefighter.\" \"Where do you work?\" \"At the fire station in the centre.\"",
+        "I show him a small yellow book: \"A Cat in the Tree\". The firefighter laughs: \"Every week I climb a tree to help a cat!\"",
+        "\"How much is it?\" \"Thirty-five reais.\" \"Thank you! Have a good week!\"",
+        "At half past ten at night, I come back from class. \"Tito, there's a firefighter who is a friend of cats!\" Tito looks at the Christmas tree. I look at Tito. Oh, no! Good night, diary."
+      ],
+      "paragraphs_zh": [
+        "2026年12月7日，星期一。亲爱的日记，十二月书店里顾客很多。大家都想买圣诞礼物！",
+        "十点一刻，进来一个高个子男人，穿着一件红色T恤。“早上好！你们有关于猫的书吗？”“有！是给谁的？”“给我女儿。她六岁。”",
+        "“她的生日是哪天？”“星期四，10号。”“那您是做什么的？”“我是消防员。”“您在哪儿工作？”“在市中心的消防站。”",
+        "我给他看一本黄色的小书：《树上的猫》。消防员笑了：“我每个星期都要爬一次树，去帮一只猫！”",
+        "“多少钱？”“三十五雷亚尔。”“谢谢！祝你这周愉快！”",
+        "晚上十点半，我下课回家。“蒂托，有一个消防员，是猫的朋友！”蒂托看着圣诞树。我看着蒂托。哎呀，不好！晚安，日记。"
+      ],
+      "paragraphs_de": [
+        "Montag, 7. Dezember 2026. Liebes Tagebuch, im Dezember hat die Buchhandlung viele Kunden. Alle wollen Weihnachtsgeschenke!",
+        "Um Viertel nach zehn kommt ein großer Mann mit einem roten T-Shirt herein. „Guten Morgen! Haben Sie Bücher über Katzen?“ „Ja, haben wir! Für wen ist es?“ „Für meine Tochter. Sie ist sechs.“",
+        "„Wann hat sie Geburtstag?“ „Am Donnerstag, dem 10.“ „Und was machen Sie beruflich?“ „Ich bin Feuerwehrmann.“ „Wo arbeiten Sie?“ „In der Feuerwache im Zentrum.“",
+        "Ich zeige ihm ein kleines gelbes Buch: „Eine Katze im Baum“. Der Feuerwehrmann lacht: „Jede Woche klettere ich auf einen Baum, um einer Katze zu helfen!“",
+        "„Was kostet es?“ „Fünfunddreißig Reais.“ „Danke! Schöne Woche!“",
+        "Um halb elf abends komme ich vom Kurs zurück. „Tito, es gibt einen Feuerwehrmann, der ein Freund der Katzen ist!“ Tito schaut den Weihnachtsbaum an. Ich schaue Tito an. Oh nein! Gute Nacht, Tagebuch."
+      ],
+      "glossary": [
+        {
+          "w": "o cliente / a cliente",
+          "en": "customer",
+          "zh": "顾客",
+          "de": "der Kunde / die Kundin",
+          "pt": "A pessoa que compra numa loja ou numa livraria."
+        },
+        {
+          "w": "o presente",
+          "en": "present, gift",
+          "zh": "礼物",
+          "de": "das Geschenk",
+          "pt": "Uma coisa para outra pessoa, no aniversário ou no Natal."
+        },
+        {
+          "w": "o bombeiro / a bombeira",
+          "en": "firefighter",
+          "zh": "消防员",
+          "de": "der Feuerwehrmann / die Feuerwehrfrau",
+          "pt": "A profissão de quem apaga o fogo e ajuda as pessoas (e os gatos!)."
+        },
+        {
+          "w": "o quartel (de bombeiros)",
+          "en": "fire station",
+          "zh": "消防站",
+          "de": "die Feuerwache",
+          "pt": "A casa de trabalho dos bombeiros."
+        },
+        {
+          "w": "subir (eu subo)",
+          "en": "to climb, to go up",
+          "zh": "爬上，上去",
+          "de": "hinaufsteigen, klettern",
+          "pt": "Ir para cima: subir numa árvore, subir a escada."
+        },
+        {
+          "w": "o senhor / a senhora",
+          "en": "you (polite: sir / madam)",
+          "zh": "您（先生／女士）",
+          "de": "Sie (höflich)",
+          "pt": "“Você” com respeito, para pessoas que a gente não conhece ou pessoas mais velhas."
+        }
+      ],
+      "grammar": "To ask a stranger or an older person about their work, use o senhor / a senhora instead of você, with the same verb form: O que o senhor faz? Onde a senhora trabalha? The answer uses ser with no article before the job: Sou bombeiro. Sou vendedora.",
+      "grammar_zh": "问陌生人或长辈的职业时，用 o senhor（先生）/ a senhora（女士）代替 você，动词形式不变：O que o senhor faz?（您做什么工作？）Onde a senhora trabalha?（您在哪儿工作？）回答用 ser，职业前不加冠词：Sou bombeiro. Sou vendedora.",
+      "grammar_de": "Fremde oder ältere Menschen fragt man mit o senhor / a senhora statt você nach dem Beruf – die Verbform bleibt gleich: O que o senhor faz? (Was machen Sie beruflich?) Onde a senhora trabalha? (Wo arbeiten Sie?) In der Antwort steht ser ohne Artikel vor dem Beruf: Sou bombeiro. Sou vendedora.",
+      "grammar_pt": "Para perguntar a profissão de uma pessoa que a gente não conhece, use o senhor / a senhora no lugar de você. O verbo é igual: O que o senhor faz? Onde a senhora trabalha? Na resposta, não tem artigo antes da profissão: Sou bombeiro. Sou vendedora.",
+      "questions": [
+        "Qual é a profissão do homem alto? Onde ele trabalha?",
+        "Quando é o aniversário da filha dele? Quanto custa o livro?",
+        "E você? O que você faz? Onde você trabalha ou estuda?"
+      ],
+      "sources": []
     }
   ]
 }

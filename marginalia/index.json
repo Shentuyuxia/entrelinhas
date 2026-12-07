@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:43:13+00:00",
+ "updated": "2026-12-07T18:54:18+00:00",
  "days": [
   {
    "date": "2026-12-07",
@@ -34,6 +34,14 @@
      "title": "Rigoberta Menchú: una voz maya para el mundo",
      "kind": "feature",
      "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "Um bombeiro na livraria",
+     "kind": "story",
+     "level": "A1",
      "hour": null
     }
    ]
