@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:18:36+00:00",
+ "updated": "2026-12-07T16:43:13+00:00",
  "days": [
   {
    "date": "2026-12-07",
@@ -17,6 +17,22 @@
      "lang": "en",
      "title": "Mia's Diary 6: Cinnamon stars and a polar bear",
      "kind": "story",
+     "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En Tegucigalpa: ¿cuándo es tu cumpleaños?",
+     "kind": "dialogue",
+     "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "Rigoberta Menchú: una voz maya para el mundo",
+     "kind": "feature",
      "level": "A2",
      "hour": null
     }

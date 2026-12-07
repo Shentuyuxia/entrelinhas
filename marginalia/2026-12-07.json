@@ -124,6 +124,132 @@
         "story evening and baking",
         "future: will / going to / present continuous"
       ]
+    },
+    {
+      "lang": "es",
+      "level": "A1",
+      "kind": "dialogue",
+      "section": "Conversación",
+      "title": "En Tegucigalpa: ¿cuándo es tu cumpleaños?",
+      "dek": "Dos compañeras de un curso de cocina hablan de cumpleaños e invitaciones.",
+      "tags": ["Tegucigalpa", "small talk: cumpleaños", "las fechas"],
+      "paragraphs": [
+        "Karla: Hola, Anna. ¿Qué tal?",
+        "Anna: Muy bien, gracias. ¿Y tú?",
+        "Karla: ¡Feliz! Mi cumpleaños es el sábado.",
+        "Anna: ¿El sábado? ¿Qué fecha es?",
+        "Karla: Es el doce de diciembre. ¿Cuándo es tu cumpleaños?",
+        "Anna: Es el tres de mayo.",
+        "Karla: El sábado hago una fiesta en mi casa. ¿Quieres venir?",
+        "Anna: ¡Sí, con mucho gusto! ¿A qué hora?",
+        "Karla: A las seis de la tarde.",
+        "Anna: Perfecto. ¿Llevo algo?",
+        "Karla: No, nada. Solo tienes que venir con hambre.",
+        "Anna: ¡Eso es muy fácil! Nos vemos el sábado.",
+        "Dato curioso: en Honduras, a un niño o una niña también le dicen «cipote» o «cipota»."
+      ],
+      "paragraphs_en": [
+        "Karla: Hi, Anna. How are you?",
+        "Anna: Very well, thanks. And you?",
+        "Karla: Happy! My birthday is on Saturday.",
+        "Anna: On Saturday? What date is that?",
+        "Karla: It's the twelfth of December. When is your birthday?",
+        "Anna: It's the third of May.",
+        "Karla: On Saturday I'm having a party at my place. Do you want to come?",
+        "Anna: Yes, I'd love to! What time?",
+        "Karla: At six in the evening.",
+        "Anna: Perfect. Shall I bring something?",
+        "Karla: No, nothing. You just have to come hungry.",
+        "Anna: That's very easy! See you on Saturday.",
+        "Fun fact: in Honduras, a boy or girl is also called a “cipote” or “cipota”."
+      ],
+      "paragraphs_de": [
+        "Karla: Hallo, Anna. Wie geht's?",
+        "Anna: Sehr gut, danke. Und dir?",
+        "Karla: Ich freue mich! Am Samstag habe ich Geburtstag.",
+        "Anna: Am Samstag? Welches Datum ist das?",
+        "Karla: Der zwölfte Dezember. Wann hast du Geburtstag?",
+        "Anna: Am dritten Mai.",
+        "Karla: Am Samstag mache ich eine Party bei mir zu Hause. Willst du kommen?",
+        "Anna: Ja, sehr gern! Um wie viel Uhr?",
+        "Karla: Um sechs Uhr abends.",
+        "Anna: Perfekt. Soll ich etwas mitbringen?",
+        "Karla: Nein, nichts. Du musst nur mit Hunger kommen.",
+        "Anna: Das ist ganz leicht! Bis Samstag.",
+        "Schon gewusst? In Honduras nennt man einen Jungen oder ein Mädchen auch „cipote“ oder „cipota“."
+      ],
+      "glossary": [
+        {"w": "el cumpleaños", "en": "birthday", "de": "der Geburtstag"},
+        {"w": "la fecha", "en": "date (calendar)", "de": "das Datum"},
+        {"w": "¿Cuándo?", "en": "when?", "de": "wann?"},
+        {"w": "la fiesta", "en": "party", "de": "die Party, das Fest"},
+        {"w": "¿Quieres venir?", "en": "Do you want to come?", "de": "Willst du kommen?"},
+        {"w": "con mucho gusto", "en": "with pleasure, I'd love to", "de": "sehr gern"},
+        {"w": "¿Llevo algo?", "en": "Shall I bring something?", "de": "Soll ich etwas mitbringen?"},
+        {"w": "Nos vemos", "en": "See you", "de": "Bis dann"}
+      ],
+      "grammar": "To give a date, use es + el + number + de + month: “Es el doce de diciembre.” Unlike English, you use normal numbers (doce, not “twelfth”); only the first day is often called el primero. Months start with a small letter, and el + day means “on”: “el sábado”.",
+      "grammar_de": "Für ein Datum sagt man es + el + Zahl + de + Monat: „Es el doce de diciembre.“ Anders als im Deutschen benutzt man normale Zahlen (doce, nicht „zwölfte“); nur der Monatserste heißt oft el primero. Monate schreibt man klein, und el + Wochentag bedeutet „am“: „el sábado“.",
+      "questions": [
+        "¿Cuándo es el cumpleaños de Karla?",
+        "¿A qué hora es la fiesta?",
+        "¿Y tú? ¿Cuándo es tu cumpleaños y cómo lo celebras?"
+      ],
+      "sources": []
+    },
+    {
+      "lang": "es",
+      "level": "A2",
+      "kind": "feature",
+      "section": "Mujeres y feminismo",
+      "title": "Rigoberta Menchú: una voz maya para el mundo",
+      "dek": "La guatemalteca que recibió el Premio Nobel de la Paz en 1992.",
+      "tags": ["Guatemala", "mujeres y derechos indígenas", "después de + infinitivo"],
+      "paragraphs": [
+        "Rigoberta Menchú Tum nació en 1959 en Chimel, un pueblo de Guatemala. Su familia era maya, campesina y pobre. En casa hablaba quiché, una de las lenguas mayas del país.",
+        "De niña, Rigoberta ayudaba a su familia en el campo. A veces todos viajaban a la costa del Pacífico para recoger café en grandes fincas. El trabajo era muy duro.",
+        "Cuando era joven, empezó a luchar por los derechos de los campesinos, de los pueblos indígenas y de las mujeres. Aprendió español por su cuenta. Así podía hablar con más personas y defender a su comunidad.",
+        "En esos años, Guatemala vivía una guerra interna muy violenta, y Rigoberta perdió a varios miembros de su familia. En 1981 tuvo que huir a México. Desde allí, siguió contando al mundo lo que pasaba en su país.",
+        "En 1992 recibió el Premio Nobel de la Paz por su trabajo por la justicia social y el respeto a los pueblos indígenas. Después de recibir el premio, siguió trabajando por esas ideas.",
+        "Dato curioso: cada 10 de diciembre se celebra el Día de los Derechos Humanos, y ese día se entrega el Premio Nobel de la Paz en Oslo."
+      ],
+      "paragraphs_en": [
+        "Rigoberta Menchú Tum was born in 1959 in Chimel, a village in Guatemala. Her family was Maya, a poor farming family. At home she spoke Quiché, one of the country's Mayan languages.",
+        "As a girl, Rigoberta helped her family in the fields. Sometimes they all travelled to the Pacific coast to pick coffee on large plantations. The work was very hard.",
+        "When she was young, she began to fight for the rights of farm workers, Indigenous peoples and women. She taught herself Spanish. That way she could talk to more people and defend her community.",
+        "In those years Guatemala was living through a very violent internal war, and Rigoberta lost several members of her family. In 1981 she had to flee to Mexico. From there, she kept telling the world what was happening in her country.",
+        "In 1992 she received the Nobel Peace Prize for her work for social justice and respect for Indigenous peoples. After receiving the prize, she went on working for those ideas.",
+        "Fun fact: Human Rights Day is celebrated every 10 December, and on that day the Nobel Peace Prize is presented in Oslo."
+      ],
+      "paragraphs_de": [
+        "Rigoberta Menchú Tum wurde 1959 in Chimel geboren, einem Dorf in Guatemala. Ihre Familie war eine arme Maya-Bauernfamilie. Zu Hause sprach sie Quiché, eine der Maya-Sprachen des Landes.",
+        "Als Kind half Rigoberta ihrer Familie auf dem Feld. Manchmal fuhren alle an die Pazifikküste, um auf großen Plantagen Kaffee zu ernten. Die Arbeit war sehr hart.",
+        "Als junge Frau begann sie, für die Rechte der Landarbeiter, der indigenen Völker und der Frauen zu kämpfen. Spanisch brachte sie sich selbst bei. So konnte sie mit mehr Menschen sprechen und ihre Gemeinschaft verteidigen.",
+        "In diesen Jahren herrschte in Guatemala ein sehr gewaltsamer Bürgerkrieg, und Rigoberta verlor mehrere Mitglieder ihrer Familie. 1981 musste sie nach Mexiko fliehen. Von dort aus erzählte sie der Welt weiter, was in ihrem Land geschah.",
+        "1992 erhielt sie den Friedensnobelpreis für ihren Einsatz für soziale Gerechtigkeit und Respekt gegenüber den indigenen Völkern. Nachdem sie den Preis erhalten hatte, setzte sie sich weiter für diese Ideen ein.",
+        "Schon gewusst? Jedes Jahr am 10. Dezember ist der Tag der Menschenrechte, und an diesem Tag wird in Oslo der Friedensnobelpreis verliehen."
+      ],
+      "glossary": [
+        {"w": "el pueblo", "en": "village; also: a people", "de": "das Dorf; auch: das Volk"},
+        {"w": "campesina", "en": "rural, farming (person who works the land)", "de": "bäuerlich, die Bäuerin"},
+        {"w": "recoger", "en": "to pick, to harvest", "de": "pflücken, ernten"},
+        {"w": "la finca", "en": "farm, plantation", "de": "die Farm, die Plantage"},
+        {"w": "luchar por", "en": "to fight for", "de": "kämpfen für"},
+        {"w": "los derechos", "en": "rights", "de": "die Rechte"},
+        {"w": "por su cuenta", "en": "on her own", "de": "auf eigene Faust, selbstständig"},
+        {"w": "huir", "en": "to flee", "de": "fliehen"}
+      ],
+      "grammar": "Después de + infinitive means “after doing something”: “Después de recibir el premio, siguió trabajando.” The verb after de stays in the infinitive, and the main verb shows the time. The opposite is antes de + infinitive (“before doing”).",
+      "grammar_de": "Después de + Infinitiv bedeutet „nachdem man etwas getan hat“: „Después de recibir el premio, siguió trabajando.“ Das Verb nach de bleibt im Infinitiv, die Zeit erkennt man am Hauptverb. Das Gegenteil ist antes de + Infinitiv („bevor man etwas tut“).",
+      "questions": [
+        "¿Qué lengua hablaba Rigoberta en casa?",
+        "¿Por qué aprendió español?",
+        "¿Y tú? ¿Qué derecho es muy importante para ti? ¿Por qué?"
+      ],
+      "sources": [
+        {"title": "Rigoberta Menchú Tum – Biographical (NobelPrize.org)", "url": "https://nobelprize.org/prizes/peace/1992/tum/biographical", "license": "link only"},
+        {"title": "Rigoberta Menchú Tum – Facts (NobelPrize.org)", "url": "https://www.nobelprize.org/prizes/peace/1992/tum/facts/", "license": "link only"}
+      ]
     }
   ]
 }
