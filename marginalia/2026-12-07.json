@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-07",
+  "createdBy": "claude",
+  "items": [
+    {
+      "lang": "en",
+      "level": "C2",
+      "kind": "essay",
+      "section": "Society & Political Economy",
+      "title": "Four hours off to vote",
+      "dek": "A New York hotel union argues that the picket line and the polling station are one battlefield. Its president's case says a good deal about where organised labour thinks its leverage now lies.",
+      "tags": ["labour & unions", "The Nation", "New York", "it is one thing … another"],
+      "paragraphs": [
+        "On Election Day this autumn, a room attendant named Pema Dhesto left her shift at a hotel in Midtown Manhattan early, travelled home to Queens and cast a ballot for the first time in her life. The hours she was away were paid, because her union contract now says they must be. Rich Maroko, president of the Hotel and Gaming Trades Council, opens his recent essay in The Nation with her story, and the choice is deliberate: in a single afternoon it compresses the argument he wants to make, that bargaining power and political power are not two things but one.",
+        "The contract in question, which the union says covers some 40,000 workers, was settled in May across the city's hotel industry. By Maroko's account it delivered the largest raises in the union's history, a path for room attendants to earn six figures before it expires, new funds for childcare and housing, fully paid parental leave, family health coverage, a pension and protections against the replacement of jobs by artificial intelligence. It also guarantees members up to four hours of paid time to vote in every local, state and federal election. These are a union leader's own figures, and they read partly as a victory lap; but the list is revealing about what a strong service-sector union now treats as bread-and-butter demands.",
+        "Maroko sets that settlement against the backdrop of the midterms, which he calls the most expensive in American history. He cites Americans for Tax Fairness for the estimate that a small number of billionaire families poured at least 1.7 billion dollars into the races, and he names Elon Musk as one of the largest individual spenders. His claim is that this money largely failed to buy the outcome its donors wanted, and that door-knocking and conversations between neighbours did the work instead. That is an interpretation, not a measurement, and it would take far more than one essay to establish; yet it captures a mood on the labour left after an election that Democrats won.",
+        "The more interesting part of the argument is mechanical rather than triumphal. It is one thing to say that workers should vote; it is another to show how the statute book feeds back into the bargaining table. Maroko points to New York's decision to raise the maximum weekly unemployment benefit from 504 dollars, roughly a third of a room attendant's pay, to 869 dollars, and to halve the waiting period before striking workers can claim it. He also mentions a city law obliging hotels to warn guests in advance of a strike and to refund those who would rather not cross a picket line. Each measure makes a walkout cheaper for workers and costlier for employers, and therefore makes the threat of one more credible.",
+        "Seen this way, the union's political work is not a distraction from industrial action but a precondition for it. Members phone-bank and canvass for sympathetic candidates, those candidates pass laws that strengthen the hand of strikers, and the strengthened hand wins contracts that, among other things, pay people to go and vote. Labour historians will recognise an old idea here, closer to European social democracy than to the narrow business unionism that long dominated American labour, in which the union treats the state as terrain to be contested rather than a referee to be avoided.",
+        "The essay is, of course, an advocate's brief, and it leaves the harder questions unasked. A hospitality union in a dense, unionised city with a sympathetic legislature enjoys advantages that warehouse workers in a hostile state do not, and a feedback loop that works in Albany may stall elsewhere. Still, its core proposition deserves attention beyond New York: when wages are set as much in legislatures as in negotiating rooms, the line between a voter and a striker is thinner than either party to the bargain has usually admitted."
+      ],
+      "glossary": [
+        {"w": "bread-and-butter demands", "en": "basic, practical demands that concern people's everyday livelihood", "zh": "关乎生计的基本诉求"},
+        {"w": "victory lap", "en": "a public display of celebration after a success, sometimes seen as self-congratulatory", "zh": "庆功表演；自我庆祝"},
+        {"w": "against the backdrop of", "en": "in the context or setting of a wider situation", "zh": "在……的背景下"},
+        {"w": "statute book", "en": "the body of laws passed by a legislature", "zh": "成文法；法典"},
+        {"w": "walkout", "en": "a strike in which workers leave their workplace together in protest", "zh": "罢工；集体离岗"},
+        {"w": "credible threat", "en": "a warning that the other side believes will really be carried out", "zh": "可信的威胁"},
+        {"w": "precondition", "en": "something that must exist before something else can happen", "zh": "先决条件"},
+        {"w": "business unionism", "en": "a model of trade unionism focused narrowly on wages and contracts rather than wider political goals", "zh": "经济工会主义（只重劳资谈判）"},
+        {"w": "terrain to be contested", "en": "an arena over which rival forces compete for control", "zh": "需要争夺的阵地"},
+        {"w": "advocate's brief", "en": "a one-sided argument made in support of a cause, like a lawyer's case", "zh": "辩护性陈述；一方之词"},
+        {"w": "feedback loop", "en": "a process in which the results of an action reinforce or change the action itself", "zh": "反馈循环"}
+      ],
+      "grammar": "Paragraph four turns on the frame 'It is one thing to X; it is another to Y'. The pattern concedes that X is easy or obvious and then signals that Y is the harder, more significant task, so the reader's attention shifts to the second clause. It is typical of analytical prose and often appears with 'quite another' for extra emphasis.",
+      "grammar_zh": "第四段使用了“It is one thing to X; it is another to Y”的框架。它先承认X比较容易或显而易见，再表明Y才是更难、更重要的事，从而把读者的注意力引向后半句。这是分析性文章的常见写法，也常写成“quite another”以加强语气。",
+      "questions": [
+        "Why does the author treat the unemployment-benefit changes as more revealing than the midterm spending figures?",
+        "Which conditions in New York might make the union's 'feedback loop' hard to reproduce in other places or industries?",
+        "Is paid time to vote best understood as a workplace benefit or as a political demand? Argue one side."
+      ],
+      "sources": [
+        {"title": "Rich Maroko, \"The Ballot Box and the Bargaining Table\", The Nation, 4 December 2026", "url": "https://www.thenation.com/article/politics/htc-new-york-organizing-elections/", "license": "link only"}
+      ]
+    }
+  ]
+}
