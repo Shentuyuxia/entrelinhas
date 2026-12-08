@@ -205,6 +205,241 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "es",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En una lavandería de Arequipa: ¿para cuándo está lista?",
+   "dek": "Lena viaja por Perú y necesita ropa limpia antes de salir de excursión.",
+   "tags": [
+    "Arequipa",
+    "en la lavandería",
+    "por y para"
+   ],
+   "paragraphs": [
+    "Lena: Buenos días. Quisiera lavar esta ropa, por favor.",
+    "Don Julio: Claro que sí, señorita. Vamos a pesarla… Son tres kilos.",
+    "Lena: ¿Cuánto cuesta el servicio?",
+    "Don Julio: Cobramos seis soles por kilo. En total son dieciocho soles.",
+    "Lena: Está bien. ¿Para cuándo está lista?",
+    "Don Julio: Para mañana por la tarde. ¿Le parece bien?",
+    "Lena: Uy, mañana salgo para el Cañón del Colca muy temprano. ¿Podría ser hoy?",
+    "Don Julio: Hoy a las siete, pero el servicio rápido cuesta cinco soles más.",
+    "Lena: Perfecto. ¿Puedo pagar con tarjeta?",
+    "Don Julio: Solo en efectivo o con el celular, disculpe.",
+    "Lena: No hay problema, tengo efectivo. ¿Hasta qué hora están abiertos?",
+    "Don Julio: Hasta las ocho. Aquí tiene su boleta. ¿A nombre de quién la pongo?",
+    "Lena: A nombre de Lena. Muchas gracias por la ayuda.",
+    "Don Julio: De nada. ¡Que le vaya bien!",
+    "Dato curioso: a Arequipa la llaman «la Ciudad Blanca», y muchos de sus edificios antiguos son de sillar, una piedra volcánica clara."
+   ],
+   "paragraphs_en": [
+    "Lena: Good morning. I'd like to have these clothes washed, please.",
+    "Don Julio: Of course, miss. Let's weigh it… That's three kilos.",
+    "Lena: How much does the service cost?",
+    "Don Julio: We charge six soles per kilo. That's eighteen soles in total.",
+    "Lena: That's fine. When will it be ready?",
+    "Don Julio: By tomorrow afternoon. Is that all right with you?",
+    "Lena: Oh, tomorrow I'm leaving for the Colca Canyon very early. Could it be today?",
+    "Don Julio: Today at seven, but the express service costs five soles more.",
+    "Lena: Perfect. Can I pay by card?",
+    "Don Julio: Only cash or by phone, sorry.",
+    "Lena: No problem, I have cash. How late are you open?",
+    "Don Julio: Until eight. Here's your receipt. What name shall I put on it?",
+    "Lena: Under Lena. Thank you very much for your help.",
+    "Don Julio: You're welcome. Have a good one!",
+    "Fun fact: Arequipa is called “the White City”, and many of its old buildings are made of sillar, a light-coloured volcanic stone."
+   ],
+   "paragraphs_de": [
+    "Lena: Guten Morgen. Ich möchte bitte diese Wäsche waschen lassen.",
+    "Don Julio: Aber sicher. Wir wiegen sie mal … Das sind drei Kilo.",
+    "Lena: Wie viel kostet der Service?",
+    "Don Julio: Wir nehmen sechs Soles pro Kilo. Insgesamt sind es achtzehn Soles.",
+    "Lena: In Ordnung. Bis wann ist sie fertig?",
+    "Don Julio: Bis morgen Nachmittag. Passt Ihnen das?",
+    "Lena: Oh, morgen fahre ich sehr früh zum Colca-Canyon. Ginge es auch heute?",
+    "Don Julio: Heute um sieben, aber der Expressservice kostet fünf Soles mehr.",
+    "Lena: Perfekt. Kann ich mit Karte zahlen?",
+    "Don Julio: Nur bar oder mit dem Handy, tut mir leid.",
+    "Lena: Kein Problem, ich habe Bargeld. Bis wann haben Sie geöffnet?",
+    "Don Julio: Bis acht. Hier ist Ihr Beleg. Auf welchen Namen?",
+    "Lena: Auf Lena. Vielen Dank für die Hilfe.",
+    "Don Julio: Gern geschehen. Alles Gute!",
+    "Wissenswertes: Arequipa wird „die weiße Stadt“ genannt, und viele ihrer alten Gebäude bestehen aus Sillar, einem hellen Vulkangestein."
+   ],
+   "glossary": [
+    {
+     "w": "la lavandería",
+     "en": "laundry, laundrette",
+     "de": "die Wäscherei"
+    },
+    {
+     "w": "la ropa",
+     "en": "clothes",
+     "de": "die Kleidung, die Wäsche"
+    },
+    {
+     "w": "pesar",
+     "en": "to weigh",
+     "de": "wiegen"
+    },
+    {
+     "w": "cobrar",
+     "en": "to charge",
+     "de": "berechnen, kassieren"
+    },
+    {
+     "w": "listo / lista",
+     "en": "ready",
+     "de": "fertig"
+    },
+    {
+     "w": "el efectivo",
+     "en": "cash",
+     "de": "das Bargeld"
+    },
+    {
+     "w": "la boleta",
+     "en": "receipt (Peru, Chile); elsewhere: el recibo",
+     "de": "der Kassenzettel, der Beleg"
+    },
+    {
+     "w": "¡Que le vaya bien!",
+     "en": "all the best, have a good one",
+     "de": "Alles Gute!, Mach's gut!"
+    }
+   ],
+   "grammar": "Para or por? Use para for a deadline or a destination: “Para mañana”, “salgo para el Cañón del Colca”. Use por for a price per unit, a part of the day and the reason for thanks: “seis soles por kilo”, “por la tarde”, “gracias por la ayuda”.",
+   "grammar_de": "Para oder por? Para steht bei einer Frist oder einem Ziel: „Para mañana“, „salgo para el Cañón del Colca“. Por steht beim Preis pro Einheit, bei Tageszeiten und beim Grund für einen Dank: „seis soles por kilo“, „por la tarde“, „gracias por la ayuda“.",
+   "questions": [
+    "¿Cuánto paga Lena si quiere la ropa hoy?",
+    "¿Por qué necesita la ropa tan pronto?",
+    "¿Y tú? ¿Dónde lavas tu ropa y qué día lo haces?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Cultura",
+   "title": "Las posadas: nueve noches para abrir la puerta",
+   "dek": "Antes de Navidad, México canta, rompe piñatas y bebe ponche caliente.",
+   "tags": [
+    "México",
+    "posadas navideñas",
+    "seguir + gerundio"
+   ],
+   "paragraphs": [
+    "En México, la Navidad no empieza el 24 de diciembre. Del 16 al 24 se celebran las posadas: nueve noches de fiesta en casas, calles, iglesias y barrios. La palabra «posada» significa un lugar donde alguien puede pasar la noche.",
+    "La fiesta recuerda el viaje de María y José, que buscaban un sitio para dormir antes del nacimiento de Jesús. Por eso los invitados se dividen en dos grupos. Unos se quedan fuera y piden posada cantando; otros contestan desde dentro y, al principio, dicen que no. Al final se abre la puerta y todos entran juntos.",
+    "La tradición tomó forma en el siglo XVI, sobre todo en Acolman, un pueblo del Estado de México. Los frailes españoles usaban las posadas para enseñar la religión católica. En diciembre, los mexicas ya celebraban fiestas dedicadas a Huitzilopochtli, y con el tiempo se mezclaron costumbres de los dos mundos.",
+    "Después de cantar llega la parte que esperan los niños: la piñata. La más clásica tiene forma de estrella con siete picos, que representan los siete pecados capitales. Con los ojos tapados y un palo en la mano, cada persona intenta romperla mientras los demás gritan: «¡Arriba!», «¡A la izquierda!». Cuando por fin se rompe, caen frutas y dulces. Entonces todos corren a recoger lo que pueden.",
+    "También se come y se bebe. El ponche es una bebida caliente de frutas, por ejemplo guayaba, manzana y tejocote, con caña de azúcar y canela. Los adultos a veces le ponen «piquete», es decir, un poco de alcohol. Además, hay tamales y buñuelos, y los invitados reciben una bolsita con mandarinas, cacahuates y dulces.",
+    "En las grandes ciudades, algunas familias ya no organizan las nueve noches, porque cuesta dinero y no siempre se conoce a los vecinos. En muchos pueblos, en cambio, las calles se siguen llenando de gente. Si alguien te invita a una posada, lleva algo para compartir y prepárate para cantar, aunque no conozcas la letra.",
+    "Dato curioso: en México, «aguinaldo» puede ser la bolsita de dulces de la posada, pero también el dinero extra que la ley obliga a pagar a los trabajadores antes del 20 de diciembre."
+   ],
+   "paragraphs_en": [
+    "In Mexico, Christmas doesn't start on 24 December. From the 16th to the 24th people celebrate the posadas: nine nights of festivities in homes, streets, churches and neighbourhoods. The word “posada” means a place where someone can spend the night.",
+    "The celebration recalls the journey of Mary and Joseph, who were looking for a place to sleep before the birth of Jesus. That's why the guests split into two groups. One stays outside and asks for shelter in song; the other answers from inside and at first says no. In the end the door opens and everyone goes in together.",
+    "The tradition took shape in the 16th century, especially in Acolman, a town in the State of Mexico. Spanish friars used the posadas to teach the Catholic religion. The Mexica already held December festivals dedicated to Huitzilopochtli, and over time customs from both worlds blended.",
+    "After the singing comes the part the children are waiting for: the piñata. The most classic one is shaped like a star with seven points, which stand for the seven deadly sins. Blindfolded and holding a stick, each person tries to break it while the others shout: “Up!”, “To the left!”. When it finally breaks, fruit and sweets fall out. Then everyone rushes to grab what they can.",
+    "There's food and drink too. Ponche is a hot fruit drink made with, for example, guava, apple and tejocote (Mexican hawthorn), plus sugar cane and cinnamon. Adults sometimes add “piquete”, that is, a little alcohol. There are also tamales and buñuelos (fried dough), and guests get a little bag with mandarins, peanuts and sweets.",
+    "In big cities, some families no longer organise all nine nights, because it costs money and people don't always know their neighbours. In many small towns, however, the streets still fill with people. If someone invites you to a posada, bring something to share and be ready to sing, even if you don't know the words.",
+    "Fun fact: in Mexico, “aguinaldo” can be the little bag of sweets at a posada, but also the extra money that by law must be paid to employees before 20 December."
+   ],
+   "paragraphs_de": [
+    "In Mexiko beginnt Weihnachten nicht erst am 24. Dezember. Vom 16. bis zum 24. werden die Posadas gefeiert: neun Festabende in Häusern, Straßen, Kirchen und Vierteln. Das Wort „posada“ bedeutet eine Herberge, also ein Ort, an dem man übernachten kann.",
+    "Das Fest erinnert an die Reise von Maria und Josef, die vor der Geburt Jesu einen Schlafplatz suchten. Deshalb teilen sich die Gäste in zwei Gruppen. Die einen bleiben draußen und bitten singend um Herberge; die anderen antworten von drinnen und sagen zuerst Nein. Am Ende geht die Tür auf, und alle gehen gemeinsam hinein.",
+    "Der Brauch entstand im 16. Jahrhundert, vor allem in Acolman, einem Ort im Bundesstaat México. Spanische Mönche nutzten die Posadas, um den katholischen Glauben zu lehren. Die Mexica feierten im Dezember schon Feste für Huitzilopochtli, und mit der Zeit vermischten sich die Bräuche beider Welten.",
+    "Nach dem Singen kommt der Teil, auf den die Kinder warten: die Piñata. Die klassischste hat die Form eines Sterns mit sieben Zacken, die für die sieben Todsünden stehen. Mit verbundenen Augen und einem Stock in der Hand versucht jede Person, sie zu zerschlagen, während die anderen rufen: „Höher!“, „Nach links!“. Wenn sie endlich zerbricht, fallen Früchte und Süßigkeiten heraus. Dann stürzen sich alle darauf und sammeln ein, was sie können.",
+    "Gegessen und getrunken wird auch. Ponche ist ein heißes Fruchtgetränk, zum Beispiel mit Guave, Apfel und Tejocote (mexikanischem Weißdorn), dazu Zuckerrohr und Zimt. Erwachsene geben manchmal einen „piquete“ hinein, also einen Schuss Alkohol. Außerdem gibt es Tamales und Buñuelos (frittiertes Gebäck), und die Gäste bekommen ein Tütchen mit Mandarinen, Erdnüssen und Süßigkeiten.",
+    "In den großen Städten organisieren manche Familien nicht mehr alle neun Abende, weil es Geld kostet und man die Nachbarn nicht immer kennt. In vielen Dörfern dagegen füllen sich die Straßen weiterhin mit Menschen. Wenn dich jemand zu einer Posada einlädt, bring etwas zum Teilen mit und mach dich aufs Singen gefasst, auch wenn du den Text nicht kennst.",
+    "Wissenswertes: In Mexiko kann „aguinaldo“ das Süßigkeitentütchen der Posada sein, aber auch das Weihnachtsgeld, das Beschäftigten laut Gesetz vor dem 20. Dezember gezahlt werden muss."
+   ],
+   "glossary": [
+    {
+     "w": "la posada",
+     "en": "lodging, inn; also this December celebration",
+     "de": "die Herberge; auch das Adventsfest"
+    },
+    {
+     "w": "pedir posada",
+     "en": "to ask for shelter",
+     "de": "um Herberge bitten"
+    },
+    {
+     "w": "el nacimiento",
+     "en": "birth; also a nativity scene",
+     "de": "die Geburt; auch die Krippe"
+    },
+    {
+     "w": "el fraile",
+     "en": "friar",
+     "de": "der Mönch"
+    },
+    {
+     "w": "mezclarse",
+     "en": "to mix, to blend",
+     "de": "sich vermischen"
+    },
+    {
+     "w": "el pico",
+     "en": "point, spike",
+     "de": "die Zacke"
+    },
+    {
+     "w": "con los ojos tapados",
+     "en": "blindfolded",
+     "de": "mit verbundenen Augen"
+    },
+    {
+     "w": "el palo",
+     "en": "stick",
+     "de": "der Stock"
+    },
+    {
+     "w": "la caña de azúcar",
+     "en": "sugar cane",
+     "de": "das Zuckerrohr"
+    },
+    {
+     "w": "el cacahuate",
+     "en": "peanut (Mexico); elsewhere: el maní",
+     "de": "die Erdnuss"
+    },
+    {
+     "w": "en cambio",
+     "en": "on the other hand, however",
+     "de": "dagegen"
+    },
+    {
+     "w": "la letra",
+     "en": "lyrics; also: letter of the alphabet",
+     "de": "der Liedtext; auch: der Buchstabe"
+    }
+   ],
+   "grammar": "Seguir + gerundio says that something continues, like English “still” or “keep …ing”: “las calles se siguen llenando de gente” (the streets still fill with people). Seguir is stem-changing (sigo, sigues, sigue, seguimos, siguen), and the gerund ends in -ando or -iendo: Sigo estudiando español.",
+   "grammar_de": "Seguir + gerundio drückt aus, dass etwas weiterhin geschieht, wie „immer noch“ oder „weiterhin“: „las calles se siguen llenando de gente“ (die Straßen füllen sich weiterhin mit Menschen). Seguir wechselt den Stammvokal (sigo, sigues, sigue, seguimos, siguen), und das Gerundium endet auf -ando oder -iendo: Sigo estudiando español.",
+   "questions": [
+    "¿Qué hacen los dos grupos antes de entrar en la casa?",
+    "¿Por qué en algunas ciudades ya no se celebran las nueve noches?",
+    "¿Y tú? ¿Qué tradición de diciembre sigues celebrando con tu familia o tus amigos?"
+   ],
+   "sources": [
+    {
+     "title": "UNAM Global: Posadas mexicanas, origen e historia",
+     "url": "https://unamglobal.unam.mx/global_revista/posadas-mexicanas-origen-historia/",
+     "license": "link only"
+    },
+    {
+     "title": "Chilango: Posadas mexicanas, origen y qué necesitas",
+     "url": "https://www.chilango.com/que-hacer/posadas-mexicanas-origen-que-necesitas/",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }

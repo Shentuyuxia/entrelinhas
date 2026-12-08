@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:54:13+00:00",
+ "updated": "2026-12-08T16:43:25+00:00",
  "days": [
   {
    "date": "2026-12-08",
@@ -18,6 +18,22 @@
      "title": "Eine Stunde Stille, bitte",
      "kind": "feature",
      "level": "C1",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En una lavandería de Arequipa: ¿para cuándo está lista?",
+     "kind": "dialogue",
+     "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "Las posadas: nueve noches para abrir la puerta",
+     "kind": "feature",
+     "level": "B1",
      "hour": null
     }
    ]
