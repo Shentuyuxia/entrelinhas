@@ -97,6 +97,114 @@
     "And you? Have you ever got a time or a date wrong? What happened?"
    ],
    "sources": []
+  },
+  {
+   "lang": "de",
+   "level": "C1",
+   "kind": "feature",
+   "section": "Bücher & Lesen",
+   "title": "Eine Stunde Stille, bitte",
+   "dek": "Im Silent Book Club treffen sich Fremde, um gemeinsam zu lesen – jede für sich, ohne Pflichtlektüre und ohne Smalltalk. Warum ausgerechnet das gesellig macht.",
+   "tags": [
+    "Lesen",
+    "Hamburg",
+    "Bibliotheken",
+    "unpersönliches Passiv"
+   ],
+   "paragraphs": [
+    "Ein Lesekreis, in dem niemand über dasselbe Buch reden muss? Klingt erst einmal wie ein Widerspruch. Doch genau das ist die Idee des Silent Book Club: Man kommt zusammen, jede bringt mit, was sie gerade liest, und dann wird eine Stunde lang geschwiegen. Das Konzept stammt aus den USA, das erste Treffen fand 2012 in San Francisco statt – und zwar, wie es heißt, in einer Bar.",
+    "Inzwischen hat sich die Sache weit herumgesprochen. Nach Angaben der Organisation gibt es weltweit fast 2000 Ortsgruppen, die von Freiwilligen geleitet werden. Auch in Deutschland wird in Cafés, Plattenläden und vor allem in Stadtbibliotheken gemeinsam geschwiegen. Der Slogan des Clubs bringt das Programm auf den Punkt: keine Hausaufgaben, kein Smalltalk, nur Lesen mit Freunden.",
+    "Wie so ein Abend abläuft, beschreibt Karl Ludger Menke, der seit 2023 einmal im Monat einen Silent Book Club in einer Hamburger Bücherhalle leitet, auf seinem Blog „Nachtbibliothek“. Zuerst gibt es Tee, dann stellt sich jeder kurz vor und erzählt, welches Buch er mitgebracht hat. Erlaubt ist alles: Roman, Sachbuch, Kinderbuch, Comic oder Manga. Danach wird es still, und nach einer Stunde holt ein Gong die Lesenden behutsam in den Raum zurück.",
+    "Wer will, erzählt anschließend, was er gelesen hat; wer nicht will, schweigt einfach weiter. Damit die Empfehlungen nicht verloren gehen, werden die Bücher zum Schluss nebeneinandergelegt und fotografiert. Menke betont, dass in dieser Runde respektvoll miteinander geredet wird – ein angenehmer Gegensatz zu den Blasen und Shitstorms der sozialen Medien.",
+    "Warum liest man nicht einfach zu Hause auf dem Sofa? Weil dort das Handy, die Wäsche und der Kühlschrank warten. In der Gruppe fällt es leichter, sich wirklich auf ein Buch einzulassen; die anderen halten einen gewissermaßen bei der Stange, ohne ein Wort zu sagen. Ein Reporter, der in einer Berliner Bibliothek probehalber mitlas, erlebte das stille Beisammensein sogar als eine Art Eisbrecher – bei alkoholfreiem Punsch und Gummibärchen.",
+    "Nicht ohne Grund nennt sich der Club augenzwinkernd „Happy Hour für Introvertierte“. Hier muss sich niemand produzieren, niemand muss klug über Leitmotive reden. Vielleicht ist das in einer lauten Zeit das eigentlich Radikale: Menschen, die einander kaum kennen, teilen einen Raum und eine Stunde – und lassen sich gegenseitig in Ruhe."
+   ],
+   "glossary": [
+    {
+     "w": "sich herumsprechen",
+     "de": "langsam bei vielen Menschen bekannt werden, weil man davon erzählt",
+     "zh": "传开，口口相传"
+    },
+    {
+     "w": "auf den Punkt bringen",
+     "de": "etwas kurz und genau sagen",
+     "zh": "一语道破，简明概括"
+    },
+    {
+     "w": "die Ortsgruppe",
+     "de": "ein lokaler Teil eines größeren Vereins oder Netzwerks",
+     "zh": "地方分会"
+    },
+    {
+     "w": "behutsam",
+     "de": "vorsichtig und sanft",
+     "zh": "小心翼翼地，轻柔地"
+    },
+    {
+     "w": "die Bücherhalle",
+     "de": "in Hamburg das Wort für öffentliche Bibliothek; keine Halle zum Bücherverkauf",
+     "zh": "（汉堡）公共图书馆"
+    },
+    {
+     "w": "sich auf etwas einlassen",
+     "de": "sich wirklich mit etwas beschäftigen, sich darauf konzentrieren",
+     "zh": "全身心投入"
+    },
+    {
+     "w": "jemanden bei der Stange halten",
+     "de": "(umgangssprachlich) dafür sorgen, dass jemand weitermacht und nicht aufgibt",
+     "zh": "让某人坚持下去"
+    },
+    {
+     "w": "probehalber",
+     "de": "zum Ausprobieren, als Test",
+     "zh": "试一试地"
+    },
+    {
+     "w": "augenzwinkernd",
+     "de": "mit Humor, nicht ganz ernst gemeint",
+     "zh": "半开玩笑地"
+    },
+    {
+     "w": "sich produzieren",
+     "de": "sich vor anderen wichtig machen, sich in Szene setzen (Achtung: hier nicht „herstellen“)",
+     "zh": "出风头，卖弄自己"
+    },
+    {
+     "w": "der Lesekreis",
+     "de": "eine Gruppe, die sich trifft, um über Bücher zu sprechen",
+     "zh": "读书会"
+    }
+   ],
+   "grammar": "German can form a passive without any subject: \"dann wird eine Stunde lang geschwiegen\", \"in dieser Runde wird respektvoll geredet\". This impersonal passive (werden + Partizip II, often with intransitive verbs) puts the activity itself in focus and leaves out who does it. If nothing else stands in first position, a dummy \"es\" fills it: \"Es wird geschwiegen.\"",
+   "grammar_zh": "德语可以构成没有主语的被动句，例如 \"dann wird eine Stunde lang geschwiegen\"、\"in dieser Runde wird respektvoll geredet\"。这种无人称被动（werden + 第二分词，常用于不及物动词）突出动作本身，不提是谁在做。如果句首没有其他成分，就用形式主语 \"es\" 占位：\"Es wird geschwiegen.\"",
+   "questions": [
+    "Würden Sie lieber in einem klassischen Lesekreis über ein gemeinsames Buch diskutieren oder im Silent Book Club still für sich lesen? Warum?",
+    "Wo und wann lesen Sie am liebsten – und was lenkt Sie dabei am meisten ab?",
+    "Welches Buch würden Sie zu einem solchen Abend mitbringen, und wie würden Sie es in zwei Sätzen vorstellen?"
+   ],
+   "sources": [
+    {
+     "title": "Laut für leise und langsam: Der Silent Book Club (Nachtbibliothek)",
+     "url": "https://nachtbibliothek.de/wunderkammer/laut-fuer-leise-und-langsam-der-silent-book-club/",
+     "license": "link only"
+    },
+    {
+     "title": "Individuell, jedoch verbunden: Das ist der „Silent Book Club“ (24books)",
+     "url": "https://www.24books.de/aktuelles/individuell-jedoch-verbunden-das-ist-der-silent-book-club-zr-93384451.html",
+     "license": "link only"
+    },
+    {
+     "title": "Silent Book Club: Lesen unter Buchfreunden (Brunnenmagazin)",
+     "url": "https://brunnenmagazin.de/silent-book-club/",
+     "license": "link only"
+    },
+    {
+     "title": "What is Silent Book Club?",
+     "url": "https://silentbookclub.substack.com/about",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }

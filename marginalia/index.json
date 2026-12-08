@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:18:30+00:00",
+ "updated": "2026-12-08T10:54:13+00:00",
  "days": [
   {
    "date": "2026-12-08",
@@ -10,6 +10,14 @@
      "title": "What time is half seven?",
      "kind": "dialogue",
      "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "de",
+     "title": "Eine Stunde Stille, bitte",
+     "kind": "feature",
+     "level": "C1",
      "hour": null
     }
    ]
