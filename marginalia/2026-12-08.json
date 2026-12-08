@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-08",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Dialogue",
+   "title": "What time is half seven?",
+   "dek": "Two friends agree to meet for a pub quiz, but one of them arrives very, very early.",
+   "paragraphs": [
+    "Lin: Hi, Oliver. Where are you? I'm sitting in the Red Lion, but I can't see you.",
+    "Oliver: You're at the pub already? I'm at home. I'm cooking pasta.",
+    "Lin: Pasta? But we're meeting at half seven for the pub quiz!",
+    "Oliver: Yes, half seven. It's only twenty-five to seven now.",
+    "Lin: Exactly. I thought I was five minutes late!",
+    "Oliver: Oh no. What time do you think “half seven” is?",
+    "Lin: Half an hour before seven. Six thirty.",
+    "Oliver: Ah. In Britain, it's short for “half past seven”.",
+    "Lin: Really? So I'm a whole hour early!",
+    "Oliver: I'm so sorry. I'll eat quickly and get the next bus.",
+    "Lin: Don't worry. I'm going to order some chips and read my book.",
+    "Oliver: Good idea. Can you save a table? Sara is coming too, and she knows everything about films.",
+    "Lin: OK, I'll put my coat on a chair. What are we going to call our team?",
+    "Oliver: How about “The Early Birds”?",
+    "Lin: Very funny. If we lose, you're buying the drinks.",
+    "Oliver: Deal. See you at half seven. That's seven thirty!",
+    "Lin: Don't worry, I know now. I'll be the one with the empty plate."
+   ],
+   "paragraphs_zh": [
+    "Lin：嗨，Oliver。你在哪儿？我正坐在红狮酒吧里，可是没看见你。",
+    "Oliver：你已经到酒吧了？我还在家呢，正在煮意大利面。",
+    "Lin：煮面？可我们约好 half seven 见面，参加酒吧的知识问答啊！",
+    "Oliver：对啊，half seven。现在才六点三十五。",
+    "Lin：就是啊。我还以为我迟到了五分钟呢！",
+    "Oliver：糟了。你觉得 “half seven” 是几点？",
+    "Lin：差半个小时七点，也就是六点半。",
+    "Oliver：啊。在英国，它是 “half past seven”（七点半）的简略说法。",
+    "Lin：真的吗？那我早到了整整一个小时！",
+    "Oliver：太对不起了。我快点吃完，就坐下一班公交车过去。",
+    "Lin：别担心。我打算点份薯条，看看书。",
+    "Oliver：好主意。你能占张桌子吗？Sara 也要来，电影方面她什么都知道。",
+    "Lin：好，我把外套放在一把椅子上。我们队打算叫什么名字？",
+    "Oliver：叫“早起鸟队”怎么样？",
+    "Lin：真会开玩笑。要是我们输了，饮料你请。",
+    "Oliver：一言为定。half seven 见——就是七点三十分！",
+    "Lin：放心，我现在知道了。面前摆着空盘子的那个人就是我。"
+   ],
+   "glossary": [
+    {
+     "w": "pub quiz",
+     "en": "a game in a pub where teams answer questions",
+     "zh": "酒吧知识问答赛"
+    },
+    {
+     "w": "half seven",
+     "en": "in British English, 7.30 (half past seven)",
+     "zh": "七点半"
+    },
+    {
+     "w": "exactly",
+     "en": "you say this to agree strongly: yes, that is the point",
+     "zh": "没错；正是如此"
+    },
+    {
+     "w": "a whole hour",
+     "en": "one full hour, and that is a long time",
+     "zh": "整整一个小时"
+    },
+    {
+     "w": "short for",
+     "en": "a shorter way of saying something",
+     "zh": "是……的简称"
+    },
+    {
+     "w": "save a table",
+     "en": "to keep a table free for people who are coming later",
+     "zh": "占一张桌子；留位子"
+    },
+    {
+     "w": "How about …?",
+     "en": "you say this to suggest an idea",
+     "zh": "……怎么样？"
+    },
+    {
+     "w": "Deal.",
+     "en": "you say this to agree to a plan or a condition",
+     "zh": "一言为定；成交"
+    }
+   ],
+   "grammar": "English has several ways to talk about the future. Use the present continuous for an arrangement with other people: “We're meeting at half seven.” Use going to for a plan or intention: “I'm going to order some chips.” Use will for a decision you make while you are speaking, often an offer or a promise: “I'll eat quickly and get the next bus.”",
+   "grammar_zh": "英语有几种表示将来的说法。和别人已经约好的事，用现在进行时：“We're meeting at half seven.”（我们约好七点半见）。自己的打算用 going to：“I'm going to order some chips.”（我打算点份薯条）。说话时当场做的决定、提议或承诺用 will：“I'll eat quickly and get the next bus.” 汉语靠“要、打算、会”等词区分，英语则要改变动词结构。",
+   "questions": [
+    "Why is Lin at the pub so early?",
+    "What is Lin going to do while she waits?",
+    "And you? Have you ever got a time or a date wrong? What happened?"
+   ],
+   "sources": []
+  }
+ ]
+}

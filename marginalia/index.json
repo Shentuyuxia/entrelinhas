@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-07T18:54:18+00:00",
+ "updated": "2026-12-08T05:18:30+00:00",
  "days": [
+  {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "i": 0,
+     "lang": "en",
+     "title": "What time is half seven?",
+     "kind": "dialogue",
+     "level": "A2",
+     "hour": null
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "items": [
