@@ -440,6 +440,122 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "dialogue",
+   "section": "Diálogo",
+   "title": "Uma mochila azul e duas bananas",
+   "dek": "Terça de manhã, no metrô: a Ana procura a sua mochila. Como ela é? E o que tem dentro?",
+   "paragraphs": [
+    "Funcionário: Bom dia! Achados e perdidos. Pois não?",
+    "Ana: Bom dia! Eu procuro a minha mochila.",
+    "Funcionário: Como é a mochila? De que cor?",
+    "Ana: É azul, pequena e de pano.",
+    "Funcionário: Quando e onde? Hoje de manhã?",
+    "Ana: Sim, às oito, na Estação das Flores.",
+    "Funcionário: E o que tem na mochila?",
+    "Ana: Um livro de português e duas bananas.",
+    "Funcionário: Olha! Uma mochila azul com bananas!",
+    "Ana: É a minha! Muito obrigada!"
+   ],
+   "paragraphs_en": [
+    "Clerk: Good morning! Lost and found. Can I help you?",
+    "Ana: Good morning! I'm looking for my backpack.",
+    "Clerk: What does the backpack look like? What colour is it?",
+    "Ana: It's blue, small and made of cloth.",
+    "Clerk: When and where? This morning?",
+    "Ana: Yes, at eight, at Flores Station.",
+    "Clerk: And what's in the backpack?",
+    "Ana: A Portuguese book and two bananas.",
+    "Clerk: Look! A blue backpack with bananas!",
+    "Ana: That's mine! Thank you very much!"
+   ],
+   "paragraphs_zh": [
+    "工作人员：早上好！这里是失物招领处。有什么可以帮您？",
+    "安娜：早上好！我在找我的双肩包。",
+    "工作人员：包是什么样的？什么颜色？",
+    "安娜：蓝色的，小小的，布做的。",
+    "工作人员：什么时候？在哪里？今天早上吗？",
+    "安娜：对，八点，在花园站。",
+    "工作人员：包里有什么？",
+    "安娜：一本葡萄牙语书，还有两根香蕉。",
+    "工作人员：你看！一个装着香蕉的蓝色双肩包！",
+    "安娜：是我的！太谢谢了！"
+   ],
+   "paragraphs_de": [
+    "Mitarbeiter: Guten Morgen! Fundbüro. Was kann ich für Sie tun?",
+    "Ana: Guten Morgen! Ich suche meinen Rucksack.",
+    "Mitarbeiter: Wie sieht der Rucksack aus? Welche Farbe?",
+    "Ana: Er ist blau, klein und aus Stoff.",
+    "Mitarbeiter: Wann und wo? Heute Morgen?",
+    "Ana: Ja, um acht, an der Station Flores.",
+    "Mitarbeiter: Und was ist im Rucksack?",
+    "Ana: Ein Portugiesischbuch und zwei Bananen.",
+    "Mitarbeiter: Schauen Sie! Ein blauer Rucksack mit Bananen!",
+    "Ana: Das ist meiner! Vielen Dank!"
+   ],
+   "glossary": [
+    {
+     "w": "os achados e perdidos",
+     "en": "lost and found (office)",
+     "zh": "失物招领处",
+     "de": "das Fundbüro",
+     "pt": "o lugar das coisas perdidas na rua, no metrô ou na escola"
+    },
+    {
+     "w": "Pois não?",
+     "en": "Can I help you? (said by staff)",
+     "zh": "有什么可以帮您？",
+     "de": "Was kann ich für Sie tun?",
+     "pt": "o funcionário fala isso para ajudar: “Pois não?” = “O que você quer?”"
+    },
+    {
+     "w": "procurar",
+     "en": "to look for — eu procuro, você procura",
+     "zh": "寻找",
+     "de": "suchen",
+     "pt": "olhar aqui e ali para encontrar uma coisa"
+    },
+    {
+     "w": "a mochila",
+     "en": "backpack",
+     "zh": "双肩包",
+     "de": "der Rucksack",
+     "pt": "uma bolsa nas costas, para livros e cadernos"
+    },
+    {
+     "w": "de pano",
+     "en": "made of cloth — o pano = cloth",
+     "zh": "布做的（o pano 布）",
+     "de": "aus Stoff (o pano = der Stoff)",
+     "pt": "feito de pano, como uma camiseta"
+    },
+    {
+     "w": "Olha!",
+     "en": "Look! (from olhar)",
+     "zh": "你看！",
+     "de": "Schau mal! / Schauen Sie!",
+     "pt": "para mostrar uma coisa: “Olha! Ali!”"
+    }
+   ],
+   "grammar": "Most adjectives change for gender: o livro pequeno, a mochila pequena. Adjectives ending in -l, -e or a consonant keep one form for both: o livro azul, a mochila azul (only the plural changes: mochilas azuis). De + a material says what something is made of: uma mochila de pano.",
+   "grammar_zh": "大多数形容词要随名词变阴阳性：o livro pequeno（小书），a mochila pequena（小背包）。以 -l、-e 或辅音结尾的形容词阴阳性同形：o livro azul，a mochila azul（只有复数会变：mochilas azuis）。de + 材料表示“用什么做的”：uma mochila de pano（布背包）。",
+   "grammar_de": "Die meisten Adjektive ändern sich mit dem Geschlecht: o livro pequeno, a mochila pequena. Adjektive auf -l, -e oder Konsonant haben nur eine Form für beide: o livro azul, a mochila azul (nur der Plural ändert sich: mochilas azuis). De + Material sagt, woraus etwas ist: uma mochila de pano (ein Stoffrucksack).",
+   "grammar_pt": "Muitos adjetivos mudam com o gênero: o livro pequeno, a mochila pequena. Adjetivos com -l, -e ou consoante no fim não mudam: o livro azul, a mochila azul (só o plural muda: mochilas azuis). De + material mostra do que a coisa é feita: uma mochila de pano.",
+   "questions": [
+    "Como é a mochila da Ana? De que cor?",
+    "O que tem na mochila?",
+    "E você? Como é a sua mochila ou a sua bolsa?"
+   ],
+   "sources": [],
+   "tags": [
+    "achados e perdidos",
+    "metrô",
+    "perguntas",
+    "adjetivos"
+   ]
   }
  ]
 }
