@@ -345,6 +345,124 @@
     "¿Y tú? ¿Cómo hablas con tus amigos, con tus padres y con una persona mayor en tu idioma?"
    ],
    "sources": []
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "feature",
+   "section": "Cultura",
+   "title": "Réveillon: roupa branca e sete ondas",
+   "dek": "No dia 31 de dezembro, o Brasil vai para a praia — de branco e com sete pedidos.",
+   "tags": [
+    "Réveillon",
+    "Ano Novo",
+    "praia",
+    "números"
+   ],
+   "paragraphs": [
+    "No Brasil, a festa de Ano Novo tem um nome francês: Réveillon. É no dia 31 de dezembro, no verão. A noite é quente, e muita gente vai para a praia.",
+    "Qual é a cor da roupa? Branca! O branco é a cor da paz. A ideia vem da umbanda e do candomblé, duas religiões afro-brasileiras. Nos anos 1970, a roupa branca chega à praia de Copacabana, no Rio — e hoje é moda no Brasil inteiro.",
+    "E as outras cores? Amarelo é para o dinheiro, vermelho para o amor e verde para a saúde. Qual é a sua cor para o ano novo?",
+    "À meia-noite, muitas pessoas entram no mar e pulam sete ondas: uma, duas, três, quatro, cinco, seis, sete! Cada onda é um pedido para o ano novo.",
+    "Por que no mar? Na umbanda, o mar é a casa de Iemanjá, a rainha do mar. Muita gente leva flores brancas para ela.",
+    "Então: no dia 31 de dezembro de 2026, quantos pedidos você tem? Sete? Perfeito — você precisa de sete ondas!"
+   ],
+   "paragraphs_en": [
+    "In Brazil, the New Year party has a French name: Réveillon. It is on 31 December, in summer. The night is warm, and lots of people go to the beach.",
+    "What colour are the clothes? White! White is the colour of peace. The idea comes from Umbanda and Candomblé, two Afro-Brazilian religions. In the 1970s, white clothes arrive on Copacabana beach in Rio — and today they are the fashion all over Brazil.",
+    "And the other colours? Yellow is for money, red for love and green for health. What is your colour for the new year?",
+    "At midnight, many people walk into the sea and jump seven waves: one, two, three, four, five, six, seven! Each wave is a wish for the new year.",
+    "Why the sea? In Umbanda, the sea is the home of Iemanjá, the queen of the sea. Many people bring her white flowers.",
+    "So: on 31 December 2026, how many wishes do you have? Seven? Perfect — you need seven waves!"
+   ],
+   "paragraphs_zh": [
+    "在巴西，新年聚会有个法语名字：Réveillon。它在12月31日，正是夏天。夜晚很暖和，很多人去海滩。",
+    "穿什么颜色的衣服？白色！白色是和平的颜色。这个想法来自翁班达教和坎东布雷教——两种非洲裔巴西宗教。上世纪70年代，白衣服来到里约的科帕卡巴纳海滩——今天全巴西都流行。",
+    "那别的颜色呢？黄色为了钱，红色为了爱情，绿色为了健康。你的新年颜色是什么？",
+    "午夜十二点，很多人走进海里，跳过七道浪：一、二、三、四、五、六、七！每一道浪都是一个新年愿望。",
+    "为什么在海里？在翁班达教里，大海是伊曼雅的家——她是海的女王。很多人给她带去白色的花。",
+    "那么：2026年12月31日，你有几个愿望？七个？太好了——你需要七道浪！"
+   ],
+   "paragraphs_de": [
+    "In Brasilien hat die Neujahrsfeier einen französischen Namen: Réveillon. Sie ist am 31. Dezember, im Sommer. Die Nacht ist warm, und viele Leute gehen an den Strand.",
+    "Welche Farbe hat die Kleidung? Weiß! Weiß ist die Farbe des Friedens. Die Idee kommt aus Umbanda und Candomblé, zwei afrobrasilianischen Religionen. In den 1970er-Jahren kommt die weiße Kleidung an den Strand von Copacabana in Rio — und heute ist sie in ganz Brasilien Mode.",
+    "Und die anderen Farben? Gelb ist für Geld, Rot für die Liebe und Grün für die Gesundheit. Was ist deine Farbe für das neue Jahr?",
+    "Um Mitternacht gehen viele Menschen ins Meer und springen über sieben Wellen: eins, zwei, drei, vier, fünf, sechs, sieben! Jede Welle ist ein Wunsch für das neue Jahr.",
+    "Warum im Meer? In der Umbanda ist das Meer das Zuhause von Iemanjá, der Königin des Meeres. Viele bringen ihr weiße Blumen.",
+    "Also: Am 31. Dezember 2026 — wie viele Wünsche hast du? Sieben? Perfekt — dann brauchst du sieben Wellen!"
+   ],
+   "glossary": [
+    {
+     "w": "a roupa",
+     "en": "clothes, clothing — a roupa branca",
+     "zh": "衣服",
+     "de": "die Kleidung",
+     "pt": "o que a gente veste: a camisa, a calça, o vestido"
+    },
+    {
+     "w": "a paz",
+     "en": "peace",
+     "zh": "和平；平静",
+     "de": "der Frieden",
+     "pt": "tudo calmo, sem briga e sem guerra"
+    },
+    {
+     "w": "a onda",
+     "en": "wave (of the sea)",
+     "zh": "波浪；浪",
+     "de": "die Welle",
+     "pt": "a água do mar que sobe e vem para a praia"
+    },
+    {
+     "w": "pular",
+     "en": "to jump — pulam sete ondas",
+     "zh": "跳",
+     "de": "springen",
+     "pt": "sair do chão com os pés, para cima"
+    },
+    {
+     "w": "o pedido",
+     "en": "wish; request — um pedido para o ano novo",
+     "zh": "愿望；请求",
+     "de": "der Wunsch, die Bitte",
+     "pt": "uma coisa que você quer e pede: \"Quero saúde!\""
+    },
+    {
+     "w": "a rainha",
+     "en": "queen — a rainha do mar",
+     "zh": "女王；王后",
+     "de": "die Königin",
+     "pt": "a mulher do rei, ou a mulher mais importante de um lugar"
+    },
+    {
+     "w": "a flor",
+     "en": "flower — flores brancas",
+     "zh": "花",
+     "de": "die Blume",
+     "pt": "a parte bonita e colorida de uma planta, como a rosa"
+    }
+   ],
+   "grammar": "Years are read as one big number: 2026 = dois mil e vinte e seis, 1970 = mil novecentos e setenta. For a decade, say nos anos + the tens: nos anos 1970 = nos anos setenta (in the seventies).",
+   "grammar_zh": "年份按一个整数来读：2026 = dois mil e vinte e seis，1970 = mil novecentos e setenta。说“几十年代”用 nos anos + 十位数：nos anos 1970 = nos anos setenta（在七十年代）。",
+   "grammar_de": "Jahreszahlen liest man als eine ganze Zahl: 2026 = dois mil e vinte e seis, 1970 = mil novecentos e setenta. Für ein Jahrzehnt sagt man nos anos + Zehner: nos anos 1970 = nos anos setenta (in den Siebzigern).",
+   "grammar_pt": "O ano é um número só: 2026 = dois mil e vinte e seis, 1970 = mil novecentos e setenta. Para dez anos, diga nos anos + a dezena: nos anos 1970 = nos anos setenta.",
+   "questions": [
+    "Qual é a cor da paz?",
+    "Quantas ondas as pessoas pulam à meia-noite?",
+    "E você? Qual é a sua cor para o ano novo? Por quê?"
+   ],
+   "sources": [
+    {
+     "title": "NSC Total — Por que usamos branco no Réveillon e o que significa?",
+     "url": "https://www.nsctotal.com.br/noticias/branco-no-reveillon",
+     "license": "link only"
+    },
+    {
+     "title": "O Povo — Conheça as principais tradições de Réveillon herdadas das religiões afro",
+     "url": "https://www.opovo.com.br/noticias/fortaleza/2024/12/31/conheca-as-principais-tradicoes-de-reveillon-herdadas-das-religioes-afro.html",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }

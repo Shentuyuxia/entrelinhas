@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:48:34+00:00",
+ "updated": "2026-12-09T18:54:11+00:00",
  "days": [
   {
    "date": "2026-12-09",
@@ -26,6 +26,14 @@
      "title": "Tú, usted o vos: ¿cómo se dice «you» en Latinoamérica?",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "pt",
+     "title": "Réveillon: roupa branca e sete ondas",
+     "kind": "feature",
+     "level": "A1",
      "hour": null
     }
    ]
