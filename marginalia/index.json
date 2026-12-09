@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-08T18:53:33+00:00",
+ "updated": "2026-12-09T15:49:19+00:00",
  "days": [
+  {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "i": 0,
+     "lang": "fr",
+     "title": "Bangladesh : 36 % de plus, mais toujours pas assez",
+     "kind": "feature",
+     "level": "B1",
+     "hour": null
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "items": [
