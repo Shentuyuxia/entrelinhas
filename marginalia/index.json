@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:54:11+00:00",
+ "updated": "2026-12-09T20:25:05+00:00",
  "days": [
   {
    "date": "2026-12-09",
@@ -34,6 +34,14 @@
      "title": "Réveillon: roupa branca e sete ondas",
      "kind": "feature",
      "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "O forró das quintas-feiras",
+     "kind": "essay",
+     "level": "B2",
      "hour": null
     }
    ]
