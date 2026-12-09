@@ -1,132 +1,344 @@
 {
-  "date": "2026-12-09",
-  "createdBy": "claude",
-  "items": [
+ "date": "2026-12-09",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "fr",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Économie",
+   "title": "Bangladesh : 36 % de plus, mais toujours pas assez",
+   "dek": "Après un mois de grèves, les ouvrières et ouvriers du textile bangladais obtiennent une hausse du salaire minimum. Une victoire, mais partielle.",
+   "tags": [
+    "Bangladesh",
+    "textile",
+    "salaires",
+    "ne … que"
+   ],
+   "paragraphs": [
+    "Le Bangladesh est le deuxième exportateur de vêtements au monde, juste derrière la Chine. Environ 4 000 usines y fabriquent des tee-shirts, des jeans et des pulls pour les grandes enseignes d'Europe et des États-Unis. Le secteur emploie quatre millions de personnes et rapporte plus de 80 % des devises étrangères du pays. Pourtant, celles et ceux qui cousent ces vêtements ne gagnent que très peu.",
+    "Début novembre, des milliers de travailleurs ont arrêté les machines et sont descendus dans la rue, à Dhaka et dans les zones industrielles autour de la capitale, comme Gazipur. Leur salaire minimum était de 12 500 takas par mois, environ 90 euros. Or les prix montent vite : l'inflation dépasse 8 %, en partie parce que le pétrole et le gaz coûtent plus cher. Les syndicats demandaient environ 30 000 takas, soit plus du double.",
+    "Le mouvement a duré un mois. Les manifestants ont bloqué des routes, et la police a dispersé certains rassemblements avec des gaz lacrymogènes. L'association des patrons du textile, la BGMEA, a parlé de pertes d'au moins 428 millions de dollars. Les employeurs ont proposé 15 700 takas, une offre que les représentants des ouvriers ont refusée.",
+    "Le 25 novembre, après une longue nuit de discussion, une commission nommée par le gouvernement a tranché : le salaire minimum augmente de 36 %, à environ 17 000 takas, soit près de 124 euros, et les ouvriers toucheront le nouveau salaire en janvier. Babul Akhter, représentant des travailleurs, a reconnu qu'ils n'étaient pas satisfaits, mais il les a appelés à reprendre le travail. Il a aussi rappelé un détail : avant, les salaires n'augmentaient que tous les cinq ans, et cette fois la hausse est arrivée après trois ans.",
+    "Cette victoire reste donc partielle. Les ouvriers n'ont obtenu qu'une partie de ce qu'ils demandaient, alors que leur travail fait vivre toute l'économie d'exportation du pays. Quand un jean est vendu à Paris ou à Berlin, quelle part de son prix revient à la personne qui l'a cousu ? Treize ans après l'effondrement du Rana Plaza à Dhaka, qui a fait plus de 1 100 morts en 2013, la question du juste salaire n'est toujours pas réglée."
+   ],
+   "paragraphs_en": [
+    "Bangladesh is the world's second-largest clothing exporter, just behind China. Around 4,000 factories there make T-shirts, jeans and jumpers for the big retail chains of Europe and the United States. The sector employs four million people and brings in more than 80% of the country's foreign currency. And yet the people who sew these clothes earn very little.",
+    "In early November, thousands of workers stopped the machines and took to the streets, in Dhaka and in the industrial zones around the capital, such as Gazipur. Their minimum wage was 12,500 taka a month, about 90 euros. But prices are rising fast: inflation is above 8%, partly because oil and gas cost more. The unions were asking for about 30,000 taka, more than double.",
+    "The movement lasted a month. Protesters blocked roads, and the police broke up some gatherings with tear gas. The textile employers' association, the BGMEA, spoke of losses of at least 428 million dollars. The employers offered 15,700 taka, an offer the workers' representatives rejected.",
+    "On 25 November, after a long night of talks, a government-appointed committee made its decision: the minimum wage rises by 36%, to about 17,000 taka, roughly 124 euros, and workers will receive the new wage in January. Babul Akhter, a workers' representative, admitted they were not satisfied, but he called on them to go back to work. He also pointed out a detail: in the past, wages only went up every five years, and this time the rise came after three.",
+    "So this victory remains partial. The workers got only part of what they asked for, even though their labour keeps the country's whole export economy going. When a pair of jeans is sold in Paris or Berlin, how much of its price goes to the person who sewed it? Thirteen years after the collapse of Rana Plaza in Dhaka, which killed more than 1,100 people in 2013, the question of a fair wage is still not settled."
+   ],
+   "paragraphs_de": [
+    "Bangladesch ist der zweitgrößte Bekleidungsexporteur der Welt, knapp hinter China. Rund 4.000 Fabriken stellen dort T-Shirts, Jeans und Pullover für die großen Handelsketten Europas und der USA her. Der Sektor beschäftigt vier Millionen Menschen und bringt mehr als 80 % der Devisen des Landes ein. Und doch verdienen diejenigen, die diese Kleidung nähen, nur sehr wenig.",
+    "Anfang November legten Tausende Beschäftigte die Maschinen still und gingen auf die Straße, in Dhaka und in den Industriegebieten rund um die Hauptstadt, etwa in Gazipur. Ihr Mindestlohn lag bei 12.500 Taka im Monat, etwa 90 Euro. Doch die Preise steigen schnell: Die Inflation liegt über 8 %, auch weil Öl und Gas teurer geworden sind. Die Gewerkschaften forderten rund 30.000 Taka, also mehr als das Doppelte.",
+    "Die Bewegung dauerte einen Monat. Demonstrierende blockierten Straßen, und die Polizei löste einige Versammlungen mit Tränengas auf. Der Arbeitgeberverband der Textilbranche, die BGMEA, sprach von Verlusten von mindestens 428 Millionen Dollar. Die Arbeitgeber boten 15.700 Taka an, ein Angebot, das die Vertreter der Beschäftigten ablehnten.",
+    "Am 25. November entschied nach einer langen Verhandlungsnacht eine von der Regierung eingesetzte Kommission: Der Mindestlohn steigt um 36 % auf etwa 17.000 Taka, also knapp 124 Euro, und die Beschäftigten erhalten den neuen Lohn im Januar. Babul Akhter, ein Arbeitervertreter, räumte ein, dass sie nicht zufrieden seien, rief sie aber auf, die Arbeit wieder aufzunehmen. Er erinnerte auch an ein Detail: Früher stiegen die Löhne nur alle fünf Jahre, diesmal kam die Erhöhung nach drei.",
+    "Dieser Sieg bleibt also ein Teilerfolg. Die Beschäftigten haben nur einen Teil dessen bekommen, was sie gefordert hatten, obwohl ihre Arbeit die gesamte Exportwirtschaft des Landes trägt. Wenn eine Jeans in Paris oder Berlin verkauft wird, wie viel von ihrem Preis bekommt die Person, die sie genäht hat? Dreizehn Jahre nach dem Einsturz von Rana Plaza in Dhaka, bei dem 2013 mehr als 1.100 Menschen starben, ist die Frage des gerechten Lohns noch immer nicht geklärt."
+   ],
+   "glossary": [
     {
-      "lang": "fr",
-      "level": "B1",
-      "kind": "feature",
-      "section": "Économie",
-      "title": "Bangladesh : 36 % de plus, mais toujours pas assez",
-      "dek": "Après un mois de grèves, les ouvrières et ouvriers du textile bangladais obtiennent une hausse du salaire minimum. Une victoire, mais partielle.",
-      "tags": [
-        "Bangladesh",
-        "textile",
-        "salaires",
-        "ne … que"
-      ],
-      "paragraphs": [
-        "Le Bangladesh est le deuxième exportateur de vêtements au monde, juste derrière la Chine. Environ 4 000 usines y fabriquent des tee-shirts, des jeans et des pulls pour les grandes enseignes d'Europe et des États-Unis. Le secteur emploie quatre millions de personnes et rapporte plus de 80 % des devises étrangères du pays. Pourtant, celles et ceux qui cousent ces vêtements ne gagnent que très peu.",
-        "Début novembre, des milliers de travailleurs ont arrêté les machines et sont descendus dans la rue, à Dhaka et dans les zones industrielles autour de la capitale, comme Gazipur. Leur salaire minimum était de 12 500 takas par mois, environ 90 euros. Or les prix montent vite : l'inflation dépasse 8 %, en partie parce que le pétrole et le gaz coûtent plus cher. Les syndicats demandaient environ 30 000 takas, soit plus du double.",
-        "Le mouvement a duré un mois. Les manifestants ont bloqué des routes, et la police a dispersé certains rassemblements avec des gaz lacrymogènes. L'association des patrons du textile, la BGMEA, a parlé de pertes d'au moins 428 millions de dollars. Les employeurs ont proposé 15 700 takas, une offre que les représentants des ouvriers ont refusée.",
-        "Le 25 novembre, après une longue nuit de discussion, une commission nommée par le gouvernement a tranché : le salaire minimum augmente de 36 %, à environ 17 000 takas, soit près de 124 euros, et les ouvriers toucheront le nouveau salaire en janvier. Babul Akhter, représentant des travailleurs, a reconnu qu'ils n'étaient pas satisfaits, mais il les a appelés à reprendre le travail. Il a aussi rappelé un détail : avant, les salaires n'augmentaient que tous les cinq ans, et cette fois la hausse est arrivée après trois ans.",
-        "Cette victoire reste donc partielle. Les ouvriers n'ont obtenu qu'une partie de ce qu'ils demandaient, alors que leur travail fait vivre toute l'économie d'exportation du pays. Quand un jean est vendu à Paris ou à Berlin, quelle part de son prix revient à la personne qui l'a cousu ? Treize ans après l'effondrement du Rana Plaza à Dhaka, qui a fait plus de 1 100 morts en 2013, la question du juste salaire n'est toujours pas réglée."
-      ],
-      "paragraphs_en": [
-        "Bangladesh is the world's second-largest clothing exporter, just behind China. Around 4,000 factories there make T-shirts, jeans and jumpers for the big retail chains of Europe and the United States. The sector employs four million people and brings in more than 80% of the country's foreign currency. And yet the people who sew these clothes earn very little.",
-        "In early November, thousands of workers stopped the machines and took to the streets, in Dhaka and in the industrial zones around the capital, such as Gazipur. Their minimum wage was 12,500 taka a month, about 90 euros. But prices are rising fast: inflation is above 8%, partly because oil and gas cost more. The unions were asking for about 30,000 taka, more than double.",
-        "The movement lasted a month. Protesters blocked roads, and the police broke up some gatherings with tear gas. The textile employers' association, the BGMEA, spoke of losses of at least 428 million dollars. The employers offered 15,700 taka, an offer the workers' representatives rejected.",
-        "On 25 November, after a long night of talks, a government-appointed committee made its decision: the minimum wage rises by 36%, to about 17,000 taka, roughly 124 euros, and workers will receive the new wage in January. Babul Akhter, a workers' representative, admitted they were not satisfied, but he called on them to go back to work. He also pointed out a detail: in the past, wages only went up every five years, and this time the rise came after three.",
-        "So this victory remains partial. The workers got only part of what they asked for, even though their labour keeps the country's whole export economy going. When a pair of jeans is sold in Paris or Berlin, how much of its price goes to the person who sewed it? Thirteen years after the collapse of Rana Plaza in Dhaka, which killed more than 1,100 people in 2013, the question of a fair wage is still not settled."
-      ],
-      "paragraphs_de": [
-        "Bangladesch ist der zweitgrößte Bekleidungsexporteur der Welt, knapp hinter China. Rund 4.000 Fabriken stellen dort T-Shirts, Jeans und Pullover für die großen Handelsketten Europas und der USA her. Der Sektor beschäftigt vier Millionen Menschen und bringt mehr als 80 % der Devisen des Landes ein. Und doch verdienen diejenigen, die diese Kleidung nähen, nur sehr wenig.",
-        "Anfang November legten Tausende Beschäftigte die Maschinen still und gingen auf die Straße, in Dhaka und in den Industriegebieten rund um die Hauptstadt, etwa in Gazipur. Ihr Mindestlohn lag bei 12.500 Taka im Monat, etwa 90 Euro. Doch die Preise steigen schnell: Die Inflation liegt über 8 %, auch weil Öl und Gas teurer geworden sind. Die Gewerkschaften forderten rund 30.000 Taka, also mehr als das Doppelte.",
-        "Die Bewegung dauerte einen Monat. Demonstrierende blockierten Straßen, und die Polizei löste einige Versammlungen mit Tränengas auf. Der Arbeitgeberverband der Textilbranche, die BGMEA, sprach von Verlusten von mindestens 428 Millionen Dollar. Die Arbeitgeber boten 15.700 Taka an, ein Angebot, das die Vertreter der Beschäftigten ablehnten.",
-        "Am 25. November entschied nach einer langen Verhandlungsnacht eine von der Regierung eingesetzte Kommission: Der Mindestlohn steigt um 36 % auf etwa 17.000 Taka, also knapp 124 Euro, und die Beschäftigten erhalten den neuen Lohn im Januar. Babul Akhter, ein Arbeitervertreter, räumte ein, dass sie nicht zufrieden seien, rief sie aber auf, die Arbeit wieder aufzunehmen. Er erinnerte auch an ein Detail: Früher stiegen die Löhne nur alle fünf Jahre, diesmal kam die Erhöhung nach drei.",
-        "Dieser Sieg bleibt also ein Teilerfolg. Die Beschäftigten haben nur einen Teil dessen bekommen, was sie gefordert hatten, obwohl ihre Arbeit die gesamte Exportwirtschaft des Landes trägt. Wenn eine Jeans in Paris oder Berlin verkauft wird, wie viel von ihrem Preis bekommt die Person, die sie genäht hat? Dreizehn Jahre nach dem Einsturz von Rana Plaza in Dhaka, bei dem 2013 mehr als 1.100 Menschen starben, ist die Frage des gerechten Lohns noch immer nicht geklärt."
-      ],
-      "glossary": [
-        {
-          "w": "un exportateur",
-          "fr": "un pays ou une entreprise qui vend ses produits à l'étranger",
-          "de": "der Exporteur"
-        },
-        {
-          "w": "une enseigne",
-          "fr": "une marque de magasins, une chaîne commerciale",
-          "de": "die Handelskette"
-        },
-        {
-          "w": "les devises (f.)",
-          "fr": "l'argent étranger, par exemple des dollars ou des euros",
-          "de": "die Devisen"
-        },
-        {
-          "w": "coudre",
-          "fr": "assembler du tissu avec du fil et une aiguille (ils cousent, il a cousu)",
-          "de": "nähen"
-        },
-        {
-          "w": "descendre dans la rue",
-          "fr": "aller manifester dehors, en groupe",
-          "de": "auf die Straße gehen"
-        },
-        {
-          "w": "un syndicat",
-          "fr": "une organisation qui défend les droits des travailleurs",
-          "de": "die Gewerkschaft"
-        },
-        {
-          "w": "le gaz lacrymogène",
-          "fr": "un gaz qui fait pleurer, utilisé par la police",
-          "de": "das Tränengas"
-        },
-        {
-          "w": "trancher",
-          "fr": "prendre une décision finale dans un conflit",
-          "de": "entscheiden"
-        },
-        {
-          "w": "toucher (un salaire)",
-          "fr": "recevoir de l'argent pour son travail",
-          "de": "(einen Lohn) bekommen"
-        },
-        {
-          "w": "reprendre le travail",
-          "fr": "recommencer à travailler après une grève",
-          "de": "die Arbeit wieder aufnehmen"
-        },
-        {
-          "w": "partiel, partielle",
-          "fr": "qui n'est pas complet",
-          "de": "teilweise, Teil-"
-        },
-        {
-          "w": "un effondrement",
-          "fr": "le moment où un bâtiment tombe d'un coup",
-          "de": "der Einsturz"
-        }
-      ],
-      "grammar": "« Ne … que » means 'only': ne goes before the verb and que right before the word it limits. « Les ouvriers ne gagnent que très peu » = they earn only very little; « les salaires n'augmentaient que tous les cinq ans » = only every five years. In the passé composé, ne comes before the auxiliary and que after the participle: « ils n'ont obtenu qu'une partie ». Unlike ne … pas, it is not a negation, so un/une stays (no de).",
-      "grammar_de": "« Ne … que » bedeutet „nur“: ne steht vor dem Verb, que direkt vor dem Wort, das eingeschränkt wird. « Les ouvriers ne gagnent que très peu » = sie verdienen nur sehr wenig; « n'augmentaient que tous les cinq ans » = nur alle fünf Jahre. Im passé composé steht ne vor dem Hilfsverb und que nach dem Partizip: « ils n'ont obtenu qu'une partie ». Da es keine Verneinung ist, bleibt un/une erhalten (kein de).",
-      "questions": [
-        "Pourquoi le textile est-il si important pour l'économie du Bangladesh ?",
-        "Qu'est-ce que les ouvriers demandaient, et qu'est-ce qu'ils ont obtenu ?",
-        "À votre avis, qui devrait payer la hausse des salaires : les usines, les marques ou les clients ?"
-      ],
-      "sources": [
-        {
-          "title": "Bangladesh : les ouvriers du textile obtiennent une hausse du salaire minimum (AFP / FashionUnited)",
-          "url": "https://fashionunited.fr/actualite/business/bangladesh-les-ouvriers-du-textile-obtiennent-une-hausse-du-salaire-minimum/2026112543668",
-          "license": "link only"
-        },
-        {
-          "title": "Bangladesh garment workers win 36% pay rise after weeks of protest (Al Jazeera)",
-          "url": "https://www.aljazeera.com/news/2026/11/25/bangladesh-garment-workers-win-36-pay-rise-after-weeks-of-protest",
-          "license": "link only"
-        },
-        {
-          "title": "Au Bangladesh, avec les ouvriers du textile en quête de salaires décents (AFP / DH)",
-          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/03/au-bangladesh-avec-les-ouvriers-du-textile-en-quete-de-salaires-decents-4YMQ5U36HJAGFOOFAXQRGHQPS4/",
-          "license": "link only"
-        },
-        {
-          "title": "Bangladesh : les syndicats du textile rejettent l'offre d'augmentation des patrons (AFP / DH)",
-          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/24/bangladesh-les-syndicats-du-textile-rejettent-loffre-daugmentation-des-patrons-STY4ZQDELVHZLM34X57UXUDXM4/",
-          "license": "link only"
-        }
-      ]
+     "w": "un exportateur",
+     "fr": "un pays ou une entreprise qui vend ses produits à l'étranger",
+     "de": "der Exporteur"
+    },
+    {
+     "w": "une enseigne",
+     "fr": "une marque de magasins, une chaîne commerciale",
+     "de": "die Handelskette"
+    },
+    {
+     "w": "les devises (f.)",
+     "fr": "l'argent étranger, par exemple des dollars ou des euros",
+     "de": "die Devisen"
+    },
+    {
+     "w": "coudre",
+     "fr": "assembler du tissu avec du fil et une aiguille (ils cousent, il a cousu)",
+     "de": "nähen"
+    },
+    {
+     "w": "descendre dans la rue",
+     "fr": "aller manifester dehors, en groupe",
+     "de": "auf die Straße gehen"
+    },
+    {
+     "w": "un syndicat",
+     "fr": "une organisation qui défend les droits des travailleurs",
+     "de": "die Gewerkschaft"
+    },
+    {
+     "w": "le gaz lacrymogène",
+     "fr": "un gaz qui fait pleurer, utilisé par la police",
+     "de": "das Tränengas"
+    },
+    {
+     "w": "trancher",
+     "fr": "prendre une décision finale dans un conflit",
+     "de": "entscheiden"
+    },
+    {
+     "w": "toucher (un salaire)",
+     "fr": "recevoir de l'argent pour son travail",
+     "de": "(einen Lohn) bekommen"
+    },
+    {
+     "w": "reprendre le travail",
+     "fr": "recommencer à travailler après une grève",
+     "de": "die Arbeit wieder aufnehmen"
+    },
+    {
+     "w": "partiel, partielle",
+     "fr": "qui n'est pas complet",
+     "de": "teilweise, Teil-"
+    },
+    {
+     "w": "un effondrement",
+     "fr": "le moment où un bâtiment tombe d'un coup",
+     "de": "der Einsturz"
     }
-  ]
+   ],
+   "grammar": "« Ne … que » means 'only': ne goes before the verb and que right before the word it limits. « Les ouvriers ne gagnent que très peu » = they earn only very little; « les salaires n'augmentaient que tous les cinq ans » = only every five years. In the passé composé, ne comes before the auxiliary and que after the participle: « ils n'ont obtenu qu'une partie ». Unlike ne … pas, it is not a negation, so un/une stays (no de).",
+   "grammar_de": "« Ne … que » bedeutet „nur“: ne steht vor dem Verb, que direkt vor dem Wort, das eingeschränkt wird. « Les ouvriers ne gagnent que très peu » = sie verdienen nur sehr wenig; « n'augmentaient que tous les cinq ans » = nur alle fünf Jahre. Im passé composé steht ne vor dem Hilfsverb und que nach dem Partizip: « ils n'ont obtenu qu'une partie ». Da es keine Verneinung ist, bleibt un/une erhalten (kein de).",
+   "questions": [
+    "Pourquoi le textile est-il si important pour l'économie du Bangladesh ?",
+    "Qu'est-ce que les ouvriers demandaient, et qu'est-ce qu'ils ont obtenu ?",
+    "À votre avis, qui devrait payer la hausse des salaires : les usines, les marques ou les clients ?"
+   ],
+   "sources": [
+    {
+     "title": "Bangladesh : les ouvriers du textile obtiennent une hausse du salaire minimum (AFP / FashionUnited)",
+     "url": "https://fashionunited.fr/actualite/business/bangladesh-les-ouvriers-du-textile-obtiennent-une-hausse-du-salaire-minimum/2026112543668",
+     "license": "link only"
+    },
+    {
+     "title": "Bangladesh garment workers win 36% pay rise after weeks of protest (Al Jazeera)",
+     "url": "https://www.aljazeera.com/news/2026/11/25/bangladesh-garment-workers-win-36-pay-rise-after-weeks-of-protest",
+     "license": "link only"
+    },
+    {
+     "title": "Au Bangladesh, avec les ouvriers du textile en quête de salaires décents (AFP / DH)",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/11/03/au-bangladesh-avec-les-ouvriers-du-textile-en-quete-de-salaires-decents-4YMQ5U36HJAGFOOFAXQRGHQPS4/",
+     "license": "link only"
+    },
+    {
+     "title": "Bangladesh : les syndicats du textile rejettent l'offre d'augmentation des patrons (AFP / DH)",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/11/24/bangladesh-les-syndicats-du-textile-rejettent-loffre-daugmentation-des-patrons-STY4ZQDELVHZLM34X57UXUDXM4/",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "es",
+   "level": "A1",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En Guayaquil: ¿a qué hora almuerzas?",
+   "dek": "Dos amigas se encuentran en Guayaquil, Ecuador, y hablan de su día: trabajo, estudios y comida.",
+   "tags": [
+    "Guayaquil",
+    "small talk: mi día",
+    "presente regular"
+   ],
+   "paragraphs": [
+    "Daniela: ¡Hola, Camila! ¿Qué tal el lunes?",
+    "Camila: Bien, pero trabajo mucho. ¿Y tú, Daniela?",
+    "Daniela: Yo también. Trabajo en una tienda de ropa. Abro a las nueve.",
+    "Camila: ¿Dónde almuerzas?",
+    "Daniela: Almuerzo en casa. Como arroz con pollo y bebo jugo de naranja.",
+    "Camila: ¡Qué rico! Yo como en la universidad. Estudio medicina.",
+    "Daniela: ¿A qué hora sales?",
+    "Camila: Salgo a las cinco. Después camino por el Malecón.",
+    "Daniela: ¿Vives cerca del río?",
+    "Camila: Sí, vivo con mi tía. Ella cocina muy bien.",
+    "Daniela: ¡Qué suerte! Hablamos por WhatsApp esta noche, ¿sí?",
+    "Camila: ¡Claro! Hablamos a las ocho. ¡Hasta luego!",
+    "Dato curioso: en Ecuador se usa el dólar de Estados Unidos desde el año 2000."
+   ],
+   "paragraphs_en": [
+    "Daniela: Hi, Camila! How was Monday?",
+    "Camila: Good, but I work a lot. And you, Daniela?",
+    "Daniela: Me too. I work in a clothing store. I open at nine.",
+    "Camila: Where do you have lunch?",
+    "Daniela: I have lunch at home. I eat chicken with rice and drink orange juice.",
+    "Camila: How nice! I eat at the university. I study medicine.",
+    "Daniela: What time do you finish?",
+    "Camila: I leave at five. Then I walk along the Malecón.",
+    "Daniela: Do you live near the river?",
+    "Camila: Yes, I live with my aunt. She cooks very well.",
+    "Daniela: Lucky you! We'll talk on WhatsApp tonight, okay?",
+    "Camila: Of course! We'll talk at eight. See you later!",
+    "Fun fact: Ecuador has used the US dollar since the year 2000."
+   ],
+   "paragraphs_de": [
+    "Daniela: Hallo, Camila! Wie war der Montag?",
+    "Camila: Gut, aber ich arbeite viel. Und du, Daniela?",
+    "Daniela: Ich auch. Ich arbeite in einem Kleidungsgeschäft. Ich öffne um neun.",
+    "Camila: Wo isst du zu Mittag?",
+    "Daniela: Ich esse zu Hause zu Mittag. Ich esse Reis mit Hähnchen und trinke Orangensaft.",
+    "Camila: Wie lecker! Ich esse in der Universität. Ich studiere Medizin.",
+    "Daniela: Um wie viel Uhr hast du Schluss?",
+    "Camila: Ich gehe um fünf. Danach spaziere ich am Malecón entlang.",
+    "Daniela: Wohnst du in der Nähe des Flusses?",
+    "Camila: Ja, ich wohne bei meiner Tante. Sie kocht sehr gut.",
+    "Daniela: Du hast Glück! Wir schreiben heute Abend über WhatsApp, ja?",
+    "Camila: Klar! Wir sprechen um acht. Bis später!",
+    "Dato curioso: In Ecuador wird seit dem Jahr 2000 der US-Dollar benutzt."
+   ],
+   "glossary": [
+    {
+     "w": "trabajar",
+     "en": "to work",
+     "de": "arbeiten"
+    },
+    {
+     "w": "almorzar",
+     "en": "to have lunch",
+     "de": "zu Mittag essen"
+    },
+    {
+     "w": "la tienda de ropa",
+     "en": "clothing store",
+     "de": "das Kleidungsgeschäft"
+    },
+    {
+     "w": "salir",
+     "en": "to leave, to finish (work)",
+     "de": "gehen, Schluss haben"
+    },
+    {
+     "w": "el río",
+     "en": "river",
+     "de": "der Fluss"
+    },
+    {
+     "w": "la tía",
+     "en": "aunt",
+     "de": "die Tante"
+    },
+    {
+     "w": "cocinar",
+     "en": "to cook",
+     "de": "kochen"
+    },
+    {
+     "w": "hasta luego",
+     "en": "see you later",
+     "de": "bis später"
+    }
+   ],
+   "grammar": "Regular verbs in the present: take off -ar, -er or -ir and add the endings. -AR: trabajo, trabajas, trabaja, trabajamos. -ER: como, comes, come, comemos. -IR: vivo, vives, vive, vivimos. The yo form always ends in -o: “Trabajo en una tienda.” Note: almorzar changes o→ue (almuerzo) and salir is irregular (salgo).",
+   "grammar_de": "Regelmäßige Verben im Präsens: Man streicht -ar, -er oder -ir und hängt die Endungen an. -AR: trabajo, trabajas, trabaja, trabajamos. -ER: como, comes, come, comemos. -IR: vivo, vives, vive, vivimos. Die yo-Form endet immer auf -o: „Trabajo en una tienda.“ Achtung: almorzar wechselt o→ue (almuerzo) und salir ist unregelmäßig (salgo).",
+   "questions": [
+    "¿Dónde trabaja o estudia Camila?",
+    "¿A qué hora sale Camila?",
+    "¿Y tú? ¿A qué hora almuerzas y qué comes?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Palabras",
+   "title": "Tú, usted o vos: ¿cómo se dice «you» en Latinoamérica?",
+   "dek": "Tres formas de tratar a una persona, y por qué la mejor regla es escuchar primero.",
+   "tags": [
+    "Latinoamérica",
+    "tú, usted y vos",
+    "al + infinitivo"
+   ],
+   "paragraphs": [
+    "Cuando aprendes español, descubres pronto que hay varias formas de decir «you». Con un amigo dices tú; con una persona mayor o en una situación formal dices usted; y si hablas con varias personas, en Latinoamérica dices siempre ustedes, nunca vosotros. Hasta aquí todo es fácil, pero el mapa tiene más sorpresas.",
+    "En varios países, por ejemplo Argentina, Uruguay, Paraguay, Nicaragua y Costa Rica, mucha gente usa vos con los amigos en lugar de tú. Se llama voseo. Los verbos también cambian un poco: en Argentina se dice «vos tenés» y «vos querés» en lugar de «tú tienes» y «tú quieres». Al principio puede parecer complicado, pero casi todos entienden perfectamente si tú usas tú.",
+    "También existe el «ustedeo»: algunas personas usan usted incluso con gente muy cercana. En Colombia, por ejemplo, en algunas regiones y familias los hijos hablan de usted a sus padres, y hay amigos que se tratan de usted con cariño. En estos casos usted no es frío ni distante: puede mostrar respeto y confianza al mismo tiempo.",
+    "¿Qué puedes hacer, entonces, si eres extranjera? Al llegar a un lugar nuevo, escucha cómo hablan los demás. Si el camarero te habla de usted, normalmente tú también puedes hablarle de usted. Si tus compañeras se tratan de tú o de vos, puedes seguir su ejemplo. Y si te equivocas, no pasa nada: la gente suele agradecer el esfuerzo de hablar su idioma.",
+    "Dato curioso: la palabra «vos» no es nueva. En el español de hace muchos siglos era una forma de respeto, un poco como usted hoy."
+   ],
+   "paragraphs_en": [
+    "When you learn Spanish, you soon discover that there are several ways to say “you”. With a friend you say tú; with an older person or in a formal situation you say usted; and if you talk to several people, in Latin America you always say ustedes, never vosotros. So far everything is easy, but the map holds more surprises.",
+    "In several countries, for example Argentina, Uruguay, Paraguay, Nicaragua and Costa Rica, many people use vos with friends instead of tú. It is called voseo. The verbs change a little too: in Argentina people say “vos tenés” and “vos querés” instead of “tú tienes” and “tú quieres”. At first it can seem complicated, but almost everyone understands perfectly well if you use tú.",
+    "There is also “ustedeo”: some people use usted even with people very close to them. In Colombia, for example, in some regions and families children address their parents as usted, and some friends use usted with each other affectionately. In these cases usted is not cold or distant: it can show respect and trust at the same time.",
+    "So what can you do if you are a foreigner? When you arrive in a new place, listen to how others speak. If the waiter addresses you as usted, you can normally use usted with him too. If your colleagues use tú or vos with each other, you can follow their example. And if you make a mistake, no problem: people usually appreciate the effort of speaking their language.",
+    "Fun fact: the word “vos” is not new. In the Spanish of many centuries ago it was a form of respect, a bit like usted today."
+   ],
+   "paragraphs_de": [
+    "Wenn man Spanisch lernt, merkt man bald, dass es mehrere Arten gibt, „du/Sie“ zu sagen. Mit einem Freund sagt man tú; mit einer älteren Person oder in einer formellen Situation sagt man usted; und wenn man mit mehreren Personen spricht, sagt man in Lateinamerika immer ustedes, nie vosotros. Bis hierhin ist alles einfach, aber die Landkarte hält mehr Überraschungen bereit.",
+    "In mehreren Ländern, zum Beispiel Argentinien, Uruguay, Paraguay, Nicaragua und Costa Rica, benutzen viele Menschen mit Freunden vos statt tú. Das nennt man voseo. Auch die Verben ändern sich ein wenig: In Argentinien sagt man „vos tenés“ und „vos querés“ statt „tú tienes“ und „tú quieres“. Am Anfang kann das kompliziert wirken, aber fast alle verstehen dich problemlos, wenn du tú benutzt.",
+    "Es gibt auch das „ustedeo“: Manche Menschen sagen sogar zu sehr nahestehenden Personen usted. In Kolumbien zum Beispiel sprechen in manchen Regionen und Familien die Kinder ihre Eltern mit usted an, und manche Freunde siezen sich liebevoll. Hier ist usted nicht kalt oder distanziert: Es kann Respekt und Vertrauen zugleich zeigen.",
+    "Was kannst du also tun, wenn du Ausländerin bist? Wenn du an einen neuen Ort kommst, hör zu, wie die anderen sprechen. Wenn der Kellner dich mit usted anspricht, kannst du normalerweise auch zu ihm usted sagen. Wenn deine Kolleginnen untereinander tú oder vos sagen, kannst du ihrem Beispiel folgen. Und wenn du dich irrst, ist das nicht schlimm: Die Leute schätzen meistens die Mühe, ihre Sprache zu sprechen.",
+    "Dato curioso: Das Wort „vos“ ist nicht neu. Im Spanisch vor vielen Jahrhunderten war es eine Höflichkeitsform, ungefähr wie usted heute."
+   ],
+   "glossary": [
+    {
+     "w": "el voseo",
+     "en": "use of “vos” instead of “tú”",
+     "de": "der Gebrauch von „vos“ statt „tú“"
+    },
+    {
+     "w": "tratar de usted",
+     "en": "to address someone formally",
+     "de": "siezen, mit „usted“ ansprechen"
+    },
+    {
+     "w": "la forma",
+     "en": "form, way",
+     "de": "die Form"
+    },
+    {
+     "w": "cercano/a",
+     "en": "close (a person)",
+     "de": "nahestehend"
+    },
+    {
+     "w": "el cariño",
+     "en": "affection",
+     "de": "die Zuneigung"
+    },
+    {
+     "w": "la confianza",
+     "en": "trust, familiarity",
+     "de": "das Vertrauen"
+    },
+    {
+     "w": "el camarero",
+     "en": "waiter",
+     "de": "der Kellner"
+    },
+    {
+     "w": "el compañero / la compañera",
+     "en": "colleague, classmate",
+     "de": "der Kollege / die Kollegin"
+    },
+    {
+     "w": "el ejemplo",
+     "en": "example",
+     "de": "das Beispiel"
+    },
+    {
+     "w": "equivocarse",
+     "en": "to make a mistake",
+     "de": "sich irren"
+    },
+    {
+     "w": "agradecer",
+     "en": "to appreciate, to thank for",
+     "de": "schätzen, danken für"
+    },
+    {
+     "w": "el esfuerzo",
+     "en": "effort",
+     "de": "die Mühe, die Anstrengung"
+    }
+   ],
+   "grammar": "Al + infinitive (B1) means “when / upon doing something” and replaces cuando + a conjugated verb: “Al llegar a un lugar nuevo, escucha…” = “Cuando llegas a un lugar nuevo, escucha…”. It is common in written Spanish and works when both actions have the same subject. Try it: Al abrir la tienda, saludo a los clientes.",
+   "grammar_de": "Al + Infinitiv (B1) bedeutet „als / beim …“ und ersetzt cuando + konjugiertes Verb: „Al llegar a un lugar nuevo, escucha…“ = „Cuando llegas a un lugar nuevo, escucha…“. Das ist in geschriebenem Spanisch häufig und funktioniert, wenn beide Handlungen dasselbe Subjekt haben. Probier es aus: Al abrir la tienda, saludo a los clientes.",
+   "questions": [
+    "¿Qué diferencia hay entre tú, usted y vos?",
+    "¿Qué debe hacer una persona extranjera al llegar a un lugar nuevo?",
+    "¿Y tú? ¿Cómo hablas con tus amigos, con tus padres y con una persona mayor en tu idioma?"
+   ],
+   "sources": []
+  }
+ ]
 }

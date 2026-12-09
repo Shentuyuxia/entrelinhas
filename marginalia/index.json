@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:49:19+00:00",
+ "updated": "2026-12-09T16:48:22+00:00",
  "days": [
   {
    "date": "2026-12-09",
@@ -8,6 +8,22 @@
      "i": 0,
      "lang": "fr",
      "title": "Bangladesh : 36 % de plus, mais toujours pas assez",
+     "kind": "feature",
+     "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "es",
+     "title": "En Guayaquil: ¿a qué hora almuerzas?",
+     "kind": "dialogue",
+     "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "Tú, usted o vos: ¿cómo se dice «you» en Latinoamérica?",
      "kind": "feature",
      "level": "B1",
      "hour": null
