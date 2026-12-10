@@ -94,6 +94,107 @@
           "license": "link only"
         }
       ]
+    },
+    {
+      "lang": "en",
+      "level": "B1",
+      "kind": "feature",
+      "section": "Music",
+      "title": "The kora: 21 strings and a family memory",
+      "dek": "A West African harp made from half a giant gourd, played by people who are also keepers of history.",
+      "paragraphs": [
+        "Imagine that your friends are getting married on Saturday, and a kora player is performing at the party. You close your eyes. You can hear a deep, repeating pattern, a melody above it and sudden fast runs that sound like falling water. How many musicians are there? When you open your eyes, you will probably be surprised: there is only one.",
+        "The kora is a harp from West Africa, played in countries such as Mali, Senegal, Guinea and the Gambia. Its body is half of a large calabash, a kind of gourd, covered with animal skin. A long wooden neck goes through it, and 21 strings run from the neck to a tall bridge. In the past, the strings were thin pieces of animal skin. Today, players often use nylon, even fishing line.",
+        "Playing it looks a little like holding the handlebars of a bicycle. The musician faces the strings, holds two wooden handles and plucks with the thumbs and index fingers. The strings stand in two rows, traditionally eleven on the left and ten on the right, so the two hands have to work as a team.",
+        "Tuning is an art too. On a traditional kora, each string is tied to a leather ring around the neck, and the player slides the rings up or down to change the notes. Many modern instruments have pegs or guitar tuners instead, which are much easier to use.",
+        "For centuries, many kora players have come from families of jalis, often called griots in English. A jali is a musician, but also a storyteller and a historian who remembers family names and important events. The knowledge is passed down from one generation to the next. So when a jali sings at a wedding, the guests are not only going to hear a nice tune. They may also hear about their own grandparents and great-grandparents.",
+        "Where did the first kora come from? One story says that a jali called Mady Wuleng went into a cave to look for his runaway bride, and came out with the instrument. Historians cannot prove that, of course. What we do know is that the tradition is still alive and changing. In 2008 the Malian player Toumani Diabaté released a kora album called The Mandé Variations, and women such as Sona Jobarteh play the instrument too. Listen to a few minutes of kora music tonight. You will soon start counting hands, and you may not believe your ears."
+      ],
+      "paragraphs_zh": [
+        "想象一下，你的朋友星期六结婚，婚礼派对上有一位科拉琴手在演奏。你闭上眼睛，听见低沉而反复的节奏型，上面飘着一段旋律，还有突然响起的快速乐句，像流水落下一样。有几位乐手呢？等你睁开眼睛，大概会大吃一惊：只有一个人。",
+        "科拉琴是西非的一种竖琴，流行于马里、塞内加尔、几内亚、冈比亚等国家。它的琴身是半个大葫芦（一种瓠瓜的硬壳），上面蒙着兽皮。一根长长的木琴颈穿过琴身，21根弦从琴颈拉到高高的琴马上。过去，琴弦是用细细的兽皮条做的；如今，乐手常用尼龙弦，甚至钓鱼线。",
+        "弹科拉琴的样子，有点像握着自行车的车把。乐手面对琴弦，握住两根木柄，用拇指和食指拨弦。琴弦分成两排，传统上左边十一根、右边十根，所以两只手必须配合得很好。",
+        "调音也是一门手艺。在传统的科拉琴上，每根弦都系在琴颈上的一个皮环上，乐手把皮环往上或往下推，就能改变音高。许多现代乐器改用弦轴或吉他弦钮，用起来方便多了。",
+        "几百年来，很多科拉琴手都出身于“贾利”（jali）世家，英语里常叫作“griot”（格里奥）。贾利是乐手，也是说故事的人和历史记录者，记得各个家族的名字和重要事件。这些知识一代一代传下去。所以，当贾利在婚礼上唱歌时，客人听到的不只是一支好听的曲子，还可能听到自己祖父母和曾祖父母的故事。",
+        "第一把科拉琴是从哪里来的呢？有一个故事说，一位名叫马迪·武伦（Mady Wuleng）的贾利走进一个山洞寻找逃走的新娘，出来时带着这件乐器。历史学家当然没法证明这一点。我们能确定的是，这个传统至今仍然活着，也在不断变化。2008年，马里乐手图马尼·迪亚巴特（Toumani Diabaté）发行了一张科拉琴专辑《The Mandé Variations》；索纳·乔巴泰（Sona Jobarteh）等女性也在演奏这件乐器。今晚听几分钟科拉琴音乐吧。你很快就会开始数有几只手在弹，也许还不敢相信自己的耳朵。"
+      ],
+      "glossary": [
+        {
+          "w": "gourd",
+          "en": "a large fruit with a hard skin; when it is dry, people use it as a bowl or for instruments",
+          "zh": "葫芦；瓠瓜"
+        },
+        {
+          "w": "pluck",
+          "en": "to pull a string with your fingers and let it go, so that it makes a sound",
+          "zh": "拨（弦）"
+        },
+        {
+          "w": "handle",
+          "en": "the part of an object that you hold with your hand",
+          "zh": "把手；柄"
+        },
+        {
+          "w": "leather",
+          "en": "animal skin that has been treated so that it can be used for shoes, bags, etc.",
+          "zh": "皮革"
+        },
+        {
+          "w": "tune",
+          "en": "to change an instrument so that it plays the right notes; also a short piece of music",
+          "zh": "调音；曲调"
+        },
+        {
+          "w": "storyteller",
+          "en": "a person who tells stories, often to a group of listeners",
+          "zh": "说故事的人"
+        },
+        {
+          "w": "pass down",
+          "en": "to give knowledge or things to younger people in a family",
+          "zh": "（一代代）传下来"
+        },
+        {
+          "w": "generation",
+          "en": "all the people in a family or society who are about the same age",
+          "zh": "一代（人）"
+        },
+        {
+          "w": "runaway",
+          "en": "having left home or a place secretly",
+          "zh": "逃走的；出走的"
+        },
+        {
+          "w": "believe your ears",
+          "en": "if you can't believe your ears, you are very surprised by what you hear",
+          "zh": "相信自己的耳朵"
+        }
+      ],
+      "grammar": "We have several ways to talk about the future. Use the present continuous for something already arranged (“your friends are getting married on Saturday”) and “going to” for something we can already see coming (“the guests are not only going to hear a nice tune”). Use “will” for predictions (“you will probably be surprised”, “you will soon start counting hands”).",
+      "grammar_zh": "英语谈将来有几种方式。已经安排好的事常用现在进行时（your friends are getting married on Saturday）；根据现有情况可以预见的事用 be going to（the guests are not only going to hear a nice tune）；预测或推测用 will（you will probably be surprised；you will soon start counting hands）。中文常常只靠“星期六”“会”“要”来表示将来，英语则要在动词形式上体现出来。",
+      "questions": [
+        "What are the parts of a kora made of?",
+        "Why is a jali more than a musician at a wedding?",
+        "And you? What story or skill has been passed down in your family?"
+      ],
+      "sources": [
+        {
+          "title": "Kora (instrument) – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Kora – The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/503060",
+          "license": "link only"
+        }
+      ],
+      "tags": [
+        "West Africa",
+        "kora",
+        "music",
+        "future forms"
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:14:56+00:00",
+ "updated": "2026-12-10T05:24:40+00:00",
  "days": [
   {
    "date": "2026-12-10",
@@ -10,6 +10,14 @@
      "title": "Thirteen hundred miles from a lawyer",
      "kind": "feature",
      "level": "C2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "en",
+     "title": "The kora: 21 strings and a family memory",
+     "kind": "feature",
+     "level": "B1",
      "hour": null
     }
    ]
