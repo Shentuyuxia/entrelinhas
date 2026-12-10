@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-10",
+  "createdBy": "claude",
+  "items": [
+    {
+      "lang": "en",
+      "level": "C2",
+      "kind": "feature",
+      "section": "Migration",
+      "title": "Thirteen hundred miles from a lawyer",
+      "dek": "During last winter's immigration crackdown in Minnesota, detainees were often flown out of state within two days. A joint investigation led by ProPublica and The Marshall Project shows that distance did much of the legal work for the government.",
+      "tags": [
+        "migration",
+        "ProPublica",
+        "detention",
+        "'twice as likely as'"
+      ],
+      "paragraphs": [
+        "Between December 2025 and the end of February 2026, Immigration and Customs Enforcement ran what it called Operation Metro Surge in Minnesota. Federal officials put the number of people detained at about 4,000, but the government has never published a list of their names. A reporting team from five newsrooms, among them ProPublica, The Marshall Project, the Minnesota Star Tribune, MPR News and Sahan Journal, spent roughly six months rebuilding that missing record from court filings, federal data, crowdfunding pages and social media. Their findings, published on 2 December, cover about a third of the people the government says it held.",
+        "The central finding is about geography. According to the investigation, more than half of those detained were moved out of Minnesota within 48 hours of arrest, most of them to Camp East Montana in El Paso, Texas, more than 1,300 miles away. Of those moved quickly, about 72 per cent were later deported, which made them nearly twice as likely to be removed as people who stayed in the state. The reporters also found that Minnesota federal judges ruled on detention challenges in about nine days on average, while judges in Texas and New Mexico took a month or longer, and that the Minnesota judges were more than twice as likely to order a release.",
+        "Read together, these figures suggest that a transfer was not a neutral act of logistics but something closer to a choice of venue. A detainee who is a long flight away from family, from a local lawyer and from a court that tends to listen is a detainee whose case has already been partly decided. Minnesota judges seem to have reached a similar view: in a ruling quoted by the reporters, District Judge Nancy Brasel said that ICE honoured access to counsel in its written policy but not in practice. Patrick Schiltz, the court's chief judge, wrote that he knew of no other moment in American history when a court had had to threaten contempt so many times.",
+        "The conditions at the Texas camp, as described by former detainees, add pressure of a quieter kind. People spoke of overcrowding, intake that could take up to a week, poor food and nights on the floor, and of guards pushing them to sign voluntary departure forms. Around 40 per cent of those transferred and later removed appear to have accepted voluntary departure, which spares a person the ten-year ban on re-entry that a formal removal brings. Whether that signature reflects free consent, when the alternative is an indefinite stay in such a place, is exactly the question the paperwork cannot answer.",
+        "The Department of Homeland Security rejects this account. It told the reporters that ICE targeted threats to public safety, that transfers were decided case by case, that no one was pressured to leave and that everyone with a final removal order had received due process. Yet ICE's own anonymised arrest data, as analysed in the investigation, shows that nearly two-thirds of the people arrested had no criminal history. The newsrooms also declined a DHS request for the names and identification numbers of the people they had interviewed, most of whom appear only by first name or initial.",
+        "What makes the story larger than one operation is the problem of visibility. The reporters note that ICE stopped listing people with deportation orders in its online detainee locator in September, and The Marshall Project is now suing to force the agency to publish who it holds and where. A democracy can argue about how many people it wants to admit or expel; it is harder to argue about a process that no one outside the agency can see. The investigation is, in that sense, an act of public record-keeping, done by journalists because the state declined to do it."
+      ],
+      "glossary": [
+        {
+          "w": "crackdown",
+          "en": "a sudden, forceful campaign of enforcement against a group or activity",
+          "zh": "严厉打击；整肃行动"
+        },
+        {
+          "w": "choice of venue",
+          "en": "the selection of the court or place where a legal case will be heard, often for tactical advantage",
+          "zh": "管辖地选择"
+        },
+        {
+          "w": "access to counsel",
+          "en": "the right to consult and be represented by a lawyer",
+          "zh": "获得律师帮助的权利"
+        },
+        {
+          "w": "threaten contempt",
+          "en": "to warn a party that it may be punished for disobeying a court's orders",
+          "zh": "以藐视法庭罪相威胁"
+        },
+        {
+          "w": "intake",
+          "en": "the process of officially admitting and registering people into an institution",
+          "zh": "收押登记；入所手续"
+        },
+        {
+          "w": "voluntary departure",
+          "en": "an arrangement under which a migrant leaves at their own expense and avoids a formal removal order",
+          "zh": "自愿离境"
+        },
+        {
+          "w": "spare someone something",
+          "en": "to save someone from having to suffer or deal with something unpleasant",
+          "zh": "使某人免受……"
+        },
+        {
+          "w": "due process",
+          "en": "the fair legal procedures the state must follow before depriving someone of liberty or rights",
+          "zh": "正当程序"
+        },
+        {
+          "w": "case by case",
+          "en": "considered separately on individual merits rather than by a general rule",
+          "zh": "逐案处理"
+        },
+        {
+          "w": "anonymised",
+          "en": "with names and identifying details removed",
+          "zh": "匿名化的"
+        },
+        {
+          "w": "record-keeping",
+          "en": "the systematic recording and preserving of information",
+          "zh": "记录保存；存档"
+        }
+      ],
+      "grammar": "Paragraph two says the transferred detainees were 'nearly twice as likely to be removed as people who stayed in the state'. The pattern is multiplier + as + adjective + as, where the multiplier can be twice, three times, half or a fraction, and it can be softened with nearly, roughly or more than. Note that 'twice as likely as' is the safe form; 'two times more likely than' is common in journalism but is ambiguous and frowned upon by careful editors.",
+      "grammar_zh": "第二段说被迅速转移的人被遣返的可能性“几乎是留在本州者的两倍”：nearly twice as likely to be removed as……。结构是“倍数 + as + 形容词 + as”，倍数可以是 twice、three times、half 或分数，前面还可加 nearly、roughly、more than 来修饰。twice as likely as 是稳妥的写法；two times more likely than 在新闻里常见，但含义有歧义，严谨的编辑往往会改掉。",
+      "questions": [
+        "Why does the piece treat a transfer to Texas as 'something closer to a choice of venue' rather than mere logistics?",
+        "Can a signature on a voluntary departure form be called consent under the conditions the former detainees describe? What would you need to know to decide?",
+        "What does it mean for journalists, rather than the state, to keep the public record of who has been detained?"
+      ],
+      "sources": [
+        {
+          "title": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared. (ProPublica, with The Marshall Project, Minnesota Star Tribune, MPR News and Sahan Journal, 2 Dec 2026)",
+          "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared",
+          "license": "link only"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-09T20:25:05+00:00",
+ "updated": "2026-12-10T05:14:56+00:00",
  "days": [
+  {
+   "date": "2026-12-10",
+   "items": [
+    {
+     "i": 0,
+     "lang": "en",
+     "title": "Thirteen hundred miles from a lawyer",
+     "kind": "feature",
+     "level": "C2",
+     "hour": null
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "items": [
