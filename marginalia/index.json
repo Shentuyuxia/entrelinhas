@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:24:40+00:00",
+ "updated": "2026-12-10T16:44:04+00:00",
  "days": [
   {
    "date": "2026-12-10",
@@ -18,6 +18,22 @@
      "title": "The kora: 21 strings and a family memory",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En el Viejo San Juan: ¿me lo puede repetir?",
+     "kind": "dialogue",
+     "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "Las Mariposas: las hermanas Mirabal",
+     "kind": "feature",
+     "level": "B2",
      "hour": null
     }
    ]
