@@ -1,430 +1,535 @@
 {
-  "date": "2026-12-10",
-  "createdBy": "claude",
-  "items": [
+ "date": "2026-12-10",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "C2",
+   "kind": "feature",
+   "section": "Migration",
+   "title": "Thirteen hundred miles from a lawyer",
+   "dek": "During last winter's immigration crackdown in Minnesota, detainees were often flown out of state within two days. A joint investigation led by ProPublica and The Marshall Project shows that distance did much of the legal work for the government.",
+   "tags": [
+    "migration",
+    "ProPublica",
+    "detention",
+    "'twice as likely as'"
+   ],
+   "paragraphs": [
+    "Between December 2025 and the end of February 2026, Immigration and Customs Enforcement ran what it called Operation Metro Surge in Minnesota. Federal officials put the number of people detained at about 4,000, but the government has never published a list of their names. A reporting team from five newsrooms, among them ProPublica, The Marshall Project, the Minnesota Star Tribune, MPR News and Sahan Journal, spent roughly six months rebuilding that missing record from court filings, federal data, crowdfunding pages and social media. Their findings, published on 2 December, cover about a third of the people the government says it held.",
+    "The central finding is about geography. According to the investigation, more than half of those detained were moved out of Minnesota within 48 hours of arrest, most of them to Camp East Montana in El Paso, Texas, more than 1,300 miles away. Of those moved quickly, about 72 per cent were later deported, which made them nearly twice as likely to be removed as people who stayed in the state. The reporters also found that Minnesota federal judges ruled on detention challenges in about nine days on average, while judges in Texas and New Mexico took a month or longer, and that the Minnesota judges were more than twice as likely to order a release.",
+    "Read together, these figures suggest that a transfer was not a neutral act of logistics but something closer to a choice of venue. A detainee who is a long flight away from family, from a local lawyer and from a court that tends to listen is a detainee whose case has already been partly decided. Minnesota judges seem to have reached a similar view: in a ruling quoted by the reporters, District Judge Nancy Brasel said that ICE honoured access to counsel in its written policy but not in practice. Patrick Schiltz, the court's chief judge, wrote that he knew of no other moment in American history when a court had had to threaten contempt so many times.",
+    "The conditions at the Texas camp, as described by former detainees, add pressure of a quieter kind. People spoke of overcrowding, intake that could take up to a week, poor food and nights on the floor, and of guards pushing them to sign voluntary departure forms. Around 40 per cent of those transferred and later removed appear to have accepted voluntary departure, which spares a person the ten-year ban on re-entry that a formal removal brings. Whether that signature reflects free consent, when the alternative is an indefinite stay in such a place, is exactly the question the paperwork cannot answer.",
+    "The Department of Homeland Security rejects this account. It told the reporters that ICE targeted threats to public safety, that transfers were decided case by case, that no one was pressured to leave and that everyone with a final removal order had received due process. Yet ICE's own anonymised arrest data, as analysed in the investigation, shows that nearly two-thirds of the people arrested had no criminal history. The newsrooms also declined a DHS request for the names and identification numbers of the people they had interviewed, most of whom appear only by first name or initial.",
+    "What makes the story larger than one operation is the problem of visibility. The reporters note that ICE stopped listing people with deportation orders in its online detainee locator in September, and The Marshall Project is now suing to force the agency to publish who it holds and where. A democracy can argue about how many people it wants to admit or expel; it is harder to argue about a process that no one outside the agency can see. The investigation is, in that sense, an act of public record-keeping, done by journalists because the state declined to do it."
+   ],
+   "glossary": [
     {
-      "lang": "en",
-      "level": "C2",
-      "kind": "feature",
-      "section": "Migration",
-      "title": "Thirteen hundred miles from a lawyer",
-      "dek": "During last winter's immigration crackdown in Minnesota, detainees were often flown out of state within two days. A joint investigation led by ProPublica and The Marshall Project shows that distance did much of the legal work for the government.",
-      "tags": [
-        "migration",
-        "ProPublica",
-        "detention",
-        "'twice as likely as'"
-      ],
-      "paragraphs": [
-        "Between December 2025 and the end of February 2026, Immigration and Customs Enforcement ran what it called Operation Metro Surge in Minnesota. Federal officials put the number of people detained at about 4,000, but the government has never published a list of their names. A reporting team from five newsrooms, among them ProPublica, The Marshall Project, the Minnesota Star Tribune, MPR News and Sahan Journal, spent roughly six months rebuilding that missing record from court filings, federal data, crowdfunding pages and social media. Their findings, published on 2 December, cover about a third of the people the government says it held.",
-        "The central finding is about geography. According to the investigation, more than half of those detained were moved out of Minnesota within 48 hours of arrest, most of them to Camp East Montana in El Paso, Texas, more than 1,300 miles away. Of those moved quickly, about 72 per cent were later deported, which made them nearly twice as likely to be removed as people who stayed in the state. The reporters also found that Minnesota federal judges ruled on detention challenges in about nine days on average, while judges in Texas and New Mexico took a month or longer, and that the Minnesota judges were more than twice as likely to order a release.",
-        "Read together, these figures suggest that a transfer was not a neutral act of logistics but something closer to a choice of venue. A detainee who is a long flight away from family, from a local lawyer and from a court that tends to listen is a detainee whose case has already been partly decided. Minnesota judges seem to have reached a similar view: in a ruling quoted by the reporters, District Judge Nancy Brasel said that ICE honoured access to counsel in its written policy but not in practice. Patrick Schiltz, the court's chief judge, wrote that he knew of no other moment in American history when a court had had to threaten contempt so many times.",
-        "The conditions at the Texas camp, as described by former detainees, add pressure of a quieter kind. People spoke of overcrowding, intake that could take up to a week, poor food and nights on the floor, and of guards pushing them to sign voluntary departure forms. Around 40 per cent of those transferred and later removed appear to have accepted voluntary departure, which spares a person the ten-year ban on re-entry that a formal removal brings. Whether that signature reflects free consent, when the alternative is an indefinite stay in such a place, is exactly the question the paperwork cannot answer.",
-        "The Department of Homeland Security rejects this account. It told the reporters that ICE targeted threats to public safety, that transfers were decided case by case, that no one was pressured to leave and that everyone with a final removal order had received due process. Yet ICE's own anonymised arrest data, as analysed in the investigation, shows that nearly two-thirds of the people arrested had no criminal history. The newsrooms also declined a DHS request for the names and identification numbers of the people they had interviewed, most of whom appear only by first name or initial.",
-        "What makes the story larger than one operation is the problem of visibility. The reporters note that ICE stopped listing people with deportation orders in its online detainee locator in September, and The Marshall Project is now suing to force the agency to publish who it holds and where. A democracy can argue about how many people it wants to admit or expel; it is harder to argue about a process that no one outside the agency can see. The investigation is, in that sense, an act of public record-keeping, done by journalists because the state declined to do it."
-      ],
-      "glossary": [
-        {
-          "w": "crackdown",
-          "en": "a sudden, forceful campaign of enforcement against a group or activity",
-          "zh": "严厉打击；整肃行动"
-        },
-        {
-          "w": "choice of venue",
-          "en": "the selection of the court or place where a legal case will be heard, often for tactical advantage",
-          "zh": "管辖地选择"
-        },
-        {
-          "w": "access to counsel",
-          "en": "the right to consult and be represented by a lawyer",
-          "zh": "获得律师帮助的权利"
-        },
-        {
-          "w": "threaten contempt",
-          "en": "to warn a party that it may be punished for disobeying a court's orders",
-          "zh": "以藐视法庭罪相威胁"
-        },
-        {
-          "w": "intake",
-          "en": "the process of officially admitting and registering people into an institution",
-          "zh": "收押登记；入所手续"
-        },
-        {
-          "w": "voluntary departure",
-          "en": "an arrangement under which a migrant leaves at their own expense and avoids a formal removal order",
-          "zh": "自愿离境"
-        },
-        {
-          "w": "spare someone something",
-          "en": "to save someone from having to suffer or deal with something unpleasant",
-          "zh": "使某人免受……"
-        },
-        {
-          "w": "due process",
-          "en": "the fair legal procedures the state must follow before depriving someone of liberty or rights",
-          "zh": "正当程序"
-        },
-        {
-          "w": "case by case",
-          "en": "considered separately on individual merits rather than by a general rule",
-          "zh": "逐案处理"
-        },
-        {
-          "w": "anonymised",
-          "en": "with names and identifying details removed",
-          "zh": "匿名化的"
-        },
-        {
-          "w": "record-keeping",
-          "en": "the systematic recording and preserving of information",
-          "zh": "记录保存；存档"
-        }
-      ],
-      "grammar": "Paragraph two says the transferred detainees were 'nearly twice as likely to be removed as people who stayed in the state'. The pattern is multiplier + as + adjective + as, where the multiplier can be twice, three times, half or a fraction, and it can be softened with nearly, roughly or more than. Note that 'twice as likely as' is the safe form; 'two times more likely than' is common in journalism but is ambiguous and frowned upon by careful editors.",
-      "grammar_zh": "第二段说被迅速转移的人被遣返的可能性“几乎是留在本州者的两倍”：nearly twice as likely to be removed as……。结构是“倍数 + as + 形容词 + as”，倍数可以是 twice、three times、half 或分数，前面还可加 nearly、roughly、more than 来修饰。twice as likely as 是稳妥的写法；two times more likely than 在新闻里常见，但含义有歧义，严谨的编辑往往会改掉。",
-      "questions": [
-        "Why does the piece treat a transfer to Texas as 'something closer to a choice of venue' rather than mere logistics?",
-        "Can a signature on a voluntary departure form be called consent under the conditions the former detainees describe? What would you need to know to decide?",
-        "What does it mean for journalists, rather than the state, to keep the public record of who has been detained?"
-      ],
-      "sources": [
-        {
-          "title": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared. (ProPublica, with The Marshall Project, Minnesota Star Tribune, MPR News and Sahan Journal, 2 Dec 2026)",
-          "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared",
-          "license": "link only"
-        }
-      ]
+     "w": "crackdown",
+     "en": "a sudden, forceful campaign of enforcement against a group or activity",
+     "zh": "严厉打击；整肃行动"
     },
     {
-      "lang": "en",
-      "level": "B1",
-      "kind": "feature",
-      "section": "Music",
-      "title": "The kora: 21 strings and a family memory",
-      "dek": "A West African harp made from half a giant gourd, played by people who are also keepers of history.",
-      "paragraphs": [
-        "Imagine that your friends are getting married on Saturday, and a kora player is performing at the party. You close your eyes. You can hear a deep, repeating pattern, a melody above it and sudden fast runs that sound like falling water. How many musicians are there? When you open your eyes, you will probably be surprised: there is only one.",
-        "The kora is a harp from West Africa, played in countries such as Mali, Senegal, Guinea and the Gambia. Its body is half of a large calabash, a kind of gourd, covered with animal skin. A long wooden neck goes through it, and 21 strings run from the neck to a tall bridge. In the past, the strings were thin pieces of animal skin. Today, players often use nylon, even fishing line.",
-        "Playing it looks a little like holding the handlebars of a bicycle. The musician faces the strings, holds two wooden handles and plucks with the thumbs and index fingers. The strings stand in two rows, traditionally eleven on the left and ten on the right, so the two hands have to work as a team.",
-        "Tuning is an art too. On a traditional kora, each string is tied to a leather ring around the neck, and the player slides the rings up or down to change the notes. Many modern instruments have pegs or guitar tuners instead, which are much easier to use.",
-        "For centuries, many kora players have come from families of jalis, often called griots in English. A jali is a musician, but also a storyteller and a historian who remembers family names and important events. The knowledge is passed down from one generation to the next. So when a jali sings at a wedding, the guests are not only going to hear a nice tune. They may also hear about their own grandparents and great-grandparents.",
-        "Where did the first kora come from? One story says that a jali called Mady Wuleng went into a cave to look for his runaway bride, and came out with the instrument. Historians cannot prove that, of course. What we do know is that the tradition is still alive and changing. In 2008 the Malian player Toumani Diabaté released a kora album called The Mandé Variations, and women such as Sona Jobarteh play the instrument too. Listen to a few minutes of kora music tonight. You will soon start counting hands, and you may not believe your ears."
-      ],
-      "paragraphs_zh": [
-        "想象一下，你的朋友星期六结婚，婚礼派对上有一位科拉琴手在演奏。你闭上眼睛，听见低沉而反复的节奏型，上面飘着一段旋律，还有突然响起的快速乐句，像流水落下一样。有几位乐手呢？等你睁开眼睛，大概会大吃一惊：只有一个人。",
-        "科拉琴是西非的一种竖琴，流行于马里、塞内加尔、几内亚、冈比亚等国家。它的琴身是半个大葫芦（一种瓠瓜的硬壳），上面蒙着兽皮。一根长长的木琴颈穿过琴身，21根弦从琴颈拉到高高的琴马上。过去，琴弦是用细细的兽皮条做的；如今，乐手常用尼龙弦，甚至钓鱼线。",
-        "弹科拉琴的样子，有点像握着自行车的车把。乐手面对琴弦，握住两根木柄，用拇指和食指拨弦。琴弦分成两排，传统上左边十一根、右边十根，所以两只手必须配合得很好。",
-        "调音也是一门手艺。在传统的科拉琴上，每根弦都系在琴颈上的一个皮环上，乐手把皮环往上或往下推，就能改变音高。许多现代乐器改用弦轴或吉他弦钮，用起来方便多了。",
-        "几百年来，很多科拉琴手都出身于“贾利”（jali）世家，英语里常叫作“griot”（格里奥）。贾利是乐手，也是说故事的人和历史记录者，记得各个家族的名字和重要事件。这些知识一代一代传下去。所以，当贾利在婚礼上唱歌时，客人听到的不只是一支好听的曲子，还可能听到自己祖父母和曾祖父母的故事。",
-        "第一把科拉琴是从哪里来的呢？有一个故事说，一位名叫马迪·武伦（Mady Wuleng）的贾利走进一个山洞寻找逃走的新娘，出来时带着这件乐器。历史学家当然没法证明这一点。我们能确定的是，这个传统至今仍然活着，也在不断变化。2008年，马里乐手图马尼·迪亚巴特（Toumani Diabaté）发行了一张科拉琴专辑《The Mandé Variations》；索纳·乔巴泰（Sona Jobarteh）等女性也在演奏这件乐器。今晚听几分钟科拉琴音乐吧。你很快就会开始数有几只手在弹，也许还不敢相信自己的耳朵。"
-      ],
-      "glossary": [
-        {
-          "w": "gourd",
-          "en": "a large fruit with a hard skin; when it is dry, people use it as a bowl or for instruments",
-          "zh": "葫芦；瓠瓜"
-        },
-        {
-          "w": "pluck",
-          "en": "to pull a string with your fingers and let it go, so that it makes a sound",
-          "zh": "拨（弦）"
-        },
-        {
-          "w": "handle",
-          "en": "the part of an object that you hold with your hand",
-          "zh": "把手；柄"
-        },
-        {
-          "w": "leather",
-          "en": "animal skin that has been treated so that it can be used for shoes, bags, etc.",
-          "zh": "皮革"
-        },
-        {
-          "w": "tune",
-          "en": "to change an instrument so that it plays the right notes; also a short piece of music",
-          "zh": "调音；曲调"
-        },
-        {
-          "w": "storyteller",
-          "en": "a person who tells stories, often to a group of listeners",
-          "zh": "说故事的人"
-        },
-        {
-          "w": "pass down",
-          "en": "to give knowledge or things to younger people in a family",
-          "zh": "（一代代）传下来"
-        },
-        {
-          "w": "generation",
-          "en": "all the people in a family or society who are about the same age",
-          "zh": "一代（人）"
-        },
-        {
-          "w": "runaway",
-          "en": "having left home or a place secretly",
-          "zh": "逃走的；出走的"
-        },
-        {
-          "w": "believe your ears",
-          "en": "if you can't believe your ears, you are very surprised by what you hear",
-          "zh": "相信自己的耳朵"
-        }
-      ],
-      "grammar": "We have several ways to talk about the future. Use the present continuous for something already arranged (“your friends are getting married on Saturday”) and “going to” for something we can already see coming (“the guests are not only going to hear a nice tune”). Use “will” for predictions (“you will probably be surprised”, “you will soon start counting hands”).",
-      "grammar_zh": "英语谈将来有几种方式。已经安排好的事常用现在进行时（your friends are getting married on Saturday）；根据现有情况可以预见的事用 be going to（the guests are not only going to hear a nice tune）；预测或推测用 will（you will probably be surprised；you will soon start counting hands）。中文常常只靠“星期六”“会”“要”来表示将来，英语则要在动词形式上体现出来。",
-      "questions": [
-        "What are the parts of a kora made of?",
-        "Why is a jali more than a musician at a wedding?",
-        "And you? What story or skill has been passed down in your family?"
-      ],
-      "sources": [
-        {
-          "title": "Kora (instrument) – Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Kora_(instrument)",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "Kora – The Metropolitan Museum of Art",
-          "url": "https://www.metmuseum.org/art/collection/search/503060",
-          "license": "link only"
-        }
-      ],
-      "tags": [
-        "West Africa",
-        "kora",
-        "music",
-        "future forms"
-      ]
+     "w": "choice of venue",
+     "en": "the selection of the court or place where a legal case will be heard, often for tactical advantage",
+     "zh": "管辖地选择"
     },
     {
-      "lang": "es",
-      "level": "A2",
-      "kind": "dialogue",
-      "section": "Conversación",
-      "title": "En el Viejo San Juan: ¿me lo puede repetir?",
-      "dek": "Katrin, de visita en Puerto Rico, pide direcciones para llegar al castillo del Morro.",
-      "tags": [
-        "San Juan",
-        "direcciones a pie",
-        "volver a + infinitivo"
-      ],
-      "paragraphs": [
-        "Katrin: Disculpe, ¿me podría decir cómo llego al Morro?",
-        "Don Luis: ¡Claro que sí! ¿Vas a pie?",
-        "Katrin: Sí, a pie. ¿Está muy lejos?",
-        "Don Luis: No, son unos quince o veinte minutos. Desde esta plaza, camina por la calle San Francisco hasta la calle del Cristo.",
-        "Katrin: ¿Y en la calle del Cristo doblo a la izquierda?",
-        "Don Luis: No, a la derecha. Sube la calle hasta la Plaza San José y allí dobla a la izquierda.",
-        "Katrin: Perdón, ¿me lo puede repetir más despacio?",
-        "Don Luis: Sí: derecho por San Francisco, a la derecha en Cristo y a la izquierda en la plaza. Después vas a ver un campo verde muy grande. Al fondo está el castillo.",
-        "Katrin: ¡Perfecto! ¿Y si me pierdo?",
-        "Don Luis: Vuelve a preguntar. Aquí la gente ayuda con gusto.",
-        "Katrin: Muchas gracias. Hace mucho calor, ¿verdad?",
-        "Don Luis: ¡Muchísimo! Antes de subir, tómate una piragua o un jugo de china.",
-        "Katrin: ¿De China? ¿El jugo viene de tan lejos?",
-        "Don Luis: ¡No, no! En Puerto Rico, «china» es la naranja dulce.",
-        "Dato curioso: una piragua es hielo raspado con sirope de frutas, y casi siempre tiene forma de pirámide. Los vendedores la preparan en carritos en la calle."
-      ],
-      "paragraphs_en": [
-        "Katrin: Excuse me, could you tell me how to get to El Morro?",
-        "Don Luis: Of course! Are you going on foot?",
-        "Katrin: Yes, on foot. Is it very far?",
-        "Don Luis: No, it's about fifteen or twenty minutes. From this square, walk along San Francisco Street to Cristo Street.",
-        "Katrin: And on Cristo Street I turn left?",
-        "Don Luis: No, right. Go up the street to Plaza San José and turn left there.",
-        "Katrin: Sorry, can you repeat that more slowly?",
-        "Don Luis: Yes: straight along San Francisco, right at Cristo and left at the square. Then you'll see a very big green field. At the far end is the fort.",
-        "Katrin: Perfect! And if I get lost?",
-        "Don Luis: Ask again. People here are happy to help.",
-        "Katrin: Thank you very much. It's very hot, isn't it?",
-        "Don Luis: Very! Before you go up, have a piragua or an orange juice.",
-        "Katrin: From China? The juice comes from that far away?",
-        "Don Luis: No, no! In Puerto Rico, “china” means the sweet orange.",
-        "Fun fact: a piragua is shaved ice with fruit syrup, and it is almost always shaped like a pyramid. Vendors make it at little street carts."
-      ],
-      "paragraphs_de": [
-        "Katrin: Entschuldigen Sie, könnten Sie mir sagen, wie ich zum Morro komme?",
-        "Don Luis: Aber natürlich! Gehst du zu Fuß?",
-        "Katrin: Ja, zu Fuß. Ist es sehr weit?",
-        "Don Luis: Nein, etwa fünfzehn oder zwanzig Minuten. Von diesem Platz aus gehst du die Calle San Francisco entlang bis zur Calle del Cristo.",
-        "Katrin: Und in der Calle del Cristo biege ich links ab?",
-        "Don Luis: Nein, rechts. Geh die Straße hoch bis zur Plaza San José und bieg dort links ab.",
-        "Katrin: Verzeihung, können Sie das langsamer wiederholen?",
-        "Don Luis: Ja: geradeaus über San Francisco, rechts in die Cristo und am Platz links. Dann siehst du eine sehr große grüne Wiese. Ganz hinten steht die Festung.",
-        "Katrin: Super! Und wenn ich mich verlaufe?",
-        "Don Luis: Dann frag noch einmal. Hier helfen die Leute gern.",
-        "Katrin: Vielen Dank. Es ist sehr heiß, oder?",
-        "Don Luis: Und wie! Bevor du hochgehst, gönn dir eine Piragua oder einen Orangensaft.",
-        "Katrin: Aus China? Der Saft kommt von so weit her?",
-        "Don Luis: Nein, nein! In Puerto Rico ist „china“ die süße Orange.",
-        "Wissenswertes: Eine Piragua ist geschabtes Eis mit Fruchtsirup und hat fast immer die Form einer Pyramide. Verkäufer bereiten sie an kleinen Straßenwagen zu."
-      ],
-      "glossary": [
-        {
-          "w": "¿cómo llego a…?",
-          "en": "how do I get to…?",
-          "de": "wie komme ich zu …?"
-        },
-        {
-          "w": "a pie",
-          "en": "on foot",
-          "de": "zu Fuß"
-        },
-        {
-          "w": "doblar",
-          "en": "to turn (left / right)",
-          "de": "abbiegen"
-        },
-        {
-          "w": "subir",
-          "en": "to go up",
-          "de": "hinaufgehen"
-        },
-        {
-          "w": "al fondo",
-          "en": "at the far end, at the back",
-          "de": "ganz hinten"
-        },
-        {
-          "w": "perderse",
-          "en": "to get lost",
-          "de": "sich verlaufen"
-        },
-        {
-          "w": "más despacio",
-          "en": "more slowly",
-          "de": "langsamer"
-        },
-        {
-          "w": "la china",
-          "en": "orange (Puerto Rico)",
-          "de": "die Orange (in Puerto Rico)"
-        }
-      ],
-      "grammar": "Volver a + infinitive means doing something again. Don Luis says “Vuelve a preguntar” (ask again). Conjugate only volver (o → ue): vuelvo, vuelves, vuelve… “Vuelvo a leer el mapa” = I read the map again.",
-      "grammar_de": "Volver a + Infinitiv bedeutet, etwas noch einmal zu tun. Don Luis sagt „Vuelve a preguntar“ (frag noch einmal). Nur volver wird konjugiert (o → ue): vuelvo, vuelves, vuelve … „Vuelvo a leer el mapa“ = Ich lese die Karte noch einmal.",
-      "questions": [
-        "¿Por qué calle sube Katrin hasta la Plaza San José?",
-        "¿Qué quiere decir «china» en Puerto Rico?",
-        "¿Y tú? Cuando te pierdes en una ciudad, ¿preguntas o miras el celular?"
-      ],
-      "sources": []
+     "w": "access to counsel",
+     "en": "the right to consult and be represented by a lawyer",
+     "zh": "获得律师帮助的权利"
     },
     {
-      "lang": "es",
-      "level": "B2",
-      "kind": "feature",
-      "section": "Mujeres y feminismo",
-      "title": "Las Mariposas: las hermanas Mirabal",
-      "dek": "Tres hermanas dominicanas desafiaron a una dictadura. Su historia dio fecha a un día que hoy se conoce en todo el mundo.",
-      "tags": [
-        "República Dominicana",
-        "hermanas Mirabal, 25 de noviembre",
-        "subjuntivo con antes de que y sin que"
-      ],
-      "paragraphs": [
-        "El 25 de noviembre de 1960, tres hermanas dominicanas volvían de una visita a la cárcel de Puerto Plata. Allí estaban presos los esposos de dos de ellas; la tercera las acompañaba. En el camino, agentes de la policía secreta del dictador Rafael Trujillo detuvieron el carro. Mataron a Patria, Minerva y María Teresa Mirabal, y también a su chofer, Rufino de la Cruz. Después intentaron que todo pareciera un accidente.",
-        "Las hermanas venían de la zona de Salcedo, en el centro norte del país, y eran muy distintas entre sí. Patria, la mayor de las tres, dejó los estudios, se casó muy joven y formó una familia. Minerva estudió Derecho y terminó la carrera, pero el régimen le negó la licencia para trabajar como abogada. María Teresa, la menor, estudió en la universidad y obtuvo el título de agrimensora, es decir, de especialista en medir terrenos.",
-        "Trujillo gobernaba desde 1930 con censura, espionaje y violencia. Aun así, las tres se unieron a la resistencia, sin que el miedo las detuviera. Participaron en el Movimiento 14 de Junio, un grupo clandestino en el que Minerva fue una de las figuras principales. Ella firmaba mensajes con el nombre secreto de «Mariposa», y hoy a las hermanas se las recuerda como «las Mariposas». En 1960, Minerva y María Teresa conocieron la cárcel, pero no abandonaron la lucha.",
-        "El crimen no tuvo el efecto que el régimen buscaba. Muy pocos creyeron la historia del accidente, y la indignación creció en todo el país. Antes de que se cumpliera un año, Trujillo ya había muerto: lo mataron a tiros en mayo de 1961. Muchos dominicanos consideran que el asesinato de las Mirabal fue uno de los golpes que más debilitaron a la dictadura.",
-        "Había una cuarta hermana, Dedé, que sobrevivió. Ayudó a criar a los hijos de sus hermanas y durante décadas se dedicó a contar su historia para que nadie la olvidara. Creó la Casa Museo Hermanas Mirabal, donde se pueden ver fotos, vestidos, libros y objetos personales, y escribió el libro «Vivas en su jardín». Murió en 2014. La provincia donde nacieron las hermanas se llama, desde 2007, Hermanas Mirabal.",
-        "La memoria cruzó las fronteras. En 1981, feministas de América Latina y el Caribe reunidas en Bogotá eligieron el 25 de noviembre como un día de acción contra la violencia hacia las mujeres, y en 1999 las Naciones Unidas hicieron oficial la fecha en todo el mundo. Ese día comienzan además los 16 días de activismo, que terminan hoy, 10 de diciembre, Día de los Derechos Humanos. La idea es clara: vivir sin violencia es un derecho.",
-        "Dato curioso: la escritora dominicano-estadounidense Julia Álvarez contó esta historia en una novela, «En el tiempo de las mariposas», una buena puerta de entrada para quien quiera saber más."
-      ],
-      "paragraphs_en": [
-        "On 25 November 1960, three Dominican sisters were on their way back from a visit to the prison in Puerto Plata. The husbands of two of them were held there; the third was keeping them company. On the road, agents of dictator Rafael Trujillo's secret police stopped the car. They killed Patria, Minerva and María Teresa Mirabal, as well as their driver, Rufino de la Cruz. Then they tried to make it all look like an accident.",
-        "The sisters came from the Salcedo area, in the north-central part of the country, and were very different from one another. Patria, the eldest of the three, left her studies, married very young and started a family. Minerva studied law and finished her degree, but the regime refused her the licence to work as a lawyer. María Teresa, the youngest, studied at university and qualified as a land surveyor, that is, a specialist in measuring land.",
-        "Trujillo had ruled since 1930 with censorship, spying and violence. Even so, the three joined the resistance, without letting fear stop them. They took part in the 14th of June Movement, an underground group in which Minerva was one of the leading figures. She signed messages with the secret name “Mariposa” (butterfly), and today the sisters are remembered as “the Butterflies”. In 1960, Minerva and María Teresa experienced prison, but they did not give up the struggle.",
-        "The crime did not have the effect the regime wanted. Very few believed the accident story, and outrage grew across the country. Before a year had passed, Trujillo was already dead: he was shot in May 1961. Many Dominicans consider that the murder of the Mirabal sisters was one of the blows that weakened the dictatorship most.",
-        "There was a fourth sister, Dedé, who survived. She helped raise her sisters' children and for decades devoted herself to telling their story so that no one would forget it. She created the Mirabal Sisters House Museum, where you can see photos, dresses, books and personal objects, and wrote the book “Vivas en su jardín” (Alive in their garden). She died in 2014. Since 2007, the province where the sisters were born has been called Hermanas Mirabal.",
-        "The memory crossed borders. In 1981, feminists from Latin America and the Caribbean meeting in Bogotá chose 25 November as a day of action against violence towards women, and in 1999 the United Nations made the date official worldwide. That day also begins the 16 Days of Activism, which end today, 10 December, Human Rights Day. The idea is clear: living without violence is a right.",
-        "Fun fact: the Dominican-American writer Julia Álvarez told this story in a novel, “In the Time of the Butterflies”, a good way in for anyone who wants to know more."
-      ],
-      "paragraphs_de": [
-        "Am 25. November 1960 waren drei dominikanische Schwestern auf dem Rückweg von einem Besuch im Gefängnis von Puerto Plata. Dort saßen die Ehemänner von zwei der Schwestern; die dritte begleitete sie. Unterwegs hielten Agenten der Geheimpolizei des Diktators Rafael Trujillo das Auto an. Sie töteten Patria, Minerva und María Teresa Mirabal sowie ihren Fahrer Rufino de la Cruz. Danach versuchten sie, alles wie einen Unfall aussehen zu lassen.",
-        "Die Schwestern stammten aus der Gegend von Salcedo im nördlichen Zentrum des Landes und waren sehr verschieden. Patria, die älteste der drei, brach ihre Ausbildung ab, heiratete sehr jung und gründete eine Familie. Minerva studierte Jura und schloss das Studium ab, doch das Regime verweigerte ihr die Zulassung als Anwältin. María Teresa, die jüngste, studierte an der Universität und wurde Landvermesserin, also Fachfrau für das Vermessen von Grundstücken.",
-        "Trujillo regierte seit 1930 mit Zensur, Bespitzelung und Gewalt. Trotzdem schlossen sich die drei dem Widerstand an, ohne dass die Angst sie aufhielt. Sie engagierten sich in der Bewegung 14. Juni, einer Untergrundgruppe, in der Minerva eine der wichtigsten Figuren war. Sie unterschrieb Nachrichten mit dem Decknamen „Mariposa“ (Schmetterling), und heute erinnert man sich an die Schwestern als „die Schmetterlinge“. 1960 lernten Minerva und María Teresa das Gefängnis kennen, gaben den Kampf aber nicht auf.",
-        "Das Verbrechen hatte nicht die Wirkung, die das Regime wollte. Kaum jemand glaubte die Unfallgeschichte, und die Empörung wuchs im ganzen Land. Noch bevor ein Jahr vergangen war, war Trujillo tot: Er wurde im Mai 1961 erschossen. Viele Dominikanerinnen und Dominikaner sehen im Mord an den Mirabals einen der Schläge, die die Diktatur am stärksten geschwächt haben.",
-        "Es gab eine vierte Schwester, Dedé, die überlebte. Sie half, die Kinder ihrer Schwestern großzuziehen, und widmete sich jahrzehntelang dem Erzählen ihrer Geschichte, damit niemand sie vergisst. Sie schuf das Hausmuseum der Schwestern Mirabal, wo man Fotos, Kleider, Bücher und persönliche Gegenstände sehen kann, und schrieb das Buch „Vivas en su jardín“ (Lebendig in ihrem Garten). Sie starb 2014. Die Provinz, in der die Schwestern geboren wurden, heißt seit 2007 Hermanas Mirabal.",
-        "Die Erinnerung überschritt Grenzen. 1981 wählten Feministinnen aus Lateinamerika und der Karibik bei einem Treffen in Bogotá den 25. November als Aktionstag gegen Gewalt an Frauen, und 1999 machten die Vereinten Nationen das Datum weltweit offiziell. An diesem Tag beginnen außerdem die 16 Aktionstage, die heute, am 10. Dezember, dem Tag der Menschenrechte, enden. Die Idee ist klar: Ein Leben ohne Gewalt ist ein Recht.",
-        "Wissenswertes: Die dominikanisch-amerikanische Schriftstellerin Julia Álvarez hat diese Geschichte in einem Roman erzählt, „Die Zeit der Schmetterlinge“, ein guter Einstieg für alle, die mehr wissen wollen."
-      ],
-      "glossary": [
-        {
-          "w": "el preso / la presa",
-          "en": "prisoner",
-          "de": "der/die Gefangene"
-        },
-        {
-          "w": "el régimen",
-          "en": "regime",
-          "de": "das Regime"
-        },
-        {
-          "w": "negar",
-          "en": "to deny, refuse",
-          "de": "verweigern"
-        },
-        {
-          "w": "el agrimensor / la agrimensora",
-          "en": "land surveyor",
-          "de": "der Landvermesser / die Landvermesserin"
-        },
-        {
-          "w": "clandestino",
-          "en": "underground, secret",
-          "de": "geheim, im Untergrund"
-        },
-        {
-          "w": "la lucha",
-          "en": "struggle, fight",
-          "de": "der Kampf"
-        },
-        {
-          "w": "la indignación",
-          "en": "outrage",
-          "de": "die Empörung"
-        },
-        {
-          "w": "cumplirse un año",
-          "en": "for a year to go by",
-          "de": "ein Jahr vergehen"
-        },
-        {
-          "w": "debilitar",
-          "en": "to weaken",
-          "de": "schwächen"
-        },
-        {
-          "w": "sobrevivir",
-          "en": "to survive",
-          "de": "überleben"
-        },
-        {
-          "w": "criar",
-          "en": "to bring up (children)",
-          "de": "großziehen"
-        }
-      ],
-      "grammar": "Sin que (without) and antes de que (before) always take the subjunctive when a new subject follows. In a past story, use the imperfect subjunctive: “sin que el miedo las detuviera”, “Antes de que se cumpliera un año, Trujillo ya había muerto”. It is formed from the third person plural of the pretérito: detuvieron → detuviera.",
-      "grammar_de": "Nach sin que (ohne dass) und antes de que (bevor) steht immer der Subjuntivo, wenn ein neues Subjekt folgt. In einer Erzählung in der Vergangenheit nimmt man den Subjuntivo Imperfekt: „sin que el miedo las detuviera“, „Antes de que se cumpliera un año, Trujillo ya había muerto“. Man bildet ihn aus der 3. Person Plural des Pretérito: detuvieron → detuviera.",
-      "questions": [
-        "¿Por qué crees que el régimen quiso que el crimen pareciera un accidente?",
-        "¿Qué hizo Dedé para mantener viva la memoria de sus hermanas?",
-        "¿Conoces a alguna mujer cuya historia debería recordarse más? ¿Quién es y por qué?"
-      ],
-      "sources": [
-        {
-          "title": "Amnistía Internacional: Las hermanas Mirabal, origen del Día Internacional de la violencia contra la mujer",
-          "url": "https://www.es.amnesty.org/en-que-estamos/blog/historia/articulo/las-hermanas-mirabal-origen-del-dia-internacional-de-la-violencia-contra-la-mujer/",
-          "license": "link only"
-        },
-        {
-          "title": "elCaribe: Hermanas Mirabal, eternamente vivas en el jardín de su casa museo",
-          "url": "https://www.elcaribe.com.do/panorama/pais/hermanas-mirabal-eternamente-vivas-en-el-jardin-de-su-casa-museo/",
-          "license": "link only"
-        }
-      ]
+     "w": "threaten contempt",
+     "en": "to warn a party that it may be punished for disobeying a court's orders",
+     "zh": "以藐视法庭罪相威胁"
+    },
+    {
+     "w": "intake",
+     "en": "the process of officially admitting and registering people into an institution",
+     "zh": "收押登记；入所手续"
+    },
+    {
+     "w": "voluntary departure",
+     "en": "an arrangement under which a migrant leaves at their own expense and avoids a formal removal order",
+     "zh": "自愿离境"
+    },
+    {
+     "w": "spare someone something",
+     "en": "to save someone from having to suffer or deal with something unpleasant",
+     "zh": "使某人免受……"
+    },
+    {
+     "w": "due process",
+     "en": "the fair legal procedures the state must follow before depriving someone of liberty or rights",
+     "zh": "正当程序"
+    },
+    {
+     "w": "case by case",
+     "en": "considered separately on individual merits rather than by a general rule",
+     "zh": "逐案处理"
+    },
+    {
+     "w": "anonymised",
+     "en": "with names and identifying details removed",
+     "zh": "匿名化的"
+    },
+    {
+     "w": "record-keeping",
+     "en": "the systematic recording and preserving of information",
+     "zh": "记录保存；存档"
     }
-  ]
+   ],
+   "grammar": "Paragraph two says the transferred detainees were 'nearly twice as likely to be removed as people who stayed in the state'. The pattern is multiplier + as + adjective + as, where the multiplier can be twice, three times, half or a fraction, and it can be softened with nearly, roughly or more than. Note that 'twice as likely as' is the safe form; 'two times more likely than' is common in journalism but is ambiguous and frowned upon by careful editors.",
+   "grammar_zh": "第二段说被迅速转移的人被遣返的可能性“几乎是留在本州者的两倍”：nearly twice as likely to be removed as……。结构是“倍数 + as + 形容词 + as”，倍数可以是 twice、three times、half 或分数，前面还可加 nearly、roughly、more than 来修饰。twice as likely as 是稳妥的写法；two times more likely than 在新闻里常见，但含义有歧义，严谨的编辑往往会改掉。",
+   "questions": [
+    "Why does the piece treat a transfer to Texas as 'something closer to a choice of venue' rather than mere logistics?",
+    "Can a signature on a voluntary departure form be called consent under the conditions the former detainees describe? What would you need to know to decide?",
+    "What does it mean for journalists, rather than the state, to keep the public record of who has been detained?"
+   ],
+   "sources": [
+    {
+     "title": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared. (ProPublica, with The Marshall Project, Minnesota Star Tribune, MPR News and Sahan Journal, 2 Dec 2026)",
+     "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Music",
+   "title": "The kora: 21 strings and a family memory",
+   "dek": "A West African harp made from half a giant gourd, played by people who are also keepers of history.",
+   "paragraphs": [
+    "Imagine that your friends are getting married on Saturday, and a kora player is performing at the party. You close your eyes. You can hear a deep, repeating pattern, a melody above it and sudden fast runs that sound like falling water. How many musicians are there? When you open your eyes, you will probably be surprised: there is only one.",
+    "The kora is a harp from West Africa, played in countries such as Mali, Senegal, Guinea and the Gambia. Its body is half of a large calabash, a kind of gourd, covered with animal skin. A long wooden neck goes through it, and 21 strings run from the neck to a tall bridge. In the past, the strings were thin pieces of animal skin. Today, players often use nylon, even fishing line.",
+    "Playing it looks a little like holding the handlebars of a bicycle. The musician faces the strings, holds two wooden handles and plucks with the thumbs and index fingers. The strings stand in two rows, traditionally eleven on the left and ten on the right, so the two hands have to work as a team.",
+    "Tuning is an art too. On a traditional kora, each string is tied to a leather ring around the neck, and the player slides the rings up or down to change the notes. Many modern instruments have pegs or guitar tuners instead, which are much easier to use.",
+    "For centuries, many kora players have come from families of jalis, often called griots in English. A jali is a musician, but also a storyteller and a historian who remembers family names and important events. The knowledge is passed down from one generation to the next. So when a jali sings at a wedding, the guests are not only going to hear a nice tune. They may also hear about their own grandparents and great-grandparents.",
+    "Where did the first kora come from? One story says that a jali called Mady Wuleng went into a cave to look for his runaway bride, and came out with the instrument. Historians cannot prove that, of course. What we do know is that the tradition is still alive and changing. In 2008 the Malian player Toumani Diabaté released a kora album called The Mandé Variations, and women such as Sona Jobarteh play the instrument too. Listen to a few minutes of kora music tonight. You will soon start counting hands, and you may not believe your ears."
+   ],
+   "paragraphs_zh": [
+    "想象一下，你的朋友星期六结婚，婚礼派对上有一位科拉琴手在演奏。你闭上眼睛，听见低沉而反复的节奏型，上面飘着一段旋律，还有突然响起的快速乐句，像流水落下一样。有几位乐手呢？等你睁开眼睛，大概会大吃一惊：只有一个人。",
+    "科拉琴是西非的一种竖琴，流行于马里、塞内加尔、几内亚、冈比亚等国家。它的琴身是半个大葫芦（一种瓠瓜的硬壳），上面蒙着兽皮。一根长长的木琴颈穿过琴身，21根弦从琴颈拉到高高的琴马上。过去，琴弦是用细细的兽皮条做的；如今，乐手常用尼龙弦，甚至钓鱼线。",
+    "弹科拉琴的样子，有点像握着自行车的车把。乐手面对琴弦，握住两根木柄，用拇指和食指拨弦。琴弦分成两排，传统上左边十一根、右边十根，所以两只手必须配合得很好。",
+    "调音也是一门手艺。在传统的科拉琴上，每根弦都系在琴颈上的一个皮环上，乐手把皮环往上或往下推，就能改变音高。许多现代乐器改用弦轴或吉他弦钮，用起来方便多了。",
+    "几百年来，很多科拉琴手都出身于“贾利”（jali）世家，英语里常叫作“griot”（格里奥）。贾利是乐手，也是说故事的人和历史记录者，记得各个家族的名字和重要事件。这些知识一代一代传下去。所以，当贾利在婚礼上唱歌时，客人听到的不只是一支好听的曲子，还可能听到自己祖父母和曾祖父母的故事。",
+    "第一把科拉琴是从哪里来的呢？有一个故事说，一位名叫马迪·武伦（Mady Wuleng）的贾利走进一个山洞寻找逃走的新娘，出来时带着这件乐器。历史学家当然没法证明这一点。我们能确定的是，这个传统至今仍然活着，也在不断变化。2008年，马里乐手图马尼·迪亚巴特（Toumani Diabaté）发行了一张科拉琴专辑《The Mandé Variations》；索纳·乔巴泰（Sona Jobarteh）等女性也在演奏这件乐器。今晚听几分钟科拉琴音乐吧。你很快就会开始数有几只手在弹，也许还不敢相信自己的耳朵。"
+   ],
+   "glossary": [
+    {
+     "w": "gourd",
+     "en": "a large fruit with a hard skin; when it is dry, people use it as a bowl or for instruments",
+     "zh": "葫芦；瓠瓜"
+    },
+    {
+     "w": "pluck",
+     "en": "to pull a string with your fingers and let it go, so that it makes a sound",
+     "zh": "拨（弦）"
+    },
+    {
+     "w": "handle",
+     "en": "the part of an object that you hold with your hand",
+     "zh": "把手；柄"
+    },
+    {
+     "w": "leather",
+     "en": "animal skin that has been treated so that it can be used for shoes, bags, etc.",
+     "zh": "皮革"
+    },
+    {
+     "w": "tune",
+     "en": "to change an instrument so that it plays the right notes; also a short piece of music",
+     "zh": "调音；曲调"
+    },
+    {
+     "w": "storyteller",
+     "en": "a person who tells stories, often to a group of listeners",
+     "zh": "说故事的人"
+    },
+    {
+     "w": "pass down",
+     "en": "to give knowledge or things to younger people in a family",
+     "zh": "（一代代）传下来"
+    },
+    {
+     "w": "generation",
+     "en": "all the people in a family or society who are about the same age",
+     "zh": "一代（人）"
+    },
+    {
+     "w": "runaway",
+     "en": "having left home or a place secretly",
+     "zh": "逃走的；出走的"
+    },
+    {
+     "w": "believe your ears",
+     "en": "if you can't believe your ears, you are very surprised by what you hear",
+     "zh": "相信自己的耳朵"
+    }
+   ],
+   "grammar": "We have several ways to talk about the future. Use the present continuous for something already arranged (“your friends are getting married on Saturday”) and “going to” for something we can already see coming (“the guests are not only going to hear a nice tune”). Use “will” for predictions (“you will probably be surprised”, “you will soon start counting hands”).",
+   "grammar_zh": "英语谈将来有几种方式。已经安排好的事常用现在进行时（your friends are getting married on Saturday）；根据现有情况可以预见的事用 be going to（the guests are not only going to hear a nice tune）；预测或推测用 will（you will probably be surprised；you will soon start counting hands）。中文常常只靠“星期六”“会”“要”来表示将来，英语则要在动词形式上体现出来。",
+   "questions": [
+    "What are the parts of a kora made of?",
+    "Why is a jali more than a musician at a wedding?",
+    "And you? What story or skill has been passed down in your family?"
+   ],
+   "sources": [
+    {
+     "title": "Kora (instrument) – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Kora – The Metropolitan Museum of Art",
+     "url": "https://www.metmuseum.org/art/collection/search/503060",
+     "license": "link only"
+    }
+   ],
+   "tags": [
+    "West Africa",
+    "kora",
+    "music",
+    "future forms"
+   ]
+  },
+  {
+   "lang": "es",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En el Viejo San Juan: ¿me lo puede repetir?",
+   "dek": "Katrin, de visita en Puerto Rico, pide direcciones para llegar al castillo del Morro.",
+   "tags": [
+    "San Juan",
+    "direcciones a pie",
+    "volver a + infinitivo"
+   ],
+   "paragraphs": [
+    "Katrin: Disculpe, ¿me podría decir cómo llego al Morro?",
+    "Don Luis: ¡Claro que sí! ¿Vas a pie?",
+    "Katrin: Sí, a pie. ¿Está muy lejos?",
+    "Don Luis: No, son unos quince o veinte minutos. Desde esta plaza, camina por la calle San Francisco hasta la calle del Cristo.",
+    "Katrin: ¿Y en la calle del Cristo doblo a la izquierda?",
+    "Don Luis: No, a la derecha. Sube la calle hasta la Plaza San José y allí dobla a la izquierda.",
+    "Katrin: Perdón, ¿me lo puede repetir más despacio?",
+    "Don Luis: Sí: derecho por San Francisco, a la derecha en Cristo y a la izquierda en la plaza. Después vas a ver un campo verde muy grande. Al fondo está el castillo.",
+    "Katrin: ¡Perfecto! ¿Y si me pierdo?",
+    "Don Luis: Vuelve a preguntar. Aquí la gente ayuda con gusto.",
+    "Katrin: Muchas gracias. Hace mucho calor, ¿verdad?",
+    "Don Luis: ¡Muchísimo! Antes de subir, tómate una piragua o un jugo de china.",
+    "Katrin: ¿De China? ¿El jugo viene de tan lejos?",
+    "Don Luis: ¡No, no! En Puerto Rico, «china» es la naranja dulce.",
+    "Dato curioso: una piragua es hielo raspado con sirope de frutas, y casi siempre tiene forma de pirámide. Los vendedores la preparan en carritos en la calle."
+   ],
+   "paragraphs_en": [
+    "Katrin: Excuse me, could you tell me how to get to El Morro?",
+    "Don Luis: Of course! Are you going on foot?",
+    "Katrin: Yes, on foot. Is it very far?",
+    "Don Luis: No, it's about fifteen or twenty minutes. From this square, walk along San Francisco Street to Cristo Street.",
+    "Katrin: And on Cristo Street I turn left?",
+    "Don Luis: No, right. Go up the street to Plaza San José and turn left there.",
+    "Katrin: Sorry, can you repeat that more slowly?",
+    "Don Luis: Yes: straight along San Francisco, right at Cristo and left at the square. Then you'll see a very big green field. At the far end is the fort.",
+    "Katrin: Perfect! And if I get lost?",
+    "Don Luis: Ask again. People here are happy to help.",
+    "Katrin: Thank you very much. It's very hot, isn't it?",
+    "Don Luis: Very! Before you go up, have a piragua or an orange juice.",
+    "Katrin: From China? The juice comes from that far away?",
+    "Don Luis: No, no! In Puerto Rico, “china” means the sweet orange.",
+    "Fun fact: a piragua is shaved ice with fruit syrup, and it is almost always shaped like a pyramid. Vendors make it at little street carts."
+   ],
+   "paragraphs_de": [
+    "Katrin: Entschuldigen Sie, könnten Sie mir sagen, wie ich zum Morro komme?",
+    "Don Luis: Aber natürlich! Gehst du zu Fuß?",
+    "Katrin: Ja, zu Fuß. Ist es sehr weit?",
+    "Don Luis: Nein, etwa fünfzehn oder zwanzig Minuten. Von diesem Platz aus gehst du die Calle San Francisco entlang bis zur Calle del Cristo.",
+    "Katrin: Und in der Calle del Cristo biege ich links ab?",
+    "Don Luis: Nein, rechts. Geh die Straße hoch bis zur Plaza San José und bieg dort links ab.",
+    "Katrin: Verzeihung, können Sie das langsamer wiederholen?",
+    "Don Luis: Ja: geradeaus über San Francisco, rechts in die Cristo und am Platz links. Dann siehst du eine sehr große grüne Wiese. Ganz hinten steht die Festung.",
+    "Katrin: Super! Und wenn ich mich verlaufe?",
+    "Don Luis: Dann frag noch einmal. Hier helfen die Leute gern.",
+    "Katrin: Vielen Dank. Es ist sehr heiß, oder?",
+    "Don Luis: Und wie! Bevor du hochgehst, gönn dir eine Piragua oder einen Orangensaft.",
+    "Katrin: Aus China? Der Saft kommt von so weit her?",
+    "Don Luis: Nein, nein! In Puerto Rico ist „china“ die süße Orange.",
+    "Wissenswertes: Eine Piragua ist geschabtes Eis mit Fruchtsirup und hat fast immer die Form einer Pyramide. Verkäufer bereiten sie an kleinen Straßenwagen zu."
+   ],
+   "glossary": [
+    {
+     "w": "¿cómo llego a…?",
+     "en": "how do I get to…?",
+     "de": "wie komme ich zu …?"
+    },
+    {
+     "w": "a pie",
+     "en": "on foot",
+     "de": "zu Fuß"
+    },
+    {
+     "w": "doblar",
+     "en": "to turn (left / right)",
+     "de": "abbiegen"
+    },
+    {
+     "w": "subir",
+     "en": "to go up",
+     "de": "hinaufgehen"
+    },
+    {
+     "w": "al fondo",
+     "en": "at the far end, at the back",
+     "de": "ganz hinten"
+    },
+    {
+     "w": "perderse",
+     "en": "to get lost",
+     "de": "sich verlaufen"
+    },
+    {
+     "w": "más despacio",
+     "en": "more slowly",
+     "de": "langsamer"
+    },
+    {
+     "w": "la china",
+     "en": "orange (Puerto Rico)",
+     "de": "die Orange (in Puerto Rico)"
+    }
+   ],
+   "grammar": "Volver a + infinitive means doing something again. Don Luis says “Vuelve a preguntar” (ask again). Conjugate only volver (o → ue): vuelvo, vuelves, vuelve… “Vuelvo a leer el mapa” = I read the map again.",
+   "grammar_de": "Volver a + Infinitiv bedeutet, etwas noch einmal zu tun. Don Luis sagt „Vuelve a preguntar“ (frag noch einmal). Nur volver wird konjugiert (o → ue): vuelvo, vuelves, vuelve … „Vuelvo a leer el mapa“ = Ich lese die Karte noch einmal.",
+   "questions": [
+    "¿Por qué calle sube Katrin hasta la Plaza San José?",
+    "¿Qué quiere decir «china» en Puerto Rico?",
+    "¿Y tú? Cuando te pierdes en una ciudad, ¿preguntas o miras el celular?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B2",
+   "kind": "feature",
+   "section": "Mujeres y feminismo",
+   "title": "Las Mariposas: las hermanas Mirabal",
+   "dek": "Tres hermanas dominicanas desafiaron a una dictadura. Su historia dio fecha a un día que hoy se conoce en todo el mundo.",
+   "tags": [
+    "República Dominicana",
+    "hermanas Mirabal, 25 de noviembre",
+    "subjuntivo con antes de que y sin que"
+   ],
+   "paragraphs": [
+    "El 25 de noviembre de 1960, tres hermanas dominicanas volvían de una visita a la cárcel de Puerto Plata. Allí estaban presos los esposos de dos de ellas; la tercera las acompañaba. En el camino, agentes de la policía secreta del dictador Rafael Trujillo detuvieron el carro. Mataron a Patria, Minerva y María Teresa Mirabal, y también a su chofer, Rufino de la Cruz. Después intentaron que todo pareciera un accidente.",
+    "Las hermanas venían de la zona de Salcedo, en el centro norte del país, y eran muy distintas entre sí. Patria, la mayor de las tres, dejó los estudios, se casó muy joven y formó una familia. Minerva estudió Derecho y terminó la carrera, pero el régimen le negó la licencia para trabajar como abogada. María Teresa, la menor, estudió en la universidad y obtuvo el título de agrimensora, es decir, de especialista en medir terrenos.",
+    "Trujillo gobernaba desde 1930 con censura, espionaje y violencia. Aun así, las tres se unieron a la resistencia, sin que el miedo las detuviera. Participaron en el Movimiento 14 de Junio, un grupo clandestino en el que Minerva fue una de las figuras principales. Ella firmaba mensajes con el nombre secreto de «Mariposa», y hoy a las hermanas se las recuerda como «las Mariposas». En 1960, Minerva y María Teresa conocieron la cárcel, pero no abandonaron la lucha.",
+    "El crimen no tuvo el efecto que el régimen buscaba. Muy pocos creyeron la historia del accidente, y la indignación creció en todo el país. Antes de que se cumpliera un año, Trujillo ya había muerto: lo mataron a tiros en mayo de 1961. Muchos dominicanos consideran que el asesinato de las Mirabal fue uno de los golpes que más debilitaron a la dictadura.",
+    "Había una cuarta hermana, Dedé, que sobrevivió. Ayudó a criar a los hijos de sus hermanas y durante décadas se dedicó a contar su historia para que nadie la olvidara. Creó la Casa Museo Hermanas Mirabal, donde se pueden ver fotos, vestidos, libros y objetos personales, y escribió el libro «Vivas en su jardín». Murió en 2014. La provincia donde nacieron las hermanas se llama, desde 2007, Hermanas Mirabal.",
+    "La memoria cruzó las fronteras. En 1981, feministas de América Latina y el Caribe reunidas en Bogotá eligieron el 25 de noviembre como un día de acción contra la violencia hacia las mujeres, y en 1999 las Naciones Unidas hicieron oficial la fecha en todo el mundo. Ese día comienzan además los 16 días de activismo, que terminan hoy, 10 de diciembre, Día de los Derechos Humanos. La idea es clara: vivir sin violencia es un derecho.",
+    "Dato curioso: la escritora dominicano-estadounidense Julia Álvarez contó esta historia en una novela, «En el tiempo de las mariposas», una buena puerta de entrada para quien quiera saber más."
+   ],
+   "paragraphs_en": [
+    "On 25 November 1960, three Dominican sisters were on their way back from a visit to the prison in Puerto Plata. The husbands of two of them were held there; the third was keeping them company. On the road, agents of dictator Rafael Trujillo's secret police stopped the car. They killed Patria, Minerva and María Teresa Mirabal, as well as their driver, Rufino de la Cruz. Then they tried to make it all look like an accident.",
+    "The sisters came from the Salcedo area, in the north-central part of the country, and were very different from one another. Patria, the eldest of the three, left her studies, married very young and started a family. Minerva studied law and finished her degree, but the regime refused her the licence to work as a lawyer. María Teresa, the youngest, studied at university and qualified as a land surveyor, that is, a specialist in measuring land.",
+    "Trujillo had ruled since 1930 with censorship, spying and violence. Even so, the three joined the resistance, without letting fear stop them. They took part in the 14th of June Movement, an underground group in which Minerva was one of the leading figures. She signed messages with the secret name “Mariposa” (butterfly), and today the sisters are remembered as “the Butterflies”. In 1960, Minerva and María Teresa experienced prison, but they did not give up the struggle.",
+    "The crime did not have the effect the regime wanted. Very few believed the accident story, and outrage grew across the country. Before a year had passed, Trujillo was already dead: he was shot in May 1961. Many Dominicans consider that the murder of the Mirabal sisters was one of the blows that weakened the dictatorship most.",
+    "There was a fourth sister, Dedé, who survived. She helped raise her sisters' children and for decades devoted herself to telling their story so that no one would forget it. She created the Mirabal Sisters House Museum, where you can see photos, dresses, books and personal objects, and wrote the book “Vivas en su jardín” (Alive in their garden). She died in 2014. Since 2007, the province where the sisters were born has been called Hermanas Mirabal.",
+    "The memory crossed borders. In 1981, feminists from Latin America and the Caribbean meeting in Bogotá chose 25 November as a day of action against violence towards women, and in 1999 the United Nations made the date official worldwide. That day also begins the 16 Days of Activism, which end today, 10 December, Human Rights Day. The idea is clear: living without violence is a right.",
+    "Fun fact: the Dominican-American writer Julia Álvarez told this story in a novel, “In the Time of the Butterflies”, a good way in for anyone who wants to know more."
+   ],
+   "paragraphs_de": [
+    "Am 25. November 1960 waren drei dominikanische Schwestern auf dem Rückweg von einem Besuch im Gefängnis von Puerto Plata. Dort saßen die Ehemänner von zwei der Schwestern; die dritte begleitete sie. Unterwegs hielten Agenten der Geheimpolizei des Diktators Rafael Trujillo das Auto an. Sie töteten Patria, Minerva und María Teresa Mirabal sowie ihren Fahrer Rufino de la Cruz. Danach versuchten sie, alles wie einen Unfall aussehen zu lassen.",
+    "Die Schwestern stammten aus der Gegend von Salcedo im nördlichen Zentrum des Landes und waren sehr verschieden. Patria, die älteste der drei, brach ihre Ausbildung ab, heiratete sehr jung und gründete eine Familie. Minerva studierte Jura und schloss das Studium ab, doch das Regime verweigerte ihr die Zulassung als Anwältin. María Teresa, die jüngste, studierte an der Universität und wurde Landvermesserin, also Fachfrau für das Vermessen von Grundstücken.",
+    "Trujillo regierte seit 1930 mit Zensur, Bespitzelung und Gewalt. Trotzdem schlossen sich die drei dem Widerstand an, ohne dass die Angst sie aufhielt. Sie engagierten sich in der Bewegung 14. Juni, einer Untergrundgruppe, in der Minerva eine der wichtigsten Figuren war. Sie unterschrieb Nachrichten mit dem Decknamen „Mariposa“ (Schmetterling), und heute erinnert man sich an die Schwestern als „die Schmetterlinge“. 1960 lernten Minerva und María Teresa das Gefängnis kennen, gaben den Kampf aber nicht auf.",
+    "Das Verbrechen hatte nicht die Wirkung, die das Regime wollte. Kaum jemand glaubte die Unfallgeschichte, und die Empörung wuchs im ganzen Land. Noch bevor ein Jahr vergangen war, war Trujillo tot: Er wurde im Mai 1961 erschossen. Viele Dominikanerinnen und Dominikaner sehen im Mord an den Mirabals einen der Schläge, die die Diktatur am stärksten geschwächt haben.",
+    "Es gab eine vierte Schwester, Dedé, die überlebte. Sie half, die Kinder ihrer Schwestern großzuziehen, und widmete sich jahrzehntelang dem Erzählen ihrer Geschichte, damit niemand sie vergisst. Sie schuf das Hausmuseum der Schwestern Mirabal, wo man Fotos, Kleider, Bücher und persönliche Gegenstände sehen kann, und schrieb das Buch „Vivas en su jardín“ (Lebendig in ihrem Garten). Sie starb 2014. Die Provinz, in der die Schwestern geboren wurden, heißt seit 2007 Hermanas Mirabal.",
+    "Die Erinnerung überschritt Grenzen. 1981 wählten Feministinnen aus Lateinamerika und der Karibik bei einem Treffen in Bogotá den 25. November als Aktionstag gegen Gewalt an Frauen, und 1999 machten die Vereinten Nationen das Datum weltweit offiziell. An diesem Tag beginnen außerdem die 16 Aktionstage, die heute, am 10. Dezember, dem Tag der Menschenrechte, enden. Die Idee ist klar: Ein Leben ohne Gewalt ist ein Recht.",
+    "Wissenswertes: Die dominikanisch-amerikanische Schriftstellerin Julia Álvarez hat diese Geschichte in einem Roman erzählt, „Die Zeit der Schmetterlinge“, ein guter Einstieg für alle, die mehr wissen wollen."
+   ],
+   "glossary": [
+    {
+     "w": "el preso / la presa",
+     "en": "prisoner",
+     "de": "der/die Gefangene"
+    },
+    {
+     "w": "el régimen",
+     "en": "regime",
+     "de": "das Regime"
+    },
+    {
+     "w": "negar",
+     "en": "to deny, refuse",
+     "de": "verweigern"
+    },
+    {
+     "w": "el agrimensor / la agrimensora",
+     "en": "land surveyor",
+     "de": "der Landvermesser / die Landvermesserin"
+    },
+    {
+     "w": "clandestino",
+     "en": "underground, secret",
+     "de": "geheim, im Untergrund"
+    },
+    {
+     "w": "la lucha",
+     "en": "struggle, fight",
+     "de": "der Kampf"
+    },
+    {
+     "w": "la indignación",
+     "en": "outrage",
+     "de": "die Empörung"
+    },
+    {
+     "w": "cumplirse un año",
+     "en": "for a year to go by",
+     "de": "ein Jahr vergehen"
+    },
+    {
+     "w": "debilitar",
+     "en": "to weaken",
+     "de": "schwächen"
+    },
+    {
+     "w": "sobrevivir",
+     "en": "to survive",
+     "de": "überleben"
+    },
+    {
+     "w": "criar",
+     "en": "to bring up (children)",
+     "de": "großziehen"
+    }
+   ],
+   "grammar": "Sin que (without) and antes de que (before) always take the subjunctive when a new subject follows. In a past story, use the imperfect subjunctive: “sin que el miedo las detuviera”, “Antes de que se cumpliera un año, Trujillo ya había muerto”. It is formed from the third person plural of the pretérito: detuvieron → detuviera.",
+   "grammar_de": "Nach sin que (ohne dass) und antes de que (bevor) steht immer der Subjuntivo, wenn ein neues Subjekt folgt. In einer Erzählung in der Vergangenheit nimmt man den Subjuntivo Imperfekt: „sin que el miedo las detuviera“, „Antes de que se cumpliera un año, Trujillo ya había muerto“. Man bildet ihn aus der 3. Person Plural des Pretérito: detuvieron → detuviera.",
+   "questions": [
+    "¿Por qué crees que el régimen quiso que el crimen pareciera un accidente?",
+    "¿Qué hizo Dedé para mantener viva la memoria de sus hermanas?",
+    "¿Conoces a alguna mujer cuya historia debería recordarse más? ¿Quién es y por qué?"
+   ],
+   "sources": [
+    {
+     "title": "Amnistía Internacional: Las hermanas Mirabal, origen del Día Internacional de la violencia contra la mujer",
+     "url": "https://www.es.amnesty.org/en-que-estamos/blog/historia/articulo/las-hermanas-mirabal-origen-del-dia-internacional-de-la-violencia-contra-la-mujer/",
+     "license": "link only"
+    },
+    {
+     "title": "elCaribe: Hermanas Mirabal, eternamente vivas en el jardín de su casa museo",
+     "url": "https://www.elcaribe.com.do/panorama/pais/hermanas-mirabal-eternamente-vivas-en-el-jardin-de-su-casa-museo/",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "brief",
+   "section": "Textinho",
+   "title": "Amigo secreto da rua: a nossa lista",
+   "dek": "Na padaria do Seu João tem uma lista nova: o amigo secreto da rua! Cada vizinho escreve o seu presente… até o Tito e o Bolinha.",
+   "paragraphs": [
+    "AMIGO SECRETO DA NOSSA RUA 🎁",
+    "Ana: um livro de receitas. As minhas são só de bolo! 😄",
+    "Dona Rosa: uma planta para a minha janela.",
+    "Seu João: meias coloridas. As minhas são todas brancas.",
+    "Bolinha: uma bola nova. A dele está no quintal da Ana… 🐶",
+    "Tito: uma caixa vazia. Só a caixa! 🐱",
+    "Os nossos presentes: até 40 reais. Troca: sábado, 19/12, às 18h, na padaria."
+   ],
+   "paragraphs_en": [
+    "OUR STREET'S SECRET SANTA 🎁",
+    "Ana: a cookbook. Mine are only cake recipes! 😄",
+    "Dona Rosa: a plant for my window.",
+    "Seu João: colourful socks. Mine are all white.",
+    "Bolinha: a new ball. His is in Ana's back yard… 🐶",
+    "Tito: an empty box. Just the box! 🐱",
+    "Our presents: up to 40 reais. Gift exchange: Saturday, 19 Dec, at 6 p.m., at the bakery."
+   ],
+   "paragraphs_zh": [
+    "我们这条街的神秘圣诞老人 🎁",
+    "安娜：一本食谱。我的食谱全是做蛋糕的！😄",
+    "罗莎太太：一盆放在我窗台上的植物。",
+    "若昂先生：彩色的袜子。我的袜子全是白色的。",
+    "博林雅：一个新球。它的球在安娜家的院子里……🐶",
+    "蒂托：一个空盒子。只要盒子！🐱",
+    "我们的礼物：最多40雷亚尔。交换礼物：12月19日星期六，18点，在面包店。"
+   ],
+   "paragraphs_de": [
+    "WICHTELN IN UNSERER STRASSE 🎁",
+    "Ana: ein Kochbuch. Meine Rezepte sind nur für Kuchen! 😄",
+    "Dona Rosa: eine Pflanze für mein Fenster.",
+    "Seu João: bunte Socken. Meine sind alle weiß.",
+    "Bolinha: ein neuer Ball. Seiner liegt in Anas Garten… 🐶",
+    "Tito: eine leere Schachtel. Nur die Schachtel! 🐱",
+    "Unsere Geschenke: bis 40 Reais. Bescherung: Samstag, 19.12., um 18 Uhr, in der Bäckerei."
+   ],
+   "glossary": [
+    {
+     "w": "o amigo secreto",
+     "en": "Secret Santa (gift exchange)",
+     "zh": "神秘圣诞老人（交换礼物游戏）",
+     "de": "das Wichteln",
+     "pt": "Um jogo de Natal: cada pessoa dá um presente secreto para outra pessoa."
+    },
+    {
+     "w": "a lista",
+     "en": "list",
+     "zh": "清单，名单",
+     "de": "die Liste",
+     "pt": "Palavras, uma embaixo da outra. Exemplo: a lista de compras."
+    },
+    {
+     "w": "a receita",
+     "en": "recipe",
+     "zh": "食谱，菜谱",
+     "de": "das Rezept",
+     "pt": "As instruções para fazer um bolo ou uma comida."
+    },
+    {
+     "w": "as meias",
+     "en": "socks",
+     "zh": "袜子",
+     "de": "die Socken",
+     "pt": "Roupa pequena para os pés."
+    },
+    {
+     "w": "vazio / vazia",
+     "en": "empty",
+     "zh": "空的",
+     "de": "leer",
+     "pt": "Sem nada dentro. A caixa está vazia."
+    },
+    {
+     "w": "a troca",
+     "en": "exchange, swap (here: the gift exchange)",
+     "zh": "交换（这里指交换礼物）",
+     "de": "der Tausch (hier: die Bescherung)",
+     "pt": "Eu dou uma coisa para você, e você dá outra coisa para mim."
+    }
+   ],
+   "grammar": "Nosso / nossa / nossos / nossas (our) agree with the thing owned, just like meu and seu: a nossa rua, os nossos presentes. When everyone knows the noun, the possessive can stand alone with its article: As minhas são todas brancas (= as minhas meias).",
+   "grammar_zh": "nosso / nossa / nossos / nossas（我们的）和 meu、seu 一样，跟着“被拥有的东西”变阴阳性和单复数：a nossa rua（我们的街），os nossos presentes（我们的礼物）。如果大家都知道说的是什么，物主代词可以和冠词一起单独用：As minhas são todas brancas（= as minhas meias，我的袜子全是白的）。",
+   "grammar_de": "Nosso / nossa / nossos / nossas (unser) richten sich wie meu und seu nach dem Besitz: a nossa rua (unsere Straße), os nossos presentes (unsere Geschenke). Ist das Nomen schon bekannt, steht das Possessiv allein mit Artikel: As minhas são todas brancas (= as minhas meias, meine sind alle weiß).",
+   "grammar_pt": "Nosso, nossa, nossos, nossas combinam com a coisa, como meu e seu: a nossa rua, os nossos presentes. Sem a palavra, só com o artigo: As minhas são todas brancas (= as minhas meias).",
+   "questions": [
+    "Qual é o presente da Dona Rosa?",
+    "Quando é a troca? A que horas? Onde?",
+    "E você? De que cor são as suas meias?"
+   ],
+   "tags": [
+    "lista",
+    "amigo secreto",
+    "Natal",
+    "possessivos",
+    "nosso / nossa"
+   ],
+   "sources": []
+  }
+ ]
 }

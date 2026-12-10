@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:44:04+00:00",
+ "updated": "2026-12-10T18:54:01+00:00",
  "days": [
   {
    "date": "2026-12-10",
@@ -34,6 +34,14 @@
      "title": "Las Mariposas: las hermanas Mirabal",
      "kind": "feature",
      "level": "B2",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "Amigo secreto da rua: a nossa lista",
+     "kind": "brief",
+     "level": "A1",
      "hour": null
     }
    ]
