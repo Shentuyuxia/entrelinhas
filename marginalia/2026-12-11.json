@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-11",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Outdoors",
+   "title": "Norway's mountain cabins: take what you need, then pay",
+   "dek": "High in the hills there is a bed, a stove and a cupboard full of food, and often nobody at the door.",
+   "paragraphs": [
+    "Imagine this. Next July, you and a friend are taking the train to the Norwegian mountains. You are going to walk all day, and in the evening you will reach a wooden cabin with no receptionist and no shopkeeper. Inside there is a stove, some beds and a pantry full of food. Nobody is going to watch you. So how does it work?",
+    "Behind these cabins is DNT, the Norwegian Trekking Association, which was founded in 1868. Today its local member groups run more than 500 cabins around the country. Some are staffed lodges, where someone serves you breakfast and dinner. Others are self-service cabins, with firewood, gas, kitchen equipment, duvets, pillows and a stock of food. The simplest ones give you a place to cook and sleep, but nothing to eat.",
+    "Self-service cabins are locked with a special DNT key. Members can borrow one if they leave a deposit of 100 Norwegian kroner. In the pantry you might find soup, tinned food, crispbread, coffee and tea. You write your name in the cabin book, and you pay for your bed and your food with an app. If you cannot use the app, you fill in a payment form instead.",
+    "There is no hotel service, so everyone helps. You fetch water, chop wood and cook your own meal. Before you leave, you wash the dishes, sweep the floor, make your bed and bring in wood for the next guest. Pack a sleeping bag liner, too: the cabin has a duvet, but you will need something clean of your own to sleep in.",
+    "Finding the way is part of the fun. Many summer paths are marked with a red letter T, painted on rocks and on little towers of stones. Altogether, DNT has about 22,000 kilometres of marked walking trails. That is more than half the distance around the Earth.",
+    "Are you going to try it one day? Check the dates first. Many staffed lodges are only open from late June until early September, and in some mountain areas the other cabins are closed from the middle of October until February or March. Choose the right season and carry a light rucksack. After a long day outside, you will probably discover that a bowl of instant soup can taste wonderful."
+   ],
+   "paragraphs_zh": [
+    "想象一下：明年七月，你和一位朋友要坐火车去挪威的山区。你们打算走上一整天，傍晚时会到达一座小木屋，那里没有前台接待，也没有店员。屋里有炉子、几张床和一间装满食物的储藏室。没有人会盯着你。那这到底是怎么运作的呢？",
+    "这些小屋的背后是 DNT，也就是挪威徒步协会，它成立于1868年。如今，它的各地方会员协会在全国经营着500多座山间小屋。有些是有人值守的山间旅舍，有人给你端上早餐和晚餐。另一些是自助小屋，备有柴火、燃气、厨房用具、被子、枕头和存粮。最简单的那种只提供做饭和睡觉的地方，没有吃的。",
+    "自助小屋用一种专门的 DNT 钥匙上锁。会员交100挪威克朗押金就可以借一把。在储藏室里，你可能会找到汤、罐头食品、脆面包片、咖啡和茶。你在小屋的登记簿上写下名字，然后用手机应用支付床位费和食物费。如果用不了应用，就改填一张付款单。",
+    "这里没有酒店式服务，所以人人都要动手。你要打水、劈柴、自己做饭。离开之前，你要洗碗、扫地、整理床铺，还要为下一位客人抱些柴火进来。别忘了带一个睡袋内胆：小屋里有被子，但你需要一件自己的、干净的东西睡在里面。",
+    "找路也是乐趣的一部分。很多夏季步道都用红色字母 T 做标记，漆在岩石和一座座小石堆上。DNT 标记过的徒步路线总长约22,000公里，比绕地球半圈还长。",
+    "你将来打算试一试吗？先查好日期。很多有人值守的旅舍只在六月下旬到九月初开放，而在一些山区，其他小屋从十月中旬一直关闭到次年二月或三月。选对季节，轻装上路。在户外走了长长的一天之后，你多半会发现，一碗速食汤也能好喝极了。"
+   ],
+   "glossary": [
+    {
+     "w": "pantry",
+     "en": "a small room or cupboard where food is kept",
+     "zh": "食品储藏室"
+    },
+    {
+     "w": "staffed",
+     "en": "with people working there to help you",
+     "zh": "有人值守的"
+    },
+    {
+     "w": "firewood",
+     "en": "wood that you burn to make a fire",
+     "zh": "柴火"
+    },
+    {
+     "w": "deposit",
+     "en": "money you pay first and get back when you return something",
+     "zh": "押金"
+    },
+    {
+     "w": "crispbread",
+     "en": "thin, hard, dry bread that you can keep for a long time",
+     "zh": "脆面包片"
+    },
+    {
+     "w": "fill in a form",
+     "en": "to write the information a paper or web page asks for",
+     "zh": "填表"
+    },
+    {
+     "w": "chop wood",
+     "en": "to cut wood into pieces with an axe",
+     "zh": "劈柴"
+    },
+    {
+     "w": "sweep the floor",
+     "en": "to clean the floor with a brush",
+     "zh": "扫地"
+    },
+    {
+     "w": "sleeping bag liner",
+     "en": "a thin cloth bag that you sleep inside to keep the bed clean",
+     "zh": "睡袋内胆"
+    },
+    {
+     "w": "trail",
+     "en": "a path through the countryside, often marked for walkers",
+     "zh": "步道；小径"
+    }
+   ],
+   "grammar": "We have three common ways to talk about the future. Use the present continuous for something already arranged (“you and a friend are taking the train”), going to for a plan or intention (“You are going to walk all day”), and will for a prediction (“you will probably discover”).",
+   "grammar_zh": "英语常用三种方式表达将来。已经安排好的事用现在进行时（“you and a friend are taking the train”），打算做的事用 going to（“You are going to walk all day”），预测用 will（“you will probably discover”）。汉语多靠“要、打算、会”等词来区分，英语则要换动词形式。",
+   "questions": [
+    "What can you find in a self-service cabin, and how do you pay for it?",
+    "What do guests have to do before they leave?",
+    "And you? Are you going to spend a night outdoors next year? Why, or why not?"
+   ],
+   "sources": [
+    {
+     "title": "DNT: About the DNT cabins",
+     "url": "https://www.dnt.no/om-dnt/english/about-the-dnt-cabins/",
+     "license": "link only"
+    },
+    {
+     "title": "DNT: Frequently asked questions",
+     "url": "https://www.dnt.no/om-dnt/english/frequently-asked-questions/",
+     "license": "link only"
+    }
+   ]
+  }
+ ]
+}
