@@ -96,6 +96,97 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "de",
+   "level": "B2",
+   "kind": "dialogue",
+   "section": "Alltagsdeutsch",
+   "title": "Eins achtzig und ein bisschen schief – der Weihnachtsbaumkauf",
+   "dek": "Mira und Tobi wollen einen Baum für ihre Wohnung. Die Decke ist niedrig, der Weg nach Hause lang – und das Transportmittel fragwürdig.",
+   "tags": [
+    "Weihnachten",
+    "Einkaufen",
+    "Weglassung im Vorfeld"
+   ],
+   "paragraphs": [
+    "Mira: Siehste, dieses Jahr sind wir mal nicht auf den letzten Drücker. Na, was sagst du? Der da hinten sieht doch super aus, oder?",
+    "Tobi: Der? Mira, der ist mindestens drei Meter. Unsere Decke ist zwei fünfzig.",
+    "Mira: Ach, dann sägen wir unten halt 'n Stück ab. Passt schon.",
+    "Tobi: Und oben? Willst du den Stern quer hinlegen?",
+    "Verkäufer: Kann ich euch helfen? Ihr guckt ja schon 'ne Weile.",
+    "Mira: Ja, gern. Wir suchen was Schönes, aber nicht zu groß. Und er soll nicht gleich nadeln.",
+    "Verkäufer: Dann nehmt 'ne Nordmanntanne. Die hält locker bis nach Neujahr, wenn ihr sie ordentlich gießt.",
+    "Tobi: Klingt gut. Und was kostet der Spaß?",
+    "Verkäufer: Der hier, eins achtzig, macht fünfundvierzig Euro. Das Netz gibt's umsonst dazu.",
+    "Mira: Hm. Der ist 'n bisschen schief, findest du nicht?",
+    "Tobi: Ach komm, das ist doch Charakter. Den stellen wir mit der krummen Seite zur Wand, fertig.",
+    "Mira: Okay, aber du trägst ihn. Ich hab letztes Jahr schon die ganzen Kisten mit der Deko geschleppt.",
+    "Tobi: Weiß ich doch. Hab's nicht vergessen, keine Sorge.",
+    "Verkäufer: Ihr seid aber nicht mit dem Fahrrad da, oder?",
+    "Mira: Doch … Tobi, sag mal, war das nicht deine Idee?",
+    "Tobi: Na ja. Augen zu und durch. Ich halt den Stamm, du lenkst."
+   ],
+   "glossary": [
+    {
+     "w": "siehste",
+     "de": "umgangssprachlich für „siehst du“; man zeigt, dass man recht hatte",
+     "zh": "你看吧"
+    },
+    {
+     "w": "auf den letzten Drücker",
+     "de": "im letzten Moment, ganz knapp vor Schluss",
+     "zh": "拖到最后一刻"
+    },
+    {
+     "w": "gucken",
+     "de": "umgangssprachlich für „schauen, sehen“",
+     "zh": "看、瞧"
+    },
+    {
+     "w": "'ne Weile",
+     "de": "„eine Weile“: einige Zeit, ziemlich lange",
+     "zh": "好一会儿"
+    },
+    {
+     "w": "nadeln",
+     "de": "Ein Baum nadelt, wenn er seine Nadeln verliert.",
+     "zh": "掉针叶"
+    },
+    {
+     "w": "locker",
+     "de": "umgangssprachlich: leicht, ohne Probleme (hier nicht „lose“). Achtung: hat nichts mit engl. „locker“ (Spind) zu tun.",
+     "zh": "轻轻松松地"
+    },
+    {
+     "w": "Was kostet der Spaß?",
+     "de": "scherzhaft für „Was kostet das?“",
+     "zh": "这玩意儿多少钱？"
+    },
+    {
+     "w": "schief",
+     "de": "nicht gerade, zur Seite geneigt",
+     "zh": "歪的"
+    },
+    {
+     "w": "schleppen",
+     "de": "etwas Schweres mit Mühe tragen",
+     "zh": "费力地拖、扛"
+    },
+    {
+     "w": "Augen zu und durch",
+     "de": "Redewendung: etwas Unangenehmes einfach mutig machen",
+     "zh": "硬着头皮上"
+    }
+   ],
+   "grammar": "Spoken German often drops the first word of a sentence when it is obvious from context, usually a pronoun like ich, das or es: \"Weiß ich doch\" (= Das weiß ich doch), \"Hab's nicht vergessen\" (= Ich hab's nicht vergessen), \"Passt schon\" (= Das passt schon). The verb then stands right at the start, which would look like a question in writing but is a normal statement in speech. Use it in casual talk, not in formal writing.",
+   "grammar_zh": "德语口语里常常省略句首显而易见的词，通常是 ich、das 或 es 这样的代词：„Weiß ich doch“（= Das weiß ich doch）、„Hab's nicht vergessen“（= Ich hab's nicht vergessen）、„Passt schon“（= Das passt schon）。这样动词就直接站在句首，书面上看像疑问句，但在口语里是普通陈述句。只在随意的对话中使用，正式书面语里不要这样写。",
+   "questions": [
+    "Hast du schon mal einen Weihnachtsbaum gekauft – oder gibt es bei dir eine andere Tradition im Dezember?",
+    "Was hast du schon einmal auf eine ziemlich verrückte Art nach Hause transportiert?",
+    "Erledigst du solche Dinge lieber früh oder eher auf den letzten Drücker?"
+   ],
+   "sources": []
   }
  ]
 }

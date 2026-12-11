@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:19:16+00:00",
+ "updated": "2026-12-11T10:53:17+00:00",
  "days": [
   {
    "date": "2026-12-11",
@@ -10,6 +10,14 @@
      "title": "Norway's mountain cabins: take what you need, then pay",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "de",
+     "title": "Eins achtzig und ein bisschen schief – der Weihnachtsbaumkauf",
+     "kind": "dialogue",
+     "level": "B2",
      "hour": null
     }
    ]
