@@ -420,6 +420,111 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "story",
+   "section": "Diário",
+   "series": {
+    "name": "O diário da Ana",
+    "episode": 19
+   },
+   "title": "Que nome está no papelzinho?",
+   "dek": "Sexta-feira na padaria: o sorteio do amigo secreto da rua, um papelzinho com um nome… e um segredo que o Tito quer ver.",
+   "tags": [
+    "sexta-feira",
+    "perguntas",
+    "amigo secreto",
+    "ser / estar",
+    "Natal"
+   ],
+   "paragraphs": [
+    "Sexta-feira, 11 de dezembro de 2026. Querido diário, hoje é o dia do sorteio do amigo secreto da nossa rua! Às sete da noite, todo mundo está na padaria do Seu João.",
+    "Na mesa tem uma caixa com papeizinhos. Quem tira primeiro? A Dona Rosa. Depois, o Seu João e eu. E o Bolinha? Ele também quer um papelzinho… para comer!",
+    "Eu abro o meu papelzinho. Que nome está aqui? Dona Rosa! Eu não falo nada. É segredo!",
+    "O que a Dona Rosa quer? Uma planta para a janela dela. Mas qual planta? Onde eu compro? Quanto custa? Na nossa lista, os presentes custam até quarenta reais.",
+    "Amanhã é sábado, dia 12. Perto da livraria tem uma floricultura pequena, com violetas roxas. Uma violeta roxa custa vinte e cinco reais. Perfeito!",
+    "Às nove e meia, eu volto para a casa amarela. O Tito olha para o papelzinho na minha mão. — Não, Tito! É segredo! Agora eu estou muito feliz. Boa noite, diário."
+   ],
+   "paragraphs_en": [
+    "Friday, 11 December 2026. Dear diary, today is the day of the draw for our street's Secret Santa! At seven in the evening, everybody is at Seu João's bakery.",
+    "On the table there is a box with little slips of paper. Who draws first? Dona Rosa. Then Seu João and me. And Bolinha? He wants a slip of paper too… to eat!",
+    "I open my slip of paper. What name is here? Dona Rosa! I don't say anything. It's a secret!",
+    "What does Dona Rosa want? A plant for her window. But which plant? Where do I buy it? How much does it cost? On our list, the presents cost up to forty reais.",
+    "Tomorrow is Saturday, the 12th. Near the bookshop there is a small flower shop with purple violets. A purple violet costs twenty-five reais. Perfect!",
+    "At half past nine, I go back to the yellow house. Tito looks at the slip of paper in my hand. “No, Tito! It's a secret!” Now I am very happy. Good night, diary."
+   ],
+   "paragraphs_zh": [
+    "2026年12月11日，星期五。亲爱的日记，今天是我们这条街“神秘圣诞老人”抽签的日子！晚上七点，大家都在若昂先生的面包店里。",
+    "桌上有一个装着小纸条的盒子。谁先抽？罗莎太太。然后是若昂先生和我。那博林雅呢？它也想要一张小纸条……拿来吃！",
+    "我打开我的小纸条。这上面是什么名字？罗莎太太！我什么也不说。这是秘密！",
+    "罗莎太太想要什么？一盆放在她窗台上的植物。可是哪种植物？我去哪儿买？多少钱？按我们的清单，礼物最多四十雷亚尔。",
+    "明天是星期六，12号。书店附近有一家小花店，有紫色的紫罗兰。一盆紫罗兰二十五雷亚尔。太好了！",
+    "九点半，我回到黄房子。蒂托盯着我手里的小纸条。“不行，蒂托！这是秘密！”现在我非常开心。晚安，日记。"
+   ],
+   "paragraphs_de": [
+    "Freitag, 11. Dezember 2026. Liebes Tagebuch, heute ist die Auslosung für das Wichteln in unserer Straße! Um sieben Uhr abends sind alle in Seu Joãos Bäckerei.",
+    "Auf dem Tisch steht eine Schachtel mit Zettelchen. Wer zieht zuerst? Dona Rosa. Dann Seu João und ich. Und Bolinha? Er will auch ein Zettelchen … zum Fressen!",
+    "Ich öffne mein Zettelchen. Welcher Name steht hier? Dona Rosa! Ich sage nichts. Das ist geheim!",
+    "Was wünscht sich Dona Rosa? Eine Pflanze für ihr Fenster. Aber welche Pflanze? Wo kaufe ich sie? Wie viel kostet sie? Auf unserer Liste kosten die Geschenke bis zu vierzig Reais.",
+    "Morgen ist Samstag, der 12. In der Nähe der Buchhandlung gibt es einen kleinen Blumenladen mit lila Veilchen. Ein lila Veilchen kostet fünfundzwanzig Reais. Perfekt!",
+    "Um halb zehn gehe ich zurück ins gelbe Haus. Tito schaut auf das Zettelchen in meiner Hand. „Nein, Tito! Das ist geheim!“ Jetzt bin ich sehr glücklich. Gute Nacht, Tagebuch."
+   ],
+   "glossary": [
+    {
+     "w": "o sorteio",
+     "en": "draw (picking names by chance)",
+     "zh": "抽签",
+     "de": "die Auslosung",
+     "pt": "Cada pessoa pega um nome da caixa, sem olhar."
+    },
+    {
+     "w": "o papelzinho (os papeizinhos)",
+     "en": "little slip of paper",
+     "zh": "小纸条",
+     "de": "das Zettelchen",
+     "pt": "Um papel pequeno. -zinho = pequeno."
+    },
+    {
+     "w": "tirar",
+     "en": "to draw, to pull out (here: a name)",
+     "zh": "抽（签），拿出",
+     "de": "ziehen (ein Los)",
+     "pt": "Pegar uma coisa de dentro da caixa. Eu tiro um papelzinho."
+    },
+    {
+     "w": "o segredo",
+     "en": "secret",
+     "zh": "秘密",
+     "de": "das Geheimnis",
+     "pt": "Uma coisa que eu sei e não falo para ninguém."
+    },
+    {
+     "w": "a floricultura",
+     "en": "flower shop, florist's",
+     "zh": "花店",
+     "de": "der Blumenladen",
+     "pt": "Uma loja de flores e plantas."
+    },
+    {
+     "w": "a violeta",
+     "en": "(African) violet",
+     "zh": "紫罗兰（非洲堇）",
+     "de": "das Veilchen",
+     "pt": "Uma planta pequena com flores roxas. Fica bonita na janela."
+    }
+   ],
+   "grammar": "Que, qual and o que: o que asks about a thing in general (O que a Dona Rosa quer?), qual asks which one from a group (Qual planta?), and que + noun also works (Que nome está aqui?). Prévia: next you will learn ser vs estar — notice \"É segredo!\" (what something is) but \"todo mundo está na padaria\" and \"eu estou feliz\" (where someone is, how someone is now).",
+   "grammar_zh": "que、qual 和 o que：o que 问“什么东西”（O que a Dona Rosa quer? 罗莎太太想要什么？），qual 问“哪一个”，从几个中选（Qual planta? 哪种植物？），que + 名词也可以（Que nome está aqui? 这里是什么名字？）。预告：接下来你会学 ser 和 estar —— 注意 “É segredo!”（是什么）和 “todo mundo está na padaria”（在哪儿）、“eu estou feliz”（现在的状态）。",
+   "grammar_de": "Que, qual und o que: o que fragt allgemein nach einer Sache (O que a Dona Rosa quer? – Was will Dona Rosa?), qual fragt, welches aus einer Auswahl (Qual planta? – Welche Pflanze?), und auch que + Nomen geht (Que nome está aqui? – Welcher Name steht hier?). Vorschau: Als Nächstes lernst du ser und estar – achte auf „É segredo!“ (was etwas ist), aber „todo mundo está na padaria“ und „eu estou feliz“ (wo jemand ist, wie es jemandem gerade geht).",
+   "grammar_pt": "O que pergunta sobre uma coisa (O que a Dona Rosa quer?). Qual pergunta qual de várias (Qual planta?). Que + nome também funciona (Que nome está aqui?). Prévia: depois você vai aprender ser e estar — veja \"É segredo!\" (o que é) e \"todo mundo está na padaria\", \"eu estou feliz\" (onde está, como está agora).",
+   "questions": [
+    "Onde está todo mundo às sete da noite?",
+    "Que nome está no papelzinho da Ana? O que a Dona Rosa quer?",
+    "E você? Qual presente você quer no amigo secreto?"
+   ],
+   "sources": []
   }
  ]
 }

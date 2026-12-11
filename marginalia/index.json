@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:48:34+00:00",
+ "updated": "2026-12-11T18:53:50+00:00",
  "days": [
   {
    "date": "2026-12-11",
@@ -34,6 +34,14 @@
      "title": "Hallacas: la Navidad venezolana se amarra en familia",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "Que nome está no papelzinho?",
+     "kind": "story",
+     "level": "A1",
      "hour": null
     }
    ]
