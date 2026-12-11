@@ -187,6 +187,239 @@
     "Erledigst du solche Dinge lieber früh oder eher auf den letzten Drücker?"
    ],
    "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En el correo de Cusco: ¿cuánto tarda en llegar?",
+   "dek": "Greta quiere mandar un regalo de Navidad a su familia en Alemania y pregunta todo en la oficina de correos.",
+   "tags": [
+    "Cusco",
+    "preguntas en el correo",
+    "este, ese, aquel"
+   ],
+   "paragraphs": [
+    "Greta: Buenas tardes. Quisiera enviar este paquete a Alemania.",
+    "Empleado: Claro, señorita. ¿Qué hay dentro?",
+    "Greta: Una chalina, unos chocolates y una postal. Son regalos de Navidad para mi mamá.",
+    "Empleado: Muy bien. Pero esa caja está un poco rota. ¿Quiere una nueva?",
+    "Greta: Sí, por favor. ¿Cuánto cuesta aquella caja amarilla?",
+    "Empleado: ¿Aquella del estante? Cinco soles.",
+    "Greta: Está bien. ¿Cuánto tarda en llegar el paquete?",
+    "Empleado: Depende. Con el servicio normal, varias semanas. Con el servicio rápido, menos.",
+    "Greta: ¿Me podría decir cuál es más barato?",
+    "Empleado: El normal. Pero con ese no llega antes de Navidad.",
+    "Greta: Entonces el rápido. ¿Qué tengo que hacer?",
+    "Empleado: Llene este formulario con su nombre y la dirección en Alemania.",
+    "Greta: Perdón, ¿me presta un lapicero?",
+    "Empleado: Sí, tome este. Después pague en aquella ventanilla, al fondo.",
+    "Greta: Muchas gracias. ¡Felices fiestas!",
+    "Empleado: Igualmente. ¡Que le vaya bien!",
+    "Dato curioso: para decir «Briefmarke», en Perú y en Chile se usa mucho «estampilla», pero en México se dice «timbre»."
+   ],
+   "paragraphs_en": [
+    "Greta: Good afternoon. I'd like to send this parcel to Germany.",
+    "Clerk: Of course, miss. What's inside?",
+    "Greta: A scarf, some chocolates and a postcard. They're Christmas presents for my mum.",
+    "Clerk: Very good. But that box is a bit torn. Would you like a new one?",
+    "Greta: Yes, please. How much is that yellow box over there?",
+    "Clerk: That one on the shelf? Five soles.",
+    "Greta: That's fine. How long does the parcel take to arrive?",
+    "Clerk: It depends. With the normal service, several weeks. With the fast service, less.",
+    "Greta: Could you tell me which one is cheaper?",
+    "Clerk: The normal one. But with that one it won't arrive before Christmas.",
+    "Greta: Then the fast one. What do I have to do?",
+    "Clerk: Fill in this form with your name and the address in Germany.",
+    "Greta: Sorry, could you lend me a pen?",
+    "Clerk: Yes, take this one. Then pay at that counter over there, at the back.",
+    "Greta: Thank you very much. Happy holidays!",
+    "Clerk: Same to you. All the best!",
+    "Fun fact: for “postage stamp”, people in Peru and Chile often say “estampilla”, but in Mexico they say “timbre”."
+   ],
+   "paragraphs_de": [
+    "Greta: Guten Tag. Ich möchte dieses Paket nach Deutschland schicken.",
+    "Angestellter: Gern. Was ist drin?",
+    "Greta: Ein Schal, etwas Schokolade und eine Postkarte. Es sind Weihnachtsgeschenke für meine Mama.",
+    "Angestellter: Sehr gut. Aber der Karton da ist ein bisschen kaputt. Möchten Sie einen neuen?",
+    "Greta: Ja, bitte. Was kostet der gelbe Karton dort drüben?",
+    "Angestellter: Der dort im Regal? Fünf Soles.",
+    "Greta: In Ordnung. Wie lange braucht das Paket?",
+    "Angestellter: Das kommt darauf an. Mit dem normalen Versand mehrere Wochen. Mit dem Expressversand weniger.",
+    "Greta: Könnten Sie mir sagen, was billiger ist?",
+    "Angestellter: Der normale. Aber damit kommt es nicht vor Weihnachten an.",
+    "Greta: Dann den Express. Was muss ich tun?",
+    "Angestellter: Füllen Sie dieses Formular mit Ihrem Namen und der Adresse in Deutschland aus.",
+    "Greta: Entschuldigung, leihen Sie mir einen Stift?",
+    "Angestellter: Ja, nehmen Sie diesen. Dann bezahlen Sie an dem Schalter dort hinten.",
+    "Greta: Vielen Dank. Frohe Feiertage!",
+    "Angestellter: Ebenfalls. Alles Gute!",
+    "Wissenswert: Für „Briefmarke“ sagt man in Peru und Chile oft „estampilla“, in Mexiko aber „timbre“."
+   ],
+   "glossary": [
+    {
+     "w": "enviar",
+     "en": "to send",
+     "de": "schicken"
+    },
+    {
+     "w": "el paquete",
+     "en": "parcel",
+     "de": "das Paket"
+    },
+    {
+     "w": "la chalina",
+     "en": "scarf (Peru and other countries)",
+     "de": "der Schal"
+    },
+    {
+     "w": "el estante",
+     "en": "shelf",
+     "de": "das Regal"
+    },
+    {
+     "w": "tarda",
+     "en": "it takes (time)",
+     "de": "es dauert"
+    },
+    {
+     "w": "el lapicero",
+     "en": "pen (Peru); elsewhere: pluma, bolígrafo, lapicera",
+     "de": "der Kugelschreiber"
+    },
+    {
+     "w": "la ventanilla",
+     "en": "counter window",
+     "de": "der Schalter"
+    },
+    {
+     "w": "¡Que le vaya bien!",
+     "en": "All the best! / Take care!",
+     "de": "Alles Gute!"
+    }
+   ],
+   "grammar": "Demonstratives show distance: este/esta is near me (“este paquete”), ese/esa is near you (“esa caja”), and aquel/aquella is far from both (“aquella ventanilla”). They agree with the noun in gender and number: estos regalos, esas cajas.",
+   "grammar_de": "Demonstrativa zeigen die Entfernung: este/esta ist nah bei mir („este paquete“), ese/esa nah bei dir („esa caja“) und aquel/aquella weit weg von beiden („aquella ventanilla“). Sie richten sich in Geschlecht und Zahl nach dem Nomen: estos regalos, esas cajas.",
+   "questions": [
+    "¿Qué envía Greta y a quién?",
+    "¿Por qué elige el servicio rápido?",
+    "¿Y tú? ¿Mandas regalos o postales en Navidad? ¿A quién?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Comida",
+   "title": "Hallacas: la Navidad venezolana se amarra en familia",
+   "dek": "En diciembre, muchas cocinas de Venezuela se convierten en pequeñas fábricas donde cada persona tiene una tarea.",
+   "tags": [
+    "Venezuela",
+    "hallacas y Navidad",
+    "me toca + infinitivo"
+   ],
+   "paragraphs": [
+    "Si visitas a una familia venezolana en diciembre, es posible que no te inviten simplemente a sentarte. Primero te van a preguntar: «¿Tú sabes amarrar?». La pregunta es por las hallacas, uno de los platos más queridos de la Navidad en Venezuela. Se comen sobre todo en Nochebuena y en Año Nuevo, pero en muchas casas empiezan a aparecer desde principios de mes.",
+    "Una hallaca es un paquete de masa de maíz con un guiso dentro. La masa tiene un color amarillo o naranja gracias al onoto, una semilla roja que en otros países se llama achiote. Todo se envuelve en hojas de plátano, se amarra con un hilo grueso llamado pabilo y se cocina en agua hirviendo. Por fuera parece un regalo pequeño, y para muchas personas lo es.",
+    "Como prepararlas lleva mucho trabajo, casi nadie lo hace a solas. En la mesa se forma una cadena: a una persona le toca limpiar las hojas, otra extiende la masa, otra pone el guiso y los adornos, y alguien cierra y amarra. Mientras trabajan, escuchan gaitas, que son canciones navideñas del estado Zulia, cuentan historias de otros años y discuten, claro, sobre la sal.",
+    "No hay una sola receta. En la zona de Caracas el guiso suele llevar carne de res, cerdo y gallina o pollo, y encima aceitunas, pasas y alcaparras. En los Andes el relleno se pone crudo y se cocina junto con la masa. En el oriente del país algunas familias usan pescado o mariscos, y en el Zulia hay quienes hacen la masa con plátano. También existen versiones vegetarianas. Y casi todo el mundo afirma que las mejores son las de su mamá o las de su abuela.",
+    "Muchos venezolanos viven hoy en otros países y siguen haciendo hallacas allí. A veces tienen que buscar los ingredientes en tiendas latinas, pero el esfuerzo vale la pena: durante unas horas, la cocina se parece a la de casa. Además, es una buena ocasión para repartir las tareas entre todos, y no dejar el trabajo solamente a las mujeres de la familia.",
+    "Dato curioso: en muchos países, «pabilo» es la mecha de una vela. En Venezuela, en diciembre, esa palabra hace pensar enseguida en las hallacas."
+   ],
+   "paragraphs_en": [
+    "If you visit a Venezuelan family in December, they may not simply invite you to sit down. First they'll ask you: “Do you know how to tie?” The question is about hallacas, one of the most loved dishes of Christmas in Venezuela. They are eaten especially on Christmas Eve and New Year's, but in many homes they start appearing from the beginning of the month.",
+    "A hallaca is a parcel of corn dough with a stew inside. The dough gets a yellow or orange colour from onoto, a red seed that in other countries is called achiote (annatto). Everything is wrapped in banana leaves, tied with a thick string called pabilo and cooked in boiling water. From outside it looks like a small present, and for many people it is one.",
+    "Because making them is a lot of work, almost nobody does it alone. A chain forms at the table: one person's job is to clean the leaves, another spreads the dough, another adds the stew and the decorations, and someone closes and ties. While they work, they listen to gaitas, which are Christmas songs from the state of Zulia, tell stories from other years and argue, of course, about the salt.",
+    "There isn't just one recipe. Around Caracas the stew usually has beef, pork and hen or chicken, with olives, raisins and capers on top. In the Andes the filling goes in raw and cooks together with the dough. In the east of the country some families use fish or seafood, and in Zulia some make the dough with plantain. There are vegetarian versions too. And almost everyone claims that the best ones are their mum's or their grandma's.",
+    "Many Venezuelans now live in other countries and keep making hallacas there. Sometimes they have to look for the ingredients in Latin shops, but the effort is worth it: for a few hours, the kitchen feels like the one back home. It's also a good chance to share the tasks among everyone, and not leave the work only to the women of the family.",
+    "Fun fact: in many countries, “pabilo” is the wick of a candle. In Venezuela, in December, the word immediately makes people think of hallacas."
+   ],
+   "paragraphs_de": [
+    "Wenn du im Dezember eine venezolanische Familie besuchst, lädt man dich vielleicht nicht einfach ein, dich zu setzen. Zuerst fragt man dich: „Kannst du binden?“ Es geht um die Hallacas, eines der beliebtesten Weihnachtsgerichte in Venezuela. Man isst sie vor allem an Heiligabend und an Neujahr, aber in vielen Häusern tauchen sie schon Anfang des Monats auf.",
+    "Eine Hallaca ist ein Päckchen aus Maisteig mit einem Schmorgericht darin. Der Teig bekommt seine gelbe oder orange Farbe durch Onoto, einen roten Samen, der in anderen Ländern Achiote (Annatto) heißt. Alles wird in Bananenblätter gewickelt, mit einer dicken Schnur namens Pabilo verschnürt und in kochendem Wasser gegart. Von außen sieht es aus wie ein kleines Geschenk, und für viele ist es das auch.",
+    "Weil die Zubereitung viel Arbeit macht, macht sie fast niemand allein. Am Tisch entsteht eine Kette: Eine Person ist dafür zuständig, die Blätter zu putzen, eine andere streicht den Teig aus, eine weitere gibt die Füllung und die Verzierungen darauf, und jemand schließt und verschnürt. Beim Arbeiten hören sie Gaitas, Weihnachtslieder aus dem Bundesstaat Zulia, erzählen Geschichten aus früheren Jahren und streiten natürlich über das Salz.",
+    "Es gibt nicht nur ein Rezept. In der Gegend von Caracas enthält die Füllung meist Rind, Schwein und Huhn, obendrauf Oliven, Rosinen und Kapern. In den Anden kommt die Füllung roh hinein und gart zusammen mit dem Teig. Im Osten des Landes nehmen manche Familien Fisch oder Meeresfrüchte, und in Zulia machen manche den Teig aus Kochbananen. Es gibt auch vegetarische Varianten. Und fast alle behaupten, die besten seien die ihrer Mama oder ihrer Oma.",
+    "Viele Venezolanerinnen und Venezolaner leben heute in anderen Ländern und machen dort weiterhin Hallacas. Manchmal müssen sie die Zutaten in Latino-Läden suchen, aber die Mühe lohnt sich: Für ein paar Stunden fühlt sich die Küche an wie die zu Hause. Außerdem ist es eine gute Gelegenheit, die Aufgaben auf alle zu verteilen und die Arbeit nicht nur den Frauen der Familie zu überlassen.",
+    "Wissenswert: In vielen Ländern ist „pabilo“ der Docht einer Kerze. In Venezuela denkt man bei dem Wort im Dezember sofort an Hallacas."
+   ],
+   "glossary": [
+    {
+     "w": "amarrar",
+     "en": "to tie",
+     "de": "zubinden, verschnüren"
+    },
+    {
+     "w": "el guiso",
+     "en": "stew, cooked filling",
+     "de": "das Schmorgericht"
+    },
+    {
+     "w": "la masa",
+     "en": "dough",
+     "de": "der Teig"
+    },
+    {
+     "w": "se envuelve",
+     "en": "it is wrapped",
+     "de": "es wird eingewickelt"
+    },
+    {
+     "w": "el hilo",
+     "en": "string, thread",
+     "de": "der Faden, die Schnur"
+    },
+    {
+     "w": "a una persona le toca",
+     "en": "it is one person's job / turn",
+     "de": "eine Person ist dran"
+    },
+    {
+     "w": "extiende",
+     "en": "spreads out",
+     "de": "streicht aus"
+    },
+    {
+     "w": "las pasas",
+     "en": "raisins",
+     "de": "die Rosinen"
+    },
+    {
+     "w": "crudo",
+     "en": "raw",
+     "de": "roh"
+    },
+    {
+     "w": "vale la pena",
+     "en": "it's worth it",
+     "de": "es lohnt sich"
+    },
+    {
+     "w": "repartir las tareas",
+     "en": "to share out the tasks",
+     "de": "die Aufgaben verteilen"
+    }
+   ],
+   "grammar": "Tocar + infinitive says whose job or turn it is. It works like gustar: use an indirect object pronoun (me, te, le, nos, les) and the verb in third person singular, as in “a una persona le toca limpiar las hojas”. So “Me toca amarrar” means “It's my job to tie”.",
+   "grammar_de": "Tocar + Infinitiv sagt, wer dran oder zuständig ist. Es funktioniert wie gustar: mit indirektem Objektpronomen (me, te, le, nos, les) und dem Verb in der 3. Person Singular, wie in „a una persona le toca limpiar las hojas“. „Me toca amarrar“ heißt also „Ich bin mit dem Verschnüren dran“.",
+   "questions": [
+    "¿Por qué las familias preparan las hallacas en grupo?",
+    "¿Qué diferencias hay entre las regiones?",
+    "¿Y tú? En las fiestas de tu familia, ¿qué te toca hacer a ti?"
+   ],
+   "sources": [
+    {
+     "title": "El Diario: La Hallaca, un plato venezolano con diversidad de sabores para Navidad",
+     "url": "https://eldiario.com/2023/12/09/hallaca-plato-venezolano-diversidad-sabores-navidad/",
+     "license": "link only"
+    },
+    {
+     "title": "Voz de América: La tradición de las hallacas por Navidad en EEUU",
+     "url": "https://www.vozdeamerica.com/a/la-tradicion-de-las-hallacas-por-navidad-en-eeuu-nos-hace-sentir-mas-cerca-de-venezuela-/7411407.html",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
