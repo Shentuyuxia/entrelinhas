@@ -127,6 +127,230 @@
           "license": "link only"
         }
       ]
+    },
+    {
+      "lang": "pt",
+      "level": "A1",
+      "kind": "feature",
+      "section": "Histórias de canções",
+      "title": "Mas que nada: um samba para dançar",
+      "dek": "Um samba alegre do Rio que o mundo inteiro conhece.",
+      "tags": [
+        "Mas que nada",
+        "samba rock",
+        "Rio de Janeiro",
+        "datas (22 de março de 1939)"
+      ],
+      "paragraphs": [
+        "“Mas que nada” é uma canção brasileira muito alegre. O cantor é Jorge Ben. Ele escreve a canção e canta. É um samba, mas com um ritmo novo.",
+        "Quem é Jorge Ben? Ele nasce no Rio de Janeiro, em 22 de março de 1939. O nome verdadeiro dele é Jorge Duílio Lima Menezes. O nome “Ben” vem da mãe dele.",
+        "Em 1963, Jorge Ben grava a canção. O disco se chama “Samba Esquema Novo”. Jorge tem 23 anos. A canção é curta: tem menos de três minutos.",
+        "O que quer dizer “Mas que nada”? É uma expressão do dia a dia. Quer dizer mais ou menos “Que nada!” ou “Imagina!”. Em inglês: “No way!”.",
+        "Em 1966, o pianista Sérgio Mendes grava a canção nos Estados Unidos, com o grupo Brasil ’66. É um grande sucesso. Muitas pessoas no mundo conhecem o samba com essa versão.",
+        "Em 2006, o ano da Copa do Mundo na Alemanha, Sérgio Mendes grava a canção de novo, com o grupo americano Black Eyed Peas. Na Holanda, a canção é a número 1. Na Alemanha, é a número 9.",
+        "Por que as pessoas amam “Mas que nada”? Ela é alegre e tem muito ritmo. Em 2009, a revista Rolling Stone Brasil diz: é a quinta melhor canção brasileira. E hoje Jorge Ben tem outro nome: Jorge Ben Jor."
+      ],
+      "paragraphs_en": [
+        "“Mas que nada” is a very cheerful Brazilian song. The singer is Jorge Ben. He writes the song and sings it. It is a samba, but with a new rhythm.",
+        "Who is Jorge Ben? He is born in Rio de Janeiro on 22 March 1939. His real name is Jorge Duílio Lima Menezes. The name “Ben” comes from his mother.",
+        "In 1963 Jorge Ben records the song. The album is called “Samba Esquema Novo”. Jorge is 23 years old. The song is short: it is less than three minutes long.",
+        "What does “Mas que nada” mean? It is an everyday expression. It means more or less “Oh, come on!” or “Not at all!”. In English: “No way!”.",
+        "In 1966 the pianist Sérgio Mendes records the song in the United States with the group Brasil ’66. It is a big hit. Many people around the world know the samba through this version.",
+        "In 2006, the year of the World Cup in Germany, Sérgio Mendes records the song again, with the American group Black Eyed Peas. In the Netherlands the song is number 1. In Germany it is number 9.",
+        "Why do people love “Mas que nada”? It is cheerful and has lots of rhythm. In 2009 the magazine Rolling Stone Brasil says: it is the fifth-best Brazilian song. And today Jorge Ben has another name: Jorge Ben Jor."
+      ],
+      "paragraphs_zh": [
+        "《Mas que nada》是一首非常欢快的巴西歌曲。歌手是 Jorge Ben。他写了这首歌，也自己唱。它是桑巴，但有一种新的节奏。",
+        "Jorge Ben 是谁？他 1939 年 3 月 22 日生于里约热内卢。他的真名是 Jorge Duílio Lima Menezes。“Ben”这个名字来自他的母亲。",
+        "1963 年，Jorge Ben 录下这首歌。唱片叫《Samba Esquema Novo》。那年 Jorge 23 岁。这首歌很短：不到三分钟。",
+        "“Mas que nada”是什么意思？这是一句日常用语，大概是“哪儿的话！”“得了吧！”的意思。英语就是“No way!”。",
+        "1966 年，钢琴家 Sérgio Mendes 和 Brasil ’66 乐队在美国录下这首歌。它大获成功。世界上很多人就是通过这个版本认识这首桑巴的。",
+        "2006 年，也就是德国举办世界杯那年，Sérgio Mendes 和美国组合 Black Eyed Peas 再次录制了这首歌。在荷兰它排名第 1，在德国排名第 9。",
+        "人们为什么喜欢《Mas que nada》？它欢快、节奏感强。2009 年，《滚石》巴西版杂志说：这是第五好的巴西歌曲。如今 Jorge Ben 还有另一个名字：Jorge Ben Jor。"
+      ],
+      "glossary": [
+        {
+          "w": "alegre",
+          "en": "cheerful, happy",
+          "zh": "欢快的，快乐的"
+        },
+        {
+          "w": "o ritmo",
+          "en": "rhythm",
+          "zh": "节奏"
+        },
+        {
+          "w": "gravar",
+          "en": "to record",
+          "zh": "录制"
+        },
+        {
+          "w": "o disco",
+          "en": "record, album",
+          "zh": "唱片，专辑"
+        },
+        {
+          "w": "verdadeiro",
+          "en": "real, true",
+          "zh": "真的，真实的"
+        },
+        {
+          "w": "curto",
+          "en": "short",
+          "zh": "短的"
+        },
+        {
+          "w": "o sucesso",
+          "en": "success, hit",
+          "zh": "成功；热门歌曲"
+        },
+        {
+          "w": "de novo",
+          "en": "again",
+          "zh": "再一次"
+        }
+      ],
+      "grammar": "Dates in Portuguese go day + de + month + de + year: “22 de março de 1939”. Months are written in lower case. To say “on” a date or “in” a year, use em: “em 22 de março”, “em 1963”.",
+      "grammar_zh": "葡语日期的顺序是：日 + de + 月 + de + 年，例如“22 de março de 1939”。月份小写。表示“在某天/某年”用 em：“em 22 de março”“em 1963”。",
+      "questions": [
+        "Onde e quando nasce Jorge Ben?",
+        "Em que ano Sérgio Mendes grava a canção nos Estados Unidos?",
+        "Qual é o nome novo de Jorge Ben?"
+      ],
+      "sources": [
+        {
+          "title": "Mas que nada – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mas_que_nada",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Jorge Ben – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jorge_Ben",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "lang": "pt",
+      "level": "B2",
+      "kind": "feature",
+      "section": "Histórias de canções",
+      "title": "Mas que nada: o samba que ensinou o mundo a balançar",
+      "dek": "Como uma canção de dois minutos e pouco, nascida no Rio em 1963, virou trilha de festa em todos os continentes.",
+      "tags": [
+        "Mas que nada",
+        "Jorge Ben Jor",
+        "samba rock",
+        "mas × mais"
+      ],
+      "paragraphs": [
+        "Há canções que a gente não escuta: a gente obedece. Basta o violão começar aquele balanço meio torto, meio samba e meio outra coisa, para que a tia de Recife, o primo de Stuttgart e até o cunhado alemão que jura não saber dançar se levantem da mesa. “Mas que nada” é uma dessas. E, como tantas coisas brasileiras, ela fez uma viagem longa antes de voltar para casa como se nunca tivesse saído.",
+        "O autor nasceu Jorge Duílio Lima Menezes, no Rio de Janeiro, em 22 de março de 1939. Ganhou o primeiro pandeiro aos 13 anos, cantou em coro de igreja aos 15 e, aos 18, já se apresentava em festas e boates com um violão dado pela mãe — de quem, aliás, tirou o nome artístico, Ben. Admirava João Gilberto, mas o que saía das mãos dele não era bem bossa nova: era mais áspero, mais dançante, com a batida puxada para o lado.",
+        "A canção foi gravada pela primeira vez em 1962, num disco do conjunto de Zé Maria, com o próprio Jorge na voz principal. No ano seguinte veio a versão definitiva para os brasileiros, no LP “Samba Esquema Novo”, lançado pela Philips. O título já dizia tudo: era samba, sim, mas num esquema novo. Décadas depois, a revista Billboard o chamaria de “pai do samba rock”. Curiosamente, a melodia e os vocalises que todo mundo canta já ecoavam numa gravação de 1958, “Nanã Imborô”, de José Prates.",
+        "A viagem começou cedo. O Tamba Trio regravou a canção em 1963, e em 1966 o pianista Sérgio Mendes, com o grupo Brasil ’66, levou-a às paradas norte-americanas: 47º lugar na Billboard Hot 100 e 4º na parada de easy listening. Para muita gente fora do Brasil, essa é até hoje a versão “oficial”. Vieram depois os jazzistas — Ella Fitzgerald, Dizzy Gillespie, Oscar Peterson, Al Jarreau —, cada um tentando domar aquele balanço à sua maneira.",
+        "Quarenta anos mais tarde, a história deu mais uma volta. Em 2006, Sérgio Mendes regravou a canção com os Black Eyed Peas; a nova versão embalou um comercial da Nike exibido no mundo inteiro durante a Copa da Alemanha, chegou ao primeiro lugar na Holanda e ao top 10 de vários países europeus. Em 2011, apareceu no desenho animado “Rio”. Pelo caminho, a Rolling Stone Brasil elegeu-a, em 2009, a quinta maior canção brasileira, e em 2013 ela entrou para o Hall da Fama do Grammy Latino.",
+        "O próprio autor também mudou. Em 1989, Jorge Ben passou a assinar Jorge Ben Jor. Ele deu várias explicações; segundo algumas fontes, o motivo teria sido uma confusão de direitos autorais que foram parar, por engano, nas mãos do guitarrista norte-americano George Benson. Flamenguista de carteirinha, Ben Jor encheu a obra de futebol, mas é este samba curto, de menos de três minutos, que continua abrindo portas.",
+        "Da próxima vez que ouvir a gravação de 1963, preste atenção no violão: é ele que faz o papel da bateria inteira. Repare também que o refrão quase não tem palavras com significado — é puro som. E o título? “Mas que nada” é aquela expressão que a gente usa para desfazer uma objeção: “Que nada, vem dançar!”. Talvez seja esse o segredo: a canção não discute, convida."
+      ],
+      "paragraphs_en": [
+        "Some songs you don't listen to: you obey them. As soon as the guitar starts that slightly crooked swing — half samba, half something else — the aunt from Recife, the cousin from Stuttgart and even the German brother-in-law who swears he can't dance get up from the table. “Mas que nada” is one of those. And, like so many Brazilian things, it made a long journey before coming back home as if it had never left.",
+        "Its author was born Jorge Duílio Lima Menezes in Rio de Janeiro on 22 March 1939. He got his first pandeiro at 13, sang in a church choir at 15 and, by 18, was already playing parties and nightclubs with a guitar his mother had given him — and from her, by the way, he took his stage name, Ben. He admired João Gilberto, but what came out of his hands wasn't quite bossa nova: it was rougher, more danceable, with the beat pulled to one side.",
+        "The song was first recorded in 1962, on an album by Zé Maria's band, with Jorge himself on lead vocals. The following year came the version Brazilians consider definitive, on the LP “Samba Esquema Novo”, released by Philips. The title said it all: it was samba, yes, but in a new scheme. Decades later Billboard would call him “the father of samba rock”. Curiously, the melody and the wordless vocals everyone sings already echoed in a 1958 recording, “Nanã Imborô”, by José Prates.",
+        "The journey started early. Tamba Trio re-recorded the song in 1963, and in 1966 the pianist Sérgio Mendes, with his group Brasil ’66, took it into the American charts: number 47 on the Billboard Hot 100 and number 4 on the easy-listening chart. For many people outside Brazil this is still the “official” version. Then came the jazz musicians — Ella Fitzgerald, Dizzy Gillespie, Oscar Peterson, Al Jarreau — each trying to tame that swing in their own way.",
+        "Forty years later the story took another turn. In 2006 Sérgio Mendes re-recorded the song with the Black Eyed Peas; the new version backed a Nike commercial shown worldwide during the World Cup in Germany, reached number one in the Netherlands and the top 10 in several European countries. In 2011 it appeared in the animated film “Rio”. Along the way, Rolling Stone Brasil chose it in 2009 as the fifth-greatest Brazilian song, and in 2013 it entered the Latin Grammy Hall of Fame.",
+        "The author changed too. In 1989 Jorge Ben began signing as Jorge Ben Jor. He gave several explanations; according to some sources, the reason was a royalties mix-up in which money ended up, by mistake, with the American guitarist George Benson. A card-carrying Flamengo fan, Ben Jor filled his work with football, but it is this short samba, under three minutes long, that keeps opening doors.",
+        "Next time you hear the 1963 recording, listen to the guitar: it plays the role of a whole drum kit. Notice too that the chorus has almost no words with meaning — it is pure sound. And the title? “Mas que nada” is the expression we use to brush aside an objection: “Oh, come on, come and dance!”. Maybe that is the secret: the song doesn't argue, it invites."
+      ],
+      "paragraphs_zh": [
+        "有些歌不是用来听的，而是让人照做的。吉他一响起那种有点歪斜的律动——一半桑巴，一半别的什么——来自累西腓的姨妈、住在斯图加特的表哥，甚至发誓自己不会跳舞的德国姐夫，都会从饭桌旁站起来。《Mas que nada》就是这样一首歌。和许多巴西的东西一样，它走了很远的路，又像从未离开过一样回到了家。",
+        "作者原名 Jorge Duílio Lima Menezes，1939 年 3 月 22 日生于里约热内卢。他 13 岁得到第一面手鼓（pandeiro），15 岁在教堂唱诗班唱歌，18 岁已经抱着母亲送的吉他在派对和夜总会演出——顺便说一句，他的艺名 Ben 就取自母亲。他崇拜 João Gilberto，但他手下弹出来的并不完全是波萨诺瓦：更粗粝、更适合跳舞，节拍往一边拽。",
+        "这首歌第一次录音是在 1962 年，收在 Zé Maria 乐队的唱片里，由 Jorge 本人担任主唱。第二年，巴西人心目中的定版问世，收录在飞利浦唱片公司发行的 LP《Samba Esquema Novo》中。标题说明了一切：这是桑巴，没错，但用了一种“新方案”。几十年后，《公告牌》称他为“桑巴摇滚之父”。有趣的是，大家跟着唱的旋律和无词哼唱，早在 1958 年 José Prates 的录音《Nanã Imborô》里就已经有了影子。",
+        "这趟旅程很早就开始了。Tamba Trio 在 1963 年翻唱了这首歌；1966 年，钢琴家 Sérgio Mendes 和他的 Brasil ’66 乐队把它带进了美国排行榜：公告牌百强单曲榜第 47 名，轻音乐榜第 4 名。对巴西以外的许多人来说，这至今仍是“正宗”版本。随后爵士乐手们也来了——Ella Fitzgerald、Dizzy Gillespie、Oscar Peterson、Al Jarreau——各自用自己的方式驯服那种律动。",
+        "四十年后，故事又转了一个弯。2006 年，Sérgio Mendes 与 Black Eyed Peas 重新录制了这首歌；新版本成为德国世界杯期间在全球播放的一支耐克广告的配乐，登上荷兰榜首，并进入多个欧洲国家的前十。2011 年，它出现在动画电影《里约大冒险》（Rio）中。一路上，《滚石》巴西版在 2009 年把它评为第五伟大的巴西歌曲，2013 年它入选拉丁格莱美名人堂。",
+        "作者本人也变了。1989 年，Jorge Ben 开始署名 Jorge Ben Jor。他给过好几种解释；据一些资料说，原因是一笔版税阴差阳错地落到了美国吉他手 George Benson 手里。作为铁杆弗拉门戈球迷，Ben Jor 的作品里满是足球，但真正一直为他打开大门的，正是这首不到三分钟的短小桑巴。",
+        "下次听 1963 年的录音时，注意听吉他：它一个人担起了整套鼓的角色。也请留意，副歌里几乎没有有意义的词——纯粹是声音。那标题呢？“Mas que nada”是我们用来打消别人顾虑的那句话：“哪儿的话，来跳舞吧！”也许秘密就在这里：这首歌不争辩，它只邀请。"
+      ],
+      "glossary": [
+        {
+          "w": "o balanço",
+          "en": "swing, groove",
+          "zh": "律动，摇摆感"
+        },
+        {
+          "w": "torto",
+          "en": "crooked, off-kilter",
+          "zh": "歪的，歪斜的"
+        },
+        {
+          "w": "o nome artístico",
+          "en": "stage name",
+          "zh": "艺名"
+        },
+        {
+          "w": "áspero",
+          "en": "rough, raw",
+          "zh": "粗糙的，粗粝的"
+        },
+        {
+          "w": "o vocalise",
+          "en": "wordless vocal line",
+          "zh": "无词哼唱，练声句"
+        },
+        {
+          "w": "regravar",
+          "en": "to re-record, to cover",
+          "zh": "重新录制，翻唱"
+        },
+        {
+          "w": "as paradas",
+          "en": "the (music) charts",
+          "zh": "排行榜"
+        },
+        {
+          "w": "domar",
+          "en": "to tame",
+          "zh": "驯服"
+        },
+        {
+          "w": "embalar",
+          "en": "to provide the soundtrack for; to rock (a baby)",
+          "zh": "为……配乐；摇（婴儿）"
+        },
+        {
+          "w": "os direitos autorais",
+          "en": "royalties, copyright",
+          "zh": "版权，版税"
+        },
+        {
+          "w": "de carteirinha",
+          "en": "card-carrying, die-hard",
+          "zh": "铁杆的，忠实的"
+        },
+        {
+          "w": "desfazer uma objeção",
+          "en": "to brush aside an objection",
+          "zh": "打消异议"
+        }
+      ],
+      "grammar": "Mas and mais sound almost the same in many Brazilian accents, but in writing they are different words. Mas (no i) means “but”: “era samba, sim, mas num esquema novo”. Mais (with i) means “more”: “mais áspero, mais dançante”. In the title “Mas que nada”, mas is an emphatic “but/come on”, not “more”.",
+      "grammar_zh": "在很多巴西口音里 mas 和 mais 听起来几乎一样，但书面上是两个词。mas（没有 i）意思是“但是”：“era samba, sim, mas num esquema novo”。mais（有 i）意思是“更、更多”：“mais áspero, mais dançante”。标题“Mas que nada”里的 mas 是带强调的“哎呀、得了”，不是“更多”。",
+      "questions": [
+        "Por que o disco de 1963 se chama “Samba Esquema Novo”, segundo o texto?",
+        "Que versões levaram a canção para fora do Brasil?",
+        "Você conhece alguma canção que, como esta, “não discute, convida”? Qual?"
+      ],
+      "sources": [
+        {
+          "title": "Mas que nada – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mas_que_nada",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Jorge Ben – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jorge_Ben",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
     }
   ]
 }

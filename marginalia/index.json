@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:49:31+00:00",
+ "updated": "2026-12-12T20:26:08+00:00",
  "days": [
   {
    "date": "2026-12-12",
@@ -8,6 +8,22 @@
      "i": 0,
      "lang": "fr",
      "title": "Darjeeling, Dooars : les cueilleurs de thé portent plainte devant l'OIT",
+     "kind": "feature",
+     "level": "B2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "pt",
+     "title": "Mas que nada: um samba para dançar",
+     "kind": "feature",
+     "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "pt",
+     "title": "Mas que nada: o samba que ensinou o mundo a balançar",
      "kind": "feature",
      "level": "B2",
      "hour": null
