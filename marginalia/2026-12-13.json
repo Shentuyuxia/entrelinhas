@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-13",
+  "createdBy": "claude",
+  "items": [
+    {
+      "lang": "en",
+      "level": "C2",
+      "kind": "feature",
+      "section": "Music",
+      "title": "Who gets to become a musician?",
+      "dek": "Finland's conductors are fighting a reform of the after-school arts system that produced them. Underneath a quarrel about curricula lies an older question: whether serious musical training is a public good or a private luxury.",
+      "tags": [
+        "music education",
+        "VAN Magazine",
+        "Finland",
+        "'it is not so much X as Y'"
+      ],
+      "paragraphs": [
+        "Finland has long punched above its weight on the podium, and the country's conductors rarely act as a bloc. This month, however, twelve of them, among them Esa-Pekka Salonen, Susanna Mälkki, Osmo Vänskä and Hannu Lintu, put their names to a petition asking Parliament to send a government bill back for further preparation, as VAN Magazine and the arts site Arts & Voices have reported. The target is the proposed Act on Basic Education in the Arts, listed as HE 115/2026, which would overhaul the extracurricular network of music institutes and art schools that children attend alongside ordinary school.",
+        "At present that network runs on two tracks, a general syllabus and an extended one, each with its own goals for every art form. The reform would merge them into a single syllabus measured in credits; according to VAN, the effect would be to shrink the hours devoted to pre-professional training from 1,300 to 800. For a child who might one day audition for the Sibelius Academy, that is not a rounding error. It is the difference between a hobby taken seriously and an apprenticeship.",
+        "It would be easy to read the protest as a guild defending its feeder system, and there is something of that in it. But the objection is not so much about excellence as about who gets access to it. A statement accompanying the petition, issued by Nicholas Collon, chief conductor of the Finnish Radio Symphony Orchestra, warns that goal-oriented music study could become harder to reach outside the largest cities, and that one-to-one instrumental teaching, the expensive heart of the system, is exposed to cuts.",
+        "The money is where the politics lies. When the draft circulated last year, the University of the Arts Helsinki pointed out that funding would no longer follow teaching hours alone but also the number of pupils enrolled and the number who complete the syllabus. The reform was presented as largely cost-neutral, although the university noted that implementing it would require roughly ten million euros more in the state budget. Its rector, Kaarlo Hildén, warned that a formula weighted towards headcounts could make music, with its long hours of individual tuition, the dearest art form to provide, and so a pastime reserved for children whose parents can pay.",
+        "That warning touches a nerve well beyond Finland. Wherever serious instrumental training is left to families, it tends to track the familiar markers of class: private lessons, a quiet room to practise in and a parent with time to drive to rehearsals. Finland's publicly subsidised music schools are an attempt to loosen that link, which helps explain why the country's conductors defend the system so fiercely, and why a technocratic rewrite of its funding rules can look to critics like a quiet redistribution upwards.",
+        "None of this means the status quo is beyond criticism; a single, clearer syllabus might well widen participation, which is the stated aim of the bill. The real test is whether breadth is bought at the price of depth, and whether the families who notice the difference are those who can quietly buy the lost hours back. A democracy that wants its orchestras to look like its population has to decide whether the long, unglamorous road to becoming a musician is something the state pays for, or something it leaves to the market."
+      ],
+      "glossary": [
+        {
+          "w": "punch above one's weight",
+          "en": "to achieve more than one's size or resources would suggest",
+          "zh": "以小博大；表现超出自身体量"
+        },
+        {
+          "w": "put one's name to",
+          "en": "to sign and so publicly endorse a document",
+          "zh": "签名支持；联署"
+        },
+        {
+          "w": "feeder system",
+          "en": "a set of institutions that supplies trained people to a higher level",
+          "zh": "人才输送体系"
+        },
+        {
+          "w": "goal-oriented",
+          "en": "directed at a specific aim, here a professional career",
+          "zh": "以目标为导向的"
+        },
+        {
+          "w": "headcount",
+          "en": "the number of people enrolled or employed, used as a measure",
+          "zh": "人头数；人数"
+        },
+        {
+          "w": "cost-neutral",
+          "en": "causing neither extra spending nor savings overall",
+          "zh": "成本中性的；不增不减开支"
+        },
+        {
+          "w": "touch a nerve",
+          "en": "to provoke a strong reaction by raising a sensitive issue",
+          "zh": "触及敏感神经"
+        },
+        {
+          "w": "redistribution upwards",
+          "en": "a shift of resources towards those who already have more",
+          "zh": "向上再分配；劫贫济富"
+        },
+        {
+          "w": "at the price of",
+          "en": "at the cost of losing something else",
+          "zh": "以……为代价"
+        },
+        {
+          "w": "unglamorous",
+          "en": "lacking excitement or prestige, though necessary",
+          "zh": "不光鲜的；默默无闻的"
+        }
+      ],
+      "grammar": "Paragraph three uses the corrective frame 'not so much X as Y': the objection is 'not so much about excellence as about who gets access to it'. Unlike a flat 'not X but Y', it concedes that X plays some part while insisting that Y is the real point. Keep the two halves grammatically parallel, here two 'about' phrases.",
+      "grammar_zh": "第三段用了「not so much X as Y」这一纠正式结构：反对的理由「与其说是关于卓越，不如说是关于谁能获得它」。它不像「not X but Y」那样完全否定 X，而是承认 X 有一定作用，同时强调 Y 才是重点。前后两部分要保持语法平行，这里都是 about 短语。",
+      "questions": [
+        "Why does the article suggest that a change in funding formulas can be more political than a change in curricula?",
+        "The writer concedes that a single syllabus 'might well widen participation'. How convincing do you find the case that breadth and depth are in conflict here?",
+        "Should publicly funded arts education aim mainly at broad participation or at training future professionals?"
+      ],
+      "sources": [
+        {
+          "title": "VAN Magazine – Finnish Conductors Protest Proposed Arts Law (Jeffrey Arlo Brown, 8 Dec 2026)",
+          "url": "https://van-magazine.com/mag/finland-music-education-law/",
+          "license": "link only"
+        },
+        {
+          "title": "Arts & Voices – Salonen Leads Twelve Finnish Conductors Against Arts Education Bill",
+          "url": "https://artsandvoices.com/articles/salonen-leads-twelve-finnish-conductors-against-arts-education-bill",
+          "license": "link only"
+        },
+        {
+          "title": "Uniarts Helsinki – Legislative reform may lead to inequality in music studies (Oct 2025)",
+          "url": "https://www.uniarts.fi/en/articles/news/uniarts-helsinki-warns-that-a-legislative-reform-may-lead-to-inequality-in-music-studies/",
+          "license": "official"
+        }
+      ]
+    }
+  ]
+}
