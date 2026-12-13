@@ -99,6 +99,117 @@
           "license": "official"
         }
       ]
+    },
+    {
+      "lang": "pt",
+      "level": "A1",
+      "kind": "feature",
+      "section": "Lugares e gente",
+      "title": "Dois rios, duas cores em Manaus",
+      "dek": "Um rio preto como café forte, outro rio marrom como café com leite — e os dois não querem misturar. Bem-vinda ao Encontro das Águas!",
+      "tags": [
+        "Amazonas",
+        "Manaus",
+        "Encontro das Águas",
+        "preposições"
+      ],
+      "paragraphs": [
+        "Manaus fica no meio da Amazônia, no estado do Amazonas. Perto da cidade tem dois rios enormes: o Rio Negro e o Rio Solimões.",
+        "O Rio Negro é escuro, como um café forte. O Solimões é marrom, como um café com leite.",
+        "No Rio Negro, a água é quente: 28 graus. No Solimões, a água é fria: 22 graus.",
+        "Na frente de Manaus, os dois rios correm lado a lado, mas as águas não se misturam. Por seis quilômetros, tem uma linha no meio: de um lado, preto; do outro, marrom. É o Encontro das Águas.",
+        "Muita gente em Manaus trabalha no rio. Os barcos saem do porto com pessoas, frutas e peixes. Os turistas vão de barco para o encontro. Depois, os dois rios formam um rio só: o Rio Amazonas.",
+        "Um detalhe engraçado: no barco, você pode colocar uma mão em cada rio — uma na água quente, outra na água fria!"
+      ],
+      "paragraphs_en": [
+        "Manaus is in the middle of the Amazon, in the state of Amazonas. Near the city there are two enormous rivers: the Rio Negro and the Rio Solimões.",
+        "The Rio Negro is dark, like strong coffee. The Solimões is brown, like coffee with milk.",
+        "In the Rio Negro the water is warm: 28 degrees. In the Solimões the water is cool: 22 degrees.",
+        "In front of Manaus, the two rivers flow side by side, but the waters don't mix. For six kilometres there is a line in the middle: on one side black, on the other brown. This is the Meeting of the Waters.",
+        "Many people in Manaus work on the river. Boats leave the port with people, fruit and fish. Tourists go by boat to the meeting. Afterwards the two rivers become a single river: the Amazon.",
+        "A funny detail: on the boat you can put one hand in each river — one in warm water, the other in cool water!"
+      ],
+      "paragraphs_zh": [
+        "玛瑙斯在亚马孙雨林的中间，在亚马孙州。城市附近有两条巨大的河：内格罗河（黑河）和索利蒙伊斯河。",
+        "内格罗河的水颜色很深，像一杯浓咖啡。索利蒙伊斯河是棕色的，像一杯加奶的咖啡。",
+        "内格罗河的水是暖的：28 度。索利蒙伊斯河的水是凉的：22 度。",
+        "在玛瑙斯前面，两条河并排流着，可是河水不混合。六公里长，中间有一条线：一边是黑色，另一边是棕色。这就是“两河交汇”（Encontro das Águas）。",
+        "玛瑙斯有很多人在河上工作。船从港口出发，载着人、水果和鱼。游客们坐船去看交汇处。后来，两条河合成一条河：亚马孙河。",
+        "一个有趣的细节：在船上，你可以把一只手放进一条河里——一只手在暖水里，另一只在凉水里！"
+      ],
+      "paragraphs_de": [
+        "Manaus liegt mitten im Amazonasgebiet, im Bundesstaat Amazonas. In der Nähe der Stadt gibt es zwei riesige Flüsse: den Rio Negro und den Rio Solimões.",
+        "Der Rio Negro ist dunkel, wie ein starker Kaffee. Der Solimões ist braun, wie Milchkaffee.",
+        "Im Rio Negro ist das Wasser warm: 28 Grad. Im Solimões ist das Wasser kühl: 22 Grad.",
+        "Vor Manaus fließen die beiden Flüsse nebeneinander, aber das Wasser mischt sich nicht. Sechs Kilometer lang gibt es eine Linie in der Mitte: auf der einen Seite schwarz, auf der anderen braun. Das ist das Encontro das Águas, das „Treffen der Wasser“.",
+        "Viele Menschen in Manaus arbeiten auf dem Fluss. Die Boote fahren vom Hafen ab, mit Menschen, Obst und Fisch. Die Touristen fahren mit dem Boot zum Treffpunkt. Danach werden die beiden Flüsse zu einem einzigen: dem Amazonas.",
+        "Ein lustiges Detail: Im Boot kannst du eine Hand in jeden Fluss halten – eine im warmen Wasser, die andere im kühlen!"
+      ],
+      "glossary": [
+        {
+          "w": "o rio",
+          "en": "river",
+          "zh": "河",
+          "de": "der Fluss",
+          "pt": "muita água que corre de um lugar para outro"
+        },
+        {
+          "w": "escuro / escura",
+          "en": "dark",
+          "zh": "暗的；深色的",
+          "de": "dunkel",
+          "pt": "quase preto; o contrário de claro"
+        },
+        {
+          "w": "o encontro",
+          "en": "meeting, encounter; (here) confluence",
+          "zh": "相遇；（河流）交汇处",
+          "de": "das Treffen; der Zusammenfluss",
+          "pt": "quando duas pessoas ou duas coisas ficam juntas"
+        },
+        {
+          "w": "misturar (-se)",
+          "en": "to mix",
+          "zh": "混合",
+          "de": "(sich) mischen",
+          "pt": "colocar duas coisas juntas: café e leite"
+        },
+        {
+          "w": "o barco",
+          "en": "boat",
+          "zh": "船",
+          "de": "das Boot",
+          "pt": "vai na água com pessoas ou coisas"
+        },
+        {
+          "w": "lado a lado",
+          "en": "side by side",
+          "zh": "并排",
+          "de": "nebeneinander",
+          "pt": "um perto do outro, juntos"
+        }
+      ],
+      "grammar": "Prepositions + article join into one word: em + o = no (no meio, no barco), em + a = na (na água quente), de + o = do (do porto), de + a = da (da cidade). Without an article they stay short: de barco (by boat), em cada rio (in each river).",
+      "grammar_zh": "介词和冠词会合成一个词：em + o = no（no meio 在中间，no barco 在船上），em + a = na（na água quente 在热水里），de + o = do（do porto 从港口），de + a = da（da cidade 城市的）。没有冠词时就不合并：de barco（坐船），em cada rio（在每条河里）。",
+      "grammar_de": "Präposition und Artikel verschmelzen zu einem Wort: em + o = no (no meio – in der Mitte, no barco – im Boot), em + a = na (na água quente – im warmen Wasser), de + o = do (do porto – vom Hafen), de + a = da (da cidade – der Stadt). Ohne Artikel bleiben sie kurz: de barco (mit dem Boot), em cada rio (in jedem Fluss).",
+      "grammar_pt": "A preposição junta com o artigo: em + o = no (no meio, no barco), em + a = na (na água quente), de + o = do (do porto), de + a = da (da cidade). Sem artigo, não junta: de barco, em cada rio.",
+      "questions": [
+        "Onde fica Manaus? Em qual estado?",
+        "Qual rio é escuro? Qual rio é marrom? Qual água é quente?",
+        "E você? Na sua cidade tem um rio? Qual é o nome dele?"
+      ],
+      "sources": [
+        {
+          "title": "Meeting of Waters (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Meeting_of_Waters",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Encontro das Águas (Manaus) – Portal Amazônia",
+          "url": "https://portalamazonia.com/amazonia-de-a-a-z/encontro-das-aguas-manaus/",
+          "license": "link only"
+        }
+      ]
     }
   ]
 }
