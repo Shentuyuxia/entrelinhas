@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-14",
+  "createdBy": "claude",
+  "items": [
+    {
+      "lang": "en",
+      "level": "C2",
+      "kind": "feature",
+      "section": "Photography",
+      "title": "The city looks back",
+      "dek": "In Aperture's new Beirut issue, Sara Mourad traces how a generation of women photographers stopped being the image of the city and started making it.",
+      "tags": [
+        "photography",
+        "Aperture",
+        "Beirut",
+        "concessive 'if'"
+      ],
+      "paragraphs": [
+        "Cities are routinely given a gender, and Beirut, more than most, has been cast as a woman: wounded, seductive, endlessly rebuilt. That metaphor is the starting point of Sara Mourad's essay \"Beirut in Her Image,\" published this month in Aperture's Winter 2026 issue, which is devoted entirely to the Lebanese capital and guest-edited by the photographer Myriam Boulos. Mourad, who teaches media studies at the American University of Beirut, asks a simple but pointed question: what happens when the women who have long served as the city's emblem pick up the camera themselves?",
+        "Her genealogy begins not with a photograph but with a book of letters. In Of Cities and Women (1993), the poet and painter Etel Adnan wrote to the historian Fawwaz Traboulsi in the summer of 1991, shortly after the civil war ended, and wondered where the women were; on the streets she saw mostly men, as if the fifteen years of fighting had been their business alone. Adnan also asked which Beirut anyone could mean, given a city carved up by sect and class. Mourad suggests that both questions remain open, if in altered form, three decades on.",
+        "What changed, in her account, was the machinery of visibility. Around the turn of the millennium, satellite television made Beirut a hub of Arab broadcasting, and Lebanese women on screen came to stand for a glossy, apparently liberated modernity, one that the reconstruction-era city also used to court wealthy visitors from the Gulf. Mourad reads this as a mixed inheritance: women were suddenly everywhere in the image economy, yet largely as projections of someone else's desire and someone else's marketing plan.",
+        "The photographers she gathers answer that economy from inside its most private spaces. Rania Matar's A Girl and Her Room (2008–11) photographed young women in their bedrooms, the rooms where adolescence is curated and hidden. Rasha Kahil's In Your Home, made over the same years, is more mischievous: the artist photographed herself naked in the apartments of friends and acquaintances without the occupants knowing, turning a domestic interior into the scene of an undeclared trespass. Lara Tabet's The Reeds (2012–13), made with Michelle Daher, stages furtive encounters at a waterfront site, the kind of place the respectable city prefers not to see.",
+        "The younger artists trade that cool staging for something closer to collaboration and rawness, a shift Mourad links to smartphones, cheap editing tools and social media. Boulos's ongoing series Sexual Fantasies builds portraits from fantasies that women in their twenties and thirties sent her after an open call on Instagram. Lara Chahine's Bless Your Beauty dissects Lebanon's beauty industry through family snapshots, billboards, medical imagery and filters, while Tamara Saade's soft-focus Polaroids in When the wallflowers bloom favour intimacy over spectacle.",
+        "It would be easy to file all this under self-expression, but Mourad's claim is larger and more political. She describes the work as an attempt at a different economy of vision, one in which women are no longer reduced to the outlines of masculine desire, and she is careful to say that the wider social struggle is far from won. In a country still governed along confessional lines and battered by repeated crises, a picture of a woman alone in her own room is a modest, if stubborn, act of claiming space: a reminder that who gets to look at a city shapes what that city is allowed to become."
+      ],
+      "glossary": [
+        {
+          "w": "genealogy",
+          "en": "an account of how an idea or practice developed from earlier sources",
+          "zh": "谱系；源流"
+        },
+        {
+          "w": "to cast someone as",
+          "en": "to present or imagine someone in a particular role",
+          "zh": "把……塑造成"
+        },
+        {
+          "w": "emblem",
+          "en": "an object or figure that symbolises a larger idea or place",
+          "zh": "象征；标志"
+        },
+        {
+          "w": "carved up by",
+          "en": "divided into separate, often rival, parts by something",
+          "zh": "被……分割"
+        },
+        {
+          "w": "image economy",
+          "en": "the system in which pictures circulate and acquire commercial or social value",
+          "zh": "图像经济"
+        },
+        {
+          "w": "to court",
+          "en": "to try to win the favour or business of someone",
+          "zh": "讨好；招揽"
+        },
+        {
+          "w": "mischievous",
+          "en": "playfully troublesome, deliberately provoking",
+          "zh": "恶作剧的；调皮的"
+        },
+        {
+          "w": "furtive",
+          "en": "done secretly, in a way that tries to avoid notice",
+          "zh": "偷偷摸摸的；隐秘的"
+        },
+        {
+          "w": "undeclared trespass",
+          "en": "an intrusion that nobody has been told about or agreed to",
+          "zh": "未声明的闯入"
+        },
+        {
+          "w": "confessional (politics)",
+          "en": "organised according to religious communities or sects",
+          "zh": "按教派划分的"
+        },
+        {
+          "w": "to file under",
+          "en": "to classify something, often too simply, in a given category",
+          "zh": "归入……之类"
+        }
+      ],
+      "grammar": "Look at 'remain open, if in altered form' and 'a modest, if stubborn, act'. Here 'if' does not introduce a condition; it is a compressed concessive meaning 'though' or 'albeit', and it attaches a qualification directly to an adjective or phrase without a verb. The pattern 'X, if Y' lets a writer grant a limitation (modest) while insisting on a second quality (stubborn) in a single breath.",
+      "grammar_zh": "注意 'remain open, if in altered form' 和 'a modest, if stubborn, act'。这里的 if 不表示条件，而是让步，相当于 though 或 albeit（虽然）。它后面通常不接动词，直接接形容词或短语，给前面的说法加上一个限定。'X, if Y' 让作者先承认一点（modest），同时强调另一种特质（stubborn）。",
+      "questions": [
+        "Why does Mourad begin with Etel Adnan's letters rather than with a photograph, and what do Adnan's two questions add to the argument?",
+        "How does satellite television complicate the idea that visibility is always a form of liberation?",
+        "Do the private settings of these photographs (bedrooms, borrowed flats, Polaroids) weaken or strengthen their political claim?"
+      ],
+      "sources": [
+        {
+          "title": "Sara Mourad, \"How Women Photographers Project Desire and Freedom in Beirut\" (Aperture, 3 December 2026)",
+          "url": "https://aperture.org/editorial/how-women-photographers-project-desire-and-freedom-in-beirut/",
+          "license": "link only"
+        },
+        {
+          "title": "Aperture Announces \"The Beirut Issue,\" No. 265 (press release)",
+          "url": "https://aperture.org/press-release/aperture-announces-the-beirut-issue-no-265/",
+          "license": "official"
+        }
+      ]
+    }
+  ]
+}

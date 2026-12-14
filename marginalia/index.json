@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-13T18:59:40+00:00",
+ "updated": "2026-12-14T05:15:06+00:00",
  "days": [
+  {
+   "date": "2026-12-14",
+   "items": [
+    {
+     "i": 0,
+     "lang": "en",
+     "title": "The city looks back",
+     "kind": "feature",
+     "level": "C2",
+     "hour": null
+    }
+   ]
+  },
   {
    "date": "2026-12-13",
    "items": [
