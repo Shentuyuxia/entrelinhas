@@ -99,6 +99,84 @@
           "license": "official"
         }
       ]
+    },
+    {
+      "lang": "en",
+      "level": "A2",
+      "kind": "story",
+      "section": "Diary",
+      "series": {
+        "name": "Mia's Diary",
+        "episode": 7
+      },
+      "title": "Mia's Diary 7: A name from a woolly hat",
+      "dek": "Mia has a secret, a difficult present to find and a flight to book.",
+      "paragraphs": [
+        "Monday, 14 December 2026. The story evening was last Thursday, and I must tell you about it. I read very slowly. Biscuit barked at the polar bear twice! Everybody laughed, so I laughed too, and then I wasn't nervous any more.",
+        "Now it's the busiest time of the year. Everyone is buying books, and I have to wrap them. My presents look terrible. “You should use less tape,” said Helen. “And you mustn't leave the price on!”",
+        "Today we also started Secret Santa. We took names out of Sam's woolly hat, and I got Sam! There are three rules. You mustn't tell anyone. You mustn't spend more than ten pounds. You don't have to buy something new.",
+        "What should I give him? A book about the sea is too easy, and he has probably read it already. Should I buy guitar strings? Should I make something?",
+        "After work I took the baking tray back to Mr Patel, with some cinnamon stars on it. “You should bake for your friend,” he said with his mouth full. “These are excellent.” “You only say that because you want more,” I said. He didn't say no. Biscuit mustn't eat them, so he looked very sad.",
+        "Tonight I have to book my flight to Hamburg. Mum says I should arrive on the 23rd, because we have to decorate the tree together on Christmas Eve. Helen says I can leave work early that day. I must stop writing now, before the tickets get more expensive!"
+      ],
+      "paragraphs_zh": [
+        "2026年12月14日，星期一。故事会是上周四办的，我一定要跟你讲讲。我读得很慢。Biscuit 冲着北极熊叫了两次！大家都笑了，我也跟着笑了，然后就不紧张了。",
+        "现在是一年中最忙的时候。人人都在买书，我得把书包起来。我包的礼物难看极了。“你应该少用点胶带，”Helen 说，“还有，千万不能把价格留在上面！”",
+        "今天我们还开始玩“神秘圣诞老人”了。大家从 Sam 的毛线帽里抽名字，我抽到了 Sam！规则有三条：不能告诉任何人；花费不能超过十英镑；不一定非要买新东西。",
+        "我应该送他什么呢？送一本关于大海的书太没难度了，而且他很可能已经读过了。我该买吉他弦吗？还是该自己做点什么？",
+        "下班后，我把烤盘还给 Patel 先生，上面放了一些肉桂星星饼干。“你应该给你朋友烤点心，”他嘴里塞得满满地说，“这些好吃极了。”“你这么说只是因为还想要吧，”我说。他没有否认。Biscuit 不能吃这种饼干，所以看起来很伤心。",
+        "今晚我得订回汉堡的机票。妈妈说我应该23号到，因为平安夜我们要一起装饰圣诞树。Helen 说那天我可以早点下班。我现在必须停笔了，不然机票又要涨价了！"
+      ],
+      "glossary": [
+        {
+          "w": "wrap",
+          "en": "to cover something with paper, for example a present",
+          "zh": "包装（礼物）"
+        },
+        {
+          "w": "tape",
+          "en": "a long, thin, sticky material for fixing paper",
+          "zh": "胶带"
+        },
+        {
+          "w": "Secret Santa",
+          "en": "a game: each person secretly buys a small present for one other person",
+          "zh": "神秘圣诞老人（匿名交换礼物）"
+        },
+        {
+          "w": "woolly hat",
+          "en": "a warm, soft hat made of wool",
+          "zh": "毛线帽"
+        },
+        {
+          "w": "guitar strings",
+          "en": "the thin wires on a guitar that make the sound",
+          "zh": "吉他弦"
+        },
+        {
+          "w": "take something back",
+          "en": "to return something to the person it belongs to",
+          "zh": "把……还回去"
+        },
+        {
+          "w": "with your mouth full",
+          "en": "while there is still food in your mouth",
+          "zh": "嘴里塞满食物（时）"
+        },
+        {
+          "w": "decorate the tree",
+          "en": "to put lights and pretty things on a Christmas tree",
+          "zh": "装饰圣诞树"
+        }
+      ],
+      "grammar": "Use should to give or ask for advice: “You should use less tape.” Use have to or must when something is necessary: “I have to wrap them.” Mustn't means it is not allowed (“You mustn't tell anyone”), but don't have to means it is not necessary (“You don't have to buy something new”).",
+      "grammar_zh": "给建议或征求建议用 should（应该）：“You should use less tape.” 表示必须做某事用 have to 或 must：“I have to wrap them.” 要注意：mustn't 是“不许、不可以”（“You mustn't tell anyone”），而 don't have to 是“不必”（“You don't have to buy something new”）。别把汉语的“不用”说成 mustn't。",
+      "questions": [
+        "Why did everybody laugh at the story evening?",
+        "What mustn't people do in the shop's Secret Santa game?",
+        "And you? What present should Mia give Sam, do you think?"
+      ],
+      "sources": []
     }
   ]
 }
