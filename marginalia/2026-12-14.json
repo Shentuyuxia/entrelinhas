@@ -177,6 +177,209 @@
         "And you? What present should Mia give Sam, do you think?"
       ],
       "sources": []
+    },
+    {
+      "lang": "es",
+      "level": "A1",
+      "kind": "dialogue",
+      "section": "Conversación",
+      "title": "En Colonia del Sacramento: ¿dónde está el faro?",
+      "dek": "Greta llega a Colonia, en Uruguay, y quiere ir caminando al faro. Pregunta el camino en la calle.",
+      "tags": [
+        "Colonia del Sacramento",
+        "direcciones a pie",
+        "primero, segundo"
+      ],
+      "paragraphs": [
+        "Greta: Buenos días, señora. Perdón, ¿dónde está el faro?",
+        "Señora: ¿El faro? Está en el barrio histórico, cerca de la Plaza Mayor.",
+        "Greta: ¿Está lejos?",
+        "Señora: No, no está lejos. Son unos diez minutos a pie.",
+        "Señora: Siga derecho por esta calle. Son tres cuadras.",
+        "Señora: Después, doble en la segunda calle a la izquierda.",
+        "Greta: Perdón, más despacio, por favor. ¿La primera o la segunda calle?",
+        "Señora: La segunda. Allí hay un café con una puerta azul.",
+        "Greta: La segunda a la izquierda, donde está el café. ¿Y después?",
+        "Señora: Al final de la calle está la plaza. El faro está al lado.",
+        "Greta: ¡Muchas gracias! ¡Que tenga un buen día!",
+        "Señora: De nada. ¡Disfrute el paseo!",
+        "Dato curioso: en Latinoamérica muchas personas cuentan las distancias en cuadras. Una cuadra va de una esquina a la otra."
+      ],
+      "paragraphs_en": [
+        "Greta: Good morning, ma'am. Excuse me, where is the lighthouse?",
+        "Lady: The lighthouse? It's in the historic quarter, near the Plaza Mayor.",
+        "Greta: Is it far?",
+        "Lady: No, it isn't far. It's about ten minutes on foot.",
+        "Lady: Go straight along this street. It's three blocks.",
+        "Lady: Then turn into the second street on the left.",
+        "Greta: Sorry, more slowly, please. The first or the second street?",
+        "Lady: The second one. There's a café with a blue door there.",
+        "Greta: The second on the left, where the café is. And then?",
+        "Lady: At the end of the street is the square. The lighthouse is next to it.",
+        "Greta: Thank you very much! Have a nice day!",
+        "Lady: You're welcome. Enjoy your walk!",
+        "Fun fact: in Latin America many people count distances in “cuadras” (blocks). A block goes from one corner to the next."
+      ],
+      "paragraphs_de": [
+        "Greta: Guten Morgen. Entschuldigung, wo ist der Leuchtturm?",
+        "Frau: Der Leuchtturm? Er ist in der Altstadt, in der Nähe der Plaza Mayor.",
+        "Greta: Ist es weit?",
+        "Frau: Nein, es ist nicht weit. Ungefähr zehn Minuten zu Fuß.",
+        "Frau: Gehen Sie diese Straße geradeaus. Es sind drei Häuserblocks.",
+        "Frau: Danach biegen Sie in die zweite Straße links ab.",
+        "Greta: Entschuldigung, bitte langsamer. Die erste oder die zweite Straße?",
+        "Frau: Die zweite. Dort ist ein Café mit einer blauen Tür.",
+        "Greta: Die zweite links, wo das Café ist. Und dann?",
+        "Frau: Am Ende der Straße ist der Platz. Der Leuchtturm ist daneben.",
+        "Greta: Vielen Dank! Einen schönen Tag noch!",
+        "Frau: Gern geschehen. Viel Spaß beim Spaziergang!",
+        "Wissenswert: In Lateinamerika zählen viele Menschen Entfernungen in „cuadras“ (Häuserblocks). Ein Block geht von einer Ecke zur nächsten."
+      ],
+      "glossary": [
+        {
+          "w": "el faro",
+          "en": "lighthouse",
+          "de": "der Leuchtturm"
+        },
+        {
+          "w": "cerca de",
+          "en": "near",
+          "de": "in der Nähe von"
+        },
+        {
+          "w": "lejos",
+          "en": "far",
+          "de": "weit"
+        },
+        {
+          "w": "siga derecho",
+          "en": "go straight ahead",
+          "de": "gehen Sie geradeaus"
+        },
+        {
+          "w": "la cuadra",
+          "en": "block",
+          "de": "der Häuserblock"
+        },
+        {
+          "w": "doble",
+          "en": "turn (polite imperative)",
+          "de": "biegen Sie ab"
+        },
+        {
+          "w": "más despacio",
+          "en": "more slowly",
+          "de": "langsamer"
+        },
+        {
+          "w": "al lado",
+          "en": "next to it",
+          "de": "daneben"
+        }
+      ],
+      "grammar": "Ordinal numbers put streets in order: primero/primera, segundo/segunda, tercero/tercera. They go before the noun and agree with it: “la segunda calle”. Before a masculine singular noun, primero and tercero become primer and tercer: el primer piso, el tercer día.",
+      "grammar_de": "Ordnungszahlen bringen die Straßen in eine Reihenfolge: primero/primera, segundo/segunda, tercero/tercera. Sie stehen vor dem Nomen und richten sich nach ihm: „la segunda calle“. Vor einem männlichen Nomen im Singular werden primero und tercero zu primer und tercer: el primer piso, el tercer día.",
+      "questions": [
+        "¿Qué busca Greta?",
+        "¿En qué calle tiene que doblar?",
+        "¿Y tú? ¿Qué hay cerca de tu casa? ¿Está lejos el supermercado?"
+      ],
+      "sources": []
+    },
+    {
+      "lang": "es",
+      "level": "A2",
+      "kind": "feature",
+      "section": "Día a día",
+      "title": "La feria libre: el mercado que aparece en la calle",
+      "dek": "En Chile, una calle normal puede llenarse de fruta, verdura y gritos amables. Así funciona la feria del barrio.",
+      "tags": [
+        "Chile",
+        "mercados",
+        "muy y mucho"
+      ],
+      "paragraphs": [
+        "En muchos barrios de Chile, hay días en que una calle cambia por completo. Muy temprano llegan camiones y carritos. Los vendedores arman sus puestos, ponen toldos y ordenan la fruta. Ese día no pasan autos: es día de feria libre.",
+        "En la feria se venden sobre todo frutas y verduras. Hay paltas, tomates, papas, cilantro y, en verano, muchas sandías. En muchas ferias también hay pescado, huevos, queso o ropa. Los vendedores se llaman feriantes, y muchos vienen de familias de feriantes.",
+        "La feria es también un lugar para conversar. Muchas personas compran siempre en el mismo puesto. Allí la gente dice «casero» o «casera», una forma cariñosa de llamar a un cliente o a un vendedor de confianza. Puedes preguntar: «Casera, ¿a cuánto está el kilo de tomates?». Y si tienes suerte, recibes la yapa: un poquito extra, gratis.",
+        "Las ferias libres son muy importantes en el país. Según las cifras oficiales, hay 1.455 ferias y en ellas trabajan hasta 440 mil personas. Más o menos la mitad son mujeres. Tienen más de doscientos años de historia, y en 2026 el Congreso aprobó una ley especial para ellas.",
+        "Dato curioso: en Chile el aguacate se llama palta, igual que en Perú y en Argentina. En México, en cambio, siempre es aguacate."
+      ],
+      "paragraphs_en": [
+        "In many neighbourhoods in Chile, there are days when a street changes completely. Very early, trucks and handcarts arrive. The vendors set up their stalls, put up awnings and arrange the fruit. That day no cars drive through: it's feria day.",
+        "At the market they sell mainly fruit and vegetables. There are avocados, tomatoes, potatoes, coriander and, in summer, lots of watermelons. Many markets also have fish, eggs, cheese or clothes. The vendors are called “feriantes”, and many come from families of market traders.",
+        "The market is also a place for chatting. Many people always shop at the same stall. There people say “casero” or “casera”, an affectionate way to address a trusted customer or vendor. You can ask: “Casera, how much is a kilo of tomatoes?” And if you're lucky, you get the “yapa”: a little bit extra, for free.",
+        "Street markets are very important in the country. According to official figures, there are 1,455 markets and up to 440,000 people work in them. About half are women. They have more than two hundred years of history, and in 2026 Congress passed a special law for them.",
+        "Fun fact: in Chile the avocado is called “palta”, just as in Peru and Argentina. In Mexico, however, it's always “aguacate”."
+      ],
+      "paragraphs_de": [
+        "In vielen Vierteln in Chile verwandelt sich an bestimmten Tagen eine Straße komplett. Sehr früh kommen Lastwagen und Karren. Die Verkäufer bauen ihre Stände auf, spannen Planen und ordnen das Obst. An diesem Tag fahren keine Autos: Es ist Markttag.",
+        "Auf dem Markt werden vor allem Obst und Gemüse verkauft. Es gibt Avocados, Tomaten, Kartoffeln, Koriander und im Sommer viele Wassermelonen. Auf vielen Märkten gibt es auch Fisch, Eier, Käse oder Kleidung. Die Verkäufer heißen „feriantes“, und viele kommen aus Marktfamilien.",
+        "Der Markt ist auch ein Ort zum Plaudern. Viele Leute kaufen immer am selben Stand. Dort sagt man „casero“ oder „casera“, eine liebevolle Anrede für eine vertraute Kundin, einen Stammkunden oder auch für den Verkäufer. Du kannst fragen: „Casera, was kostet das Kilo Tomaten?“ Und wenn du Glück hast, bekommst du die „yapa“: ein bisschen extra, gratis.",
+        "Die Straßenmärkte sind im Land sehr wichtig. Nach offiziellen Zahlen gibt es 1.455 Märkte, auf denen bis zu 440.000 Menschen arbeiten. Ungefähr die Hälfte sind Frauen. Sie haben eine mehr als zweihundertjährige Geschichte, und 2026 hat das Parlament ein eigenes Gesetz für sie beschlossen.",
+        "Wissenswert: In Chile heißt die Avocado „palta“, genau wie in Peru und Argentinien. In Mexiko dagegen heißt sie immer „aguacate“."
+      ],
+      "glossary": [
+        {
+          "w": "el puesto",
+          "en": "market stall",
+          "de": "der Marktstand"
+        },
+        {
+          "w": "el toldo",
+          "en": "awning, canopy",
+          "de": "die Plane, die Markise"
+        },
+        {
+          "w": "la palta",
+          "en": "avocado (Chile, Peru, Argentina)",
+          "de": "die Avocado"
+        },
+        {
+          "w": "el feriante",
+          "en": "market vendor",
+          "de": "der Markthändler"
+        },
+        {
+          "w": "el casero / la casera",
+          "en": "affectionate word for a regular customer or trusted vendor",
+          "de": "der Stammkunde / die Stammverkäuferin"
+        },
+        {
+          "w": "la yapa",
+          "en": "a little extra for free",
+          "de": "die kleine Gratis-Zugabe"
+        },
+        {
+          "w": "de confianza",
+          "en": "trusted",
+          "de": "vertraut"
+        },
+        {
+          "w": "la ley",
+          "en": "law",
+          "de": "das Gesetz"
+        }
+      ],
+      "grammar": "Muy or mucho? Muy (very) goes before an adjective or adverb and never changes: “muy importantes”, “muy temprano”. Mucho before a noun means “a lot of / many” and agrees with it: “muchos barrios”, “muchas sandías”.",
+      "grammar_de": "Muy oder mucho? Muy (sehr) steht vor einem Adjektiv oder Adverb und verändert sich nie: „muy importantes“, „muy temprano“. Mucho vor einem Nomen heißt „viel / viele“ und passt sich an: „muchos barrios“, „muchas sandías“.",
+      "questions": [
+        "¿Qué se vende en una feria libre?",
+        "¿Qué es la yapa?",
+        "¿Y tú? ¿Compras en un mercado o en el supermercado? ¿Por qué?"
+      ],
+      "sources": [
+        {
+          "title": "Ministerio de Economía de Chile: Fortalecimiento de las ferias libres (marzo de 2026)",
+          "url": "https://www.economia.gob.cl/wp-content/uploads/2026/03/06-03-26-fortalecimiento-de-las-ferias-libres-2.pdf",
+          "license": "link only"
+        },
+        {
+          "title": "Emol: Radiografía de las ferias libres en Chile",
+          "url": "https://www.emol.com/noticias/Economia/2025/11/24/1184081/zoom-ferias-libres.html",
+          "license": "link only"
+        }
+      ]
     }
   ]
 }
