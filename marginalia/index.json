@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:43:14+00:00",
+ "updated": "2026-12-14T18:54:21+00:00",
  "days": [
   {
    "date": "2026-12-14",
@@ -34,6 +34,14 @@
      "title": "La feria libre: el mercado que aparece en la calle",
      "kind": "feature",
      "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "Carteira ou carteira?",
+     "kind": "story",
+     "level": "A1",
      "hour": null
     }
    ]

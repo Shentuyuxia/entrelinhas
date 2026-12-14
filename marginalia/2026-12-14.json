@@ -1,385 +1,489 @@
 {
-  "date": "2026-12-14",
-  "createdBy": "claude",
-  "items": [
+ "date": "2026-12-14",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "C2",
+   "kind": "feature",
+   "section": "Photography",
+   "title": "The city looks back",
+   "dek": "In Aperture's new Beirut issue, Sara Mourad traces how a generation of women photographers stopped being the image of the city and started making it.",
+   "tags": [
+    "photography",
+    "Aperture",
+    "Beirut",
+    "concessive 'if'"
+   ],
+   "paragraphs": [
+    "Cities are routinely given a gender, and Beirut, more than most, has been cast as a woman: wounded, seductive, endlessly rebuilt. That metaphor is the starting point of Sara Mourad's essay \"Beirut in Her Image,\" published this month in Aperture's Winter 2026 issue, which is devoted entirely to the Lebanese capital and guest-edited by the photographer Myriam Boulos. Mourad, who teaches media studies at the American University of Beirut, asks a simple but pointed question: what happens when the women who have long served as the city's emblem pick up the camera themselves?",
+    "Her genealogy begins not with a photograph but with a book of letters. In Of Cities and Women (1993), the poet and painter Etel Adnan wrote to the historian Fawwaz Traboulsi in the summer of 1991, shortly after the civil war ended, and wondered where the women were; on the streets she saw mostly men, as if the fifteen years of fighting had been their business alone. Adnan also asked which Beirut anyone could mean, given a city carved up by sect and class. Mourad suggests that both questions remain open, if in altered form, three decades on.",
+    "What changed, in her account, was the machinery of visibility. Around the turn of the millennium, satellite television made Beirut a hub of Arab broadcasting, and Lebanese women on screen came to stand for a glossy, apparently liberated modernity, one that the reconstruction-era city also used to court wealthy visitors from the Gulf. Mourad reads this as a mixed inheritance: women were suddenly everywhere in the image economy, yet largely as projections of someone else's desire and someone else's marketing plan.",
+    "The photographers she gathers answer that economy from inside its most private spaces. Rania Matar's A Girl and Her Room (2008–11) photographed young women in their bedrooms, the rooms where adolescence is curated and hidden. Rasha Kahil's In Your Home, made over the same years, is more mischievous: the artist photographed herself naked in the apartments of friends and acquaintances without the occupants knowing, turning a domestic interior into the scene of an undeclared trespass. Lara Tabet's The Reeds (2012–13), made with Michelle Daher, stages furtive encounters at a waterfront site, the kind of place the respectable city prefers not to see.",
+    "The younger artists trade that cool staging for something closer to collaboration and rawness, a shift Mourad links to smartphones, cheap editing tools and social media. Boulos's ongoing series Sexual Fantasies builds portraits from fantasies that women in their twenties and thirties sent her after an open call on Instagram. Lara Chahine's Bless Your Beauty dissects Lebanon's beauty industry through family snapshots, billboards, medical imagery and filters, while Tamara Saade's soft-focus Polaroids in When the wallflowers bloom favour intimacy over spectacle.",
+    "It would be easy to file all this under self-expression, but Mourad's claim is larger and more political. She describes the work as an attempt at a different economy of vision, one in which women are no longer reduced to the outlines of masculine desire, and she is careful to say that the wider social struggle is far from won. In a country still governed along confessional lines and battered by repeated crises, a picture of a woman alone in her own room is a modest, if stubborn, act of claiming space: a reminder that who gets to look at a city shapes what that city is allowed to become."
+   ],
+   "glossary": [
     {
-      "lang": "en",
-      "level": "C2",
-      "kind": "feature",
-      "section": "Photography",
-      "title": "The city looks back",
-      "dek": "In Aperture's new Beirut issue, Sara Mourad traces how a generation of women photographers stopped being the image of the city and started making it.",
-      "tags": [
-        "photography",
-        "Aperture",
-        "Beirut",
-        "concessive 'if'"
-      ],
-      "paragraphs": [
-        "Cities are routinely given a gender, and Beirut, more than most, has been cast as a woman: wounded, seductive, endlessly rebuilt. That metaphor is the starting point of Sara Mourad's essay \"Beirut in Her Image,\" published this month in Aperture's Winter 2026 issue, which is devoted entirely to the Lebanese capital and guest-edited by the photographer Myriam Boulos. Mourad, who teaches media studies at the American University of Beirut, asks a simple but pointed question: what happens when the women who have long served as the city's emblem pick up the camera themselves?",
-        "Her genealogy begins not with a photograph but with a book of letters. In Of Cities and Women (1993), the poet and painter Etel Adnan wrote to the historian Fawwaz Traboulsi in the summer of 1991, shortly after the civil war ended, and wondered where the women were; on the streets she saw mostly men, as if the fifteen years of fighting had been their business alone. Adnan also asked which Beirut anyone could mean, given a city carved up by sect and class. Mourad suggests that both questions remain open, if in altered form, three decades on.",
-        "What changed, in her account, was the machinery of visibility. Around the turn of the millennium, satellite television made Beirut a hub of Arab broadcasting, and Lebanese women on screen came to stand for a glossy, apparently liberated modernity, one that the reconstruction-era city also used to court wealthy visitors from the Gulf. Mourad reads this as a mixed inheritance: women were suddenly everywhere in the image economy, yet largely as projections of someone else's desire and someone else's marketing plan.",
-        "The photographers she gathers answer that economy from inside its most private spaces. Rania Matar's A Girl and Her Room (2008–11) photographed young women in their bedrooms, the rooms where adolescence is curated and hidden. Rasha Kahil's In Your Home, made over the same years, is more mischievous: the artist photographed herself naked in the apartments of friends and acquaintances without the occupants knowing, turning a domestic interior into the scene of an undeclared trespass. Lara Tabet's The Reeds (2012–13), made with Michelle Daher, stages furtive encounters at a waterfront site, the kind of place the respectable city prefers not to see.",
-        "The younger artists trade that cool staging for something closer to collaboration and rawness, a shift Mourad links to smartphones, cheap editing tools and social media. Boulos's ongoing series Sexual Fantasies builds portraits from fantasies that women in their twenties and thirties sent her after an open call on Instagram. Lara Chahine's Bless Your Beauty dissects Lebanon's beauty industry through family snapshots, billboards, medical imagery and filters, while Tamara Saade's soft-focus Polaroids in When the wallflowers bloom favour intimacy over spectacle.",
-        "It would be easy to file all this under self-expression, but Mourad's claim is larger and more political. She describes the work as an attempt at a different economy of vision, one in which women are no longer reduced to the outlines of masculine desire, and she is careful to say that the wider social struggle is far from won. In a country still governed along confessional lines and battered by repeated crises, a picture of a woman alone in her own room is a modest, if stubborn, act of claiming space: a reminder that who gets to look at a city shapes what that city is allowed to become."
-      ],
-      "glossary": [
-        {
-          "w": "genealogy",
-          "en": "an account of how an idea or practice developed from earlier sources",
-          "zh": "谱系；源流"
-        },
-        {
-          "w": "to cast someone as",
-          "en": "to present or imagine someone in a particular role",
-          "zh": "把……塑造成"
-        },
-        {
-          "w": "emblem",
-          "en": "an object or figure that symbolises a larger idea or place",
-          "zh": "象征；标志"
-        },
-        {
-          "w": "carved up by",
-          "en": "divided into separate, often rival, parts by something",
-          "zh": "被……分割"
-        },
-        {
-          "w": "image economy",
-          "en": "the system in which pictures circulate and acquire commercial or social value",
-          "zh": "图像经济"
-        },
-        {
-          "w": "to court",
-          "en": "to try to win the favour or business of someone",
-          "zh": "讨好；招揽"
-        },
-        {
-          "w": "mischievous",
-          "en": "playfully troublesome, deliberately provoking",
-          "zh": "恶作剧的；调皮的"
-        },
-        {
-          "w": "furtive",
-          "en": "done secretly, in a way that tries to avoid notice",
-          "zh": "偷偷摸摸的；隐秘的"
-        },
-        {
-          "w": "undeclared trespass",
-          "en": "an intrusion that nobody has been told about or agreed to",
-          "zh": "未声明的闯入"
-        },
-        {
-          "w": "confessional (politics)",
-          "en": "organised according to religious communities or sects",
-          "zh": "按教派划分的"
-        },
-        {
-          "w": "to file under",
-          "en": "to classify something, often too simply, in a given category",
-          "zh": "归入……之类"
-        }
-      ],
-      "grammar": "Look at 'remain open, if in altered form' and 'a modest, if stubborn, act'. Here 'if' does not introduce a condition; it is a compressed concessive meaning 'though' or 'albeit', and it attaches a qualification directly to an adjective or phrase without a verb. The pattern 'X, if Y' lets a writer grant a limitation (modest) while insisting on a second quality (stubborn) in a single breath.",
-      "grammar_zh": "注意 'remain open, if in altered form' 和 'a modest, if stubborn, act'。这里的 if 不表示条件，而是让步，相当于 though 或 albeit（虽然）。它后面通常不接动词，直接接形容词或短语，给前面的说法加上一个限定。'X, if Y' 让作者先承认一点（modest），同时强调另一种特质（stubborn）。",
-      "questions": [
-        "Why does Mourad begin with Etel Adnan's letters rather than with a photograph, and what do Adnan's two questions add to the argument?",
-        "How does satellite television complicate the idea that visibility is always a form of liberation?",
-        "Do the private settings of these photographs (bedrooms, borrowed flats, Polaroids) weaken or strengthen their political claim?"
-      ],
-      "sources": [
-        {
-          "title": "Sara Mourad, \"How Women Photographers Project Desire and Freedom in Beirut\" (Aperture, 3 December 2026)",
-          "url": "https://aperture.org/editorial/how-women-photographers-project-desire-and-freedom-in-beirut/",
-          "license": "link only"
-        },
-        {
-          "title": "Aperture Announces \"The Beirut Issue,\" No. 265 (press release)",
-          "url": "https://aperture.org/press-release/aperture-announces-the-beirut-issue-no-265/",
-          "license": "official"
-        }
-      ]
+     "w": "genealogy",
+     "en": "an account of how an idea or practice developed from earlier sources",
+     "zh": "谱系；源流"
     },
     {
-      "lang": "en",
-      "level": "A2",
-      "kind": "story",
-      "section": "Diary",
-      "series": {
-        "name": "Mia's Diary",
-        "episode": 7
-      },
-      "title": "Mia's Diary 7: A name from a woolly hat",
-      "dek": "Mia has a secret, a difficult present to find and a flight to book.",
-      "paragraphs": [
-        "Monday, 14 December 2026. The story evening was last Thursday, and I must tell you about it. I read very slowly. Biscuit barked at the polar bear twice! Everybody laughed, so I laughed too, and then I wasn't nervous any more.",
-        "Now it's the busiest time of the year. Everyone is buying books, and I have to wrap them. My presents look terrible. “You should use less tape,” said Helen. “And you mustn't leave the price on!”",
-        "Today we also started Secret Santa. We took names out of Sam's woolly hat, and I got Sam! There are three rules. You mustn't tell anyone. You mustn't spend more than ten pounds. You don't have to buy something new.",
-        "What should I give him? A book about the sea is too easy, and he has probably read it already. Should I buy guitar strings? Should I make something?",
-        "After work I took the baking tray back to Mr Patel, with some cinnamon stars on it. “You should bake for your friend,” he said with his mouth full. “These are excellent.” “You only say that because you want more,” I said. He didn't say no. Biscuit mustn't eat them, so he looked very sad.",
-        "Tonight I have to book my flight to Hamburg. Mum says I should arrive on the 23rd, because we have to decorate the tree together on Christmas Eve. Helen says I can leave work early that day. I must stop writing now, before the tickets get more expensive!"
-      ],
-      "paragraphs_zh": [
-        "2026年12月14日，星期一。故事会是上周四办的，我一定要跟你讲讲。我读得很慢。Biscuit 冲着北极熊叫了两次！大家都笑了，我也跟着笑了，然后就不紧张了。",
-        "现在是一年中最忙的时候。人人都在买书，我得把书包起来。我包的礼物难看极了。“你应该少用点胶带，”Helen 说，“还有，千万不能把价格留在上面！”",
-        "今天我们还开始玩“神秘圣诞老人”了。大家从 Sam 的毛线帽里抽名字，我抽到了 Sam！规则有三条：不能告诉任何人；花费不能超过十英镑；不一定非要买新东西。",
-        "我应该送他什么呢？送一本关于大海的书太没难度了，而且他很可能已经读过了。我该买吉他弦吗？还是该自己做点什么？",
-        "下班后，我把烤盘还给 Patel 先生，上面放了一些肉桂星星饼干。“你应该给你朋友烤点心，”他嘴里塞得满满地说，“这些好吃极了。”“你这么说只是因为还想要吧，”我说。他没有否认。Biscuit 不能吃这种饼干，所以看起来很伤心。",
-        "今晚我得订回汉堡的机票。妈妈说我应该23号到，因为平安夜我们要一起装饰圣诞树。Helen 说那天我可以早点下班。我现在必须停笔了，不然机票又要涨价了！"
-      ],
-      "glossary": [
-        {
-          "w": "wrap",
-          "en": "to cover something with paper, for example a present",
-          "zh": "包装（礼物）"
-        },
-        {
-          "w": "tape",
-          "en": "a long, thin, sticky material for fixing paper",
-          "zh": "胶带"
-        },
-        {
-          "w": "Secret Santa",
-          "en": "a game: each person secretly buys a small present for one other person",
-          "zh": "神秘圣诞老人（匿名交换礼物）"
-        },
-        {
-          "w": "woolly hat",
-          "en": "a warm, soft hat made of wool",
-          "zh": "毛线帽"
-        },
-        {
-          "w": "guitar strings",
-          "en": "the thin wires on a guitar that make the sound",
-          "zh": "吉他弦"
-        },
-        {
-          "w": "take something back",
-          "en": "to return something to the person it belongs to",
-          "zh": "把……还回去"
-        },
-        {
-          "w": "with your mouth full",
-          "en": "while there is still food in your mouth",
-          "zh": "嘴里塞满食物（时）"
-        },
-        {
-          "w": "decorate the tree",
-          "en": "to put lights and pretty things on a Christmas tree",
-          "zh": "装饰圣诞树"
-        }
-      ],
-      "grammar": "Use should to give or ask for advice: “You should use less tape.” Use have to or must when something is necessary: “I have to wrap them.” Mustn't means it is not allowed (“You mustn't tell anyone”), but don't have to means it is not necessary (“You don't have to buy something new”).",
-      "grammar_zh": "给建议或征求建议用 should（应该）：“You should use less tape.” 表示必须做某事用 have to 或 must：“I have to wrap them.” 要注意：mustn't 是“不许、不可以”（“You mustn't tell anyone”），而 don't have to 是“不必”（“You don't have to buy something new”）。别把汉语的“不用”说成 mustn't。",
-      "questions": [
-        "Why did everybody laugh at the story evening?",
-        "What mustn't people do in the shop's Secret Santa game?",
-        "And you? What present should Mia give Sam, do you think?"
-      ],
-      "sources": []
+     "w": "to cast someone as",
+     "en": "to present or imagine someone in a particular role",
+     "zh": "把……塑造成"
     },
     {
-      "lang": "es",
-      "level": "A1",
-      "kind": "dialogue",
-      "section": "Conversación",
-      "title": "En Colonia del Sacramento: ¿dónde está el faro?",
-      "dek": "Greta llega a Colonia, en Uruguay, y quiere ir caminando al faro. Pregunta el camino en la calle.",
-      "tags": [
-        "Colonia del Sacramento",
-        "direcciones a pie",
-        "primero, segundo"
-      ],
-      "paragraphs": [
-        "Greta: Buenos días, señora. Perdón, ¿dónde está el faro?",
-        "Señora: ¿El faro? Está en el barrio histórico, cerca de la Plaza Mayor.",
-        "Greta: ¿Está lejos?",
-        "Señora: No, no está lejos. Son unos diez minutos a pie.",
-        "Señora: Siga derecho por esta calle. Son tres cuadras.",
-        "Señora: Después, doble en la segunda calle a la izquierda.",
-        "Greta: Perdón, más despacio, por favor. ¿La primera o la segunda calle?",
-        "Señora: La segunda. Allí hay un café con una puerta azul.",
-        "Greta: La segunda a la izquierda, donde está el café. ¿Y después?",
-        "Señora: Al final de la calle está la plaza. El faro está al lado.",
-        "Greta: ¡Muchas gracias! ¡Que tenga un buen día!",
-        "Señora: De nada. ¡Disfrute el paseo!",
-        "Dato curioso: en Latinoamérica muchas personas cuentan las distancias en cuadras. Una cuadra va de una esquina a la otra."
-      ],
-      "paragraphs_en": [
-        "Greta: Good morning, ma'am. Excuse me, where is the lighthouse?",
-        "Lady: The lighthouse? It's in the historic quarter, near the Plaza Mayor.",
-        "Greta: Is it far?",
-        "Lady: No, it isn't far. It's about ten minutes on foot.",
-        "Lady: Go straight along this street. It's three blocks.",
-        "Lady: Then turn into the second street on the left.",
-        "Greta: Sorry, more slowly, please. The first or the second street?",
-        "Lady: The second one. There's a café with a blue door there.",
-        "Greta: The second on the left, where the café is. And then?",
-        "Lady: At the end of the street is the square. The lighthouse is next to it.",
-        "Greta: Thank you very much! Have a nice day!",
-        "Lady: You're welcome. Enjoy your walk!",
-        "Fun fact: in Latin America many people count distances in “cuadras” (blocks). A block goes from one corner to the next."
-      ],
-      "paragraphs_de": [
-        "Greta: Guten Morgen. Entschuldigung, wo ist der Leuchtturm?",
-        "Frau: Der Leuchtturm? Er ist in der Altstadt, in der Nähe der Plaza Mayor.",
-        "Greta: Ist es weit?",
-        "Frau: Nein, es ist nicht weit. Ungefähr zehn Minuten zu Fuß.",
-        "Frau: Gehen Sie diese Straße geradeaus. Es sind drei Häuserblocks.",
-        "Frau: Danach biegen Sie in die zweite Straße links ab.",
-        "Greta: Entschuldigung, bitte langsamer. Die erste oder die zweite Straße?",
-        "Frau: Die zweite. Dort ist ein Café mit einer blauen Tür.",
-        "Greta: Die zweite links, wo das Café ist. Und dann?",
-        "Frau: Am Ende der Straße ist der Platz. Der Leuchtturm ist daneben.",
-        "Greta: Vielen Dank! Einen schönen Tag noch!",
-        "Frau: Gern geschehen. Viel Spaß beim Spaziergang!",
-        "Wissenswert: In Lateinamerika zählen viele Menschen Entfernungen in „cuadras“ (Häuserblocks). Ein Block geht von einer Ecke zur nächsten."
-      ],
-      "glossary": [
-        {
-          "w": "el faro",
-          "en": "lighthouse",
-          "de": "der Leuchtturm"
-        },
-        {
-          "w": "cerca de",
-          "en": "near",
-          "de": "in der Nähe von"
-        },
-        {
-          "w": "lejos",
-          "en": "far",
-          "de": "weit"
-        },
-        {
-          "w": "siga derecho",
-          "en": "go straight ahead",
-          "de": "gehen Sie geradeaus"
-        },
-        {
-          "w": "la cuadra",
-          "en": "block",
-          "de": "der Häuserblock"
-        },
-        {
-          "w": "doble",
-          "en": "turn (polite imperative)",
-          "de": "biegen Sie ab"
-        },
-        {
-          "w": "más despacio",
-          "en": "more slowly",
-          "de": "langsamer"
-        },
-        {
-          "w": "al lado",
-          "en": "next to it",
-          "de": "daneben"
-        }
-      ],
-      "grammar": "Ordinal numbers put streets in order: primero/primera, segundo/segunda, tercero/tercera. They go before the noun and agree with it: “la segunda calle”. Before a masculine singular noun, primero and tercero become primer and tercer: el primer piso, el tercer día.",
-      "grammar_de": "Ordnungszahlen bringen die Straßen in eine Reihenfolge: primero/primera, segundo/segunda, tercero/tercera. Sie stehen vor dem Nomen und richten sich nach ihm: „la segunda calle“. Vor einem männlichen Nomen im Singular werden primero und tercero zu primer und tercer: el primer piso, el tercer día.",
-      "questions": [
-        "¿Qué busca Greta?",
-        "¿En qué calle tiene que doblar?",
-        "¿Y tú? ¿Qué hay cerca de tu casa? ¿Está lejos el supermercado?"
-      ],
-      "sources": []
+     "w": "emblem",
+     "en": "an object or figure that symbolises a larger idea or place",
+     "zh": "象征；标志"
     },
     {
-      "lang": "es",
-      "level": "A2",
-      "kind": "feature",
-      "section": "Día a día",
-      "title": "La feria libre: el mercado que aparece en la calle",
-      "dek": "En Chile, una calle normal puede llenarse de fruta, verdura y gritos amables. Así funciona la feria del barrio.",
-      "tags": [
-        "Chile",
-        "mercados",
-        "muy y mucho"
-      ],
-      "paragraphs": [
-        "En muchos barrios de Chile, hay días en que una calle cambia por completo. Muy temprano llegan camiones y carritos. Los vendedores arman sus puestos, ponen toldos y ordenan la fruta. Ese día no pasan autos: es día de feria libre.",
-        "En la feria se venden sobre todo frutas y verduras. Hay paltas, tomates, papas, cilantro y, en verano, muchas sandías. En muchas ferias también hay pescado, huevos, queso o ropa. Los vendedores se llaman feriantes, y muchos vienen de familias de feriantes.",
-        "La feria es también un lugar para conversar. Muchas personas compran siempre en el mismo puesto. Allí la gente dice «casero» o «casera», una forma cariñosa de llamar a un cliente o a un vendedor de confianza. Puedes preguntar: «Casera, ¿a cuánto está el kilo de tomates?». Y si tienes suerte, recibes la yapa: un poquito extra, gratis.",
-        "Las ferias libres son muy importantes en el país. Según las cifras oficiales, hay 1.455 ferias y en ellas trabajan hasta 440 mil personas. Más o menos la mitad son mujeres. Tienen más de doscientos años de historia, y en 2026 el Congreso aprobó una ley especial para ellas.",
-        "Dato curioso: en Chile el aguacate se llama palta, igual que en Perú y en Argentina. En México, en cambio, siempre es aguacate."
-      ],
-      "paragraphs_en": [
-        "In many neighbourhoods in Chile, there are days when a street changes completely. Very early, trucks and handcarts arrive. The vendors set up their stalls, put up awnings and arrange the fruit. That day no cars drive through: it's feria day.",
-        "At the market they sell mainly fruit and vegetables. There are avocados, tomatoes, potatoes, coriander and, in summer, lots of watermelons. Many markets also have fish, eggs, cheese or clothes. The vendors are called “feriantes”, and many come from families of market traders.",
-        "The market is also a place for chatting. Many people always shop at the same stall. There people say “casero” or “casera”, an affectionate way to address a trusted customer or vendor. You can ask: “Casera, how much is a kilo of tomatoes?” And if you're lucky, you get the “yapa”: a little bit extra, for free.",
-        "Street markets are very important in the country. According to official figures, there are 1,455 markets and up to 440,000 people work in them. About half are women. They have more than two hundred years of history, and in 2026 Congress passed a special law for them.",
-        "Fun fact: in Chile the avocado is called “palta”, just as in Peru and Argentina. In Mexico, however, it's always “aguacate”."
-      ],
-      "paragraphs_de": [
-        "In vielen Vierteln in Chile verwandelt sich an bestimmten Tagen eine Straße komplett. Sehr früh kommen Lastwagen und Karren. Die Verkäufer bauen ihre Stände auf, spannen Planen und ordnen das Obst. An diesem Tag fahren keine Autos: Es ist Markttag.",
-        "Auf dem Markt werden vor allem Obst und Gemüse verkauft. Es gibt Avocados, Tomaten, Kartoffeln, Koriander und im Sommer viele Wassermelonen. Auf vielen Märkten gibt es auch Fisch, Eier, Käse oder Kleidung. Die Verkäufer heißen „feriantes“, und viele kommen aus Marktfamilien.",
-        "Der Markt ist auch ein Ort zum Plaudern. Viele Leute kaufen immer am selben Stand. Dort sagt man „casero“ oder „casera“, eine liebevolle Anrede für eine vertraute Kundin, einen Stammkunden oder auch für den Verkäufer. Du kannst fragen: „Casera, was kostet das Kilo Tomaten?“ Und wenn du Glück hast, bekommst du die „yapa“: ein bisschen extra, gratis.",
-        "Die Straßenmärkte sind im Land sehr wichtig. Nach offiziellen Zahlen gibt es 1.455 Märkte, auf denen bis zu 440.000 Menschen arbeiten. Ungefähr die Hälfte sind Frauen. Sie haben eine mehr als zweihundertjährige Geschichte, und 2026 hat das Parlament ein eigenes Gesetz für sie beschlossen.",
-        "Wissenswert: In Chile heißt die Avocado „palta“, genau wie in Peru und Argentinien. In Mexiko dagegen heißt sie immer „aguacate“."
-      ],
-      "glossary": [
-        {
-          "w": "el puesto",
-          "en": "market stall",
-          "de": "der Marktstand"
-        },
-        {
-          "w": "el toldo",
-          "en": "awning, canopy",
-          "de": "die Plane, die Markise"
-        },
-        {
-          "w": "la palta",
-          "en": "avocado (Chile, Peru, Argentina)",
-          "de": "die Avocado"
-        },
-        {
-          "w": "el feriante",
-          "en": "market vendor",
-          "de": "der Markthändler"
-        },
-        {
-          "w": "el casero / la casera",
-          "en": "affectionate word for a regular customer or trusted vendor",
-          "de": "der Stammkunde / die Stammverkäuferin"
-        },
-        {
-          "w": "la yapa",
-          "en": "a little extra for free",
-          "de": "die kleine Gratis-Zugabe"
-        },
-        {
-          "w": "de confianza",
-          "en": "trusted",
-          "de": "vertraut"
-        },
-        {
-          "w": "la ley",
-          "en": "law",
-          "de": "das Gesetz"
-        }
-      ],
-      "grammar": "Muy or mucho? Muy (very) goes before an adjective or adverb and never changes: “muy importantes”, “muy temprano”. Mucho before a noun means “a lot of / many” and agrees with it: “muchos barrios”, “muchas sandías”.",
-      "grammar_de": "Muy oder mucho? Muy (sehr) steht vor einem Adjektiv oder Adverb und verändert sich nie: „muy importantes“, „muy temprano“. Mucho vor einem Nomen heißt „viel / viele“ und passt sich an: „muchos barrios“, „muchas sandías“.",
-      "questions": [
-        "¿Qué se vende en una feria libre?",
-        "¿Qué es la yapa?",
-        "¿Y tú? ¿Compras en un mercado o en el supermercado? ¿Por qué?"
-      ],
-      "sources": [
-        {
-          "title": "Ministerio de Economía de Chile: Fortalecimiento de las ferias libres (marzo de 2026)",
-          "url": "https://www.economia.gob.cl/wp-content/uploads/2026/03/06-03-26-fortalecimiento-de-las-ferias-libres-2.pdf",
-          "license": "link only"
-        },
-        {
-          "title": "Emol: Radiografía de las ferias libres en Chile",
-          "url": "https://www.emol.com/noticias/Economia/2025/11/24/1184081/zoom-ferias-libres.html",
-          "license": "link only"
-        }
-      ]
+     "w": "carved up by",
+     "en": "divided into separate, often rival, parts by something",
+     "zh": "被……分割"
+    },
+    {
+     "w": "image economy",
+     "en": "the system in which pictures circulate and acquire commercial or social value",
+     "zh": "图像经济"
+    },
+    {
+     "w": "to court",
+     "en": "to try to win the favour or business of someone",
+     "zh": "讨好；招揽"
+    },
+    {
+     "w": "mischievous",
+     "en": "playfully troublesome, deliberately provoking",
+     "zh": "恶作剧的；调皮的"
+    },
+    {
+     "w": "furtive",
+     "en": "done secretly, in a way that tries to avoid notice",
+     "zh": "偷偷摸摸的；隐秘的"
+    },
+    {
+     "w": "undeclared trespass",
+     "en": "an intrusion that nobody has been told about or agreed to",
+     "zh": "未声明的闯入"
+    },
+    {
+     "w": "confessional (politics)",
+     "en": "organised according to religious communities or sects",
+     "zh": "按教派划分的"
+    },
+    {
+     "w": "to file under",
+     "en": "to classify something, often too simply, in a given category",
+     "zh": "归入……之类"
     }
-  ]
+   ],
+   "grammar": "Look at 'remain open, if in altered form' and 'a modest, if stubborn, act'. Here 'if' does not introduce a condition; it is a compressed concessive meaning 'though' or 'albeit', and it attaches a qualification directly to an adjective or phrase without a verb. The pattern 'X, if Y' lets a writer grant a limitation (modest) while insisting on a second quality (stubborn) in a single breath.",
+   "grammar_zh": "注意 'remain open, if in altered form' 和 'a modest, if stubborn, act'。这里的 if 不表示条件，而是让步，相当于 though 或 albeit（虽然）。它后面通常不接动词，直接接形容词或短语，给前面的说法加上一个限定。'X, if Y' 让作者先承认一点（modest），同时强调另一种特质（stubborn）。",
+   "questions": [
+    "Why does Mourad begin with Etel Adnan's letters rather than with a photograph, and what do Adnan's two questions add to the argument?",
+    "How does satellite television complicate the idea that visibility is always a form of liberation?",
+    "Do the private settings of these photographs (bedrooms, borrowed flats, Polaroids) weaken or strengthen their political claim?"
+   ],
+   "sources": [
+    {
+     "title": "Sara Mourad, \"How Women Photographers Project Desire and Freedom in Beirut\" (Aperture, 3 December 2026)",
+     "url": "https://aperture.org/editorial/how-women-photographers-project-desire-and-freedom-in-beirut/",
+     "license": "link only"
+    },
+    {
+     "title": "Aperture Announces \"The Beirut Issue,\" No. 265 (press release)",
+     "url": "https://aperture.org/press-release/aperture-announces-the-beirut-issue-no-265/",
+     "license": "official"
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "level": "A2",
+   "kind": "story",
+   "section": "Diary",
+   "series": {
+    "name": "Mia's Diary",
+    "episode": 7
+   },
+   "title": "Mia's Diary 7: A name from a woolly hat",
+   "dek": "Mia has a secret, a difficult present to find and a flight to book.",
+   "paragraphs": [
+    "Monday, 14 December 2026. The story evening was last Thursday, and I must tell you about it. I read very slowly. Biscuit barked at the polar bear twice! Everybody laughed, so I laughed too, and then I wasn't nervous any more.",
+    "Now it's the busiest time of the year. Everyone is buying books, and I have to wrap them. My presents look terrible. “You should use less tape,” said Helen. “And you mustn't leave the price on!”",
+    "Today we also started Secret Santa. We took names out of Sam's woolly hat, and I got Sam! There are three rules. You mustn't tell anyone. You mustn't spend more than ten pounds. You don't have to buy something new.",
+    "What should I give him? A book about the sea is too easy, and he has probably read it already. Should I buy guitar strings? Should I make something?",
+    "After work I took the baking tray back to Mr Patel, with some cinnamon stars on it. “You should bake for your friend,” he said with his mouth full. “These are excellent.” “You only say that because you want more,” I said. He didn't say no. Biscuit mustn't eat them, so he looked very sad.",
+    "Tonight I have to book my flight to Hamburg. Mum says I should arrive on the 23rd, because we have to decorate the tree together on Christmas Eve. Helen says I can leave work early that day. I must stop writing now, before the tickets get more expensive!"
+   ],
+   "paragraphs_zh": [
+    "2026年12月14日，星期一。故事会是上周四办的，我一定要跟你讲讲。我读得很慢。Biscuit 冲着北极熊叫了两次！大家都笑了，我也跟着笑了，然后就不紧张了。",
+    "现在是一年中最忙的时候。人人都在买书，我得把书包起来。我包的礼物难看极了。“你应该少用点胶带，”Helen 说，“还有，千万不能把价格留在上面！”",
+    "今天我们还开始玩“神秘圣诞老人”了。大家从 Sam 的毛线帽里抽名字，我抽到了 Sam！规则有三条：不能告诉任何人；花费不能超过十英镑；不一定非要买新东西。",
+    "我应该送他什么呢？送一本关于大海的书太没难度了，而且他很可能已经读过了。我该买吉他弦吗？还是该自己做点什么？",
+    "下班后，我把烤盘还给 Patel 先生，上面放了一些肉桂星星饼干。“你应该给你朋友烤点心，”他嘴里塞得满满地说，“这些好吃极了。”“你这么说只是因为还想要吧，”我说。他没有否认。Biscuit 不能吃这种饼干，所以看起来很伤心。",
+    "今晚我得订回汉堡的机票。妈妈说我应该23号到，因为平安夜我们要一起装饰圣诞树。Helen 说那天我可以早点下班。我现在必须停笔了，不然机票又要涨价了！"
+   ],
+   "glossary": [
+    {
+     "w": "wrap",
+     "en": "to cover something with paper, for example a present",
+     "zh": "包装（礼物）"
+    },
+    {
+     "w": "tape",
+     "en": "a long, thin, sticky material for fixing paper",
+     "zh": "胶带"
+    },
+    {
+     "w": "Secret Santa",
+     "en": "a game: each person secretly buys a small present for one other person",
+     "zh": "神秘圣诞老人（匿名交换礼物）"
+    },
+    {
+     "w": "woolly hat",
+     "en": "a warm, soft hat made of wool",
+     "zh": "毛线帽"
+    },
+    {
+     "w": "guitar strings",
+     "en": "the thin wires on a guitar that make the sound",
+     "zh": "吉他弦"
+    },
+    {
+     "w": "take something back",
+     "en": "to return something to the person it belongs to",
+     "zh": "把……还回去"
+    },
+    {
+     "w": "with your mouth full",
+     "en": "while there is still food in your mouth",
+     "zh": "嘴里塞满食物（时）"
+    },
+    {
+     "w": "decorate the tree",
+     "en": "to put lights and pretty things on a Christmas tree",
+     "zh": "装饰圣诞树"
+    }
+   ],
+   "grammar": "Use should to give or ask for advice: “You should use less tape.” Use have to or must when something is necessary: “I have to wrap them.” Mustn't means it is not allowed (“You mustn't tell anyone”), but don't have to means it is not necessary (“You don't have to buy something new”).",
+   "grammar_zh": "给建议或征求建议用 should（应该）：“You should use less tape.” 表示必须做某事用 have to 或 must：“I have to wrap them.” 要注意：mustn't 是“不许、不可以”（“You mustn't tell anyone”），而 don't have to 是“不必”（“You don't have to buy something new”）。别把汉语的“不用”说成 mustn't。",
+   "questions": [
+    "Why did everybody laugh at the story evening?",
+    "What mustn't people do in the shop's Secret Santa game?",
+    "And you? What present should Mia give Sam, do you think?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "A1",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En Colonia del Sacramento: ¿dónde está el faro?",
+   "dek": "Greta llega a Colonia, en Uruguay, y quiere ir caminando al faro. Pregunta el camino en la calle.",
+   "tags": [
+    "Colonia del Sacramento",
+    "direcciones a pie",
+    "primero, segundo"
+   ],
+   "paragraphs": [
+    "Greta: Buenos días, señora. Perdón, ¿dónde está el faro?",
+    "Señora: ¿El faro? Está en el barrio histórico, cerca de la Plaza Mayor.",
+    "Greta: ¿Está lejos?",
+    "Señora: No, no está lejos. Son unos diez minutos a pie.",
+    "Señora: Siga derecho por esta calle. Son tres cuadras.",
+    "Señora: Después, doble en la segunda calle a la izquierda.",
+    "Greta: Perdón, más despacio, por favor. ¿La primera o la segunda calle?",
+    "Señora: La segunda. Allí hay un café con una puerta azul.",
+    "Greta: La segunda a la izquierda, donde está el café. ¿Y después?",
+    "Señora: Al final de la calle está la plaza. El faro está al lado.",
+    "Greta: ¡Muchas gracias! ¡Que tenga un buen día!",
+    "Señora: De nada. ¡Disfrute el paseo!",
+    "Dato curioso: en Latinoamérica muchas personas cuentan las distancias en cuadras. Una cuadra va de una esquina a la otra."
+   ],
+   "paragraphs_en": [
+    "Greta: Good morning, ma'am. Excuse me, where is the lighthouse?",
+    "Lady: The lighthouse? It's in the historic quarter, near the Plaza Mayor.",
+    "Greta: Is it far?",
+    "Lady: No, it isn't far. It's about ten minutes on foot.",
+    "Lady: Go straight along this street. It's three blocks.",
+    "Lady: Then turn into the second street on the left.",
+    "Greta: Sorry, more slowly, please. The first or the second street?",
+    "Lady: The second one. There's a café with a blue door there.",
+    "Greta: The second on the left, where the café is. And then?",
+    "Lady: At the end of the street is the square. The lighthouse is next to it.",
+    "Greta: Thank you very much! Have a nice day!",
+    "Lady: You're welcome. Enjoy your walk!",
+    "Fun fact: in Latin America many people count distances in “cuadras” (blocks). A block goes from one corner to the next."
+   ],
+   "paragraphs_de": [
+    "Greta: Guten Morgen. Entschuldigung, wo ist der Leuchtturm?",
+    "Frau: Der Leuchtturm? Er ist in der Altstadt, in der Nähe der Plaza Mayor.",
+    "Greta: Ist es weit?",
+    "Frau: Nein, es ist nicht weit. Ungefähr zehn Minuten zu Fuß.",
+    "Frau: Gehen Sie diese Straße geradeaus. Es sind drei Häuserblocks.",
+    "Frau: Danach biegen Sie in die zweite Straße links ab.",
+    "Greta: Entschuldigung, bitte langsamer. Die erste oder die zweite Straße?",
+    "Frau: Die zweite. Dort ist ein Café mit einer blauen Tür.",
+    "Greta: Die zweite links, wo das Café ist. Und dann?",
+    "Frau: Am Ende der Straße ist der Platz. Der Leuchtturm ist daneben.",
+    "Greta: Vielen Dank! Einen schönen Tag noch!",
+    "Frau: Gern geschehen. Viel Spaß beim Spaziergang!",
+    "Wissenswert: In Lateinamerika zählen viele Menschen Entfernungen in „cuadras“ (Häuserblocks). Ein Block geht von einer Ecke zur nächsten."
+   ],
+   "glossary": [
+    {
+     "w": "el faro",
+     "en": "lighthouse",
+     "de": "der Leuchtturm"
+    },
+    {
+     "w": "cerca de",
+     "en": "near",
+     "de": "in der Nähe von"
+    },
+    {
+     "w": "lejos",
+     "en": "far",
+     "de": "weit"
+    },
+    {
+     "w": "siga derecho",
+     "en": "go straight ahead",
+     "de": "gehen Sie geradeaus"
+    },
+    {
+     "w": "la cuadra",
+     "en": "block",
+     "de": "der Häuserblock"
+    },
+    {
+     "w": "doble",
+     "en": "turn (polite imperative)",
+     "de": "biegen Sie ab"
+    },
+    {
+     "w": "más despacio",
+     "en": "more slowly",
+     "de": "langsamer"
+    },
+    {
+     "w": "al lado",
+     "en": "next to it",
+     "de": "daneben"
+    }
+   ],
+   "grammar": "Ordinal numbers put streets in order: primero/primera, segundo/segunda, tercero/tercera. They go before the noun and agree with it: “la segunda calle”. Before a masculine singular noun, primero and tercero become primer and tercer: el primer piso, el tercer día.",
+   "grammar_de": "Ordnungszahlen bringen die Straßen in eine Reihenfolge: primero/primera, segundo/segunda, tercero/tercera. Sie stehen vor dem Nomen und richten sich nach ihm: „la segunda calle“. Vor einem männlichen Nomen im Singular werden primero und tercero zu primer und tercer: el primer piso, el tercer día.",
+   "questions": [
+    "¿Qué busca Greta?",
+    "¿En qué calle tiene que doblar?",
+    "¿Y tú? ¿Qué hay cerca de tu casa? ¿Está lejos el supermercado?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "A2",
+   "kind": "feature",
+   "section": "Día a día",
+   "title": "La feria libre: el mercado que aparece en la calle",
+   "dek": "En Chile, una calle normal puede llenarse de fruta, verdura y gritos amables. Así funciona la feria del barrio.",
+   "tags": [
+    "Chile",
+    "mercados",
+    "muy y mucho"
+   ],
+   "paragraphs": [
+    "En muchos barrios de Chile, hay días en que una calle cambia por completo. Muy temprano llegan camiones y carritos. Los vendedores arman sus puestos, ponen toldos y ordenan la fruta. Ese día no pasan autos: es día de feria libre.",
+    "En la feria se venden sobre todo frutas y verduras. Hay paltas, tomates, papas, cilantro y, en verano, muchas sandías. En muchas ferias también hay pescado, huevos, queso o ropa. Los vendedores se llaman feriantes, y muchos vienen de familias de feriantes.",
+    "La feria es también un lugar para conversar. Muchas personas compran siempre en el mismo puesto. Allí la gente dice «casero» o «casera», una forma cariñosa de llamar a un cliente o a un vendedor de confianza. Puedes preguntar: «Casera, ¿a cuánto está el kilo de tomates?». Y si tienes suerte, recibes la yapa: un poquito extra, gratis.",
+    "Las ferias libres son muy importantes en el país. Según las cifras oficiales, hay 1.455 ferias y en ellas trabajan hasta 440 mil personas. Más o menos la mitad son mujeres. Tienen más de doscientos años de historia, y en 2026 el Congreso aprobó una ley especial para ellas.",
+    "Dato curioso: en Chile el aguacate se llama palta, igual que en Perú y en Argentina. En México, en cambio, siempre es aguacate."
+   ],
+   "paragraphs_en": [
+    "In many neighbourhoods in Chile, there are days when a street changes completely. Very early, trucks and handcarts arrive. The vendors set up their stalls, put up awnings and arrange the fruit. That day no cars drive through: it's feria day.",
+    "At the market they sell mainly fruit and vegetables. There are avocados, tomatoes, potatoes, coriander and, in summer, lots of watermelons. Many markets also have fish, eggs, cheese or clothes. The vendors are called “feriantes”, and many come from families of market traders.",
+    "The market is also a place for chatting. Many people always shop at the same stall. There people say “casero” or “casera”, an affectionate way to address a trusted customer or vendor. You can ask: “Casera, how much is a kilo of tomatoes?” And if you're lucky, you get the “yapa”: a little bit extra, for free.",
+    "Street markets are very important in the country. According to official figures, there are 1,455 markets and up to 440,000 people work in them. About half are women. They have more than two hundred years of history, and in 2026 Congress passed a special law for them.",
+    "Fun fact: in Chile the avocado is called “palta”, just as in Peru and Argentina. In Mexico, however, it's always “aguacate”."
+   ],
+   "paragraphs_de": [
+    "In vielen Vierteln in Chile verwandelt sich an bestimmten Tagen eine Straße komplett. Sehr früh kommen Lastwagen und Karren. Die Verkäufer bauen ihre Stände auf, spannen Planen und ordnen das Obst. An diesem Tag fahren keine Autos: Es ist Markttag.",
+    "Auf dem Markt werden vor allem Obst und Gemüse verkauft. Es gibt Avocados, Tomaten, Kartoffeln, Koriander und im Sommer viele Wassermelonen. Auf vielen Märkten gibt es auch Fisch, Eier, Käse oder Kleidung. Die Verkäufer heißen „feriantes“, und viele kommen aus Marktfamilien.",
+    "Der Markt ist auch ein Ort zum Plaudern. Viele Leute kaufen immer am selben Stand. Dort sagt man „casero“ oder „casera“, eine liebevolle Anrede für eine vertraute Kundin, einen Stammkunden oder auch für den Verkäufer. Du kannst fragen: „Casera, was kostet das Kilo Tomaten?“ Und wenn du Glück hast, bekommst du die „yapa“: ein bisschen extra, gratis.",
+    "Die Straßenmärkte sind im Land sehr wichtig. Nach offiziellen Zahlen gibt es 1.455 Märkte, auf denen bis zu 440.000 Menschen arbeiten. Ungefähr die Hälfte sind Frauen. Sie haben eine mehr als zweihundertjährige Geschichte, und 2026 hat das Parlament ein eigenes Gesetz für sie beschlossen.",
+    "Wissenswert: In Chile heißt die Avocado „palta“, genau wie in Peru und Argentinien. In Mexiko dagegen heißt sie immer „aguacate“."
+   ],
+   "glossary": [
+    {
+     "w": "el puesto",
+     "en": "market stall",
+     "de": "der Marktstand"
+    },
+    {
+     "w": "el toldo",
+     "en": "awning, canopy",
+     "de": "die Plane, die Markise"
+    },
+    {
+     "w": "la palta",
+     "en": "avocado (Chile, Peru, Argentina)",
+     "de": "die Avocado"
+    },
+    {
+     "w": "el feriante",
+     "en": "market vendor",
+     "de": "der Markthändler"
+    },
+    {
+     "w": "el casero / la casera",
+     "en": "affectionate word for a regular customer or trusted vendor",
+     "de": "der Stammkunde / die Stammverkäuferin"
+    },
+    {
+     "w": "la yapa",
+     "en": "a little extra for free",
+     "de": "die kleine Gratis-Zugabe"
+    },
+    {
+     "w": "de confianza",
+     "en": "trusted",
+     "de": "vertraut"
+    },
+    {
+     "w": "la ley",
+     "en": "law",
+     "de": "das Gesetz"
+    }
+   ],
+   "grammar": "Muy or mucho? Muy (very) goes before an adjective or adverb and never changes: “muy importantes”, “muy temprano”. Mucho before a noun means “a lot of / many” and agrees with it: “muchos barrios”, “muchas sandías”.",
+   "grammar_de": "Muy oder mucho? Muy (sehr) steht vor einem Adjektiv oder Adverb und verändert sich nie: „muy importantes“, „muy temprano“. Mucho vor einem Nomen heißt „viel / viele“ und passt sich an: „muchos barrios“, „muchas sandías“.",
+   "questions": [
+    "¿Qué se vende en una feria libre?",
+    "¿Qué es la yapa?",
+    "¿Y tú? ¿Compras en un mercado o en el supermercado? ¿Por qué?"
+   ],
+   "sources": [
+    {
+     "title": "Ministerio de Economía de Chile: Fortalecimiento de las ferias libres (marzo de 2026)",
+     "url": "https://www.economia.gob.cl/wp-content/uploads/2026/03/06-03-26-fortalecimiento-de-las-ferias-libres-2.pdf",
+     "license": "link only"
+    },
+    {
+     "title": "Emol: Radiografía de las ferias libres en Chile",
+     "url": "https://www.emol.com/noticias/Economia/2025/11/24/1184081/zoom-ferias-libres.html",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "story",
+   "section": "Diário",
+   "series": {
+    "name": "O diário da Ana",
+    "episode": 20
+   },
+   "title": "Carteira ou carteira?",
+   "dek": "Segunda-feira na livraria: uma carteira nova, um pacote cheio de livros… e uma carta debaixo da porta da casa amarela.",
+   "tags": [
+    "segunda-feira",
+    "estudos e profissão",
+    "horas: das … às …",
+    "Natal"
+   ],
+   "paragraphs": [
+    "Segunda-feira, 14 de dezembro de 2026. Querido diário, hoje a livraria abre às nove.",
+    "Às nove e dez, entra uma mulher com um pacote grande. — Bom dia! Eu sou a Lúcia, a carteira nova!",
+    "— Carteira? Como a minha carteira? — eu pergunto. A Lúcia ri: — Não! Eu entrego cartas e pacotes.",
+    "— Onde você trabalha? — No nosso bairro, de bicicleta. — Qual é o seu horário? — Das seis da manhã às duas da tarde. — Que legal!",
+    "No pacote tem vinte livros novos. Cinco são livros de gatos!",
+    "Às dez e meia da noite, eu volto da aula. Debaixo da porta tem uma carta: “Festa do amigo secreto: sábado, dia 19, às oito, na padaria!” Quem entrega? A Dona Rosa e o Bolinha, os carteiros da nossa rua! O Tito dorme em cima da carta. Boa noite, diário."
+   ],
+   "paragraphs_en": [
+    "Monday, 14 December 2026. Dear diary, today the bookshop opens at nine.",
+    "At ten past nine, a woman comes in with a big parcel. “Good morning! I'm Lúcia, the new postwoman!”",
+    "“Carteira? Like my carteira (wallet)?” I ask. Lúcia laughs: “No! I deliver letters and parcels.”",
+    "“Where do you work?” “In our neighbourhood, by bike.” “What are your hours?” “From six in the morning to two in the afternoon.” “How cool!”",
+    "In the parcel there are twenty new books. Five are books about cats!",
+    "At half past ten at night, I come back from class. Under the door there is a letter: “Secret Santa party: Saturday the 19th, at eight, at the bakery!” Who delivers it? Dona Rosa and Bolinha, the postmen of our street! Tito sleeps on top of the letter. Good night, diary."
+   ],
+   "paragraphs_zh": [
+    "2026年12月14日，星期一。亲爱的日记，今天书店九点开门。",
+    "九点十分，一个女人抱着一个大包裹走进来。“早上好！我是露西娅，新来的邮递员！”",
+    "“Carteira？像我的 carteira（钱包）一样？”我问。露西娅笑了：“不是！我送信和包裹。”",
+    "“你在哪儿工作？”“在我们这个街区，骑自行车。”“你的工作时间是几点到几点？”“早上六点到下午两点。”“真酷！”",
+    "包裹里有二十本新书。其中五本是关于猫的书！",
+    "晚上十点半，我下课回家。门底下有一封信：“神秘圣诞老人派对：19号星期六，八点，在面包店！”是谁送来的？罗莎太太和博林雅——我们这条街的邮递员！蒂托睡在信上面。晚安，日记。"
+   ],
+   "paragraphs_de": [
+    "Montag, 14. Dezember 2026. Liebes Tagebuch, heute öffnet die Buchhandlung um neun.",
+    "Um zehn nach neun kommt eine Frau mit einem großen Paket herein. „Guten Morgen! Ich bin Lúcia, die neue Briefträgerin!“",
+    "„Carteira? Wie meine carteira (Geldbörse)?“, frage ich. Lúcia lacht: „Nein! Ich bringe Briefe und Pakete.“",
+    "„Wo arbeitest du?“ – „In unserem Viertel, mit dem Fahrrad.“ – „Was sind deine Arbeitszeiten?“ – „Von sechs Uhr morgens bis zwei Uhr nachmittags.“ – „Wie cool!“",
+    "Im Paket sind zwanzig neue Bücher. Fünf sind Bücher über Katzen!",
+    "Um halb elf abends komme ich vom Unterricht zurück. Unter der Tür liegt ein Brief: „Wichtelparty: Samstag, der 19., um acht, in der Bäckerei!“ Wer bringt ihn? Dona Rosa und Bolinha, die Briefträger unserer Straße! Tito schläft auf dem Brief. Gute Nacht, Tagebuch."
+   ],
+   "glossary": [
+    {
+     "w": "a carteira / o carteiro",
+     "en": "postwoman / postman — and a carteira is also a wallet!",
+     "zh": "女邮递员 / 男邮递员；carteira 也是“钱包”",
+     "de": "die Briefträgerin / der Briefträger – a carteira ist auch die Geldbörse!",
+     "pt": "A pessoa que traz cartas e pacotes. A carteira também é onde você guarda o dinheiro."
+    },
+    {
+     "w": "o pacote",
+     "en": "parcel, package",
+     "zh": "包裹",
+     "de": "das Paket",
+     "pt": "Uma caixa com coisas dentro, pelo correio."
+    },
+    {
+     "w": "entregar",
+     "en": "to deliver, to hand over",
+     "zh": "递送，交给",
+     "de": "bringen, zustellen",
+     "pt": "Levar uma coisa para uma pessoa. Eu entrego, você entrega."
+    },
+    {
+     "w": "a carta",
+     "en": "letter",
+     "zh": "信",
+     "de": "der Brief",
+     "pt": "Um papel com palavras para uma pessoa."
+    },
+    {
+     "w": "a bicicleta",
+     "en": "bicycle, bike",
+     "zh": "自行车",
+     "de": "das Fahrrad",
+     "pt": "Tem duas rodas. A Lúcia trabalha de bicicleta."
+    },
+    {
+     "w": "em cima de (em cima da)",
+     "en": "on top of",
+     "zh": "在……上面",
+     "de": "auf, oben auf",
+     "pt": "O contrário de debaixo de. O Tito está em cima da carta."
+    }
+   ],
+   "grammar": "To say from when to when, use das … às … with the hours: Das seis da manhã às duas da tarde (from 6 a.m. to 2 p.m.). Trabalho das nove às cinco. With one o'clock it is da uma: da uma às três.",
+   "grammar_zh": "说“从几点到几点”，用 das … às …：Das seis da manhã às duas da tarde（早上六点到下午两点）。Trabalho das nove às cinco（我九点到五点上班）。一点要说 da uma：da uma às três（一点到三点）。",
+   "grammar_de": "Für „von … bis …“ bei Uhrzeiten sagt man das … às …: Das seis da manhã às duas da tarde (von 6 Uhr morgens bis 14 Uhr). Trabalho das nove às cinco (Ich arbeite von neun bis fünf). Bei ein Uhr heißt es da uma: da uma às três.",
+   "grammar_pt": "Para falar de uma hora até outra hora, use das … às …: Das seis da manhã às duas da tarde. Eu trabalho das nove às cinco. Com uma hora: da uma às três.",
+   "questions": [
+    "Qual é a profissão da Lúcia? Qual é o horário dela?",
+    "Quando é a festa do amigo secreto? Onde?",
+    "E você? Qual é o seu horário de trabalho ou de estudo?"
+   ],
+   "sources": []
+  }
+ ]
 }
