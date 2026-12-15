@@ -99,6 +99,125 @@
         "And you? What should a person do when their home is very cold?"
       ],
       "sources": []
+    },
+    {
+      "lang": "de",
+      "level": "C1",
+      "kind": "feature",
+      "section": "Natur & Wissen",
+      "title": "Die Jägerin mit dem Kescher",
+      "dek": "Sie pflückt Spinnen von der Wand, belauscht Fliegen beim Liebesspiel und verschläft den ganzen Winter: Die Fransenfledermaus ist das Tier des Jahres 2027.",
+      "tags": [
+        "Fledermäuse",
+        "Winterschlaf",
+        "Tier des Jahres",
+        "so … auch (konzessiv)"
+      ],
+      "paragraphs": [
+        "Irgendwo in einem alten Keller, zwischen feuchten Steinen und vergessenen Einmachgläsern, hängt in diesen Tagen vielleicht eine Berühmtheit und ahnt nichts von ihrem Ruhm. Im November wurde die Fransenfledermaus zum Tier des Jahres 2027 gekürt. Bei der Abstimmung der Deutschen Wildtier Stiftung setzte sie sich gegen den Waldiltis und die Zwergmaus durch – immerhin zwei Konkurrenten mit beträchtlichem Niedlichkeitsfaktor. Die Stiftung wollte damit eine Art ins Rampenlicht rücken, die kaum jemand kennt, obwohl sie fast überall in Deutschland vorkommt.",
+        "So unscheinbar das Tier auch wirkt, es trägt ein raffiniertes Werkzeug mit sich herum. Von Kopf bis Rumpf misst es keine fünf Zentimeter, doch zwischen seinen Hinterbeinen spannt sich eine Flughaut, deren Rand mit krummen Borsten besetzt ist. Das sieht ein wenig ausgefranst aus, daher der Name. Im Flug dient diese Haut als Kescher: Die Fledermaus fegt damit Spinnen, Asseln und Käfer von Blättern, Zweigen oder Wänden. Dabei kann sie beinahe in der Luft stehen bleiben, was im Dunkeln und dicht vor einer Mauer kein geringes Kunststück ist.",
+        "Zum Jagen braucht sie allerdings nicht immer den Wald. Gern besucht sie auch Kuhställe, denn wo Kühe sind, sind Fliegen nicht weit. Nachts sitzen diese jedoch meist still an der Decke, und das macht sie für Fledermäuse so gut wie unsichtbar: Das schwache Echo des Insekts geht im Echo der rauen Oberfläche unter. Eigentlich eine perfekte Tarnung – wäre da nicht die Liebe.",
+        "Was dann passiert, hat ein Forschungsteam um Björn Siemers und Stefan Greif vom Max-Planck-Institut für Ornithologie in einem Stall bei Marburg beobachtet. Für die 2012 veröffentlichte Studie werteten die Forschenden Videoaufnahmen von fast 9000 Fliegen aus. Solange die Insekten saßen oder herumspazierten, hatten sie nichts zu befürchten. Paarten sie sich aber, schlug das Männchen mit den Flügeln, und dieses verräterische Summen lockte die Fledermäuse an. Etwa jedes zwanzigste Paar wurde mitten im Rendezvous angegriffen, meist mit Erfolg.",
+        "Um sicherzugehen, machte das Team die Gegenprobe. Tote Fliegenpaare, die man an die Decke geklebt hatte, ließen die Jägerinnen völlig kalt. Spielte man ihnen dagegen nur das Summen vor, stürzten sie sich auf den Lautsprecher. Es war also tatsächlich das Geräusch und nicht der größere Umriss, der die Liebenden das Leben kostete. Diskretion, so könnte man daraus lernen, hat durchaus ihre Vorzüge.",
+        "Jetzt im Dezember haben die Fliegen Ruhe. Seit dem Herbst zehren die Fledermäuse von ihrem Fett, gut versteckt in frostfreien Höhlen, Felsspalten und Kellern. Im Winterschlaf kühlt ihr Körper laut NABU auf drei bis fünf Grad ab, und Herzschlag und Atmung können sich im Extremfall um das Vierzigfache verlangsamen. Geweckt werden sollte man sie auf keinen Fall: Bis sie wieder auf Betriebstemperatur sind, vergeht eine halbe bis ganze Stunde, und jedes Aufwachen verschlingt kostbare Reserven.",
+        "Auch die Liebe haben Fledermäuse übrigens erstaunlich gut organisiert. Gepaart wird sich schon im Herbst, doch die Weibchen bewahren den Samen monatelang im Körper auf; erst nach dem Aufwachen im Frühjahr beginnt die eigentliche Schwangerschaft. Wer den Tieren etwas Gutes tun will, lässt alte Bäume stehen, verzichtet im Garten auf Gift und duldet auch mal eine Spinne an der Hauswand. Und wer im Keller zufällig auf einen schlafenden Star stößt, macht am besten leise das Licht aus und geht wieder."
+      ],
+      "glossary": [
+        {
+          "w": "der Kescher",
+          "de": "ein Netz an einem Stiel, mit dem man zum Beispiel Fische fängt",
+          "zh": "抄网，捞网"
+        },
+        {
+          "w": "jemanden zu etwas küren",
+          "de": "jemanden feierlich für einen Titel auswählen",
+          "zh": "评选为，推举为"
+        },
+        {
+          "w": "ins Rampenlicht rücken",
+          "de": "dafür sorgen, dass jemand oder etwas öffentlich beachtet wird",
+          "zh": "使成为公众焦点"
+        },
+        {
+          "w": "raffiniert",
+          "de": "klug ausgedacht, mit einem guten Trick",
+          "zh": "巧妙的，精巧的"
+        },
+        {
+          "w": "ausgefranst",
+          "de": "am Rand kaputt, sodass lose Fäden herausstehen",
+          "zh": "边缘磨散的，毛边的"
+        },
+        {
+          "w": "die Assel",
+          "de": "ein kleines graues Tier mit vielen Beinen, das an feuchten, dunklen Orten lebt",
+          "zh": "潮虫，鼠妇"
+        },
+        {
+          "w": "in etwas untergehen",
+          "de": "hier: nicht mehr zu hören oder zu bemerken sein, weil etwas anderes stärker ist",
+          "zh": "被淹没，被盖过"
+        },
+        {
+          "w": "verräterisch",
+          "de": "so, dass es etwas Geheimes zeigt",
+          "zh": "暴露秘密的，泄露行迹的"
+        },
+        {
+          "w": "die Gegenprobe machen",
+          "de": "mit einem zweiten, umgekehrten Test prüfen, ob ein Ergebnis stimmt",
+          "zh": "反向验证"
+        },
+        {
+          "w": "jemanden kaltlassen",
+          "de": "jemanden nicht interessieren oder berühren",
+          "zh": "使某人无动于衷"
+        },
+        {
+          "w": "von etwas zehren",
+          "de": "von einem Vorrat leben, der langsam kleiner wird",
+          "zh": "靠（储备）维持"
+        },
+        {
+          "w": "der Star",
+          "de": "hier: eine berühmte Person (Achtung: „der Star“ ist auch ein Vogel; der Stern am Himmel heißt nicht so)",
+          "zh": "明星（另义：椋鸟）"
+        }
+      ],
+      "grammar": "\"So unscheinbar das Tier auch wirkt, es trägt ein raffiniertes Werkzeug …\" is a concessive clause: so + adjective + subject + auch + verb at the end means \"however inconspicuous it may seem\". It is a more elegant alternative to \"obwohl das Tier sehr unscheinbar wirkt\". Notice the word order after the comma: the main clause usually keeps its normal order (es trägt), whereas after an obwohl-clause the verb comes first (…, trägt es).",
+      "grammar_zh": "\"So unscheinbar das Tier auch wirkt, es trägt ein raffiniertes Werkzeug …\" 是让步从句：so + 形容词 + 主语 + auch + 句末动词，意思是“无论看起来多么不起眼”。它比 \"obwohl das Tier sehr unscheinbar wirkt\" 更有文采。注意逗号后的语序：主句通常保持正常语序（es trägt），而 obwohl 从句之后动词要提前（…, trägt es）。",
+      "questions": [
+        "Welches unterschätzte Tier würden Sie zum Tier des Jahres wählen, und wie würden Sie Ihre Wahl begründen?",
+        "Spinnen an der Wand, Fledermäuse im Keller: Wie viel wilde Natur dulden Sie in Ihrer Nähe, und wo hört der Spaß auf?",
+        "Wenn Sie wie eine Fledermaus Winterschlaf halten könnten: Was würden Sie gern verschlafen, und was auf keinen Fall verpassen?"
+      ],
+      "sources": [
+        {
+          "title": "Utopia: Tier des Jahres 2027 – Die Fledermaus mit dem Spinnen-Kescher (Benita Wintermantel, 25.11.2026)",
+          "url": "https://utopia.de/ratgeber/tier-des-jahres-2027-die-fledermaus-mit-dem-spinnen-kescher_994135/",
+          "license": "link only"
+        },
+        {
+          "title": "Max-Planck-Gesellschaft: Tödliches Techtelmechtel (23.07.2012)",
+          "url": "https://www.mpg.de/5913958/fledermaeuse_kopulationsgeraeusche",
+          "license": "link only"
+        },
+        {
+          "title": "NABU: Das Jahr im Leben einer Fledermaus",
+          "url": "https://www.nabu.de/natur-und-artenwissen/saeugetiere/fledermaeuse/das-jahr-im-leben-einer-fledermaus",
+          "license": "link only"
+        },
+        {
+          "title": "ZDFheute: Fransenfledermaus ist Tier des Jahres (18.11.2026)",
+          "url": "https://www.zdfheute.de/panorama/fledermaus-tier-des-jahres-100.html",
+          "license": "link only"
+        },
+        {
+          "title": "Deutsche Wildtier Stiftung: Pressemitteilung zur Wahl des Tiers des Jahres 2027 (PDF)",
+          "url": "https://www.deutschewildtierstiftung.de/media/pages/presse/8791d1dd7c-1787290433/260811_pm_wahl-tier-des-jahres-2027.pdf",
+          "license": "link only"
+        }
+      ]
     }
   ]
 }
