@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-14T18:54:31+00:00",
+ "updated": "2026-12-15T05:18:40+00:00",
  "days": [
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "i": 0,
+     "lang": "en",
+     "title": "The little aeroplane",
+     "kind": "dialogue",
+     "level": "A2",
+     "hour": null
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "items": [

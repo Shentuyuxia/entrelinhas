@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-15",
+  "createdBy": "claude",
+  "items": [
+    {
+      "lang": "en",
+      "level": "A2",
+      "kind": "dialogue",
+      "section": "Dialogue",
+      "title": "The little aeroplane",
+      "dek": "It is December, the radiators are cold, and Kasia phones her landlord.",
+      "paragraphs": [
+        "Kasia: Hello, Mr Hughes. It's Kasia from Flat 2. Sorry to call so early.",
+        "Mr Hughes: No problem, Kasia. What's the matter?",
+        "Kasia: The radiators are cold, and it's freezing in here. I'm wearing two jumpers and a hat.",
+        "Mr Hughes: Oh dear. You must be very cold. Is there any hot water?",
+        "Kasia: Yes, my shower was lovely and warm. So the boiler is working, I think.",
+        "Mr Hughes: Good. Then we don't have to call an engineer yet. Can you find the thermostat?",
+        "Kasia: Is that the little white box in the hall?",
+        "Mr Hughes: That's the one. What does it say on the screen?",
+        "Kasia: It says seven degrees. And there's a tiny picture of an aeroplane.",
+        "Mr Hughes: Ah! It's on holiday mode. Did you go away last weekend?",
+        "Kasia: Yes, I visited my sister. I pressed a few buttons before I left, to save money.",
+        "Mr Hughes: That was a good idea. But you have to turn it off when you get home.",
+        "Kasia: What should I press? There are five buttons.",
+        "Mr Hughes: Hold the button with the aeroplane for three seconds. You shouldn't need the others.",
+        "Kasia: The aeroplane has gone, and I can hear the boiler! I feel so silly.",
+        "Mr Hughes: Don't. I did the same thing last winter, and I called an engineer.",
+        "Kasia: Really? What did he say?",
+        "Mr Hughes: He said, “That's sixty pounds, please.” So you should put the kettle on and feel clever!"
+      ],
+      "paragraphs_zh": [
+        "Kasia：您好，Hughes先生。我是2号公寓的Kasia。不好意思这么早打电话。",
+        "Mr Hughes：没事，Kasia。怎么了？",
+        "Kasia：暖气片是凉的，屋里冷死了。我穿着两件毛衣，还戴着帽子。",
+        "Mr Hughes：哎呀，你一定冻坏了。有热水吗？",
+        "Kasia：有，我刚才洗澡水热乎乎的。所以我觉得锅炉没坏。",
+        "Mr Hughes：那就好。暂时不用叫维修工。你能找到温控器吗？",
+        "Kasia：是走廊里那个白色的小盒子吗？",
+        "Mr Hughes：就是它。屏幕上显示什么？",
+        "Kasia：显示七度。还有一个很小的飞机图标。",
+        "Mr Hughes：啊！它开着假期模式呢。你上周末出门了吗？",
+        "Kasia：对，我去看我姐姐了。走之前为了省钱，我按了几个键。",
+        "Mr Hughes：这主意不错。不过回到家以后，你得把它关掉。",
+        "Kasia：我该按哪个？这里有五个键呢。",
+        "Mr Hughes：按住带飞机的那个键三秒钟。其他的应该用不着。",
+        "Kasia：小飞机不见了，我听见锅炉响了！我真够傻的。",
+        "Mr Hughes：别这么想。去年冬天我也干过同样的事，还叫了维修工。",
+        "Kasia：真的吗？他说什么了？",
+        "Mr Hughes：他说：“请付六十英镑。”所以你应该去烧壶水，好好夸夸自己聪明！"
+      ],
+      "glossary": [
+        {
+          "w": "What's the matter?",
+          "en": "you ask this when someone has a problem",
+          "zh": "怎么了？出什么事了？"
+        },
+        {
+          "w": "radiator",
+          "en": "a metal thing on the wall that makes a room warm",
+          "zh": "暖气片"
+        },
+        {
+          "w": "freezing",
+          "en": "very, very cold",
+          "zh": "冷得要命"
+        },
+        {
+          "w": "boiler",
+          "en": "a machine that heats the water in a house",
+          "zh": "（供暖、热水的）锅炉"
+        },
+        {
+          "w": "engineer",
+          "en": "here: a person who repairs machines",
+          "zh": "维修工；工程师"
+        },
+        {
+          "w": "thermostat",
+          "en": "a small control that sets how warm your home is",
+          "zh": "温控器"
+        },
+        {
+          "w": "turn off",
+          "en": "to stop a machine or a light working",
+          "zh": "关掉"
+        },
+        {
+          "w": "put the kettle on",
+          "en": "to start boiling water, usually to make tea",
+          "zh": "烧壶水（准备泡茶）"
+        }
+      ],
+      "grammar": "Use have to when something is necessary (“You have to turn it off”) and don't have to when it is not necessary (“we don't have to call an engineer yet”). Use should or shouldn't for advice, or to say what you expect: “What should I press?” Must can be a strong guess: “You must be very cold” means “I'm sure you are cold”.",
+      "grammar_zh": "have to 表示“必须、得”（“You have to turn it off”：你得把它关掉），don't have to 表示“不必”（“we don't have to call an engineer yet”），不是“不许”。should / shouldn't 用来征求或给出建议，也可以表示预料：“What should I press?”（我该按哪个？）。must 还能表示很有把握的推测：“You must be very cold”相当于汉语的“你一定很冷”。",
+      "questions": [
+        "Why does Mr Hughes think the boiler is working?",
+        "What does the little aeroplane on the screen mean?",
+        "And you? What should a person do when their home is very cold?"
+      ],
+      "sources": []
+    }
+  ]
+}
