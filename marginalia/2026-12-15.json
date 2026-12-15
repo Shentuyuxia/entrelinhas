@@ -453,6 +453,129 @@
           "license": "link only"
         }
       ]
+    },
+    {
+      "lang": "pt",
+      "level": "A1",
+      "kind": "dialogue",
+      "section": "Diálogo",
+      "title": "Uma violeta roxa e um segredo",
+      "dek": "Terça à tarde, na floricultura: a Ana compra o presente do amigo secreto. Mas quem entra agora na loja?",
+      "paragraphs": [
+        "Florista: Boa tarde! O que você procura?",
+        "Ana: Uma violeta roxa, para um presente.",
+        "Florista: Qual vaso: de barro ou de plástico?",
+        "Ana: De barro, por favor. Quanto custa tudo?",
+        "Florista: Trinta e cinco reais, com papel de presente.",
+        "Ana: Ótimo! E quando eu rego a violeta?",
+        "Florista: Duas vezes por semana, com pouca água.",
+        "Dona Rosa: Oi, Ana! Que violeta linda! Para quem é?",
+        "Ana: É… é para o Tito!",
+        "Dona Rosa: Uma flor para o gato? Que gato romântico!"
+      ],
+      "paragraphs_en": [
+        "Florist: Good afternoon! What are you looking for?",
+        "Ana: A purple violet, for a present.",
+        "Florist: Which pot: clay or plastic?",
+        "Ana: Clay, please. How much is everything?",
+        "Florist: Thirty-five reais, with wrapping paper.",
+        "Ana: Great! And when do I water the violet?",
+        "Florist: Twice a week, with a little water.",
+        "Dona Rosa: Hi, Ana! What a beautiful violet! Who is it for?",
+        "Ana: It's… it's for Tito!",
+        "Dona Rosa: A flower for the cat? What a romantic cat!"
+      ],
+      "paragraphs_zh": [
+        "花店店员：下午好！您在找什么？",
+        "安娜：一盆紫色的非洲堇，送礼用的。",
+        "花店店员：要哪种花盆：陶的还是塑料的？",
+        "安娜：陶的，谢谢。一共多少钱？",
+        "花店店员：三十五雷亚尔，含礼品包装纸。",
+        "安娜：太好了！那我什么时候给它浇水呢？",
+        "花店店员：一周两次，少浇一点水。",
+        "罗莎太太：嗨，安娜！好漂亮的非洲堇！是送给谁的？",
+        "安娜：是……是给蒂托的！",
+        "罗莎太太：送花给猫？多浪漫的猫啊！"
+      ],
+      "paragraphs_de": [
+        "Floristin: Guten Tag! Was suchen Sie?",
+        "Ana: Ein lila Veilchen, als Geschenk.",
+        "Floristin: Welchen Topf: aus Ton oder aus Plastik?",
+        "Ana: Aus Ton, bitte. Was kostet alles zusammen?",
+        "Floristin: Fünfunddreißig Reais, mit Geschenkpapier.",
+        "Ana: Super! Und wann gieße ich das Veilchen?",
+        "Floristin: Zweimal pro Woche, mit wenig Wasser.",
+        "Dona Rosa: Hallo, Ana! Was für ein schönes Veilchen! Für wen ist es?",
+        "Ana: Es ist … es ist für Tito!",
+        "Dona Rosa: Eine Blume für den Kater? Was für ein romantischer Kater!"
+      ],
+      "glossary": [
+        {
+          "w": "o / a florista",
+          "en": "florist",
+          "zh": "花店店员，花艺师",
+          "de": "der Florist / die Floristin",
+          "pt": "a pessoa que vende flores na floricultura"
+        },
+        {
+          "w": "a violeta",
+          "en": "(African) violet",
+          "zh": "非洲堇，紫罗兰",
+          "de": "das Veilchen (hier: Usambaraveilchen)",
+          "pt": "uma planta pequena com flores, muitas vezes roxas"
+        },
+        {
+          "w": "de barro",
+          "en": "made of clay — o barro = clay",
+          "zh": "陶的，陶土做的（o barro 陶土）",
+          "de": "aus Ton (o barro = der Ton)",
+          "pt": "feito de terra com água, como muitos vasos de flores"
+        },
+        {
+          "w": "o papel de presente",
+          "en": "wrapping paper",
+          "zh": "礼品包装纸",
+          "de": "das Geschenkpapier",
+          "pt": "papel bonito e colorido para os presentes"
+        },
+        {
+          "w": "regar",
+          "en": "to water (plants) — eu rego, você rega",
+          "zh": "浇水（eu rego, você rega）",
+          "de": "gießen — eu rego, você rega",
+          "pt": "dar água para as plantas"
+        },
+        {
+          "w": "duas vezes por semana",
+          "en": "twice a week — a vez = time, occasion",
+          "zh": "一周两次（a vez 次）",
+          "de": "zweimal pro Woche (a vez = das Mal)",
+          "pt": "por exemplo: na segunda e na quinta"
+        },
+        {
+          "w": "romântico / romântica",
+          "en": "romantic",
+          "zh": "浪漫的",
+          "de": "romantisch",
+          "pt": "uma pessoa romântica gosta de amor, flores e cartas"
+        }
+      ],
+      "grammar": "To say “What a …!”, use que + noun + adjective, with no article: Que violeta linda! (What a beautiful violet!) Que gato romântico! (What a romantic cat!) The adjective comes after the noun and agrees with it: linda with a violeta, romântico with o gato.",
+      "grammar_zh": "感叹“多么……的……啊！”用 que + 名词 + 形容词，不加冠词：Que violeta linda!（好漂亮的非洲堇！）Que gato romântico!（多浪漫的猫啊！）形容词放在名词后面，并和名词的阴阳性一致：a violeta 配 linda，o gato 配 romântico。",
+      "grammar_de": "„Was für ein …!“ heißt que + Substantiv + Adjektiv, ohne Artikel: Que violeta linda! (Was für ein schönes Veilchen!) Que gato romântico! (Was für ein romantischer Kater!) Das Adjektiv steht nach dem Substantiv und passt sich an: linda zu a violeta, romântico zu o gato.",
+      "grammar_pt": "Para mostrar uma emoção, use que + substantivo + adjetivo, sem artigo: Que violeta linda! Que gato romântico! O adjetivo fica depois do substantivo e concorda com ele: a violeta é linda, o gato é romântico.",
+      "questions": [
+        "Qual vaso a Ana quer: de barro ou de plástico?",
+        "Para quem é a violeta de verdade: para o Tito ou para a Dona Rosa?",
+        "E você? Que flor você quer de presente? De que cor?"
+      ],
+      "sources": [],
+      "tags": [
+        "floricultura",
+        "amigo secreto",
+        "perguntas",
+        "adjetivos"
+      ]
     }
   ]
 }
