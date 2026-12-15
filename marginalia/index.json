@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:55:24+00:00",
+ "updated": "2026-12-15T16:43:49+00:00",
  "days": [
   {
    "date": "2026-12-15",
@@ -18,6 +18,22 @@
      "title": "Die Jägerin mit dem Kescher",
      "kind": "feature",
      "level": "C1",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En un café de Bogotá: ¿qué tienen para tomar?",
+     "kind": "dialogue",
+     "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "La mola: la blusa de las mujeres guna que se hace con capas de tela",
+     "kind": "feature",
+     "level": "B1",
      "hour": null
     }
    ]

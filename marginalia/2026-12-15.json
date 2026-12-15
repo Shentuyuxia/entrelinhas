@@ -218,6 +218,241 @@
           "license": "link only"
         }
       ]
+    },
+    {
+      "lang": "es",
+      "level": "A2",
+      "kind": "dialogue",
+      "section": "Conversación",
+      "title": "En un café de Bogotá: ¿qué tienen para tomar?",
+      "dek": "Una turista pide algo de tomar y de comer en un café de Bogotá y hace preguntas sobre el menú.",
+      "tags": [
+        "Bogotá",
+        "en el café",
+        "¿qué? y ¿cuál?"
+      ],
+      "paragraphs": [
+        "Camila: Buenas tardes. ¿Qué tienen para tomar?",
+        "Andrés: Buenas tardes. Tenemos café, chocolate caliente y jugos naturales.",
+        "Camila: ¿Qué jugos hay hoy?",
+        "Andrés: Hay jugo de mora, de maracuyá y de lulo.",
+        "Camila: No conozco el lulo. ¿Cómo es?",
+        "Andrés: Es una fruta un poco ácida, pero muy rica. ¿Cuál prefiere, el jugo con agua o con leche?",
+        "Camila: Con agua, por favor. Y también quiero algo para comer. ¿Cuál me recomienda?",
+        "Andrés: Las almojábanas están recién hechas. Son de queso y están calientes.",
+        "Camila: Perfecto. ¿Me regala dos almojábanas?",
+        "Andrés: Claro que sí. ¿Algo más? ¿Un tinto?",
+        "Camila: ¿Qué es un tinto?",
+        "Andrés: Es un café negro, pequeño y sin leche. Aquí lo tomamos todo el día.",
+        "Camila: Entonces sí, también un tinto. ¿Cuánto es todo?",
+        "Andrés: Son doce mil quinientos pesos. ¿Paga en efectivo o con tarjeta?",
+        "Camila: Con tarjeta. ¡Muchas gracias!",
+        "Dato curioso: en Colombia, «tinto» es un café negro y pequeño, pero en muchos otros países «tinto» significa vino tinto. Y en los cafés colombianos, «¿me regala…?» es una forma amable de pedir algo, aunque no sea gratis."
+      ],
+      "paragraphs_en": [
+        "Camila: Good afternoon. What do you have to drink?",
+        "Andrés: Good afternoon. We have coffee, hot chocolate and fresh juices.",
+        "Camila: Which juices are there today?",
+        "Andrés: There is blackberry, passion fruit and lulo juice.",
+        "Camila: I don't know lulo. What is it like?",
+        "Andrés: It's a slightly sour fruit, but very tasty. Which do you prefer, the juice with water or with milk?",
+        "Camila: With water, please. And I also want something to eat. Which one do you recommend?",
+        "Andrés: The almojábanas are freshly made. They are made of cheese and they are warm.",
+        "Camila: Perfect. Could I have two almojábanas?",
+        "Andrés: Of course. Anything else? A tinto?",
+        "Camila: What is a tinto?",
+        "Andrés: It's a small black coffee without milk. Here we drink it all day.",
+        "Camila: Then yes, a tinto too. How much is everything?",
+        "Andrés: It's twelve thousand five hundred pesos. Will you pay in cash or by card?",
+        "Camila: By card. Thank you very much!",
+        "Fun fact: in Colombia, “tinto” is a small black coffee, but in many other countries “tinto” means red wine. And in Colombian cafés, “¿me regala…?” (literally “will you give me as a gift…?”) is a friendly way to ask for something, even though it is not free."
+      ],
+      "paragraphs_de": [
+        "Camila: Guten Tag. Was haben Sie zu trinken?",
+        "Andrés: Guten Tag. Wir haben Kaffee, heiße Schokolade und frische Säfte.",
+        "Camila: Welche Säfte gibt es heute?",
+        "Andrés: Es gibt Brombeer-, Maracuja- und Lulosaft.",
+        "Camila: Ich kenne Lulo nicht. Wie ist die Frucht?",
+        "Andrés: Sie ist ein bisschen sauer, aber sehr lecker. Was möchten Sie lieber, den Saft mit Wasser oder mit Milch?",
+        "Camila: Mit Wasser, bitte. Und ich möchte auch etwas zu essen. Was empfehlen Sie?",
+        "Andrés: Die Almojábanas sind frisch gebacken. Sie sind aus Käse und warm.",
+        "Camila: Perfekt. Könnte ich zwei Almojábanas haben?",
+        "Andrés: Natürlich. Noch etwas? Einen Tinto?",
+        "Camila: Was ist ein Tinto?",
+        "Andrés: Das ist ein kleiner schwarzer Kaffee ohne Milch. Den trinken wir hier den ganzen Tag.",
+        "Camila: Dann ja, auch einen Tinto. Wie viel kostet alles?",
+        "Andrés: Das macht zwölftausendfünfhundert Pesos. Zahlen Sie bar oder mit Karte?",
+        "Camila: Mit Karte. Vielen Dank!",
+        "Kleiner Fun Fact: In Kolumbien ist „tinto“ ein kleiner schwarzer Kaffee, aber in vielen anderen Ländern bedeutet „tinto“ Rotwein. Und in kolumbianischen Cafés ist „¿me regala…?“ (wörtlich „schenken Sie mir…?“) eine freundliche Art zu bestellen, auch wenn es nicht gratis ist."
+      ],
+      "glossary": [
+        {
+          "w": "el jugo",
+          "en": "juice",
+          "de": "der Saft"
+        },
+        {
+          "w": "recién hecho",
+          "en": "freshly made",
+          "de": "frisch gemacht"
+        },
+        {
+          "w": "recomendar",
+          "en": "to recommend",
+          "de": "empfehlen"
+        },
+        {
+          "w": "¿Me regala…?",
+          "en": "Could I have…? (polite, Colombia)",
+          "de": "Könnte ich … haben? (höflich, Kolumbien)"
+        },
+        {
+          "w": "el tinto",
+          "en": "small black coffee (Colombia)",
+          "de": "der kleine schwarze Kaffee (Kolumbien)"
+        },
+        {
+          "w": "¿Cuánto es todo?",
+          "en": "How much is everything?",
+          "de": "Wie viel kostet alles?"
+        },
+        {
+          "w": "en efectivo",
+          "en": "in cash",
+          "de": "bar"
+        },
+        {
+          "w": "la tarjeta",
+          "en": "card",
+          "de": "die Karte"
+        }
+      ],
+      "grammar": "¿Qué? or ¿cuál? Use ¿qué? to ask what something is or before a noun when the choice is open: “¿Qué es un tinto?”, “¿Qué jugos hay?”. Use ¿cuál? (¿cuáles?) to choose among a few known options: “¿Cuál prefiere, el jugo con agua o con leche?”, “¿Cuál me recomienda?”. Before a noun, don't use cuál in Latin American Spanish: say “¿Qué jugo prefiere?”.",
+      "grammar_de": "¿Qué? oder ¿cuál? Mit ¿qué? fragst du, was etwas ist, oder vor einem Nomen, wenn die Auswahl offen ist: „¿Qué es un tinto?“, „¿Qué jugos hay?“. Mit ¿cuál? (¿cuáles?) wählst du unter wenigen bekannten Möglichkeiten: „¿Cuál prefiere, el jugo con agua o con leche?“, „¿Cuál me recomienda?“. Vor einem Nomen benutzt man im lateinamerikanischen Spanisch kein cuál, sondern sagt „¿Qué jugo prefiere?“.",
+      "questions": [
+        "¿Qué jugo o qué café prefieres tú? ¿Por qué?",
+        "¿Y tú? ¿Qué pides normalmente en un café?",
+        "¿Qué es un tinto en Colombia?"
+      ],
+      "sources": []
+    },
+    {
+      "lang": "es",
+      "level": "B1",
+      "kind": "feature",
+      "section": "Cultura",
+      "title": "La mola: la blusa de las mujeres guna que se hace con capas de tela",
+      "dek": "En Panamá, las mujeres guna cosen capas de tela de colores para crear dibujos que son arte, historia e identidad.",
+      "tags": [
+        "Panamá",
+        "artesanía guna",
+        "estar + participio"
+      ],
+      "paragraphs": [
+        "En la costa caribeña de Panamá, en un territorio llamado Gunayala, vive el pueblo guna. Allí, muchas mujeres llevan una blusa de colores muy vivos. La parte de adelante y la de atrás de esa blusa se llaman «molas». En el idioma guna, la palabra mola significa ropa o blusa. Hoy el nombre también se usa para cada panel de tela que está cosido a la blusa.",
+        "Una mola no está pintada: está hecha con capas de tela. Las mujeres ponen juntas entre dos y siete capas de algodón de colores distintos. Después cortan la capa de arriba para formar un dibujo, doblan los bordes hacia adentro y los cosen con puntadas muy pequeñas. Así aparece el color de la capa de abajo. Las puntadas están tan bien hechas que casi no se ven. Según una fuente, una mola puede tardar desde unas semanas hasta varios meses. Muchas mujeres cosen en grupo y comentan juntas el trabajo de las demás.",
+        "Los dibujos tienen formas muy variadas. Los más tradicionales son geométricos, con líneas y laberintos muy ordenados. Otros muestran animales, plantas o peces. Hoy también hay molas con personajes de dibujos animados o con carteles de películas. Para las guna, lo más importante no es el tema del dibujo, sino que la mola es una señal de identidad.",
+        "La historia de la mola tiene también una parte política. A principios del siglo XX, el gobierno de Panamá quiso cambiar la vida de los guna y reprimió varias costumbres, entre ellas la ropa tradicional de las mujeres. En 1925, los guna hicieron una revolución y después consiguieron un acuerdo para gobernarse a sí mismos. Los líderes animaron a las mujeres a llevar molas, y la blusa se volvió un símbolo de resistencia. En 2011, Panamá reconoció oficialmente la Comarca de Gunayala.",
+        "Las molas también cambiaron la economía de muchas familias. Desde hace décadas se venden a los visitantes, y ese dinero ayuda a la casa. Según un museo, esto cambió la posición social de las mujeres, que hoy participan más en el gobierno de sus comunidades. Por eso, cuando alguien compra una mola, no compra solo un objeto bonito: compra horas de trabajo, mucha técnica y una historia de orgullo.",
+        "Dato curioso: hoy el pueblo se escribe «guna», pero antes se escribía «kuna» o «cuna». El cambio de ortografía se decidió en 2010."
+      ],
+      "paragraphs_en": [
+        "On Panama's Caribbean coast, in a territory called Gunayala, live the Guna people. There, many women wear a blouse in very bright colours. The front and the back of that blouse are called “molas”. In the Guna language, the word mola means clothing or blouse. Today the name is also used for each panel of cloth that is sewn onto the blouse.",
+        "A mola is not painted: it is made from layers of cloth. The women put together between two and seven layers of cotton in different colours. Then they cut the top layer to form a design, fold the edges inward and sew them with very small stitches. In this way the colour of the layer below appears. The stitches are so well made that you can hardly see them. According to one source, a mola can take from a few weeks to several months. Many women sew in groups and discuss each other's work together.",
+        "The designs come in many forms. The most traditional ones are geometric, with very orderly lines and mazes. Others show animals, plants or fish. Today there are also molas with cartoon characters or film posters. For the Guna, the most important thing is not the subject of the design, but that the mola is a sign of identity.",
+        "The history of the mola also has a political side. At the beginning of the 20th century, Panama's government wanted to change the Guna's way of life and suppressed several customs, including women's traditional clothing. In 1925 the Guna carried out a revolution and afterwards reached an agreement to govern themselves. Leaders encouraged women to wear molas, and the blouse became a symbol of resistance. In 2011 Panama officially recognised the Gunayala Comarca.",
+        "Molas also changed the economy of many families. For decades they have been sold to visitors, and that money helps the household. According to a museum, this changed women's social position, and they now take more part in the government of their communities. So when someone buys a mola, they don't buy just a pretty object: they buy hours of work, a lot of technique and a history of pride.",
+        "Fun fact: today the people's name is written “guna”, but it used to be written “kuna” or “cuna”. The spelling change was decided in 2010."
+      ],
+      "paragraphs_de": [
+        "An der karibischen Küste Panamas, in einem Gebiet namens Gunayala, lebt das Volk der Guna. Dort tragen viele Frauen eine Bluse in sehr lebhaften Farben. Das Vorder- und das Rückenteil dieser Bluse heißen „Molas“. In der Sprache der Guna bedeutet das Wort mola Kleidung oder Bluse. Heute wird der Name auch für jedes Stoffpaneel benutzt, das an die Bluse genäht ist.",
+        "Eine Mola ist nicht gemalt: Sie ist aus Stoffschichten gemacht. Die Frauen legen zwischen zwei und sieben Schichten Baumwolle in verschiedenen Farben aufeinander. Dann schneiden sie die oberste Schicht ein, um ein Muster zu bilden, schlagen die Ränder nach innen um und nähen sie mit sehr kleinen Stichen fest. So erscheint die Farbe der darunterliegenden Schicht. Die Stiche sind so gut gemacht, dass man sie kaum sieht. Laut einer Quelle kann eine Mola von einigen Wochen bis zu mehreren Monaten dauern. Viele Frauen nähen in der Gruppe und besprechen gemeinsam die Arbeit der anderen.",
+        "Die Muster haben sehr verschiedene Formen. Die traditionellsten sind geometrisch, mit sehr geordneten Linien und Labyrinthen. Andere zeigen Tiere, Pflanzen oder Fische. Heute gibt es auch Molas mit Comicfiguren oder Filmplakaten. Für die Guna ist nicht das Thema des Musters am wichtigsten, sondern dass die Mola ein Zeichen der Identität ist.",
+        "Die Geschichte der Mola hat auch eine politische Seite. Anfang des 20. Jahrhunderts wollte die Regierung Panamas das Leben der Guna verändern und unterdrückte mehrere Bräuche, darunter die traditionelle Kleidung der Frauen. 1925 machten die Guna eine Revolution und erreichten danach ein Abkommen, um sich selbst zu regieren. Die Anführer ermutigten die Frauen, Molas zu tragen, und die Bluse wurde zu einem Symbol des Widerstands. 2011 erkannte Panama die Comarca Gunayala offiziell an.",
+        "Molas haben auch die Wirtschaft vieler Familien verändert. Seit Jahrzehnten werden sie an Besucher verkauft, und dieses Geld hilft dem Haushalt. Laut einem Museum hat das die gesellschaftliche Stellung der Frauen verändert, die heute stärker an der Regierung ihrer Gemeinden teilnehmen. Wer eine Mola kauft, kauft deshalb nicht nur ein hübsches Objekt: Er kauft Stunden Arbeit, viel Technik und eine Geschichte voller Stolz.",
+        "Kleiner Fun Fact: Heute schreibt man den Namen des Volkes „guna“, früher aber „kuna“ oder „cuna“. Die Änderung der Schreibweise wurde 2010 beschlossen."
+      ],
+      "glossary": [
+        {
+          "w": "la capa",
+          "en": "layer",
+          "de": "die Schicht"
+        },
+        {
+          "w": "el algodón",
+          "en": "cotton",
+          "de": "die Baumwolle"
+        },
+        {
+          "w": "la puntada",
+          "en": "stitch",
+          "de": "der Stich"
+        },
+        {
+          "w": "coser",
+          "en": "to sew",
+          "de": "nähen"
+        },
+        {
+          "w": "doblar",
+          "en": "to fold",
+          "de": "falten, umschlagen"
+        },
+        {
+          "w": "el borde",
+          "en": "edge",
+          "de": "der Rand"
+        },
+        {
+          "w": "el dibujo",
+          "en": "design, drawing",
+          "de": "das Muster, die Zeichnung"
+        },
+        {
+          "w": "el laberinto",
+          "en": "maze",
+          "de": "das Labyrinth"
+        },
+        {
+          "w": "reprimir",
+          "en": "to suppress",
+          "de": "unterdrücken"
+        },
+        {
+          "w": "el acuerdo",
+          "en": "agreement",
+          "de": "das Abkommen"
+        },
+        {
+          "w": "gobernarse",
+          "en": "to govern oneself",
+          "de": "sich selbst regieren"
+        },
+        {
+          "w": "el orgullo",
+          "en": "pride",
+          "de": "der Stolz"
+        }
+      ],
+      "grammar": "Estar + participle describes the state that results from an action. The participle agrees like an adjective: “la mola está hecha con capas de tela”, “las puntadas están bien hechas”, “el panel está cosido a la blusa”. It answers “how is it now?”, not “who did it?”.",
+      "grammar_de": "Estar + Partizip beschreibt den Zustand, der nach einer Handlung entsteht. Das Partizip richtet sich wie ein Adjektiv nach dem Nomen: „la mola está hecha con capas de tela“, „las puntadas están bien hechas“, „el panel está cosido a la blusa“. Es antwortet auf „Wie ist es jetzt?“, nicht auf „Wer hat es getan?“.",
+      "questions": [
+        "¿Por qué la mola es más que una blusa para las mujeres guna?",
+        "¿Hay una tela, una ropa o una artesanía tradicional en tu país o en tu familia? ¿Cómo está hecha?",
+        "¿Qué es más difícil para ti: cortar o coser? ¿Por qué?"
+      ],
+      "sources": [
+        {
+          "title": "Mola (art form) – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mola_(art_form)",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Fashioning Identity: Mola Textiles of Panamá – Cleveland Museum of Art",
+          "url": "https://www.clevelandart.org/articles/fashioning-identity-mola-textiles-panama",
+          "license": "link only"
+        }
+      ]
     }
   ]
 }
