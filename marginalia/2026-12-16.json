@@ -238,6 +238,227 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "es",
+   "level": "A1",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En una soda de San José: ¿qué lleva el casado?",
+   "dek": "Julia almuerza en un restaurante pequeño de San José y pregunta qué hay en el menú.",
+   "tags": [
+    "San José",
+    "en el restaurante",
+    "ser y estar"
+   ],
+   "paragraphs": [
+    "Doña Rosa: ¡Buenas! Pase adelante. ¿Qué le sirvo?",
+    "Julia: Buenas tardes. Tengo una pregunta: ¿qué es un casado?",
+    "Doña Rosa: Es un plato típico de Costa Rica. Lleva arroz, frijoles, plátano maduro y ensalada.",
+    "Julia: ¿Y lleva carne?",
+    "Doña Rosa: Usted escoge: pollo, carne, pescado o huevo.",
+    "Julia: Con huevo, por favor. ¿El plato es grande?",
+    "Doña Rosa: ¡Sí, es muy grande! ¿Y para tomar?",
+    "Julia: ¿Qué jugos hay?",
+    "Doña Rosa: Hay de piña, de mora y de cas. El de cas está muy rico hoy.",
+    "Julia: Un jugo de cas, entonces. ¿Cuánto es todo?",
+    "Doña Rosa: Son cuatro mil colones. Paga al final, tranquila.",
+    "Julia: ¡Muchas gracias! — Doña Rosa: ¡Con mucho gusto!",
+    "Dato curioso: en Costa Rica, una «soda» no es un refresco: es un restaurante pequeño y sencillo, con comida casera. Y muchas personas responden a «gracias» con «con mucho gusto»."
+   ],
+   "paragraphs_en": [
+    "Doña Rosa: Hello! Come on in. What can I get you?",
+    "Julia: Good afternoon. I have a question: what is a casado?",
+    "Doña Rosa: It's a typical Costa Rican dish. It comes with rice, beans, ripe plantain and salad.",
+    "Julia: And does it have meat?",
+    "Doña Rosa: You choose: chicken, meat, fish or egg.",
+    "Julia: With egg, please. Is the dish big?",
+    "Doña Rosa: Yes, it's very big! And to drink?",
+    "Julia: What juices are there?",
+    "Doña Rosa: There's pineapple, blackberry and cas. The cas one is very good today.",
+    "Julia: A cas juice, then. How much is everything?",
+    "Doña Rosa: That's four thousand colones. You pay at the end, no rush.",
+    "Julia: Thank you very much! — Doña Rosa: You're very welcome!",
+    "Fun fact: in Costa Rica, a “soda” is not a soft drink: it is a small, simple restaurant with home-style food. And many people answer “thank you” with “con mucho gusto” (with pleasure)."
+   ],
+   "paragraphs_de": [
+    "Doña Rosa: Hallo! Kommen Sie rein. Was darf es sein?",
+    "Julia: Guten Tag. Ich habe eine Frage: Was ist ein Casado?",
+    "Doña Rosa: Das ist ein typisches Gericht aus Costa Rica. Dazu gehören Reis, Bohnen, reife Kochbanane und Salat.",
+    "Julia: Und ist Fleisch dabei?",
+    "Doña Rosa: Sie wählen aus: Hähnchen, Fleisch, Fisch oder Ei.",
+    "Julia: Mit Ei, bitte. Ist das Gericht groß?",
+    "Doña Rosa: Ja, es ist sehr groß! Und zu trinken?",
+    "Julia: Welche Säfte gibt es?",
+    "Doña Rosa: Es gibt Ananas, Brombeere und Cas. Der Cas-Saft ist heute sehr lecker.",
+    "Julia: Dann einen Cas-Saft. Wie viel macht alles zusammen?",
+    "Doña Rosa: Das sind viertausend Colones. Sie zahlen am Ende, ganz in Ruhe.",
+    "Julia: Vielen Dank! — Doña Rosa: Sehr gern!",
+    "Wissenswertes: In Costa Rica ist eine „soda“ kein Erfrischungsgetränk, sondern ein kleines, einfaches Lokal mit Hausmannskost. Und viele antworten auf „danke“ mit „con mucho gusto“ (sehr gern)."
+   ],
+   "glossary": [
+    {
+     "w": "¿qué le sirvo?",
+     "en": "what can I get you?",
+     "de": "was darf ich Ihnen bringen?"
+    },
+    {
+     "w": "llevar",
+     "en": "here: to contain, to come with",
+     "de": "hier: enthalten"
+    },
+    {
+     "w": "el plato",
+     "en": "dish; plate",
+     "de": "das Gericht; der Teller"
+    },
+    {
+     "w": "los frijoles",
+     "en": "beans",
+     "de": "die Bohnen"
+    },
+    {
+     "w": "el plátano maduro",
+     "en": "ripe plantain",
+     "de": "die reife Kochbanane"
+    },
+    {
+     "w": "escoger",
+     "en": "to choose",
+     "de": "auswählen"
+    },
+    {
+     "w": "para tomar",
+     "en": "to drink",
+     "de": "zu trinken"
+    },
+    {
+     "w": "el cas",
+     "en": "a sour Costa Rican fruit, a relative of guava",
+     "de": "der Cas (saure Frucht, mit der Guave verwandt)"
+    }
+   ],
+   "grammar": "Ser or estar? Use ser to say what something is or what it is usually like: “Es un plato típico”, “Es muy grande”. Use estar for how something is right now, for example how it tastes today: “El de cas está muy rico hoy”.",
+   "grammar_de": "Ser oder estar? Mit ser sagt man, was etwas ist oder wie es normalerweise ist: „Es un plato típico“, „Es muy grande“. Mit estar beschreibt man, wie etwas gerade ist, zum Beispiel wie es heute schmeckt: „El de cas está muy rico hoy“.",
+   "questions": [
+    "¿Qué lleva el casado?",
+    "¿Por qué Julia toma jugo de cas?",
+    "¿Y tú? ¿Cuál es un plato típico de tu ciudad y qué lleva?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Día a día",
+   "title": "El aguinaldo: el dinero extra que México espera en diciembre",
+   "dek": "Qué dice la ley sobre el pago de fin de año, a quién le toca y por qué también importa en el trabajo del hogar.",
+   "tags": [
+    "México",
+    "trabajo y dinero",
+    "es importante que + subjuntivo"
+   ],
+   "paragraphs": [
+    "En México, diciembre huele a ponche y suena a fiesta, pero para millones de personas también trae una palabra muy esperada: el aguinaldo. Es un pago extra que la ley obliga a dar una vez al año. No es un regalo ni un favor de la jefa o del jefe: es un derecho.",
+    "La Ley Federal del Trabajo dice que el aguinaldo debe ser, como mínimo, el salario de quince días, y que hay que pagarlo antes del 20 de diciembre. Algunas empresas dan más, pero no pueden dar menos. Además, se paga con dinero: no vale cambiarlo por vales ni por una canasta con comida.",
+    "¿Y si alguien empezó a trabajar en septiembre? También le toca, pero solo la parte proporcional al tiempo que trabajó. Lo mismo pasa si una persona deja el trabajo antes de diciembre. Los contratos temporales cuentan igual. En cambio, quien trabaja por cuenta propia normalmente no lo recibe, porque no tiene patrón. Lo importante es la relación de trabajo: si hay un jefe, un horario y órdenes, la persona puede tener derecho aunque nunca haya firmado un papel.",
+    "El aguinaldo también es un tema de igualdad. Las trabajadoras del hogar, que limpian, cocinan y cuidan en casas ajenas, tienen el mismo derecho. Muchas veces no hay un contrato escrito, así que es importante que ellas y las familias que las emplean conozcan la regla. Si el dinero no llega, la trabajadora puede pedir ayuda gratuita a la Procuraduría Federal de la Defensa del Trabajo, y tiene un año para reclamar.",
+    "¿En qué se gasta? Hay quien compra regalos o prepara la cena de Navidad, hay quien paga deudas y hay quien guarda algo para enero, un mes tan difícil para la cartera que se conoce como «la cuesta de enero». Es posible que la mejor idea sea hacer un plan antes de ir de compras. Por ejemplo: primero las deudas, después los regalos y, si sobra algo, un pequeño ahorro. Y tampoco está mal usar una parte para darse un gusto.",
+    "Dato curioso: en otros países el pago extra tiene otras formas y otros nombres. En Argentina también se dice aguinaldo, pero llega en dos partes, una a mitad de año y otra en diciembre. En Colombia se llama «prima» y también se paga en dos partes."
+   ],
+   "paragraphs_en": [
+    "In Mexico, December smells of fruit punch and sounds like parties, but for millions of people it also brings a long-awaited word: the aguinaldo. It is an extra payment that the law requires once a year. It is not a present or a favour from the boss: it is a right.",
+    "The Federal Labour Law says the aguinaldo must be at least fifteen days’ wages, and that it has to be paid before 20 December. Some companies give more, but they may not give less. It is also paid in money: swapping it for vouchers or a food hamper does not count.",
+    "And what if someone started work in September? They get it too, but only the share that matches the time worked. The same applies if a person leaves the job before December. Temporary contracts count as well. Self-employed people, on the other hand, usually do not receive it, because they have no employer. What matters is the working relationship: if there is a boss, set hours and instructions, the person may be entitled even if they never signed anything.",
+    "The aguinaldo is also a question of equality. Domestic workers, who clean, cook and care for people in other people’s homes, have the same right. Often there is no written contract, so it is important that they and the families who employ them know the rule. If the money does not arrive, the worker can get free help from the Federal Labour Defence Office, and she has one year to make a claim.",
+    "What is it spent on? Some people buy presents or prepare Christmas dinner, some pay off debts, and some put a bit aside for January, a month so hard on the wallet that it is known as “la cuesta de enero” (the January slope). It may be that the best idea is to make a plan before going shopping. For example: debts first, then presents and, if anything is left, some savings. And there is nothing wrong with using part of it to treat yourself either.",
+    "Fun fact: in other countries the extra payment takes other forms and has other names. In Argentina it is also called aguinaldo, but it arrives in two parts, one in the middle of the year and one in December. In Colombia it is called “prima” and is also paid in two parts."
+   ],
+   "paragraphs_de": [
+    "In Mexiko riecht der Dezember nach Fruchtpunsch und klingt nach Feiern, doch für Millionen Menschen bringt er auch ein lang erwartetes Wort mit sich: den aguinaldo. Das ist eine Sonderzahlung, die laut Gesetz einmal im Jahr fällig ist. Sie ist weder ein Geschenk noch ein Gefallen von der Chefin oder dem Chef, sondern ein Recht.",
+    "Das Bundesarbeitsgesetz sagt, dass der aguinaldo mindestens den Lohn von fünfzehn Tagen betragen und vor dem 20. Dezember gezahlt werden muss. Manche Firmen geben mehr, weniger ist aber nicht erlaubt. Außerdem wird er in Geld gezahlt: Gutscheine oder ein Korb mit Lebensmitteln zählen nicht als Ersatz.",
+    "Und wenn jemand erst im September angefangen hat? Auch diese Person bekommt ihn, aber nur anteilig für die gearbeitete Zeit. Dasselbe gilt, wenn jemand vor Dezember die Stelle verlässt. Befristete Verträge zählen genauso. Selbstständige bekommen ihn dagegen normalerweise nicht, weil sie keinen Arbeitgeber haben. Entscheidend ist das Arbeitsverhältnis: Gibt es einen Chef, feste Arbeitszeiten und Anweisungen, kann die Person Anspruch haben, auch wenn sie nie etwas unterschrieben hat.",
+    "Der aguinaldo ist auch eine Frage der Gleichberechtigung. Hausangestellte, die in fremden Wohnungen putzen, kochen und sich um Menschen kümmern, haben denselben Anspruch. Oft gibt es keinen schriftlichen Vertrag, deshalb ist es wichtig, dass sie und die Familien, die sie beschäftigen, die Regel kennen. Bleibt das Geld aus, kann die Angestellte kostenlose Hilfe bei der staatlichen Arbeitsrechtsstelle (Procuraduría Federal de la Defensa del Trabajo) bekommen, und sie hat ein Jahr Zeit, den Anspruch geltend zu machen.",
+    "Wofür wird er ausgegeben? Manche kaufen Geschenke oder bereiten das Weihnachtsessen vor, manche bezahlen Schulden und manche legen etwas für den Januar zurück – ein Monat, der für den Geldbeutel so schwer ist, dass man ihn „la cuesta de enero“ (den Januar-Anstieg) nennt. Vielleicht ist es am besten, vor dem Einkaufen einen Plan zu machen. Zum Beispiel: zuerst die Schulden, dann die Geschenke und, falls etwas übrig bleibt, ein kleines Polster. Und es ist auch nichts dabei, sich von einem Teil selbst etwas zu gönnen.",
+    "Wissenswertes: In anderen Ländern hat die Sonderzahlung andere Formen und Namen. In Argentinien heißt sie auch aguinaldo, kommt aber in zwei Teilen, einer zur Jahresmitte und einer im Dezember. In Kolumbien heißt sie „prima“ und wird ebenfalls in zwei Teilen gezahlt."
+   ],
+   "glossary": [
+    {
+     "w": "el aguinaldo",
+     "en": "year-end bonus required by law",
+     "de": "das gesetzliche Weihnachtsgeld"
+    },
+    {
+     "w": "el derecho",
+     "en": "right",
+     "de": "das Recht; der Anspruch"
+    },
+    {
+     "w": "el salario",
+     "en": "wage, salary",
+     "de": "der Lohn, das Gehalt"
+    },
+    {
+     "w": "los vales",
+     "en": "vouchers",
+     "de": "die Gutscheine"
+    },
+    {
+     "w": "le toca",
+     "en": "he/she gets it, it is due to him/her",
+     "de": "es steht ihm/ihr zu"
+    },
+    {
+     "w": "por cuenta propia",
+     "en": "self-employed",
+     "de": "selbstständig"
+    },
+    {
+     "w": "el patrón",
+     "en": "employer",
+     "de": "der Arbeitgeber"
+    },
+    {
+     "w": "la trabajadora del hogar",
+     "en": "domestic worker (woman)",
+     "de": "die Hausangestellte"
+    },
+    {
+     "w": "ajeno, ajena",
+     "en": "belonging to someone else",
+     "de": "fremd, anderen gehörend"
+    },
+    {
+     "w": "reclamar",
+     "en": "to claim, to demand",
+     "de": "einfordern, reklamieren"
+    },
+    {
+     "w": "la cuesta de enero",
+     "en": "the tight month after the holidays",
+     "de": "die knappe Zeit im Januar"
+    }
+   ],
+   "grammar": "Es + adjective + que + subjunctive (B1). Expressions that judge or weigh something, such as es importante que or es posible que, take the subjunctive when a specific subject follows: “es importante que ellas … conozcan la regla” (conocer → conozcan), “es posible que la mejor idea sea hacer un plan” (ser → sea). Without a subject, use the infinitive: “es importante conocer la regla”.",
+   "grammar_de": "Es + Adjektiv + que + Subjuntivo (B1). Ausdrücke, die etwas bewerten oder einschätzen, wie es importante que oder es posible que, verlangen den Subjuntivo, wenn ein bestimmtes Subjekt folgt: „es importante que ellas … conozcan la regla“ (conocer → conozcan), „es posible que la mejor idea sea hacer un plan“ (ser → sea). Ohne Subjekt steht der Infinitiv: „es importante conocer la regla“.",
+   "questions": [
+    "¿Cuánto es el aguinaldo mínimo en México y cuándo se paga?",
+    "¿Por qué es importante este derecho para las trabajadoras del hogar?",
+    "¿Y tú? ¿Hay un pago extra donde vives? ¿En qué te gusta gastar un dinero extra?"
+   ],
+   "sources": [
+    {
+     "title": "PROFEDET: Preguntas frecuentes sobre el aguinaldo",
+     "url": "https://www.gob.mx/cms/uploads/attachment/file/874276/PROFEDET_Preguntas_Frecuentes_Aguinaldo_2023.pdf",
+     "license": "link only"
+    },
+    {
+     "title": "Justia México: Aguinaldo, cálculo y fecha límite de pago",
+     "url": "https://mexico.justia.com/derecho-laboral/aguinaldo-calculo-y-fecha-limite-segun-la-ley-federal-del-trabajo/",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
