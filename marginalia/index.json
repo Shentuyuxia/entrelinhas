@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:43:27+00:00",
+ "updated": "2026-12-16T18:54:32+00:00",
  "days": [
   {
    "date": "2026-12-16",
@@ -34,6 +34,14 @@
      "title": "El aguinaldo: el dinero extra que México espera en diciembre",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "A feira livre e a hora da xepa",
+     "kind": "feature",
+     "level": "A1",
      "hour": null
     }
    ]

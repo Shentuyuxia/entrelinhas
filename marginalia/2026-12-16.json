@@ -459,6 +459,124 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "feature",
+   "section": "Cultura",
+   "title": "A feira livre e a hora da xepa",
+   "dek": "Um mercado na rua, com bananas, pastel quentinho e preços baixos no final.",
+   "tags": [
+    "feira livre",
+    "São Paulo",
+    "comida",
+    "números"
+   ],
+   "paragraphs": [
+    "Hoje é quarta-feira. Mas a feira também é um mercado na rua! O nome completo é feira livre.",
+    "A cidade de São Paulo tem 975 feiras livres. A feira tradicional é das oito da manhã às duas da tarde. Nas barracas, tem bananas amarelas e tomates vermelhos.",
+    "A primeira feira oficial da cidade é de 1914, com só 26 feirantes. Hoje são mais de 12 mil!",
+    "— Bom dia! Quanto custa a dúzia de bananas? — Dez reais. — E meia dúzia? — Cinco reais. E a simpatia é grátis!",
+    "Na feira, muita gente come um pastel quentinho, de queijo ou de carne. Para beber, tem caldo de cana: é verde, frio e muito doce.",
+    "No final, chega a hora da xepa. Os feirantes querem vender tudo, e os preços são mais baixos. A banana está um pouco feia? Não tem problema: o bolo de banana fica lindo!"
+   ],
+   "paragraphs_en": [
+    "Today is Wednesday (quarta-feira). But a feira is also a market in the street! Its full name is feira livre.",
+    "The city of São Paulo has 975 street markets. The traditional market runs from eight in the morning to two in the afternoon. On the stalls there are yellow bananas and red tomatoes.",
+    "The city's first official market dates from 1914, with only 26 stallholders. Today there are more than 12 thousand!",
+    "— Good morning! How much is a dozen bananas? — Ten reais. — And half a dozen? — Five reais. And the friendliness is free!",
+    "At the market, lots of people eat a nice hot pastel, with cheese or meat. To drink, there is sugarcane juice: it is green, cold and very sweet.",
+    "At the end comes the hora da xepa. The stallholders want to sell everything, and the prices are lower. Is the banana a bit ugly? No problem: the banana cake turns out beautiful!"
+   ],
+   "paragraphs_zh": [
+    "今天是星期三（quarta-feira）。不过，feira 也是街上的集市！它的全名是 feira livre（露天集市）。",
+    "圣保罗市有975个露天集市。传统集市从早上八点开到下午两点。摊位上有黄色的香蕉和红色的番茄。",
+    "这座城市第一个官方集市始于1914年，只有26个摊贩。今天有一万两千多个！",
+    "——早上好！一打香蕉多少钱？——十雷亚尔。——那半打呢？——五雷亚尔。热情免费！",
+    "在集市上，很多人吃一个热乎乎的炸馅饼，奶酪馅或肉馅的。喝的有甘蔗汁：绿绿的、凉凉的、非常甜。",
+    "最后，“xepa 时间”（收摊甩卖）到了。摊贩们想把东西全卖掉，价格更低。香蕉有点丑？没关系：做出来的香蕉蛋糕很漂亮！"
+   ],
+   "paragraphs_de": [
+    "Heute ist Mittwoch (quarta-feira). Aber eine feira ist auch ein Markt auf der Straße! Der volle Name ist feira livre.",
+    "Die Stadt São Paulo hat 975 Straßenmärkte. Der traditionelle Markt geht von acht Uhr morgens bis zwei Uhr nachmittags. An den Ständen gibt es gelbe Bananen und rote Tomaten.",
+    "Der erste offizielle Markt der Stadt ist von 1914, mit nur 26 Markthändlern. Heute sind es mehr als 12.000!",
+    "— Guten Morgen! Was kostet das Dutzend Bananen? — Zehn Reais. — Und ein halbes Dutzend? — Fünf Reais. Und die Freundlichkeit ist gratis!",
+    "Auf dem Markt essen viele Leute einen schön heißen Pastel, mit Käse oder mit Fleisch. Zu trinken gibt es Zuckerrohrsaft: Er ist grün, kalt und sehr süß.",
+    "Am Ende kommt die hora da xepa. Die Händler wollen alles verkaufen, und die Preise sind niedriger. Ist die Banane ein bisschen hässlich? Kein Problem: Der Bananenkuchen wird wunderschön!"
+   ],
+   "glossary": [
+    {
+     "w": "a feira livre",
+     "en": "open-air street market",
+     "zh": "露天集市",
+     "de": "der Wochenmarkt, Straßenmarkt",
+     "pt": "um mercado na rua, com frutas, verduras e comida"
+    },
+    {
+     "w": "a barraca",
+     "en": "market stall (also: tent)",
+     "zh": "摊位；帐篷",
+     "de": "der Marktstand (auch: das Zelt)",
+     "pt": "a mesa com teto onde o feirante vende as frutas"
+    },
+    {
+     "w": "o / a feirante",
+     "en": "stallholder, market vendor",
+     "zh": "集市摊贩",
+     "de": "der Markthändler / die Markthändlerin",
+     "pt": "a pessoa que vende na feira"
+    },
+    {
+     "w": "meia dúzia",
+     "en": "half a dozen, six — meia dúzia de bananas",
+     "zh": "半打，六个",
+     "de": "ein halbes Dutzend, sechs Stück",
+     "pt": "seis: 1, 2, 3, 4, 5, 6"
+    },
+    {
+     "w": "o pastel",
+     "en": "thin, crispy fried pastry with a filling",
+     "zh": "巴西炸馅饼",
+     "de": "frittierte, gefüllte Teigtasche",
+     "pt": "uma massa frita com queijo ou carne dentro"
+    },
+    {
+     "w": "o caldo de cana",
+     "en": "sugarcane juice",
+     "zh": "甘蔗汁",
+     "de": "der Zuckerrohrsaft",
+     "pt": "um suco muito doce, de cana-de-açúcar"
+    },
+    {
+     "w": "a hora da xepa",
+     "en": "the last part of the market, when prices drop — a xepa = the leftover goods",
+     "zh": "集市收摊前的降价时段（a xepa 剩货）",
+     "de": "die letzte Marktzeit mit günstigen Preisen (a xepa = die Restware)",
+     "pt": "o final da feira, quando tudo é mais barato"
+    }
+   ],
+   "grammar": "Uma dúzia is 12 and meia dúzia is 6. Both need de before the noun, and the noun is plural: uma dúzia de bananas, meia dúzia de ovos. Brazilians also say meia for the digit 6 in phone numbers: 3-6-2 = três, meia, dois.",
+   "grammar_zh": "Uma dúzia 是12个，meia dúzia 是6个。后面都要加 de，名词用复数：uma dúzia de bananas（一打香蕉），meia dúzia de ovos（半打鸡蛋）。巴西人念电话号码时，数字6也说 meia：3-6-2 = três, meia, dois。",
+   "grammar_de": "Uma dúzia ist 12 und meia dúzia ist 6. Nach beiden steht de, und das Substantiv steht im Plural: uma dúzia de bananas (ein Dutzend Bananen), meia dúzia de ovos (sechs Eier). Bei Telefonnummern sagt man in Brasilien für die Ziffer 6 auch meia: 3-6-2 = três, meia, dois.",
+   "grammar_pt": "Uma dúzia é 12 e meia dúzia é 6. Depois, use de + substantivo no plural: uma dúzia de bananas, meia dúzia de ovos. No telefone, o número 6 também é meia: 3-6-2 = três, meia, dois.",
+   "questions": [
+    "A que horas começa a feira tradicional em São Paulo?",
+    "Quanto custa meia dúzia de bananas no texto?",
+    "E você? O que você quer comprar na feira: frutas, flores ou um pastel?"
+   ],
+   "sources": [
+    {
+     "title": "Prefeitura de São Paulo — Feiras Livres",
+     "url": "https://prefeitura.sp.gov.br/web/sesana/w/feiras-livres-sp",
+     "license": "link only"
+    },
+    {
+     "title": "Gazeta de S.Paulo — São Paulo tem feira de rua centenária",
+     "url": "https://www.gazetasp.com.br/estilo-de-vida/entenda-como-surgiu-as-feiras-livres-desde-o-surgimento-ate-os-dias/",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
