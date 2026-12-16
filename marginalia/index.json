@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:54:32+00:00",
+ "updated": "2026-12-16T20:25:12+00:00",
  "days": [
   {
    "date": "2026-12-16",
@@ -42,6 +42,14 @@
      "title": "A feira livre e a hora da xepa",
      "kind": "feature",
      "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 5,
+     "lang": "pt",
+     "title": "As Três Marias",
+     "kind": "essay",
+     "level": "B1",
      "hour": null
     }
    ]
