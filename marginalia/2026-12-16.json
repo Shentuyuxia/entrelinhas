@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-16",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "B1",
+   "kind": "feature",
+   "section": "World & Food",
+   "title": "Las Posadas: nine nights of knocking on doors in Mexico",
+   "dek": "Before Christmas, Mexican neighbours sing for a place to stay, and end up with hot punch and a piñata.",
+   "paragraphs": [
+    "In many Mexican neighbourhoods, the days before Christmas begin with a knock on a door. From 16 to 24 December, people celebrate Las Posadas. “Posada” is the Spanish word for lodging, a place to stay. For nine evenings, neighbours act out the story of Mary and Joseph, who are looking for a room in Bethlehem. The number nine is often linked to the nine months of Mary's pregnancy.",
+    "The evening starts with a small procession. Sometimes two people dress up as Mary and Joseph; sometimes the group carries figures of them. Someone at the front may hold a candle inside a paper shade. At a house, the visitors sing and ask for shelter. The people inside must answer in song, and they say that there is no room. The group has to move on and try again.",
+    "At the last house, everything changes. The hosts recognise Mary and Joseph, open the door and let everyone in. The guests may kneel beside a nativity scene and pray together. After that, the party can begin.",
+    "You shouldn't arrive with a full stomach. Depending on the region, there may be tamales, sweet fritters called buñuelos, or a warm corn drink called atole. Children often get little bags of sweets. There is also ponche, a hot fruit punch made with cinnamon, brown cane sugar and tejocotes, which look like tiny apples. Some adults add a little rum, so you should check which pot is for the children.",
+    "Then comes the piñata. A traditional one is a star with seven points, which stand for the seven deadly sins. Its bright colours show how attractive temptation can be. A player must wear a blindfold and hit the star with a stick. The blindfold means faith, and breaking the piñata means winning against temptation. When it finally breaks, everybody rushes to pick up the treats.",
+    "The custom is more than 400 years old. It is closely connected with the monastery of Acolman, near Mexico City, where in the 1580s the Pope allowed special Christmas masses. Spanish missionaries used these celebrations to teach their religion, at a time of year when the Aztecs already held a great festival. Today, many posadas are simply a good reason to see your neighbours. And nobody should be left outside in the cold."
+   ],
+   "paragraphs_zh": [
+    "在墨西哥的许多街区，圣诞节前的日子是从一阵敲门声开始的。12月16日到24日，人们庆祝“波萨达斯节”（Las Posadas）。“posada”在西班牙语里是“住处、落脚处”的意思。连续九个晚上，邻居们扮演玛利亚和约瑟在伯利恒寻找住处的故事。人们常把“九”这个数字同玛利亚怀胎九个月联系起来。",
+    "晚上先是一支小小的游行队伍。有时由两个人扮成玛利亚和约瑟，有时大家抬着他们的塑像。走在最前面的人可能会举着一支罩着纸灯罩的蜡烛。来到一户人家门前，访客们唱歌请求借宿。屋里的人必须用歌声回答，说没有房间了。队伍只好继续往前走，再试一次。",
+    "到了最后一户人家，一切都变了。主人认出了玛利亚和约瑟，打开门，让所有人进去。客人们可能会跪在耶稣降生场景旁一起祈祷。之后，聚会就可以开始了。",
+    "你可别吃得饱饱的才来。各地吃的不一样，可能有塔马利（玉米粽）、叫做 buñuelos 的甜炸饼，或者一种叫 atole 的热玉米饮品。孩子们常常会得到一小袋糖果。还有 ponche——一种热水果潘趣酒，用肉桂、红蔗糖和样子像迷你苹果的墨西哥山楂（tejocote）煮成。有些大人会加一点朗姆酒，所以你应该看清楚哪一锅是给孩子的。",
+    "接下来是皮纳塔（piñata）。传统的皮纳塔是一颗七角星，七个角代表七宗罪。鲜艳的颜色表示诱惑可以多么迷人。打的人必须蒙上眼睛，用棍子敲这颗星。蒙眼布象征信仰，打破皮纳塔象征战胜诱惑。当它终于破开时，大家一拥而上去捡里面的好东西。",
+    "这个习俗已经有400多年的历史了。它和墨西哥城附近的阿科尔曼（Acolman）修道院关系密切：16世纪80年代，教皇准许那里举行特别的圣诞弥撒。西班牙传教士利用这些庆祝活动传教，而每年这个时节，阿兹特克人本来就有一个盛大的节日。如今，很多波萨达聚会就是大家和邻居见见面的好理由。而且，谁都不应该被留在外面挨冻。"
+   ],
+   "glossary": [
+    {
+     "w": "lodging",
+     "en": "a place where you can stay for a short time",
+     "zh": "住处；借宿"
+    },
+    {
+     "w": "procession",
+     "en": "a line of people walking together as part of a ceremony",
+     "zh": "游行队伍"
+    },
+    {
+     "w": "shelter",
+     "en": "a safe place that protects you from cold or bad weather",
+     "zh": "栖身之处；庇护"
+    },
+    {
+     "w": "nativity scene",
+     "en": "small figures that show the birth of Jesus",
+     "zh": "耶稣降生场景"
+    },
+    {
+     "w": "kneel",
+     "en": "to put one or both knees on the ground",
+     "zh": "跪下"
+    },
+    {
+     "w": "cinnamon",
+     "en": "a sweet brown spice from the bark of a tree",
+     "zh": "肉桂"
+    },
+    {
+     "w": "punch",
+     "en": "a drink made of fruit, spices and water or juice, sometimes with alcohol",
+     "zh": "潘趣酒；果汁饮品"
+    },
+    {
+     "w": "blindfold",
+     "en": "a piece of cloth that covers your eyes so you cannot see",
+     "zh": "蒙眼布"
+    },
+    {
+     "w": "temptation",
+     "en": "a strong wish to do something that you should not do",
+     "zh": "诱惑"
+    },
+    {
+     "w": "monastery",
+     "en": "a building where monks live and pray",
+     "zh": "修道院"
+    }
+   ],
+   "grammar": "We use modal verbs for rules and advice, followed by the verb without “to” (have to keeps its “to”). Must and have to mean that something is necessary: “A player must wear a blindfold” and “The group has to move on.” Should and shouldn't give advice: “You shouldn't arrive with a full stomach.”",
+   "grammar_zh": "情态动词用来表达规则和建议，后面接动词原形（have to 保留 to）。must 和 have to 表示“必须、不得不”，例如 “A player must wear a blindfold” 和 “The group has to move on”。should / shouldn't 用来提建议，相当于中文的“应该 / 不应该”，例如 “You shouldn't arrive with a full stomach”。注意：第三人称单数时 must 和 should 不加 -s，而 have to 要变成 has to。",
+   "questions": [
+    "Why does the group have to try more than one house?",
+    "What must the player do before hitting the piñata?",
+    "And you? What should a guest eat or do at a celebration where you come from?"
+   ],
+   "sources": [
+    {
+     "title": "Las Posadas — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Las_Posadas",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Primer: why do Mexicans celebrate posadas? — Mexico News Daily",
+     "url": "https://mexiconewsdaily.com/culture/primer-why-do-mexicans-celebrate-posadas",
+     "license": "link only"
+    }
+   ]
+  }
+ ]
+}
