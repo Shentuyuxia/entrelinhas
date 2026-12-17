@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-16T20:25:12+00:00",
+ "updated": "2026-12-17T05:22:26+00:00",
  "days": [
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "i": 0,
+     "lang": "en",
+     "title": "Nobody is saved alone",
+     "kind": "essay",
+     "level": "C2",
+     "hour": null
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "items": [

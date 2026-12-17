@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-17",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "C2",
+   "kind": "essay",
+   "section": "Books & Ideas",
+   "title": "Nobody is saved alone",
+   "dek": "Naomi Klein and Astra Taylor argue that the powerful are no longer planning for a shared future, only for an exit. In Dissent, Paige Oamek turns the same question on the rest of us.",
+   "tags": [
+    "books & ideas",
+    "Dissent",
+    "Klein & Taylor",
+    "'be it X or Y' subjunctive"
+   ],
+   "paragraphs": [
+    "Albania's westernmost island, Sazan, is a former military base and a designated wildlife reserve. In December 2024 the government in Tirana gave preliminary approval to a scheme backed by Jared Kushner and Ivanka Trump that would add some eight hundred guest rooms, along with villas, a golf course and a water park. Paige Oamek opens her review of End Times Fascism, the new book by Naomi Klein and Astra Taylor, with this island, and the choice is shrewd. A luxury resort is not a fallout shelter, yet both rest on the same wager: that with enough money one can step outside the common lot.",
+    "The book gives that wager a political name. In 2007, in The Shock Doctrine, Klein described elites who seized on disasters to push through privatisations that voters would otherwise have refused. The new argument, as Oamek reports it, is bleaker: today's elites no longer treat catastrophe as an interruption to be exploited but as the normal state of affairs, and they help to bring it about. Reviewing the book for Red Pepper this month, Darcy White draws out the contrast with the fascism of the last century, which promised a golden age once the killing was done. Its successor, on this account, offers no such future, only a struggle over who gets to survive.",
+    "Three groups meet under this banner: believers awaiting the biblical end of days, technologists convinced that their fortunes will shield them from the machines they sell, and ethnonationalists who want the nation sealed and purified. What they share is less a doctrine than a floor plan. The bunker, in Klein and Taylor's hands, may be an actual shelter, a private island or an entire wealthy state, be it guarded by a blast door or by a border regime. Oamek sharpens the point about migration: those who move their mansions, companies and capital across frontiers at will are often the same people who demand walls against everyone else. The right to leave has not been abolished; it has been made into a luxury good.",
+    "It would be comforting to assume that such fatalism belongs only to cranks and billionaires. A Pew survey of more than ten thousand American adults, conducted in April 2022, found that 39 per cent believed humanity was living in the end times, a figure that rose to 68 per cent among Black respondents. That finding should not be read as a measure of reaction: a sense of ending can as easily spring from long experience of being abandoned as from a wish to abandon others. The book's central case study suggests as much. In Boxtown, a neighbourhood of Memphis already burdened by industrial pollution, Elon Musk's company xAI has built its Colossus supercomputer. One person's ark, it turns out, needs somebody else's air.",
+    "The most uncomfortable pages of the review look closer to home. Oamek argues that campaigns fought in the name of conservation or neighbourhood character can harden into a bunker mentality of their own, and points to San Francisco, where neighbourhoods vocal about the environment have also been among the most resistant to new housing, with working-class residents and people of colour priced out as a result. The tone is gentler, though still wary, on homesteading and home-schooling co-operatives, recognising that some parents are simply worn out by institutions that have failed their children. The worry is the reflex beneath them: to secure the future of one's own and leave the rest to fend for themselves.",
+    "What, then, is the alternative to leaving? Klein and Taylor call for a neighbourly uprising, and find traces of it in the way Minneapolis residents answered the Trump administration's Operation Metro Surge, and in the army of volunteers behind Zohran Mamdani. They also count nearly fifty data-centre projects, worth more than 150 billion dollars, that local activists delayed or halted in 2025. Neither reviewer is wholly reassured. White admires the book but finds its hope a little desperate, and wishes it had said more about the international agreements its remedies would require; Oamek notes that building unions, whose members stand to gain from the construction work, may act as a brake on big developments or as their most useful ally.",
+    "These reservations do not sink the argument; they show where it has to be tested. Devotion to a place can be the beginning of solidarity, but it can just as readily become a reason to lock the gate, and nothing in the feeling itself tells us which it will be. The difference lies in whether the newcomer, the tenant and the asylum seeker are counted among those worth staying for. Oamek ends by remarking that a bunker is not so very different from a tomb. One might add that a neighbourhood differs from both in a single respect: people can still come in."
+   ],
+   "glossary": [
+    {
+     "w": "the common lot",
+     "en": "the fate or conditions that everyone shares",
+     "zh": "众人共同的命运"
+    },
+    {
+     "w": "wager",
+     "en": "a bet; here, a risky assumption on which one acts",
+     "zh": "赌注；押注"
+    },
+    {
+     "w": "to seize on",
+     "en": "to take eager advantage of an event or opportunity",
+     "zh": "抓住（机会）加以利用"
+    },
+    {
+     "w": "to push through",
+     "en": "to get a measure accepted quickly despite opposition",
+     "zh": "强行推动通过"
+    },
+    {
+     "w": "blast door",
+     "en": "a heavy reinforced door built to withstand an explosion",
+     "zh": "防爆门"
+    },
+    {
+     "w": "fatalism",
+     "en": "the belief that events are fixed in advance and cannot be changed",
+     "zh": "宿命论"
+    },
+    {
+     "w": "crank",
+     "en": "a person with eccentric or obsessive ideas",
+     "zh": "怪人；偏执狂"
+    },
+    {
+     "w": "reaction (politics)",
+     "en": "hostility to social progress; the forces that resist it",
+     "zh": "（政治上的）反动"
+    },
+    {
+     "w": "to harden into",
+     "en": "to become gradually more rigid until it turns into something else",
+     "zh": "逐渐固化为"
+    },
+    {
+     "w": "to price out",
+     "en": "to make a place too expensive for certain people to stay in",
+     "zh": "因价格过高而将……排挤出去"
+    },
+    {
+     "w": "homesteading",
+     "en": "living self-sufficiently on one's own land, growing one's own food",
+     "zh": "自给自足的田园生活"
+    },
+    {
+     "w": "to fend for oneself",
+     "en": "to look after oneself without help from others",
+     "zh": "自谋生路；自己照顾自己"
+    }
+   ],
+   "grammar": "Paragraph three contains the phrase 'be it guarded by a blast door or by a border regime'. This is a fossilised present subjunctive with inversion: 'be it X or Y' means 'whether it is X or Y' and signals that the choice makes no difference to the main claim. The plural is 'be they X or Y', and the whole phrase is set off by commas. It is formal and works best with two or three sharply contrasting options.",
+   "grammar_zh": "第三段有 'be it guarded by a blast door or by a border regime'。这是保留下来的虚拟语气现在式加倒装：'be it X or Y' 等于 'whether it is X or Y'（无论是X还是Y），表示选哪一个都不影响主要论点。复数形式是 'be they X or Y'，整个短语通常用逗号隔开。它语体正式，最适合列举两三个对比鲜明的选项。",
+   "questions": [
+    "How does the new book's account of crisis differ from the one Klein gave in The Shock Doctrine, and why does the difference matter politically?",
+    "Is it fair to describe resistance to new housing and billionaires' shelters with the same metaphor, or does the comparison blur differences of power?",
+    "What would have to be true for attachment to a place to produce solidarity with newcomers rather than exclusion?"
+   ],
+   "sources": [
+    {
+     "title": "Paige Oamek, \"Exit Strategy\" (Dissent, Fall 2026)",
+     "url": "https://dissentmagazine.org/article/end-times-fascism-book-review/",
+     "license": "link only"
+    },
+    {
+     "title": "Darcy White, \"End Times Fascism – review\" (Red Pepper, 1 December 2026)",
+     "url": "https://www.redpepper.org.uk/culture-media/books/end-times-fascism-review/",
+     "license": "link only"
+    },
+    {
+     "title": "Pew Research Center, \"About four-in-ten U.S. adults believe humanity is 'living in the end times'\" (8 December 2022)",
+     "url": "https://www.pewresearch.org/short-reads/2022/12/08/about-four-in-ten-u-s-adults-believe-humanity-is-living-in-the-end-times",
+     "license": "link only"
+    }
+   ]
+  }
+ ]
+}
