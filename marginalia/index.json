@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:49:11+00:00",
+ "updated": "2026-12-17T18:53:40+00:00",
  "days": [
   {
    "date": "2026-12-17",
@@ -34,6 +34,14 @@
      "title": "La marea verde: la historia de un pañuelo",
      "kind": "feature",
      "level": "B2",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "WhatsApp: qual é o prato de vocês?",
+     "kind": "brief",
+     "level": "A1",
      "hour": null
     }
    ]

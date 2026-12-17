@@ -448,6 +448,115 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "brief",
+   "section": "Textinho",
+   "title": "WhatsApp: qual é o prato de vocês?",
+   "dek": "Sábado é a festa do amigo secreto. No grupo da rua, todo mundo fala de comida… e alguém ri do arroz da Dona Rosa!",
+   "paragraphs": [
+    "GRUPO “Festa da nossa rua” 🎄",
+    "Seu João (18:02): Gente, qual é o prato de vocês para sábado?",
+    "Ana (18:03): O meu é pão de queijo!",
+    "Dona Rosa (18:04): O meu é arroz com passas. A festa é às seis ou às oito?",
+    "Seu João (18:05): A troca é às seis. O jantar é às oito.",
+    "Ana (18:06): kkkkkkkk",
+    "Dona Rosa (18:07): Ana?! O meu arroz é engraçado?",
+    "Ana (18:08): Não, desculpa! É o Tito no meu celular. 🐱"
+   ],
+   "paragraphs_en": [
+    "GROUP “Our street's party” 🎄",
+    "Seu João (18:02): Hey everyone, what's your dish for Saturday?",
+    "Ana (18:03): Mine is pão de queijo (cheese bread)!",
+    "Dona Rosa (18:04): Mine is rice with raisins. Is the party at six or at eight?",
+    "Seu João (18:05): The gift exchange is at six. Dinner is at eight.",
+    "Ana (18:06): hahahaha",
+    "Dona Rosa (18:07): Ana?! Is my rice funny?",
+    "Ana (18:08): No, sorry! It's Tito on my phone. 🐱"
+   ],
+   "paragraphs_zh": [
+    "群聊“我们街的聚会”🎄",
+    "若昂先生（18:02）：各位，你们星期六带什么菜？",
+    "安娜（18:03）：我的是奶酪面包！",
+    "罗莎太太（18:04）：我的是葡萄干米饭。聚会是六点还是八点？",
+    "若昂先生（18:05）：六点交换礼物，八点吃晚饭。",
+    "安娜（18:06）：哈哈哈哈哈哈",
+    "罗莎太太（18:07）：安娜？！我的米饭很好笑吗？",
+    "安娜（18:08）：不是，对不起！是蒂托在我的手机上。🐱"
+   ],
+   "paragraphs_de": [
+    "GRUPPE „Das Fest unserer Straße“ 🎄",
+    "Seu João (18:02): Leute, was ist euer Gericht für Samstag?",
+    "Ana (18:03): Meins ist Pão de Queijo (Käsebrötchen)!",
+    "Dona Rosa (18:04): Meins ist Reis mit Rosinen. Ist das Fest um sechs oder um acht?",
+    "Seu João (18:05): Die Bescherung ist um sechs. Das Abendessen ist um acht.",
+    "Ana (18:06): hahahaha",
+    "Dona Rosa (18:07): Ana?! Ist mein Reis lustig?",
+    "Ana (18:08): Nein, Entschuldigung! Das ist Tito auf meinem Handy. 🐱"
+   ],
+   "glossary": [
+    {
+     "w": "o grupo",
+     "en": "group (here: a chat group)",
+     "zh": "群，小组（这里指聊天群）",
+     "de": "die Gruppe (hier: Chatgruppe)",
+     "pt": "Várias pessoas juntas. Exemplo: o grupo da família no WhatsApp."
+    },
+    {
+     "w": "o prato",
+     "en": "dish; also: plate",
+     "zh": "菜，一道菜；也指盘子",
+     "de": "das Gericht; auch: der Teller",
+     "pt": "Uma comida pronta. Exemplo: arroz com feijão é um prato brasileiro."
+    },
+    {
+     "w": "de vocês",
+     "en": "your (talking to several people)",
+     "zh": "你们的",
+     "de": "euer / eure",
+     "pt": "De você e de outras pessoas. Exemplo: a casa de vocês."
+    },
+    {
+     "w": "as passas",
+     "en": "raisins",
+     "zh": "葡萄干",
+     "de": "die Rosinen",
+     "pt": "Uvas secas, pequenas e doces. No Natal, muita gente come arroz com passas."
+    },
+    {
+     "w": "kkkk",
+     "en": "hahaha (laughing in a chat)",
+     "zh": "哈哈哈（聊天时表示笑）",
+     "de": "hahaha (Lachen im Chat)",
+     "pt": "Uma risada na mensagem. Mais “k” = mais engraçado!"
+    },
+    {
+     "w": "engraçado / engraçada",
+     "en": "funny",
+     "zh": "好笑的，有趣的",
+     "de": "lustig",
+     "pt": "Uma coisa engraçada faz a gente rir."
+    }
+   ],
+   "grammar": "“Your” depends on how many people you talk to. One person: seu / sua / seus / suas before the noun — Ana, qual é o seu prato? Several people: de vocês after the noun, and it never changes — Gente, qual é o prato de vocês?",
+   "grammar_zh": "“你的”和“你们的”说法不同。对一个人说：名词前用 seu / sua / seus / suas —— Ana, qual é o seu prato?（安娜，你的菜是什么？）对几个人说：名词后用 de vocês，形式永远不变 —— Gente, qual é o prato de vocês?（各位，你们的菜是什么？）",
+   "grammar_de": "„Dein“ und „euer“ sagt man verschieden. Zu einer Person: seu / sua / seus / suas vor dem Nomen — Ana, qual é o seu prato? (Ana, was ist dein Gericht?) Zu mehreren: de vocês nach dem Nomen, immer gleich — Gente, qual é o prato de vocês? (Leute, was ist euer Gericht?)",
+   "grammar_pt": "Para uma pessoa: seu, sua, seus, suas antes da palavra — Ana, qual é o seu prato? Para duas ou mais pessoas: de vocês depois da palavra, sempre igual — Gente, qual é o prato de vocês?",
+   "questions": [
+    "Qual é o prato da Ana? E o prato da Dona Rosa?",
+    "A que horas é a troca? E o jantar?",
+    "E você? Qual é o seu prato para uma festa?"
+   ],
+   "tags": [
+    "WhatsApp",
+    "festa",
+    "comida",
+    "possessivos",
+    "de vocês"
+   ],
+   "sources": []
   }
  ]
 }
