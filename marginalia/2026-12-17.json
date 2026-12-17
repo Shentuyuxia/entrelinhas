@@ -213,6 +213,241 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "es",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En Santo Domingo: ¿qué piensas hacer en Nochebuena?",
+   "dek": "Una tarde de diciembre, Clara habla con su vecina Yamilet sobre el clima y los planes para las fiestas.",
+   "tags": [
+    "Santo Domingo",
+    "small talk: Navidad",
+    "pensar + infinitivo"
+   ],
+   "paragraphs": [
+    "Yamilet: ¡Hola, Clara! ¿Cómo estás? ¡Qué fresca está la noche!",
+    "Clara: ¡Hola! Muy bien, gracias. ¿Fresca? Yo tengo calor.",
+    "Yamilet: Es que tú vienes de Alemania. Para nosotros, esta es la brisita de Navidad.",
+    "Clara: ¡Qué bonito nombre! En mi ciudad ahora hace mucho frío.",
+    "Yamilet: ¿Y qué piensas hacer en Nochebuena? ¿Vas a viajar?",
+    "Clara: No, pienso quedarme aquí, en Santo Domingo. Mi familia está lejos.",
+    "Yamilet: Entonces vienes a mi casa. Cenamos todos juntos: mis padres, mis tíos y mis primos.",
+    "Clara: ¿En serio? ¡Muchas gracias! ¿No es mucha molestia?",
+    "Yamilet: ¡Para nada! Donde comen diez, comen once.",
+    "Clara: ¿Y qué comen ustedes esa noche?",
+    "Yamilet: Cerdo asado, moro de guandules, pasteles en hoja y ensalada.",
+    "Clara: ¡Qué rico! ¿Qué puedo llevar?",
+    "Yamilet: Lo que quieras. Un postre de tu país, por ejemplo.",
+    "Clara: Perfecto, pienso hacer galletas de canela. ¿A qué hora llego?",
+    "Yamilet: A las ocho. Pero tranquila, aquí nadie se sienta a comer muy temprano.",
+    "Dato curioso: en República Dominicana, la gente llama «brisita navideña» al aire más fresco que se siente hacia el final del año."
+   ],
+   "paragraphs_en": [
+    "Yamilet: Hi, Clara! How are you? What a fresh evening!",
+    "Clara: Hi! Very well, thanks. Fresh? I feel hot.",
+    "Yamilet: That's because you come from Germany. For us, this is the little Christmas breeze.",
+    "Clara: What a lovely name! In my city it's very cold now.",
+    "Yamilet: And what are you planning to do on Christmas Eve? Are you going to travel?",
+    "Clara: No, I plan to stay here, in Santo Domingo. My family is far away.",
+    "Yamilet: Then you're coming to my house. We all have dinner together: my parents, my aunts and uncles, and my cousins.",
+    "Clara: Really? Thank you so much! Isn't it too much trouble?",
+    "Yamilet: Not at all! Where ten can eat, eleven can eat.",
+    "Clara: And what do you eat that night?",
+    "Yamilet: Roast pork, rice with pigeon peas, pasteles wrapped in leaves, and salad.",
+    "Clara: How delicious! What can I bring?",
+    "Yamilet: Whatever you like. A dessert from your country, for example.",
+    "Clara: Perfect, I'm thinking of making cinnamon cookies. What time should I arrive?",
+    "Yamilet: At eight. But relax, nobody here sits down to eat very early.",
+    "Fun fact: in the Dominican Republic, people call the cooler air felt towards the end of the year the “brisita navideña”, the little Christmas breeze."
+   ],
+   "paragraphs_de": [
+    "Yamilet: Hallo, Clara! Wie geht's? Was für ein frischer Abend!",
+    "Clara: Hallo! Sehr gut, danke. Frisch? Mir ist warm.",
+    "Yamilet: Du kommst eben aus Deutschland. Für uns ist das die kleine Weihnachtsbrise.",
+    "Clara: Was für ein schöner Name! In meiner Stadt ist es jetzt sehr kalt.",
+    "Yamilet: Und was hast du Heiligabend vor? Verreist du?",
+    "Clara: Nein, ich will hier in Santo Domingo bleiben. Meine Familie ist weit weg.",
+    "Yamilet: Dann kommst du zu uns. Wir essen alle zusammen: meine Eltern, meine Onkel und Tanten und meine Cousins.",
+    "Clara: Im Ernst? Vielen Dank! Macht das nicht zu viele Umstände?",
+    "Yamilet: Überhaupt nicht! Wo zehn essen, essen auch elf.",
+    "Clara: Und was esst ihr an dem Abend?",
+    "Yamilet: Schweinebraten, Reis mit Straucherbsen, in Blättern gegarte Pasteles und Salat.",
+    "Clara: Wie lecker! Was kann ich mitbringen?",
+    "Yamilet: Was du magst. Zum Beispiel einen Nachtisch aus deinem Land.",
+    "Clara: Perfekt, ich will Zimtplätzchen backen. Um wie viel Uhr soll ich kommen?",
+    "Yamilet: Um acht. Aber keine Eile, hier setzt sich niemand sehr früh zum Essen hin.",
+    "Wissenswertes: In der Dominikanischen Republik nennt man die kühlere Luft gegen Jahresende „brisita navideña“, die kleine Weihnachtsbrise."
+   ],
+   "glossary": [
+    {
+     "w": "la brisita",
+     "en": "little breeze",
+     "de": "die leichte Brise"
+    },
+    {
+     "w": "la Nochebuena",
+     "en": "Christmas Eve",
+     "de": "der Heiligabend"
+    },
+    {
+     "w": "pienso quedarme",
+     "en": "I plan to stay",
+     "de": "ich habe vor zu bleiben"
+    },
+    {
+     "w": "los primos",
+     "en": "cousins",
+     "de": "die Cousins, die Cousinen"
+    },
+    {
+     "w": "la molestia",
+     "en": "trouble, bother",
+     "de": "die Umstände"
+    },
+    {
+     "w": "¡Para nada!",
+     "en": "not at all",
+     "de": "überhaupt nicht"
+    },
+    {
+     "w": "el moro de guandules",
+     "en": "rice cooked with pigeon peas",
+     "de": "der Reis mit Straucherbsen"
+    },
+    {
+     "w": "Lo que quieras",
+     "en": "whatever you like",
+     "de": "was du willst"
+    }
+   ],
+   "grammar": "Pensar + infinitive means “to plan to / be thinking of doing something”. Only pensar changes (pienso, piensas, piensa, pensamos, piensan); the second verb stays in the infinitive: “Pienso quedarme aquí”. To ask about plans, say ¿Qué piensas hacer?",
+   "grammar_de": "Pensar + Infinitiv bedeutet „vorhaben, etwas zu tun“. Nur pensar wird konjugiert (pienso, piensas, piensa, pensamos, piensan); das zweite Verb bleibt im Infinitiv: „Pienso quedarme aquí“. Nach Plänen fragt man mit ¿Qué piensas hacer?",
+   "questions": [
+    "¿Qué comida quiere llevar Clara a la cena?",
+    "¿Y tú? ¿Qué piensas hacer en Nochebuena?",
+    "¿Y tú? ¿Qué plato de tu país llevarías a una fiesta?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B2",
+   "kind": "feature",
+   "section": "Mujeres y feminismo",
+   "title": "La marea verde: la historia de un pañuelo",
+   "dek": "Cómo un trozo de tela nacido en Argentina se convirtió en un símbolo en toda América Latina.",
+   "tags": [
+    "Argentina",
+    "pañuelo verde, derechos",
+    "no solo… sino que"
+   ],
+   "paragraphs": [
+    "En muchas calles de América Latina, un trozo de tela verde dice algo sin necesidad de palabras. Se lleva al cuello, en la muñeca o atado a la mochila. Es el pañuelo verde, el símbolo de la lucha por el aborto legal, seguro y gratuito. No solo se ve en las marchas, sino que también aparece en el metro, en las universidades y en las oficinas.",
+    "Su historia empieza en Argentina. En 2003 se celebró en la ciudad de Rosario el Encuentro Nacional de Mujeres, una reunión que se organiza cada año desde 1986. Allí el aborto fue uno de los temas centrales y aparecieron los primeros pañuelos verdes. El color transmitía esperanza y, además, no pertenecía a ningún partido ni movimiento conocido en el país. La forma tampoco era casual: recordaba los pañuelos blancos de las Madres de Plaza de Mayo, que desde 1977 reclaman por sus hijos desaparecidos durante la dictadura. En 2005 nació la Campaña Nacional por el Derecho al Aborto Legal, Seguro y Gratuito, que adoptó el pañuelo como emblema.",
+    "Durante años, los proyectos de ley casi no avanzaron en el Congreso. Todo cambió en 2018. Miles de personas, muchas de ellas muy jóvenes, llenaron las calles con sus pañuelos en alto. La Cámara de Diputados aprobó el proyecto, pero el Senado lo rechazó por 38 votos contra 31. Sin embargo, la «marea verde», como se llamó al movimiento, no se retiró. Quienes se oponían a la ley también se organizaron y adoptaron un pañuelo celeste. La discusión continuó durante dos años más.",
+    "El 30 de diciembre de 2020, después de una sesión que duró toda la noche, el Senado aprobó la ley con 38 votos a favor, 29 en contra y una abstención. Desde entonces, en Argentina se puede interrumpir el embarazo de forma voluntaria hasta la semana 14. Para quienes esperaban frente al Congreso, fue una madrugada de abrazos y lágrimas. Otras personas la vivieron con mucha tristeza, porque el tema sigue dividiendo a la sociedad.",
+    "El pañuelo, mientras tanto, cruzó las fronteras. En México, la Suprema Corte avanzó en 2021 hacia la despenalización del aborto, y en Colombia la Corte Constitucional lo despenalizó en 2022 hasta la semana 24. En Argentina la ley seguía vigente a finales de 2026, aunque el presidente Javier Milei la ha criticado muchas veces. Varias organizaciones advierten que no basta con tener una ley, sino que hace falta que funcione: en algunas provincias faltan medicamentos y hay más obstáculos que antes.",
+    "Dato curioso: en Argentina, cuando mucha gente se reúne y levanta el pañuelo al mismo tiempo, se habla de un «pañuelazo». La terminación -azo sirve para muchas protestas; por ejemplo, un «cacerolazo» es una protesta en la que se golpean ollas."
+   ],
+   "paragraphs_en": [
+    "On many streets in Latin America, a piece of green cloth says something without any need for words. People wear it around the neck or wrist, or tie it to a backpack. It is the green scarf, the symbol of the fight for legal, safe and free abortion. It is not only seen at marches; it also shows up on the metro, at universities and in offices.",
+    "Its story begins in Argentina. In 2003 the city of Rosario hosted the National Women's Meeting, a gathering held every year since 1986. There, abortion was one of the central topics and the first green scarves appeared. The colour conveyed hope and, besides, it did not belong to any known party or movement in the country. The shape was no accident either: it recalled the white headscarves of the Mothers of Plaza de Mayo, who since 1977 have been demanding answers about their children who disappeared during the dictatorship. In 2005 the National Campaign for the Right to Legal, Safe and Free Abortion was born and adopted the scarf as its emblem.",
+    "For years, the bills barely moved forward in Congress. Everything changed in 2018. Thousands of people, many of them very young, filled the streets holding their scarves high. The Chamber of Deputies passed the bill, but the Senate rejected it by 38 votes to 31. However, the “green tide”, as the movement was called, did not withdraw. Those who opposed the law also organised and adopted a light blue scarf. The debate went on for two more years.",
+    "On 30 December 2020, after a session that lasted all night, the Senate passed the law with 38 votes in favour, 29 against and one abstention. Since then, a pregnancy can be voluntarily ended in Argentina up to week 14. For those waiting outside Congress, it was an early morning of hugs and tears. Others experienced it with great sadness, because the issue still divides society.",
+    "Meanwhile, the scarf crossed borders. In Mexico, the Supreme Court moved towards decriminalising abortion in 2021, and in Colombia the Constitutional Court decriminalised it in 2022 up to week 24. In Argentina the law was still in force at the end of 2026, although President Javier Milei has criticised it many times. Several organisations warn that having a law is not enough; it also has to work: in some provinces medicines are lacking and there are more obstacles than before.",
+    "Fun fact: in Argentina, when many people gather and raise the scarf at the same time, it is called a “pañuelazo”. The ending -azo is used for many protests; a “cacerolazo”, for example, is a protest where people bang pots."
+   ],
+   "paragraphs_de": [
+    "Auf vielen Straßen Lateinamerikas sagt ein Stück grüner Stoff etwas, ganz ohne Worte. Man trägt es um den Hals, am Handgelenk oder an den Rucksack gebunden. Es ist das grüne Halstuch, das Symbol des Kampfes für legale, sichere und kostenlose Abtreibung. Man sieht es nicht nur bei Demonstrationen, sondern auch in der U-Bahn, an Universitäten und in Büros.",
+    "Seine Geschichte beginnt in Argentinien. 2003 fand in der Stadt Rosario das Nationale Frauentreffen statt, das seit 1986 jedes Jahr organisiert wird. Dort war Abtreibung eines der zentralen Themen, und die ersten grünen Tücher tauchten auf. Die Farbe stand für Hoffnung und gehörte außerdem zu keiner bekannten Partei oder Bewegung im Land. Auch die Form war kein Zufall: Sie erinnerte an die weißen Kopftücher der Mütter der Plaza de Mayo, die seit 1977 Aufklärung über ihre während der Diktatur verschwundenen Kinder fordern. 2005 entstand die Nationale Kampagne für das Recht auf legale, sichere und kostenlose Abtreibung, die das Tuch zu ihrem Zeichen machte.",
+    "Jahrelang kamen die Gesetzentwürfe im Kongress kaum voran. 2018 änderte sich alles. Tausende Menschen, viele von ihnen sehr jung, füllten mit hochgehaltenen Tüchern die Straßen. Die Abgeordnetenkammer nahm den Entwurf an, aber der Senat lehnte ihn mit 38 zu 31 Stimmen ab. Die „grüne Welle“, wie man die Bewegung nannte, zog sich jedoch nicht zurück. Auch die Gegner des Gesetzes organisierten sich und wählten ein hellblaues Tuch. Die Diskussion ging noch zwei Jahre weiter.",
+    "Am 30. Dezember 2020 verabschiedete der Senat nach einer Sitzung, die die ganze Nacht dauerte, das Gesetz mit 38 Ja-Stimmen, 29 Nein-Stimmen und einer Enthaltung. Seitdem kann man in Argentinien eine Schwangerschaft bis zur 14. Woche freiwillig abbrechen. Für die, die vor dem Kongress warteten, war es ein Morgen voller Umarmungen und Tränen. Andere erlebten ihn mit großer Traurigkeit, denn das Thema spaltet die Gesellschaft noch immer.",
+    "Das Tuch überschritt unterdessen die Grenzen. In Mexiko ging der Oberste Gerichtshof 2021 Schritte zur Entkriminalisierung der Abtreibung, und in Kolumbien entkriminalisierte das Verfassungsgericht sie 2022 bis zur 24. Woche. In Argentinien galt das Gesetz Ende 2026 weiterhin, obwohl Präsident Javier Milei es oft kritisiert hat. Mehrere Organisationen warnen, dass es nicht genügt, ein Gesetz zu haben – es muss auch funktionieren: In manchen Provinzen fehlen Medikamente, und es gibt mehr Hürden als früher.",
+    "Wissenswertes: Wenn sich in Argentinien viele Menschen versammeln und gleichzeitig das Tuch heben, spricht man von einem „pañuelazo“. Die Endung -azo gibt es bei vielen Protesten; ein „cacerolazo“ etwa ist ein Protest, bei dem man auf Kochtöpfe schlägt."
+   ],
+   "glossary": [
+    {
+     "w": "el pañuelo",
+     "en": "scarf, kerchief",
+     "de": "das Tuch, das Halstuch"
+    },
+    {
+     "w": "la muñeca",
+     "en": "wrist (also: doll)",
+     "de": "das Handgelenk"
+    },
+    {
+     "w": "el emblema",
+     "en": "emblem, symbol",
+     "de": "das Emblem, das Zeichen"
+    },
+    {
+     "w": "reclaman",
+     "en": "they demand",
+     "de": "sie fordern"
+    },
+    {
+     "w": "el proyecto de ley",
+     "en": "bill (draft law)",
+     "de": "der Gesetzentwurf"
+    },
+    {
+     "w": "la marea",
+     "en": "tide",
+     "de": "die Flut, die Welle"
+    },
+    {
+     "w": "celeste",
+     "en": "light blue",
+     "de": "hellblau"
+    },
+    {
+     "w": "la madrugada",
+     "en": "early hours of the morning",
+     "de": "die frühen Morgenstunden"
+    },
+    {
+     "w": "la despenalización",
+     "en": "decriminalisation",
+     "de": "die Entkriminalisierung"
+    },
+    {
+     "w": "vigente",
+     "en": "in force",
+     "de": "in Kraft"
+    },
+    {
+     "w": "advierten",
+     "en": "they warn",
+     "de": "sie warnen"
+    },
+    {
+     "w": "la olla",
+     "en": "pot",
+     "de": "der Kochtopf"
+    }
+   ],
+   "grammar": "No solo… sino que (also) adds a second, stronger point: “not only… but also”. Use sino que before a conjugated verb (“No solo se ve en las marchas, sino que también aparece en el metro”) and plain sino before a noun or adjective. Sino also corrects a negative statement: “no basta con tener una ley, sino que hace falta que funcione”.",
+   "grammar_de": "No solo… sino que fügt einen zweiten, stärkeren Punkt hinzu: „nicht nur …, sondern auch“. Vor einem konjugierten Verb steht sino que („No solo se ve en las marchas, sino que también aparece en el metro“), vor Nomen oder Adjektiv nur sino. Sino korrigiert auch eine verneinte Aussage: „no basta con tener una ley, sino que hace falta que funcione“.",
+   "questions": [
+    "¿Por qué se eligió el color verde y qué recuerda la forma del pañuelo?",
+    "¿Qué diferencia hay entre aprobar una ley y aplicarla?",
+    "¿Conoces otro objeto o color que sea símbolo de un movimiento en tu país?"
+   ],
+   "sources": [
+    {
+     "title": "Green scarf – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Green_scarf",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "El Español: el Senado argentino aprueba la ley del aborto hasta la semana 14",
+     "url": "https://www.elespanol.com/mujer/actualidad/20201230/decision-historica-argentina-senado-aprueba-ley-aborto/547196030_0.html",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }

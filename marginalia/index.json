@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:28:34+00:00",
+ "updated": "2026-12-17T16:49:11+00:00",
  "days": [
   {
    "date": "2026-12-17",
@@ -18,6 +18,22 @@
      "title": "Hunters in the Snow: a winter you can walk into",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En Santo Domingo: ¿qué piensas hacer en Nochebuena?",
+     "kind": "dialogue",
+     "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "La marea verde: la historia de un pañuelo",
+     "kind": "feature",
+     "level": "B2",
      "hour": null
     }
    ]
