@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:22:26+00:00",
+ "updated": "2026-12-17T05:28:34+00:00",
  "days": [
   {
    "date": "2026-12-17",
@@ -10,6 +10,14 @@
      "title": "Nobody is saved alone",
      "kind": "essay",
      "level": "C2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "en",
+     "title": "Hunters in the Snow: a winter you can walk into",
+     "kind": "feature",
+     "level": "B1",
      "hour": null
     }
    ]
