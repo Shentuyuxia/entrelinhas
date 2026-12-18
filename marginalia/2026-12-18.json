@@ -1,199 +1,429 @@
 {
- "date": "2026-12-18",
- "createdBy": "claude",
- "items": [
-  {
-   "lang": "en",
-   "level": "B1",
-   "kind": "feature",
-   "section": "Magazine",
-   "title": "The red telephone box: a small room on the pavement",
-   "dek": "It was designed by one famous architect, painted red on purpose, and it is still finding new jobs in British villages.",
-   "paragraphs": [
-    "You can find it on postcards, mugs and tea towels: the red telephone box. It looks as if it has always stood on British streets, but its story has a few surprises.",
-    "The most famous kind, the K2, was designed by Sir Giles Gilbert Scott. Local councils in London did not like the Post Office's first kiosks, so a competition was held, and Scott's design was chosen by the Royal Fine Art Commission. His wooden prototype has survived: it stands under an arch at the Royal Academy in London, and in 2019 it was listed Grade II* to protect it.",
-    "Scott did not get everything he wanted. He thought the box should be made of mild steel and painted silver, with a blue-green inside. The Post Office disagreed. It chose cast iron, which has to be strong because a box must stand in the British rain all year, and it painted the boxes red so that people could spot them easily. From 1926 the K2 appeared in and around London.",
-    "In 1935 Scott designed a smaller box to mark the Silver Jubilee of King George V. This K6, often called the “Jubilee” kiosk, was cheaper and took up less pavement. It was the first red box to be used widely outside London, so villages and small towns could have one too.",
-    "Look at the top of a box and you should see a crown. It stands for the British government. At first it was the Tudor Crown, but in 1953, after Elizabeth II became queen, it was replaced by St Edward's Crown. Since the early 1990s BT has painted the crowns gold, although they were originally red.",
-    "Today most of us carry our phones in our pockets, but the boxes have not disappeared. In January 2020 about 8,000 traditional red boxes were still in public service. More than 6,000 others have been bought for £1 and converted into community libraries, homes for defibrillators and other things. In 2009, for example, a K6 in Westbury-sub-Mendip became a small library.",
-    "So you do not have to make a phone call to enjoy a red telephone box. Next time you walk past one, you should stop and look up at the crown. It is a small room on the pavement, and it has had many lives."
-   ],
-   "paragraphs_zh": [
-    "你在明信片、马克杯和茶巾上都能看到它：红色电话亭。它看起来好像一直就立在英国的街头，但它的故事里有一些意想不到的地方。",
-    "最有名的一种叫 K2，由吉尔斯·吉尔伯特·斯科特爵士设计。伦敦的地方议会不喜欢邮政局最早的那批电话亭，于是举办了一场竞赛，斯科特的设计被皇家美术委员会选中。他的木制原型保存了下来：它立在伦敦皇家艺术学院的一个拱门下，2019 年被列为二级*保护建筑，得到保护。",
-    "斯科特并没有得到他想要的一切。他认为电话亭应该用低碳钢制造，漆成银色，里面是蓝绿色。邮政局不同意。它选了铸铁——铸铁必须结实，因为电话亭要一年到头立在英国的雨里——并把电话亭漆成红色，让人们容易发现。从 1926 年起，K2 出现在伦敦及周边地区。",
-    "1935 年，斯科特为纪念乔治五世国王的银禧设计了一种更小的电话亭。这种 K6 常被称为“银禧”亭，价格更便宜，占用的人行道也更少。它是第一种在伦敦以外广泛使用的红色电话亭，所以村庄和小镇也能拥有一个。",
-    "看看电话亭的顶部，你应该会看到一顶王冠。它代表英国政府。起初是都铎王冠，但 1953 年伊丽莎白二世成为女王后，换成了圣爱德华王冠。自 20 世纪 90 年代初起，英国电信把王冠漆成了金色，不过它们最初是红色的。",
-    "如今我们大多把手机揣在口袋里，但电话亭并没有消失。2020 年 1 月，仍有大约 8,000 个传统红色电话亭在公共服务中。另有 6,000 多个以 1 英镑的价格被买下，改成了社区图书馆、除颤器的“家”和其他用途。比如 2009 年，韦斯特伯里－萨布－门迪普的一个 K6 变成了一座小图书馆。",
-    "所以，你不必打电话也能欣赏红色电话亭。下次经过一个的时候，你应该停下来，抬头看看那顶王冠。它是人行道上的一个小房间，而且已经有过许多种人生。"
-   ],
-   "glossary": [
+  "date": "2026-12-18",
+  "createdBy": "claude",
+  "items": [
     {
-     "w": "kiosk",
-     "en": "a small building or booth on the street where you can buy things or use a phone",
-     "zh": "亭子，售货亭"
+      "lang": "en",
+      "level": "B1",
+      "kind": "feature",
+      "section": "Magazine",
+      "title": "The red telephone box: a small room on the pavement",
+      "dek": "It was designed by one famous architect, painted red on purpose, and it is still finding new jobs in British villages.",
+      "paragraphs": [
+        "You can find it on postcards, mugs and tea towels: the red telephone box. It looks as if it has always stood on British streets, but its story has a few surprises.",
+        "The most famous kind, the K2, was designed by Sir Giles Gilbert Scott. Local councils in London did not like the Post Office's first kiosks, so a competition was held, and Scott's design was chosen by the Royal Fine Art Commission. His wooden prototype has survived: it stands under an arch at the Royal Academy in London, and in 2019 it was listed Grade II* to protect it.",
+        "Scott did not get everything he wanted. He thought the box should be made of mild steel and painted silver, with a blue-green inside. The Post Office disagreed. It chose cast iron, which has to be strong because a box must stand in the British rain all year, and it painted the boxes red so that people could spot them easily. From 1926 the K2 appeared in and around London.",
+        "In 1935 Scott designed a smaller box to mark the Silver Jubilee of King George V. This K6, often called the “Jubilee” kiosk, was cheaper and took up less pavement. It was the first red box to be used widely outside London, so villages and small towns could have one too.",
+        "Look at the top of a box and you should see a crown. It stands for the British government. At first it was the Tudor Crown, but in 1953, after Elizabeth II became queen, it was replaced by St Edward's Crown. Since the early 1990s BT has painted the crowns gold, although they were originally red.",
+        "Today most of us carry our phones in our pockets, but the boxes have not disappeared. In January 2020 about 8,000 traditional red boxes were still in public service. More than 6,000 others have been bought for £1 and converted into community libraries, homes for defibrillators and other things. In 2009, for example, a K6 in Westbury-sub-Mendip became a small library.",
+        "So you do not have to make a phone call to enjoy a red telephone box. Next time you walk past one, you should stop and look up at the crown. It is a small room on the pavement, and it has had many lives."
+      ],
+      "paragraphs_zh": [
+        "你在明信片、马克杯和茶巾上都能看到它：红色电话亭。它看起来好像一直就立在英国的街头，但它的故事里有一些意想不到的地方。",
+        "最有名的一种叫 K2，由吉尔斯·吉尔伯特·斯科特爵士设计。伦敦的地方议会不喜欢邮政局最早的那批电话亭，于是举办了一场竞赛，斯科特的设计被皇家美术委员会选中。他的木制原型保存了下来：它立在伦敦皇家艺术学院的一个拱门下，2019 年被列为二级*保护建筑，得到保护。",
+        "斯科特并没有得到他想要的一切。他认为电话亭应该用低碳钢制造，漆成银色，里面是蓝绿色。邮政局不同意。它选了铸铁——铸铁必须结实，因为电话亭要一年到头立在英国的雨里——并把电话亭漆成红色，让人们容易发现。从 1926 年起，K2 出现在伦敦及周边地区。",
+        "1935 年，斯科特为纪念乔治五世国王的银禧设计了一种更小的电话亭。这种 K6 常被称为“银禧”亭，价格更便宜，占用的人行道也更少。它是第一种在伦敦以外广泛使用的红色电话亭，所以村庄和小镇也能拥有一个。",
+        "看看电话亭的顶部，你应该会看到一顶王冠。它代表英国政府。起初是都铎王冠，但 1953 年伊丽莎白二世成为女王后，换成了圣爱德华王冠。自 20 世纪 90 年代初起，英国电信把王冠漆成了金色，不过它们最初是红色的。",
+        "如今我们大多把手机揣在口袋里，但电话亭并没有消失。2020 年 1 月，仍有大约 8,000 个传统红色电话亭在公共服务中。另有 6,000 多个以 1 英镑的价格被买下，改成了社区图书馆、除颤器的“家”和其他用途。比如 2009 年，韦斯特伯里－萨布－门迪普的一个 K6 变成了一座小图书馆。",
+        "所以，你不必打电话也能欣赏红色电话亭。下次经过一个的时候，你应该停下来，抬头看看那顶王冠。它是人行道上的一个小房间，而且已经有过许多种人生。"
+      ],
+      "glossary": [
+        {
+          "w": "kiosk",
+          "en": "a small building or booth on the street where you can buy things or use a phone",
+          "zh": "亭子，售货亭"
+        },
+        {
+          "w": "pavement",
+          "en": "the path at the side of a road where people walk (British English)",
+          "zh": "人行道（英式）"
+        },
+        {
+          "w": "iconic",
+          "en": "very famous and a symbol of something",
+          "zh": "标志性的"
+        },
+        {
+          "w": "cast iron",
+          "en": "a hard, heavy metal made by pouring hot iron into a shape",
+          "zh": "铸铁"
+        },
+        {
+          "w": "crown",
+          "en": "a circle that a king or queen wears on the head; also its picture",
+          "zh": "王冠"
+        },
+        {
+          "w": "prototype",
+          "en": "the first model of something, made before the real ones",
+          "zh": "原型，样机"
+        },
+        {
+          "w": "convert … into",
+          "en": "to change something so that it has a new use",
+          "zh": "把……改造成"
+        },
+        {
+          "w": "survive",
+          "en": "to stay alive or continue to exist after a long time",
+          "zh": "留存；幸存"
+        },
+        {
+          "w": "in service",
+          "en": "being used and working",
+          "zh": "在使用中"
+        },
+        {
+          "w": "spot",
+          "en": "to see or notice something",
+          "zh": "发现，看见"
+        }
+      ],
+      "grammar": "Modal verbs (should, must, have to) come before the base verb. Use should for advice: “you should look up at the crown”. Use must or have to for strong need: “a box must stand in the British rain”, “you do not have to make a phone call”. Do not have to means it is not necessary; it is not the same as must not.",
+      "grammar_zh": "情态动词（should、must、have to）后面接动词原形。should 表示建议：“you should look up at the crown”（你应该抬头看看王冠）。must 或 have to 表示必须：“a box must stand in the British rain”（电话亭必须立在英国的雨里）。注意 “do not have to” 的意思是“不必”（没有必要），和 “must not”（禁止）不一样，这一点和中文的“不必”与“不许”的区别相似。",
+      "questions": [
+        "Why do you think the Post Office wanted the boxes to be red?",
+        "Which old object in your town or village could get a new use, like the phone boxes?",
+        "And you? Do you ever miss things that have almost disappeared, like phone boxes?"
+      ],
+      "sources": [
+        {
+          "title": "Red telephone box – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Red_telephone_box",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
     },
     {
-     "w": "pavement",
-     "en": "the path at the side of a road where people walk (British English)",
-     "zh": "人行道（英式）"
+      "lang": "de",
+      "level": "B2",
+      "kind": "brief",
+      "section": "Deutschland kurios",
+      "title": "Die Gurke, die nur Amerika kennt",
+      "dek": "In den USA gilt eine gläserne Essiggurke im Christbaum als uralter deutscher Brauch. In Deutschland wundert man sich darüber.",
+      "tags": [
+        "Weihnachten",
+        "Bräuche",
+        "USA",
+        "sollen + Infinitiv Perfekt"
+      ],
+      "paragraphs": [
+        "Wer in den USA Weihnachten feiert, kennt vielleicht dieses Spiel: Irgendwo zwischen den grünen Zweigen hängt eine Gurke aus Glas, und zwar gut versteckt. Das Kind, das sie als Erstes entdeckt, darf zuerst seine Geschenke auspacken oder bekommt ein kleines Extra. Fragt man nach der Herkunft, hört man fast immer dieselbe Antwort: Das sei eine alte deutsche Tradition, die „German Christmas Pickle“.",
+        "Nur weiß in Deutschland kaum jemand davon. Bei einer repräsentativen YouGov-Umfrage im November 2016 gaben 91 Prozent von gut 2000 Befragten an, den Brauch überhaupt nicht zu kennen. Gerade einmal zwei Prozent hängen tatsächlich eine Gurke in den Baum. Etwas häufiger tun das Familien mit Kindern und Menschen mit Migrationsgeschichte, nämlich jeweils rund sechs Prozent.",
+        "Woher die Geschichte stammt, ist bis heute ungeklärt. Eine Legende erzählt von einem in Bayern geborenen Soldaten im Amerikanischen Bürgerkrieg, der in Gefangenschaft nur dank einer einzigen Essiggurke überlebt haben soll. Skeptiker wenden ein, dass gläserner Baumschmuck in den USA erst um 1880 populär wurde, als F. W. Woolworth ihn aus Deutschland importierte, also lange nach Kriegsende. Andere tippen auf den Spreewald, wo man seit jeher Gurken einlegt, doch belegt ist auch das nicht.",
+        "Ganz ohne Deutschland kommt die Gurke trotzdem nicht aus. Im thüringischen Lauscha, wo schon seit 1597 Glas geblasen wird, entstanden ab 1847 gläserne Früchte und Nüsse, die Vorläufer der Christbaumkugel. Laut einem Bericht der New York Times stellte eine Glasbläserei dort rund 50.000 grüne Glasgurken im Jahr her. Ein Brauch, den es hierzulande eigentlich gar nicht gibt, ist für die Glasbläser also ein ziemlich handfestes Geschäft."
+      ],
+      "glossary": [
+        {
+          "w": "die Essiggurke",
+          "de": "kleine Gurke, die in Essig und Gewürzen haltbar gemacht wird",
+          "zh": "酸黄瓜，醋腌小黄瓜"
+        },
+        {
+          "w": "einlegen",
+          "de": "Lebensmittel in Essig, Salz oder Öl legen, damit sie lange haltbar bleiben",
+          "zh": "腌制"
+        },
+        {
+          "w": "der Christbaum",
+          "de": "anderes Wort für Weihnachtsbaum, besonders in Süddeutschland und Österreich",
+          "zh": "圣诞树"
+        },
+        {
+          "w": "gerade einmal",
+          "de": "nur, nicht mehr als (betont, dass eine Zahl klein ist)",
+          "zh": "仅仅，只有"
+        },
+        {
+          "w": "ungeklärt",
+          "de": "noch nicht erklärt, man weiß die Antwort nicht",
+          "zh": "尚未查明的"
+        },
+        {
+          "w": "die Gefangenschaft",
+          "de": "die Zeit, in der jemand als Gefangener festgehalten wird",
+          "zh": "被俘，囚禁"
+        },
+        {
+          "w": "einwenden",
+          "de": "ein Gegenargument nennen; wendet ein, wandte ein, hat eingewandt",
+          "zh": "提出异议，反驳"
+        },
+        {
+          "w": "auf etwas tippen",
+          "de": "umgangssprachlich: etwas vermuten, raten",
+          "zh": "猜测是……"
+        },
+        {
+          "w": "der Vorläufer",
+          "de": "etwas Früheres, aus dem sich etwas Späteres entwickelt hat",
+          "zh": "前身，雏形"
+        },
+        {
+          "w": "handfest",
+          "de": "konkret, real und deutlich spürbar",
+          "zh": "实实在在的"
+        },
+        {
+          "w": "also",
+          "de": "Falscher Freund: bedeutet 'deshalb, folglich' oder 'das heißt', nicht englisch 'also' (= auch)",
+          "zh": "因此，也就是说（不是英语 also“也”）"
+        }
+      ],
+      "grammar": "\"der … nur dank einer einzigen Essiggurke überlebt haben soll\" uses sollen with a perfect infinitive (überlebt haben). This does not express obligation: it signals that the speaker is passing on a claim made by others without vouching for it — roughly \"is said to have survived\". The present version works the same way: \"Er soll sehr reich sein\" = people say he is very rich.",
+      "grammar_zh": "„der … nur dank einer einzigen Essiggurke überlebt haben soll“ 用的是 sollen + 完成时不定式（überlebt haben）。这里的 sollen 不表示“应该”，而是表示“据说”：说话人转述别人的说法，但不保证其真实性。现在时也一样：„Er soll sehr reich sein“ 意思是“据说他很有钱”。",
+      "questions": [
+        "Kennen Sie einen Brauch, der angeblich aus einem anderen Land stammt, dort aber kaum bekannt ist?",
+        "Welche Weihnachts- oder Winterbräuche gibt es in Ihrer Familie – und woher kommen sie?",
+        "Würden Sie eine Gurke in Ihren Baum hängen? Warum (nicht)?"
+      ],
+      "sources": [
+        {
+          "title": "Brauchtum Weihnachtsgurke in Deutschland weitgehend unbekannt (YouGov, 2016)",
+          "url": "https://yougov.com/de-de/artikel/17261-brauchtum-weihnachtsgurke-deutschland-weitgehend-u",
+          "license": "link only"
+        },
+        {
+          "title": "The German Christmas Pickle Tradition: Myth or Reality? (The German Way)",
+          "url": "https://german-way.com/history-and-culture/holidays-and-celebrations/christmas/the-christmas-pickle-ornament",
+          "license": "link only"
+        },
+        {
+          "title": "Das Rätsel um die Weihnachtsgurke (evangelisch.de)",
+          "url": "https://www.evangelisch.de/inhalte/249513/16-12-2025/advent-alte-braeuche-neue-waerme-das-raetsel-um-die-weihnachtsgurke",
+          "license": "link only"
+        }
+      ]
     },
     {
-     "w": "iconic",
-     "en": "very famous and a symbol of something",
-     "zh": "标志性的"
+      "lang": "es",
+      "level": "A2",
+      "kind": "dialogue",
+      "section": "Conversación",
+      "title": "En una parada de Managua: ¿este bus va para Metrocentro?",
+      "dek": "Una turista alemana espera el bus en Managua, Nicaragua, y le hace preguntas y le pide un favor a una señora.",
+      "tags": [
+        "Managua",
+        "en el bus",
+        "preguntar y pedir"
+      ],
+      "paragraphs": [
+        "Hanna: Buenas tardes, señora. Quisiera preguntarle algo.",
+        "Marta: Buenas tardes. Dígame, ¿en qué le puedo ayudar?",
+        "Hanna: ¿Este bus va para Metrocentro?",
+        "Marta: No, este va para el mercado. Usted necesita el bus que dice «Metrocentro» en el parabrisas.",
+        "Hanna: Ah, gracias. ¿Y cuánto cuesta el pasaje?",
+        "Marta: Pregúntele al cobrador, pero no es caro.",
+        "Hanna: ¿Usted también va para allá?",
+        "Marta: Sí, yo voy para esa zona.",
+        "Hanna: Le pido un favor: ¿me avisa cuando lleguemos?",
+        "Marta: Con gusto. Mire, ahí viene el bus.",
+        "Hanna: ¿Lo paro?",
+        "Marta: Sí, levante la mano y el conductor se detiene.",
+        "Hanna: Gracias, Marta. Soy Hanna, de Alemania.",
+        "Marta: Mucho gusto, Hanna. ¡Bienvenida a Nicaragua!",
+        "Dato curioso: en Nicaragua la gente se llama a sí misma «nica», con cariño, y a un niño o a un joven le dicen «chavalo» (a una niña, «chavala»)."
+      ],
+      "paragraphs_en": [
+        "Hanna: Good afternoon, ma'am. I'd like to ask you something.",
+        "Marta: Good afternoon. Tell me, how can I help you?",
+        "Hanna: Does this bus go to Metrocentro?",
+        "Marta: No, this one goes to the market. You need the bus that says “Metrocentro” on the windshield.",
+        "Hanna: Oh, thank you. And how much is the fare?",
+        "Marta: Ask the fare collector, but it isn't expensive.",
+        "Hanna: Are you going that way too?",
+        "Marta: Yes, I'm going to that area.",
+        "Hanna: I'm asking you a favor: will you tell me when we arrive?",
+        "Marta: Gladly. Look, here comes the bus.",
+        "Hanna: Do I stop it?",
+        "Marta: Yes, raise your hand and the driver stops.",
+        "Hanna: Thank you, Marta. I'm Hanna, from Germany.",
+        "Marta: Nice to meet you, Hanna. Welcome to Nicaragua!",
+        "Fun fact: in Nicaragua people affectionately call themselves “nicas”, and a boy or a young man is called “chavalo” (a girl, “chavala”)."
+      ],
+      "paragraphs_de": [
+        "Hanna: Guten Tag, gnädige Frau. Ich möchte Sie etwas fragen.",
+        "Marta: Guten Tag. Sagen Sie, wie kann ich Ihnen helfen?",
+        "Hanna: Fährt dieser Bus nach Metrocentro?",
+        "Marta: Nein, dieser fährt zum Markt. Sie brauchen den Bus, auf dessen Windschutzscheibe „Metrocentro“ steht.",
+        "Hanna: Ach, danke. Und wie viel kostet die Fahrt?",
+        "Marta: Fragen Sie den Schaffner, aber es ist nicht teuer.",
+        "Hanna: Fahren Sie auch dorthin?",
+        "Marta: Ja, ich fahre in diese Gegend.",
+        "Hanna: Ich bitte Sie um einen Gefallen: Sagen Sie mir Bescheid, wenn wir ankommen?",
+        "Marta: Gern. Schauen Sie, da kommt der Bus.",
+        "Hanna: Soll ich ihn anhalten?",
+        "Marta: Ja, heben Sie die Hand, dann hält der Fahrer an.",
+        "Hanna: Danke, Marta. Ich bin Hanna, aus Deutschland.",
+        "Marta: Freut mich, Hanna. Willkommen in Nicaragua!",
+        "Kleine Kuriosität: In Nicaragua nennen sich die Menschen liebevoll „nicas“, und einen Jungen oder jungen Mann nennt man „chavalo“ (ein Mädchen „chavala“)."
+      ],
+      "glossary": [
+        {
+          "w": "el bus",
+          "en": "bus (in Mexico: el camión; in Cuba: la guagua)",
+          "de": "der Bus"
+        },
+        {
+          "w": "el parabrisas",
+          "en": "windshield",
+          "de": "die Windschutzscheibe"
+        },
+        {
+          "w": "el pasaje",
+          "en": "fare, ticket price",
+          "de": "der Fahrpreis"
+        },
+        {
+          "w": "el cobrador",
+          "en": "fare collector on a bus",
+          "de": "der Schaffner"
+        },
+        {
+          "w": "el favor",
+          "en": "favor",
+          "de": "der Gefallen"
+        },
+        {
+          "w": "avisar",
+          "en": "to let someone know, to warn",
+          "de": "Bescheid sagen"
+        },
+        {
+          "w": "levantar",
+          "en": "to raise, to lift",
+          "de": "heben"
+        },
+        {
+          "w": "detenerse",
+          "en": "to stop",
+          "de": "anhalten, stehen bleiben"
+        }
+      ],
+      "grammar": "Preguntar or pedir? In English both are “to ask”, but Spanish separates them. Use preguntar to ask a question to get information: “Quisiera preguntarle algo.” Use pedir to ask for something or for a favor: “Le pido un favor.” The small word le here means “you” (usted) and goes before the verb.",
+      "grammar_de": "Preguntar oder pedir? Im Englischen heißen beide „ask“, im Spanischen sind sie getrennt. Preguntar benutzt du, um eine Frage zu stellen und etwas zu erfahren: „Quisiera preguntarle algo.“ Pedir benutzt du, um um etwas oder um einen Gefallen zu bitten: „Le pido un favor.“ Das kleine Wort le bedeutet hier „Sie“ (usted) und steht vor dem Verb.",
+      "questions": [
+        "¿Qué le pregunta Hanna a Marta primero?",
+        "¿Qué favor le pide Hanna a Marta?",
+        "¿Y tú? ¿Cómo vas al trabajo o a la universidad: en bus, en carro, en bicicleta o a pie?"
+      ],
+      "sources": []
     },
     {
-     "w": "cast iron",
-     "en": "a hard, heavy metal made by pouring hot iron into a shape",
-     "zh": "铸铁"
-    },
-    {
-     "w": "crown",
-     "en": "a circle that a king or queen wears on the head; also its picture",
-     "zh": "王冠"
-    },
-    {
-     "w": "prototype",
-     "en": "the first model of something, made before the real ones",
-     "zh": "原型，样机"
-    },
-    {
-     "w": "convert … into",
-     "en": "to change something so that it has a new use",
-     "zh": "把……改造成"
-    },
-    {
-     "w": "survive",
-     "en": "to stay alive or continue to exist after a long time",
-     "zh": "留存；幸存"
-    },
-    {
-     "w": "in service",
-     "en": "being used and working",
-     "zh": "在使用中"
-    },
-    {
-     "w": "spot",
-     "en": "to see or notice something",
-     "zh": "发现，看见"
+      "lang": "es",
+      "level": "B1",
+      "kind": "feature",
+      "section": "Mujeres y feminismo",
+      "title": "Isabel Allende: de Lima a Venezuela y a una novela famosa",
+      "dek": "Una escritora que nació en Perú, creció entre varios países y empezó como periodista antes de publicar su primera novela.",
+      "tags": [
+        "Perú, Chile, Venezuela",
+        "mujeres escritoras",
+        "llegar a ser"
+      ],
+      "paragraphs": [
+        "Isabel Allende nació el 2 de agosto de 1942 en Lima, Perú. Su padre, Tomás Allende, era diplomático y primo del presidente chileno Salvador Allende. Cuando Isabel tenía tres años, volvió con su madre y sus hermanos a Chile. Por eso mucha gente piensa en ella como una escritora chilena, aunque su vida empezó en otro país.",
+        "Su infancia no fue tranquila. En 1953 la familia se mudó a Bolivia y después a Beirut, en el Líbano. Isabel regresó a Chile en 1958. Así, desde muy joven conoció países y costumbres diferentes, y aprendió que una casa puede estar en muchos lugares.",
+        "Más tarde empezó a trabajar como periodista. En 1967 escribió para la revista Paula, y entre 1973 y 1974 dirigió una revista para niños que se llamaba Mampato. En esa época todavía no había publicado ninguna novela, pero ya trabajaba con las palabras todos los días. El periodismo, además, es una buena escuela para escribir con claridad.",
+        "En 1975, cuando Chile vivía bajo una dictadura militar, Isabel salió del país con su familia y se fue a Venezuela. Allí vivió trece años. Durante ese tiempo, en 1982, publicó su primera novela, La casa de los espíritus. Con ese libro empezó su carrera de novelista: la mujer que había sido periodista llegó a ser una autora que muchos lectores conocen.",
+        "Después llegaron otros libros, como De amor y de sombra (1984), Eva Luna (1987) y Paula (1994), un libro autobiográfico sobre su hija. En 1988 se mudó a Estados Unidos. En 2010 recibió el Premio Nacional de Literatura de Chile. Su historia muestra que una persona puede cambiar de país muchas veces y seguir contando historias.",
+        "Si quieres leer a Isabel Allende en español, puedes empezar poco a poco. Una novela entera puede ser difícil cuando todavía estás aprendiendo, así que busca primero una entrevista, un cuento o un capítulo corto. Después de leer, intenta resumir lo que entendiste con tus propias palabras. Así practicas el vocabulario nuevo y, además, descubres historias de mujeres de América Latina.",
+        "Dato curioso: en Venezuela, donde Isabel Allende vivió tantos años, la gente dice «¡chévere!» para decir que algo es muy bueno o muy agradable."
+      ],
+      "paragraphs_en": [
+        "Isabel Allende was born on 2 August 1942 in Lima, Peru. Her father, Tomás Allende, was a diplomat and a cousin of the Chilean president Salvador Allende. When Isabel was three, she went back to Chile with her mother and siblings. That is why many people think of her as a Chilean writer, even though her life began in another country.",
+        "Her childhood was not calm. In 1953 the family moved to Bolivia and then to Beirut, in Lebanon. Isabel returned to Chile in 1958. So, from a very young age she got to know different countries and customs, and she learned that a home can be in many places.",
+        "Later she started working as a journalist. In 1967 she wrote for the magazine Paula, and between 1973 and 1974 she directed a children's magazine called Mampato. At that time she had not yet published any novel, but she already worked with words every day. Journalism, besides, is a good school for writing clearly.",
+        "In 1975, when Chile was living under a military dictatorship, Isabel left the country with her family and went to Venezuela. She lived there for thirteen years. During that time, in 1982, she published her first novel, La casa de los espíritus (The House of the Spirits). With that book her career as a novelist began: the woman who had been a journalist became an author that many readers know.",
+        "Other books followed, such as De amor y de sombra (1984), Eva Luna (1987) and Paula (1994), an autobiographical book about her daughter. In 1988 she moved to the United States. In 2010 she received Chile's Premio Nacional de Literatura. Her story shows that a person can change countries many times and keep telling stories.",
+        "If you want to read Isabel Allende in Spanish, you can start slowly. A whole novel can be hard while you are still learning, so look first for an interview, a short story or a short chapter. After reading, try to summarize what you understood in your own words. That way you practice the new vocabulary and also discover stories of women from Latin America.",
+        "Fun fact: in Venezuela, where Isabel Allende lived for so many years, people say “¡chévere!” to mean that something is very good or very nice."
+      ],
+      "paragraphs_de": [
+        "Isabel Allende wurde am 2. August 1942 in Lima, Peru, geboren. Ihr Vater, Tomás Allende, war Diplomat und ein Cousin des chilenischen Präsidenten Salvador Allende. Als Isabel drei Jahre alt war, kehrte sie mit ihrer Mutter und ihren Geschwistern nach Chile zurück. Deshalb denken viele Menschen an sie als chilenische Schriftstellerin, obwohl ihr Leben in einem anderen Land begann.",
+        "Ihre Kindheit war nicht ruhig. 1953 zog die Familie nach Bolivien und danach nach Beirut im Libanon. 1958 kehrte Isabel nach Chile zurück. So lernte sie schon sehr jung verschiedene Länder und Bräuche kennen und erfuhr, dass ein Zuhause an vielen Orten sein kann.",
+        "Später begann sie als Journalistin zu arbeiten. 1967 schrieb sie für die Zeitschrift Paula, und zwischen 1973 und 1974 leitete sie eine Kinderzeitschrift namens Mampato. Damals hatte sie noch keinen Roman veröffentlicht, arbeitete aber schon jeden Tag mit Worten. Der Journalismus ist außerdem eine gute Schule, um klar zu schreiben.",
+        "1975, als Chile unter einer Militärdiktatur lebte, verließ Isabel mit ihrer Familie das Land und ging nach Venezuela. Dort lebte sie dreizehn Jahre. In dieser Zeit, 1982, veröffentlichte sie ihren ersten Roman, La casa de los espíritus (Das Geisterhaus). Mit diesem Buch begann ihre Karriere als Romanautorin: Die frühere Journalistin wurde zu einer Autorin, die viele Leser kennen.",
+        "Danach kamen weitere Bücher, zum Beispiel De amor y de sombra (1984), Eva Luna (1987) und Paula (1994), ein autobiografisches Buch über ihre Tochter. 1988 zog sie in die Vereinigten Staaten. 2010 erhielt sie Chiles Premio Nacional de Literatura. Ihre Geschichte zeigt, dass ein Mensch viele Male das Land wechseln und trotzdem weiter Geschichten erzählen kann.",
+        "Wenn du Isabel Allende auf Spanisch lesen möchtest, kannst du langsam anfangen. Ein ganzer Roman kann schwer sein, solange du noch lernst; such dir also zuerst ein Interview, eine Erzählung oder ein kurzes Kapitel. Versuche nach dem Lesen, mit eigenen Worten zusammenzufassen, was du verstanden hast. So übst du den neuen Wortschatz und entdeckst außerdem Geschichten von Frauen aus Lateinamerika.",
+        "Kleine Kuriosität: In Venezuela, wo Isabel Allende so viele Jahre lebte, sagt man „¡chévere!“, wenn etwas sehr gut oder sehr angenehm ist."
+      ],
+      "glossary": [
+        {
+          "w": "el diplomático / la diplomática",
+          "en": "diplomat",
+          "de": "der Diplomat / die Diplomatin"
+        },
+        {
+          "w": "el primo",
+          "en": "cousin (male)",
+          "de": "der Cousin"
+        },
+        {
+          "w": "mudarse",
+          "en": "to move (to another home or country)",
+          "de": "umziehen"
+        },
+        {
+          "w": "regresar",
+          "en": "to return, to come back",
+          "de": "zurückkehren"
+        },
+        {
+          "w": "la revista",
+          "en": "magazine",
+          "de": "die Zeitschrift"
+        },
+        {
+          "w": "dirigir",
+          "en": "to direct, to run",
+          "de": "leiten"
+        },
+        {
+          "w": "la dictadura",
+          "en": "dictatorship",
+          "de": "die Diktatur"
+        },
+        {
+          "w": "la novela",
+          "en": "novel",
+          "de": "der Roman"
+        },
+        {
+          "w": "la carrera",
+          "en": "career",
+          "de": "die Karriere"
+        },
+        {
+          "w": "el lector / la lectora",
+          "en": "reader",
+          "de": "der Leser / die Leserin"
+        },
+        {
+          "w": "el premio",
+          "en": "prize, award",
+          "de": "der Preis"
+        },
+        {
+          "w": "la costumbre",
+          "en": "custom, habit",
+          "de": "der Brauch, die Gewohnheit"
+        }
+      ],
+      "grammar": "Ways to say “to become” (B1). Llegar a ser means becoming something after a process or a long time: “llegó a ser una autora que muchos lectores conocen.” Convertirse en + noun stresses a big change (“se convirtió en maestra”), and hacerse + profession or idea is more personal (“se hizo periodista”). Spanish has no single word for “become”, so pick the verb that fits the kind of change.",
+      "grammar_de": "Wege, „werden“ zu sagen (B1). Llegar a ser bedeutet, nach einem Prozess oder längerer Zeit etwas zu werden: „llegó a ser una autora que muchos lectores conocen.“ Convertirse en + Nomen betont eine große Veränderung („se convirtió en maestra“), und hacerse + Beruf oder Idee ist persönlicher („se hizo periodista“). Spanisch hat kein einziges Wort für „werden“, also wähle das Verb, das zur Art der Veränderung passt.",
+      "questions": [
+        "¿En qué países vivió Isabel Allende antes de mudarse a Estados Unidos?",
+        "¿Qué trabajo hizo antes de publicar su primera novela?",
+        "¿Y tú? ¿Te gustaría vivir en otro país? ¿Cuál y por qué?"
+      ],
+      "sources": [
+        {
+          "title": "Isabel Allende (1942- ) – Memoria Chilena",
+          "url": "https://www.memoriachilena.gob.cl/602/w3-article-100654.html",
+          "license": "link only"
+        }
+      ]
     }
-   ],
-   "grammar": "Modal verbs (should, must, have to) come before the base verb. Use should for advice: “you should look up at the crown”. Use must or have to for strong need: “a box must stand in the British rain”, “you do not have to make a phone call”. Do not have to means it is not necessary; it is not the same as must not.",
-   "grammar_zh": "情态动词（should、must、have to）后面接动词原形。should 表示建议：“you should look up at the crown”（你应该抬头看看王冠）。must 或 have to 表示必须：“a box must stand in the British rain”（电话亭必须立在英国的雨里）。注意 “do not have to” 的意思是“不必”（没有必要），和 “must not”（禁止）不一样，这一点和中文的“不必”与“不许”的区别相似。",
-   "questions": [
-    "Why do you think the Post Office wanted the boxes to be red?",
-    "Which old object in your town or village could get a new use, like the phone boxes?",
-    "And you? Do you ever miss things that have almost disappeared, like phone boxes?"
-   ],
-   "sources": [
-    {
-     "title": "Red telephone box – Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Red_telephone_box",
-     "license": "CC BY-SA 4.0"
-    }
-   ]
-  },
-  {
-   "lang": "de",
-   "level": "B2",
-   "kind": "brief",
-   "section": "Deutschland kurios",
-   "title": "Die Gurke, die nur Amerika kennt",
-   "dek": "In den USA gilt eine gläserne Essiggurke im Christbaum als uralter deutscher Brauch. In Deutschland wundert man sich darüber.",
-   "tags": [
-    "Weihnachten",
-    "Bräuche",
-    "USA",
-    "sollen + Infinitiv Perfekt"
-   ],
-   "paragraphs": [
-    "Wer in den USA Weihnachten feiert, kennt vielleicht dieses Spiel: Irgendwo zwischen den grünen Zweigen hängt eine Gurke aus Glas, und zwar gut versteckt. Das Kind, das sie als Erstes entdeckt, darf zuerst seine Geschenke auspacken oder bekommt ein kleines Extra. Fragt man nach der Herkunft, hört man fast immer dieselbe Antwort: Das sei eine alte deutsche Tradition, die „German Christmas Pickle“.",
-    "Nur weiß in Deutschland kaum jemand davon. Bei einer repräsentativen YouGov-Umfrage im November 2016 gaben 91 Prozent von gut 2000 Befragten an, den Brauch überhaupt nicht zu kennen. Gerade einmal zwei Prozent hängen tatsächlich eine Gurke in den Baum. Etwas häufiger tun das Familien mit Kindern und Menschen mit Migrationsgeschichte, nämlich jeweils rund sechs Prozent.",
-    "Woher die Geschichte stammt, ist bis heute ungeklärt. Eine Legende erzählt von einem in Bayern geborenen Soldaten im Amerikanischen Bürgerkrieg, der in Gefangenschaft nur dank einer einzigen Essiggurke überlebt haben soll. Skeptiker wenden ein, dass gläserner Baumschmuck in den USA erst um 1880 populär wurde, als F. W. Woolworth ihn aus Deutschland importierte, also lange nach Kriegsende. Andere tippen auf den Spreewald, wo man seit jeher Gurken einlegt, doch belegt ist auch das nicht.",
-    "Ganz ohne Deutschland kommt die Gurke trotzdem nicht aus. Im thüringischen Lauscha, wo schon seit 1597 Glas geblasen wird, entstanden ab 1847 gläserne Früchte und Nüsse, die Vorläufer der Christbaumkugel. Laut einem Bericht der New York Times stellte eine Glasbläserei dort rund 50.000 grüne Glasgurken im Jahr her. Ein Brauch, den es hierzulande eigentlich gar nicht gibt, ist für die Glasbläser also ein ziemlich handfestes Geschäft."
-   ],
-   "glossary": [
-    {
-     "w": "die Essiggurke",
-     "de": "kleine Gurke, die in Essig und Gewürzen haltbar gemacht wird",
-     "zh": "酸黄瓜，醋腌小黄瓜"
-    },
-    {
-     "w": "einlegen",
-     "de": "Lebensmittel in Essig, Salz oder Öl legen, damit sie lange haltbar bleiben",
-     "zh": "腌制"
-    },
-    {
-     "w": "der Christbaum",
-     "de": "anderes Wort für Weihnachtsbaum, besonders in Süddeutschland und Österreich",
-     "zh": "圣诞树"
-    },
-    {
-     "w": "gerade einmal",
-     "de": "nur, nicht mehr als (betont, dass eine Zahl klein ist)",
-     "zh": "仅仅，只有"
-    },
-    {
-     "w": "ungeklärt",
-     "de": "noch nicht erklärt, man weiß die Antwort nicht",
-     "zh": "尚未查明的"
-    },
-    {
-     "w": "die Gefangenschaft",
-     "de": "die Zeit, in der jemand als Gefangener festgehalten wird",
-     "zh": "被俘，囚禁"
-    },
-    {
-     "w": "einwenden",
-     "de": "ein Gegenargument nennen; wendet ein, wandte ein, hat eingewandt",
-     "zh": "提出异议，反驳"
-    },
-    {
-     "w": "auf etwas tippen",
-     "de": "umgangssprachlich: etwas vermuten, raten",
-     "zh": "猜测是……"
-    },
-    {
-     "w": "der Vorläufer",
-     "de": "etwas Früheres, aus dem sich etwas Späteres entwickelt hat",
-     "zh": "前身，雏形"
-    },
-    {
-     "w": "handfest",
-     "de": "konkret, real und deutlich spürbar",
-     "zh": "实实在在的"
-    },
-    {
-     "w": "also",
-     "de": "Falscher Freund: bedeutet 'deshalb, folglich' oder 'das heißt', nicht englisch 'also' (= auch)",
-     "zh": "因此，也就是说（不是英语 also“也”）"
-    }
-   ],
-   "grammar": "\"der … nur dank einer einzigen Essiggurke überlebt haben soll\" uses sollen with a perfect infinitive (überlebt haben). This does not express obligation: it signals that the speaker is passing on a claim made by others without vouching for it — roughly \"is said to have survived\". The present version works the same way: \"Er soll sehr reich sein\" = people say he is very rich.",
-   "grammar_zh": "„der … nur dank einer einzigen Essiggurke überlebt haben soll“ 用的是 sollen + 完成时不定式（überlebt haben）。这里的 sollen 不表示“应该”，而是表示“据说”：说话人转述别人的说法，但不保证其真实性。现在时也一样：„Er soll sehr reich sein“ 意思是“据说他很有钱”。",
-   "questions": [
-    "Kennen Sie einen Brauch, der angeblich aus einem anderen Land stammt, dort aber kaum bekannt ist?",
-    "Welche Weihnachts- oder Winterbräuche gibt es in Ihrer Familie – und woher kommen sie?",
-    "Würden Sie eine Gurke in Ihren Baum hängen? Warum (nicht)?"
-   ],
-   "sources": [
-    {
-     "title": "Brauchtum Weihnachtsgurke in Deutschland weitgehend unbekannt (YouGov, 2016)",
-     "url": "https://yougov.com/de-de/artikel/17261-brauchtum-weihnachtsgurke-deutschland-weitgehend-u",
-     "license": "link only"
-    },
-    {
-     "title": "The German Christmas Pickle Tradition: Myth or Reality? (The German Way)",
-     "url": "https://german-way.com/history-and-culture/holidays-and-celebrations/christmas/the-christmas-pickle-ornament",
-     "license": "link only"
-    },
-    {
-     "title": "Das Rätsel um die Weihnachtsgurke (evangelisch.de)",
-     "url": "https://www.evangelisch.de/inhalte/249513/16-12-2025/advent-alte-braeuche-neue-waerme-das-raetsel-um-die-weihnachtsgurke",
-     "license": "link only"
-    }
-   ]
-  }
- ]
+  ]
 }
