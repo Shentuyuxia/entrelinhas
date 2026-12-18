@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-17T18:53:40+00:00",
+ "updated": "2026-12-18T06:07:42+00:00",
  "days": [
+  {
+   "date": "2026-12-18",
+   "items": [
+    {
+     "i": 0,
+     "lang": "en",
+     "title": "The red telephone box: a small room on the pavement",
+     "kind": "feature",
+     "level": "B1",
+     "hour": null
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "items": [
