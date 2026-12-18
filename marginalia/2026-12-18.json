@@ -93,6 +93,107 @@
      "license": "CC BY-SA 4.0"
     }
    ]
+  },
+  {
+   "lang": "de",
+   "level": "B2",
+   "kind": "brief",
+   "section": "Deutschland kurios",
+   "title": "Die Gurke, die nur Amerika kennt",
+   "dek": "In den USA gilt eine gläserne Essiggurke im Christbaum als uralter deutscher Brauch. In Deutschland wundert man sich darüber.",
+   "tags": [
+    "Weihnachten",
+    "Bräuche",
+    "USA",
+    "sollen + Infinitiv Perfekt"
+   ],
+   "paragraphs": [
+    "Wer in den USA Weihnachten feiert, kennt vielleicht dieses Spiel: Irgendwo zwischen den grünen Zweigen hängt eine Gurke aus Glas, und zwar gut versteckt. Das Kind, das sie als Erstes entdeckt, darf zuerst seine Geschenke auspacken oder bekommt ein kleines Extra. Fragt man nach der Herkunft, hört man fast immer dieselbe Antwort: Das sei eine alte deutsche Tradition, die „German Christmas Pickle“.",
+    "Nur weiß in Deutschland kaum jemand davon. Bei einer repräsentativen YouGov-Umfrage im November 2016 gaben 91 Prozent von gut 2000 Befragten an, den Brauch überhaupt nicht zu kennen. Gerade einmal zwei Prozent hängen tatsächlich eine Gurke in den Baum. Etwas häufiger tun das Familien mit Kindern und Menschen mit Migrationsgeschichte, nämlich jeweils rund sechs Prozent.",
+    "Woher die Geschichte stammt, ist bis heute ungeklärt. Eine Legende erzählt von einem in Bayern geborenen Soldaten im Amerikanischen Bürgerkrieg, der in Gefangenschaft nur dank einer einzigen Essiggurke überlebt haben soll. Skeptiker wenden ein, dass gläserner Baumschmuck in den USA erst um 1880 populär wurde, als F. W. Woolworth ihn aus Deutschland importierte, also lange nach Kriegsende. Andere tippen auf den Spreewald, wo man seit jeher Gurken einlegt, doch belegt ist auch das nicht.",
+    "Ganz ohne Deutschland kommt die Gurke trotzdem nicht aus. Im thüringischen Lauscha, wo schon seit 1597 Glas geblasen wird, entstanden ab 1847 gläserne Früchte und Nüsse, die Vorläufer der Christbaumkugel. Laut einem Bericht der New York Times stellte eine Glasbläserei dort rund 50.000 grüne Glasgurken im Jahr her. Ein Brauch, den es hierzulande eigentlich gar nicht gibt, ist für die Glasbläser also ein ziemlich handfestes Geschäft."
+   ],
+   "glossary": [
+    {
+     "w": "die Essiggurke",
+     "de": "kleine Gurke, die in Essig und Gewürzen haltbar gemacht wird",
+     "zh": "酸黄瓜，醋腌小黄瓜"
+    },
+    {
+     "w": "einlegen",
+     "de": "Lebensmittel in Essig, Salz oder Öl legen, damit sie lange haltbar bleiben",
+     "zh": "腌制"
+    },
+    {
+     "w": "der Christbaum",
+     "de": "anderes Wort für Weihnachtsbaum, besonders in Süddeutschland und Österreich",
+     "zh": "圣诞树"
+    },
+    {
+     "w": "gerade einmal",
+     "de": "nur, nicht mehr als (betont, dass eine Zahl klein ist)",
+     "zh": "仅仅，只有"
+    },
+    {
+     "w": "ungeklärt",
+     "de": "noch nicht erklärt, man weiß die Antwort nicht",
+     "zh": "尚未查明的"
+    },
+    {
+     "w": "die Gefangenschaft",
+     "de": "die Zeit, in der jemand als Gefangener festgehalten wird",
+     "zh": "被俘，囚禁"
+    },
+    {
+     "w": "einwenden",
+     "de": "ein Gegenargument nennen; wendet ein, wandte ein, hat eingewandt",
+     "zh": "提出异议，反驳"
+    },
+    {
+     "w": "auf etwas tippen",
+     "de": "umgangssprachlich: etwas vermuten, raten",
+     "zh": "猜测是……"
+    },
+    {
+     "w": "der Vorläufer",
+     "de": "etwas Früheres, aus dem sich etwas Späteres entwickelt hat",
+     "zh": "前身，雏形"
+    },
+    {
+     "w": "handfest",
+     "de": "konkret, real und deutlich spürbar",
+     "zh": "实实在在的"
+    },
+    {
+     "w": "also",
+     "de": "Falscher Freund: bedeutet 'deshalb, folglich' oder 'das heißt', nicht englisch 'also' (= auch)",
+     "zh": "因此，也就是说（不是英语 also“也”）"
+    }
+   ],
+   "grammar": "\"der … nur dank einer einzigen Essiggurke überlebt haben soll\" uses sollen with a perfect infinitive (überlebt haben). This does not express obligation: it signals that the speaker is passing on a claim made by others without vouching for it — roughly \"is said to have survived\". The present version works the same way: \"Er soll sehr reich sein\" = people say he is very rich.",
+   "grammar_zh": "„der … nur dank einer einzigen Essiggurke überlebt haben soll“ 用的是 sollen + 完成时不定式（überlebt haben）。这里的 sollen 不表示“应该”，而是表示“据说”：说话人转述别人的说法，但不保证其真实性。现在时也一样：„Er soll sehr reich sein“ 意思是“据说他很有钱”。",
+   "questions": [
+    "Kennen Sie einen Brauch, der angeblich aus einem anderen Land stammt, dort aber kaum bekannt ist?",
+    "Welche Weihnachts- oder Winterbräuche gibt es in Ihrer Familie – und woher kommen sie?",
+    "Würden Sie eine Gurke in Ihren Baum hängen? Warum (nicht)?"
+   ],
+   "sources": [
+    {
+     "title": "Brauchtum Weihnachtsgurke in Deutschland weitgehend unbekannt (YouGov, 2016)",
+     "url": "https://yougov.com/de-de/artikel/17261-brauchtum-weihnachtsgurke-deutschland-weitgehend-u",
+     "license": "link only"
+    },
+    {
+     "title": "The German Christmas Pickle Tradition: Myth or Reality? (The German Way)",
+     "url": "https://german-way.com/history-and-culture/holidays-and-celebrations/christmas/the-christmas-pickle-ornament",
+     "license": "link only"
+    },
+    {
+     "title": "Das Rätsel um die Weihnachtsgurke (evangelisch.de)",
+     "url": "https://www.evangelisch.de/inhalte/249513/16-12-2025/advent-alte-braeuche-neue-waerme-das-raetsel-um-die-weihnachtsgurke",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
