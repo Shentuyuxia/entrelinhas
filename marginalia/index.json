@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:48:57+00:00",
+ "updated": "2026-12-18T18:53:51+00:00",
  "days": [
   {
    "date": "2026-12-18",
@@ -34,6 +34,14 @@
      "title": "Isabel Allende: de Lima a Venezuela y a una novela famosa",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "Onde está a violeta?",
+     "kind": "story",
+     "level": "A1",
      "hour": null
     }
    ]

@@ -424,6 +424,110 @@
           "license": "link only"
         }
       ]
+    },
+    {
+      "lang": "pt",
+      "level": "A1",
+      "kind": "story",
+      "section": "Diário",
+      "series": {
+        "name": "O diário da Ana",
+        "episode": 21
+      },
+      "title": "Onde está a violeta?",
+      "dek": "Sexta-feira, véspera da festa do amigo secreto: a violeta da Dona Rosa desaparece da janela… e um gato laranja sabe onde ela está.",
+      "tags": [
+        "sexta-feira",
+        "perguntas",
+        "ser / estar",
+        "amigo secreto"
+      ],
+      "paragraphs": [
+        "Sexta-feira, 18 de dezembro de 2026. Querido diário, amanhã é a festa do amigo secreto! A violeta roxa da Dona Rosa está na minha cozinha, perto da janela. Ela tem doze flores.",
+        "Às seis da tarde, eu volto da livraria com um papel de presente vermelho. Mas… onde está a violeta? Não está na janela!",
+        "Quem tem a violeta? Eu procuro na mesa, na sala, no quarto… Nada!",
+        "Às seis e quinze, eu encontro a violeta… dentro da caixa do Tito! E o Tito? Ele também está dentro da caixa, com uma flor roxa na boca.",
+        "Como está a violeta? Está bem! Quantas flores ela tem agora? Onze. Ufa! — Tito, por que você é assim? — Miau!",
+        "Às oito da noite, a violeta está no papel vermelho, em cima da mesa. Agora eu estou cansada, mas feliz. Boa noite, diário."
+      ],
+      "paragraphs_en": [
+        "Friday, 18 December 2026. Dear diary, tomorrow is the Secret Santa party! Dona Rosa's purple violet is in my kitchen, near the window. It has twelve flowers.",
+        "At six in the evening, I come back from the bookshop with red wrapping paper. But… where is the violet? It isn't at the window!",
+        "Who has the violet? I look on the table, in the living room, in the bedroom… Nothing!",
+        "At quarter past six, I find the violet… inside Tito's box! And Tito? He is inside the box too, with a purple flower in his mouth.",
+        "How is the violet? It's fine! How many flowers does it have now? Eleven. Phew! “Tito, why are you like this?” “Meow!”",
+        "At eight in the evening, the violet is in the red paper, on top of the table. Now I'm tired, but happy. Good night, diary."
+      ],
+      "paragraphs_zh": [
+        "2026年12月18日，星期五。亲爱的日记，明天是神秘圣诞老人派对！给罗莎太太的紫色紫罗兰在我的厨房里，靠近窗户。它有十二朵花。",
+        "傍晚六点，我从书店回来，带着一张红色的包装纸。可是……紫罗兰在哪儿？它不在窗边！",
+        "谁拿了紫罗兰？我在桌子上、客厅里、卧室里找……什么都没有！",
+        "六点十五分，我找到了紫罗兰……在蒂托的箱子里！那蒂托呢？他也在箱子里，嘴里叼着一朵紫色的花。",
+        "紫罗兰怎么样？还好！它现在有几朵花？十一朵。呼！“蒂托，你为什么是这样的？”“喵！”",
+        "晚上八点，紫罗兰包在红纸里，放在桌子上。现在我很累，但是很开心。晚安，日记。"
+      ],
+      "paragraphs_de": [
+        "Freitag, 18. Dezember 2026. Liebes Tagebuch, morgen ist die Wichtelparty! Das lila Veilchen für Dona Rosa steht in meiner Küche, am Fenster. Es hat zwölf Blüten.",
+        "Um sechs Uhr abends komme ich mit rotem Geschenkpapier aus der Buchhandlung zurück. Aber … wo ist das Veilchen? Es ist nicht am Fenster!",
+        "Wer hat das Veilchen? Ich suche auf dem Tisch, im Wohnzimmer, im Schlafzimmer … Nichts!",
+        "Um Viertel nach sechs finde ich das Veilchen … in Titos Kiste! Und Tito? Er ist auch in der Kiste, mit einer lila Blüte im Maul.",
+        "Wie geht es dem Veilchen? Gut! Wie viele Blüten hat es jetzt? Elf. Puh! „Tito, warum bist du so?“ – „Miau!“",
+        "Um acht Uhr abends ist das Veilchen im roten Papier, auf dem Tisch. Jetzt bin ich müde, aber glücklich. Gute Nacht, Tagebuch."
+      ],
+      "glossary": [
+        {
+          "w": "procurar",
+          "en": "to look for, to search",
+          "zh": "寻找",
+          "de": "suchen",
+          "pt": "Olhar em vários lugares para achar uma coisa. Eu procuro a violeta."
+        },
+        {
+          "w": "encontrar",
+          "en": "to find",
+          "zh": "找到",
+          "de": "finden",
+          "pt": "Ver uma coisa depois de procurar. Eu encontro a violeta!"
+        },
+        {
+          "w": "dentro de (dentro da caixa)",
+          "en": "inside (of)",
+          "zh": "在……里面",
+          "de": "in, innerhalb von",
+          "pt": "No meio de uma coisa, não fora. O gato está dentro da caixa."
+        },
+        {
+          "w": "a boca",
+          "en": "mouth",
+          "zh": "嘴",
+          "de": "der Mund (beim Tier: das Maul)",
+          "pt": "A parte do rosto para comer e falar."
+        },
+        {
+          "w": "ufa!",
+          "en": "phew!",
+          "zh": "呼！（松了一口气）",
+          "de": "puh!",
+          "pt": "Uma palavra para dizer: que bom, o problema acabou!"
+        },
+        {
+          "w": "estar (eu estou, ela está)",
+          "en": "to be (where or how someone is right now)",
+          "zh": "是，在（表示位置或现在的状态）",
+          "de": "sein (wo oder wie jemand gerade ist)",
+          "pt": "Para dizer onde uma coisa está ou como uma pessoa está agora: a violeta está na cozinha; eu estou cansada."
+        }
+      ],
+      "grammar": "Quanto changes like an adjective, to match the noun after it: quantos for masculine, quantas for feminine. Quantas flores ela tem? (flor is feminine) — Quantos livros você tem? (livro is masculine). Prévia: next you will learn ser vs estar — notice “a violeta está na cozinha” and “eu estou cansada” (where something is, how someone is now), but “você é assim” (what someone is like).",
+      "grammar_zh": "quanto 像形容词一样变化，要和后面的名词一致：阳性用 quantos，阴性用 quantas。Quantas flores ela tem?（它有几朵花？flor 是阴性）—— Quantos livros você tem?（你有几本书？livro 是阳性）。预告：接下来你会学 ser 和 estar —— 注意 “a violeta está na cozinha”“eu estou cansada”（在哪儿、现在怎么样），但是 “você é assim”（一个人是什么样的）。",
+      "grammar_de": "Quanto verändert sich wie ein Adjektiv und passt sich dem Nomen an: quantos bei maskulinen, quantas bei femininen Nomen. Quantas flores ela tem? (Wie viele Blüten hat es? – flor ist feminin) – Quantos livros você tem? (Wie viele Bücher hast du? – livro ist maskulin). Vorschau: Als Nächstes lernst du ser und estar – achte auf „a violeta está na cozinha“ und „eu estou cansada“ (wo etwas ist, wie es jemandem gerade geht), aber „você é assim“ (wie jemand ist).",
+      "grammar_pt": "Quanto muda como um adjetivo: quantos com palavra masculina, quantas com palavra feminina. Quantas flores ela tem? (a flor) — Quantos livros você tem? (o livro). Prévia: depois você vai aprender ser e estar — veja “a violeta está na cozinha” e “eu estou cansada” (onde está, como está agora), mas “você é assim” (como a pessoa é).",
+      "questions": [
+        "Onde está a violeta às seis e quinze?",
+        "Quantas flores a violeta tem agora?",
+        "E você? Como você está hoje? Onde você está agora?"
+      ],
+      "sources": []
     }
   ]
 }
