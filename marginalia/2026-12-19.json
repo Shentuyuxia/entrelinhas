@@ -1,99 +1,315 @@
 {
-  "date": "2026-12-19",
-  "createdBy": "claude",
-  "items": [
+ "date": "2026-12-19",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "fr",
+   "level": "A2",
+   "kind": "feature",
+   "section": "Migrations",
+   "title": "Le 18 décembre, une journée pour les migrants",
+   "dek": "Chaque année, le monde parle des migrants le 18 décembre. Pourquoi cette date ? Et quels pays protègent vraiment leurs droits ?",
+   "tags": [
+    "Nations unies",
+    "droits des travailleurs",
+    "Philippines",
+    "négation au passé composé"
+   ],
+   "paragraphs": [
+    "Hier, le 18 décembre, c'était la Journée internationale des migrants. Ce jour-là, des associations organisent des marches, des concerts et des débats dans beaucoup de villes. On parle des femmes et des hommes qui ont quitté leur pays pour travailler, étudier ou vivre en sécurité.",
+    "La date n'est pas un hasard. Le 18 décembre 1990, à New York, les Nations unies ont adopté une convention pour protéger les travailleurs migrants et leurs familles. Ce texte dit, par exemple, qu'un travailleur migrant a droit au même salaire et aux mêmes conditions de travail que les travailleurs du pays. Même une personne sans papiers garde des droits fondamentaux. La convention est entrée en vigueur en 2003.",
+    "Mais qui a dit oui ? Aujourd'hui, une soixantaine de pays appliquent ce texte. Ce sont surtout des pays de départ : les Philippines, le Mexique, le Maroc, le Sénégal ou le Sri Lanka. Les grands pays d'arrivée, comme la France, l'Allemagne, les États-Unis ou les pays du Golfe, n'ont pas ratifié la convention.",
+    "C'est un paradoxe : les pays qui reçoivent le plus de travailleurs étrangers n'ont pas accepté ces règles. Demain, des millions de migrants vont continuer à construire des maisons, à cueillir des fruits et à garder des enfants partout dans le monde. Une question va rester : quand est-ce que leurs droits vont compter autant que leur travail ?"
+   ],
+   "paragraphs_en": [
+    "Yesterday, 18 December, was International Migrants Day. On that day, associations organise marches, concerts and debates in many cities. People talk about the women and men who have left their country to work, study or live in safety.",
+    "The date is no accident. On 18 December 1990, in New York, the United Nations adopted a convention to protect migrant workers and their families. The text says, for example, that a migrant worker has the right to the same pay and the same working conditions as the country's own workers. Even a person without papers keeps fundamental rights. The convention came into force in 2003.",
+    "But who said yes? Today, around sixty countries apply the text. They are mostly countries of departure: the Philippines, Mexico, Morocco, Senegal or Sri Lanka. The big countries of arrival, such as France, Germany, the United States or the Gulf states, have not ratified the convention.",
+    "It is a paradox: the countries that receive the most foreign workers have not accepted these rules. Tomorrow, millions of migrants will go on building houses, picking fruit and looking after children all over the world. One question will remain: when will their rights count as much as their work?"
+   ],
+   "paragraphs_de": [
+    "Gestern, am 18. Dezember, war der Internationale Tag der Migranten. An diesem Tag organisieren Vereine Demonstrationen, Konzerte und Diskussionen in vielen Städten. Man spricht über Frauen und Männer, die ihr Land verlassen haben, um zu arbeiten, zu studieren oder in Sicherheit zu leben.",
+    "Das Datum ist kein Zufall. Am 18. Dezember 1990 haben die Vereinten Nationen in New York eine Konvention zum Schutz der Wanderarbeiter und ihrer Familien angenommen. Der Text sagt zum Beispiel, dass ein Wanderarbeiter Anspruch auf denselben Lohn und dieselben Arbeitsbedingungen hat wie die Arbeiter des Landes. Selbst eine Person ohne Papiere behält grundlegende Rechte. Die Konvention ist 2003 in Kraft getreten.",
+    "Aber wer hat Ja gesagt? Heute wenden rund sechzig Länder den Text an. Es sind vor allem Herkunftsländer: die Philippinen, Mexiko, Marokko, Senegal oder Sri Lanka. Die großen Zielländer wie Frankreich, Deutschland, die USA oder die Golfstaaten haben die Konvention nicht ratifiziert.",
+    "Das ist ein Paradox: Die Länder, die die meisten ausländischen Arbeitskräfte aufnehmen, haben diese Regeln nicht akzeptiert. Morgen werden Millionen Migranten weiter Häuser bauen, Obst pflücken und Kinder betreuen, überall auf der Welt. Eine Frage wird bleiben: Wann zählen ihre Rechte so viel wie ihre Arbeit?"
+   ],
+   "glossary": [
     {
-      "lang": "fr",
-      "level": "A2",
-      "kind": "feature",
-      "section": "Migrations",
-      "title": "Le 18 décembre, une journée pour les migrants",
-      "dek": "Chaque année, le monde parle des migrants le 18 décembre. Pourquoi cette date ? Et quels pays protègent vraiment leurs droits ?",
-      "tags": [
-        "Nations unies",
-        "droits des travailleurs",
-        "Philippines",
-        "négation au passé composé"
-      ],
-      "paragraphs": [
-        "Hier, le 18 décembre, c'était la Journée internationale des migrants. Ce jour-là, des associations organisent des marches, des concerts et des débats dans beaucoup de villes. On parle des femmes et des hommes qui ont quitté leur pays pour travailler, étudier ou vivre en sécurité.",
-        "La date n'est pas un hasard. Le 18 décembre 1990, à New York, les Nations unies ont adopté une convention pour protéger les travailleurs migrants et leurs familles. Ce texte dit, par exemple, qu'un travailleur migrant a droit au même salaire et aux mêmes conditions de travail que les travailleurs du pays. Même une personne sans papiers garde des droits fondamentaux. La convention est entrée en vigueur en 2003.",
-        "Mais qui a dit oui ? Aujourd'hui, une soixantaine de pays appliquent ce texte. Ce sont surtout des pays de départ : les Philippines, le Mexique, le Maroc, le Sénégal ou le Sri Lanka. Les grands pays d'arrivée, comme la France, l'Allemagne, les États-Unis ou les pays du Golfe, n'ont pas ratifié la convention.",
-        "C'est un paradoxe : les pays qui reçoivent le plus de travailleurs étrangers n'ont pas accepté ces règles. Demain, des millions de migrants vont continuer à construire des maisons, à cueillir des fruits et à garder des enfants partout dans le monde. Une question va rester : quand est-ce que leurs droits vont compter autant que leur travail ?"
-      ],
-      "paragraphs_en": [
-        "Yesterday, 18 December, was International Migrants Day. On that day, associations organise marches, concerts and debates in many cities. People talk about the women and men who have left their country to work, study or live in safety.",
-        "The date is no accident. On 18 December 1990, in New York, the United Nations adopted a convention to protect migrant workers and their families. The text says, for example, that a migrant worker has the right to the same pay and the same working conditions as the country's own workers. Even a person without papers keeps fundamental rights. The convention came into force in 2003.",
-        "But who said yes? Today, around sixty countries apply the text. They are mostly countries of departure: the Philippines, Mexico, Morocco, Senegal or Sri Lanka. The big countries of arrival, such as France, Germany, the United States or the Gulf states, have not ratified the convention.",
-        "It is a paradox: the countries that receive the most foreign workers have not accepted these rules. Tomorrow, millions of migrants will go on building houses, picking fruit and looking after children all over the world. One question will remain: when will their rights count as much as their work?"
-      ],
-      "paragraphs_de": [
-        "Gestern, am 18. Dezember, war der Internationale Tag der Migranten. An diesem Tag organisieren Vereine Demonstrationen, Konzerte und Diskussionen in vielen Städten. Man spricht über Frauen und Männer, die ihr Land verlassen haben, um zu arbeiten, zu studieren oder in Sicherheit zu leben.",
-        "Das Datum ist kein Zufall. Am 18. Dezember 1990 haben die Vereinten Nationen in New York eine Konvention zum Schutz der Wanderarbeiter und ihrer Familien angenommen. Der Text sagt zum Beispiel, dass ein Wanderarbeiter Anspruch auf denselben Lohn und dieselben Arbeitsbedingungen hat wie die Arbeiter des Landes. Selbst eine Person ohne Papiere behält grundlegende Rechte. Die Konvention ist 2003 in Kraft getreten.",
-        "Aber wer hat Ja gesagt? Heute wenden rund sechzig Länder den Text an. Es sind vor allem Herkunftsländer: die Philippinen, Mexiko, Marokko, Senegal oder Sri Lanka. Die großen Zielländer wie Frankreich, Deutschland, die USA oder die Golfstaaten haben die Konvention nicht ratifiziert.",
-        "Das ist ein Paradox: Die Länder, die die meisten ausländischen Arbeitskräfte aufnehmen, haben diese Regeln nicht akzeptiert. Morgen werden Millionen Migranten weiter Häuser bauen, Obst pflücken und Kinder betreuen, überall auf der Welt. Eine Frage wird bleiben: Wann zählen ihre Rechte so viel wie ihre Arbeit?"
-      ],
-      "glossary": [
-        {
-          "w": "une association",
-          "fr": "un groupe de personnes qui travaillent ensemble pour une cause, sans chercher l'argent",
-          "de": "ein Verein"
-        },
-        {
-          "w": "quitter",
-          "fr": "partir d'un lieu, laisser un pays ou une maison",
-          "de": "verlassen"
-        },
-        {
-          "w": "un hasard",
-          "fr": "quelque chose qui arrive sans raison, sans plan",
-          "de": "ein Zufall"
-        },
-        {
-          "w": "adopter (un texte)",
-          "fr": "voter et accepter officiellement un texte",
-          "de": "annehmen, verabschieden"
-        },
-        {
-          "w": "sans papiers",
-          "fr": "sans document officiel pour rester dans un pays",
-          "de": "ohne Papiere, undokumentiert"
-        },
-        {
-          "w": "entrer en vigueur",
-          "fr": "commencer à s'appliquer, devenir valable",
-          "de": "in Kraft treten"
-        },
-        {
-          "w": "ratifier",
-          "fr": "pour un pays : accepter officiellement un traité et promettre de le respecter",
-          "de": "ratifizieren"
-        },
-        {
-          "w": "cueillir",
-          "fr": "prendre des fruits ou des fleurs sur la plante",
-          "de": "pflücken"
-        }
-      ],
-      "grammar": "In the passé composé, the negation ne … pas goes around the auxiliary (avoir or être), not around the past participle: « ils n'ont pas ratifié la convention », « ils n'ont pas accepté ces règles ». Before a vowel, ne becomes n'. Compare the present tense: « ils ne ratifient pas ».",
-      "grammar_de": "Im passé composé steht die Verneinung ne … pas um das Hilfsverb (avoir oder être), nicht um das Partizip: « ils n'ont pas ratifié la convention », « ils n'ont pas accepté ces règles ». Vor einem Vokal wird ne zu n'. Vergleiche das Präsens: « ils ne ratifient pas ».",
-      "questions": [
-        "Pourquoi la Journée internationale des migrants a-t-elle lieu le 18 décembre ?",
-        "Quels pays ont ratifié la convention, et lesquels ne l'ont pas fait ?",
-        "Selon toi, pourquoi les grands pays d'arrivée n'ont-ils pas signé ce texte ?"
-      ],
-      "sources": [
-        {
-          "title": "Convention internationale sur la protection des droits de tous les travailleurs migrants et des membres de leur famille – état des ratifications (Collection des traités des Nations unies)",
-          "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20IV/IV-13.fr.pdf",
-          "license": "official"
-        },
-        {
-          "title": "Migrant Workers Convention (Wikipedia)",
-          "url": "https://en.wikipedia.org/wiki/Migrant_Workers_Convention",
-          "license": "CC BY-SA 4.0"
-        }
-      ]
+     "w": "une association",
+     "fr": "un groupe de personnes qui travaillent ensemble pour une cause, sans chercher l'argent",
+     "de": "ein Verein"
+    },
+    {
+     "w": "quitter",
+     "fr": "partir d'un lieu, laisser un pays ou une maison",
+     "de": "verlassen"
+    },
+    {
+     "w": "un hasard",
+     "fr": "quelque chose qui arrive sans raison, sans plan",
+     "de": "ein Zufall"
+    },
+    {
+     "w": "adopter (un texte)",
+     "fr": "voter et accepter officiellement un texte",
+     "de": "annehmen, verabschieden"
+    },
+    {
+     "w": "sans papiers",
+     "fr": "sans document officiel pour rester dans un pays",
+     "de": "ohne Papiere, undokumentiert"
+    },
+    {
+     "w": "entrer en vigueur",
+     "fr": "commencer à s'appliquer, devenir valable",
+     "de": "in Kraft treten"
+    },
+    {
+     "w": "ratifier",
+     "fr": "pour un pays : accepter officiellement un traité et promettre de le respecter",
+     "de": "ratifizieren"
+    },
+    {
+     "w": "cueillir",
+     "fr": "prendre des fruits ou des fleurs sur la plante",
+     "de": "pflücken"
     }
-  ]
+   ],
+   "grammar": "In the passé composé, the negation ne … pas goes around the auxiliary (avoir or être), not around the past participle: « ils n'ont pas ratifié la convention », « ils n'ont pas accepté ces règles ». Before a vowel, ne becomes n'. Compare the present tense: « ils ne ratifient pas ».",
+   "grammar_de": "Im passé composé steht die Verneinung ne … pas um das Hilfsverb (avoir oder être), nicht um das Partizip: « ils n'ont pas ratifié la convention », « ils n'ont pas accepté ces règles ». Vor einem Vokal wird ne zu n'. Vergleiche das Präsens: « ils ne ratifient pas ».",
+   "questions": [
+    "Pourquoi la Journée internationale des migrants a-t-elle lieu le 18 décembre ?",
+    "Quels pays ont ratifié la convention, et lesquels ne l'ont pas fait ?",
+    "Selon toi, pourquoi les grands pays d'arrivée n'ont-ils pas signé ce texte ?"
+   ],
+   "sources": [
+    {
+     "title": "Convention internationale sur la protection des droits de tous les travailleurs migrants et des membres de leur famille – état des ratifications (Collection des traités des Nations unies)",
+     "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20IV/IV-13.fr.pdf",
+     "license": "official"
+    },
+    {
+     "title": "Migrant Workers Convention (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Migrant_Workers_Convention",
+     "license": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "feature",
+   "section": "Histórias de canções",
+   "title": "O Canto da Cidade: a música de Salvador",
+   "dek": "Uma canção alegre da Bahia, de 1992, e uma cantora com muita energia.",
+   "tags": [
+    "O Canto da Cidade",
+    "axé",
+    "Bahia",
+    "de + o/a (da, do)"
+   ],
+   "paragraphs": [
+    "Daniela Mercury é uma cantora brasileira. Ela é de Salvador, na Bahia. Ela nasce no dia 28 de julho de 1965. Hoje, muitas pessoas chamam Daniela de “Rainha do Axé”.",
+    "Em 1992, Daniela canta “O Canto da Cidade”. A canção é de Daniela e de Tote Gira. O disco tem o mesmo nome. Ele sai no Brasil no dia 20 de setembro de 1992.",
+    "Que tipo de música é? É axé, um ritmo da Bahia. O axé tem muitos tambores. É uma música rápida e alegre, boa para dançar no Carnaval.",
+    "Sobre o que é a canção? Uma mulher fala com o seu amor. Ela diz que a cidade vive nela: as cores, a música e a alegria de Salvador.",
+    "A canção é número 1 no Brasil durante 12 semanas. O disco vende um milhão de cópias. Com esta canção, o axé fica famoso em todo o país.",
+    "Por que as pessoas amam a canção? Porque ela é feliz e tem muita energia. Em 1992, o Brasil vive um tempo difícil, e a música de Daniela traz alegria.",
+    "Quer ouvir? No vídeo, Daniela anda pelas ruas de Salvador. Escute os tambores e dance!"
+   ],
+   "paragraphs_en": [
+    "Daniela Mercury is a Brazilian singer. She is from Salvador, in Bahia. She was born on 28 July 1965. Today many people call Daniela the “Queen of Axé”.",
+    "In 1992 Daniela sings “O Canto da Cidade” (“The Song of the City”). The song is by Daniela and Tote Gira. The album has the same name. It comes out in Brazil on 20 September 1992.",
+    "What kind of music is it? It is axé, a rhythm from Bahia. Axé has lots of drums. It is fast, cheerful music, good for dancing at Carnival.",
+    "What is the song about? A woman speaks to her love. She says the city lives in her: the colours, the music and the joy of Salvador.",
+    "The song is number 1 in Brazil for 12 weeks. The album sells a million copies. With this song, axé becomes famous all over the country.",
+    "Why do people love the song? Because it is happy and full of energy. In 1992 Brazil is going through a hard time, and Daniela's music brings joy.",
+    "Want to listen? In the video, Daniela walks through the streets of Salvador. Listen to the drums and dance!"
+   ],
+   "paragraphs_zh": [
+    "达妮埃拉·梅尔库里是一位巴西女歌手。她来自巴伊亚州的萨尔瓦多，生于1965年7月28日。今天，很多人称她为“阿谢女王”。",
+    "1992年，达妮埃拉唱了《城市之歌》。这首歌由达妮埃拉和托特·吉拉创作。专辑也叫这个名字，于1992年9月20日在巴西发行。",
+    "这是什么类型的音乐？是阿谢（axé），一种来自巴伊亚的节奏。阿谢里有很多鼓。它是一种快速、欢快的音乐，很适合在狂欢节上跳舞。",
+    "这首歌讲的是什么？一个女人对她的爱人说话。她说这座城市活在她身上：萨尔瓦多的色彩、音乐和欢乐。",
+    "这首歌在巴西排名第一长达12周。专辑卖出了一百万张。因为这首歌，阿谢音乐在全国出了名。",
+    "人们为什么喜欢这首歌？因为它快乐、充满活力。1992年，巴西正经历一段困难时期，达妮埃拉的音乐带来了欢乐。",
+    "想听吗？在音乐录影带里，达妮埃拉走在萨尔瓦多的街道上。听听鼓声，跳起舞来吧！"
+   ],
+   "glossary": [
+    {
+     "w": "a cantora",
+     "en": "singer (woman)",
+     "zh": "女歌手"
+    },
+    {
+     "w": "a cidade",
+     "en": "city",
+     "zh": "城市"
+    },
+    {
+     "w": "o ritmo",
+     "en": "rhythm",
+     "zh": "节奏"
+    },
+    {
+     "w": "o tambor",
+     "en": "drum",
+     "zh": "鼓"
+    },
+    {
+     "w": "alegre",
+     "en": "cheerful, happy",
+     "zh": "欢快的"
+    },
+    {
+     "w": "a semana",
+     "en": "week",
+     "zh": "星期，周"
+    },
+    {
+     "w": "dançar",
+     "en": "to dance",
+     "zh": "跳舞"
+    },
+    {
+     "w": "vender",
+     "en": "to sell",
+     "zh": "卖"
+    }
+   ],
+   "grammar": "De + article contracts: de + a = da, de + o = do. So “um ritmo da Bahia” (a Bahia is feminine), “a cantora do Brasil” (o Brasil). Most city names take no article, so you just say “de Salvador”.",
+   "grammar_zh": "介词 de 和冠词会缩合：de + a = da，de + o = do。所以说“um ritmo da Bahia”（巴伊亚是阴性，a Bahia），“a cantora do Brasil”（o Brasil）。大多数城市名前不加冠词，所以直接说“de Salvador”。",
+   "questions": [
+    "De onde é Daniela Mercury?",
+    "Em que ano sai o disco “O Canto da Cidade”?",
+    "Quantas semanas a canção fica em número 1?"
+   ],
+   "sources": [
+    {
+     "title": "O Canto da Cidade (song) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/O_Canto_da_Cidade_(song)",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "O Canto da Cidade (album) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/O_Canto_da_Cidade",
+     "license": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Histórias de canções",
+   "title": "O Canto da Cidade: quando a Bahia ensinou o Brasil a pular",
+   "dek": "Em 1992, num país cansado de crise, uma cantora de Salvador transformou o axé em febre nacional.",
+   "tags": [
+    "O Canto da Cidade",
+    "Daniela Mercury",
+    "axé",
+    "onde × aonde"
+   ],
+   "paragraphs": [
+    "Há canções que a gente escuta e há canções que a gente veste. Basta tocar as primeiras batidas de “O Canto da Cidade” numa festa brasileira — em Salvador, em São Paulo ou num salão alugado em Colônia — para que alguém levante os braços e outro alguém comece a pular. Pouca gente lembra o ano, mas quase todo mundo lembra a sensação: calor, tambor, rua cheia.",
+    "Por trás dessa sensação está Daniela Mercuri de Almeida, nascida em Salvador em 28 de julho de 1965. O seu primeiro disco solo, de 1991, já tinha emplacado “Swing da Cor” no topo das paradas. Ainda em 1992, um show gratuito ao meio-dia no MASP, em São Paulo, reuniu mais de 30 mil pessoas — tanta gente que a apresentação acabou interrompida por medo de que a estrutura do museu não aguentasse.",
+    "A canção que mudaria tudo foi composta por Daniela com Tote Gira e produzida por Liminha. Deu nome ao segundo álbum da cantora, lançado no Brasil em 20 de setembro de 1992 pelo selo Epic, da Sony. Nela, uma mulher fala com o seu companheiro e, em vez de implorar, afirma que a própria cidade mora nela, com sua cor e sua música. Há quem ouça ali um convite para ficar; há quem ouça uma despedida.",
+    "O momento histórico ajuda a entender o sucesso. Em 1992, o Brasil acompanhava o processo de impeachment do presidente Fernando Collor e enfrentava uma dura crise econômica. A canção passou 12 semanas em primeiro lugar, e o jornalista Nelson Motta, no livro “Noites Tropicais”, atribuiu a Daniela e a essa música o mérito de devolver ao país um pouco de alegria e de autoestima. O álbum emplacou quatro canções no primeiro lugar e recebeu disco de diamante, com um milhão de cópias.",
+    "Foi assim que o axé, até então associado ao Carnaval da Bahia, chegou ao Brasil inteiro. A festa de Salvador ganhou enorme espaço na mídia, e Daniela passou a ser chamada de “Rainha do Axé”. O disco saiu na Europa e na América do Norte em março de 1993, ganhou remixes para as pistas de dança da Itália e, em julho daquele ano, levou a cantora ao Festival de Jazz de Montreux.",
+    "Mais de trinta anos depois, a canção continua em casamentos, blocos e playlists de saudade; em 2008, um DVD comemorou os 15 anos do álbum. Ao ouvir, preste atenção na percussão, que sustenta a música do começo ao fim, e na voz de Daniela, que parece correr na frente da banda. Aonde quer que essa canção vá, ela chega com cheiro de rua de Salvador."
+   ],
+   "paragraphs_en": [
+    "There are songs you listen to and songs you wear. Just play the first beats of “O Canto da Cidade” at a Brazilian party — in Salvador, in São Paulo or in a rented hall in Cologne — and someone will raise their arms and someone else will start jumping. Few people remember the year, but almost everyone remembers the feeling: heat, drums, a crowded street.",
+    "Behind that feeling is Daniela Mercuri de Almeida, born in Salvador on 28 July 1965. Her first solo album, from 1991, had already put “Swing da Cor” at the top of the charts. Also in 1992, a free midday show at MASP in São Paulo drew more than 30,000 people — so many that the performance was stopped out of fear that the museum's structure would not hold.",
+    "The song that would change everything was written by Daniela with Tote Gira and produced by Liminha. It gave its name to the singer's second album, released in Brazil on 20 September 1992 on the Epic label, part of Sony. In it, a woman speaks to her partner and, instead of pleading, declares that the city itself lives in her, with its colour and its music. Some hear an invitation to stay; others hear a farewell.",
+    "The historical moment helps explain the success. In 1992 Brazil was following the impeachment process of President Fernando Collor and facing a harsh economic crisis. The song spent 12 weeks at number one, and the journalist Nelson Motta, in his book “Noites Tropicais”, credited Daniela and this song with giving the country back a little joy and self-esteem. The album put four songs at number one and went diamond, with a million copies.",
+    "That is how axé, until then associated with the Carnival of Bahia, reached the whole of Brazil. Salvador's festival gained huge media attention, and Daniela came to be called the “Queen of Axé”. The album came out in Europe and North America in March 1993, got remixes for Italian dance floors and, in July of that year, took the singer to the Montreux Jazz Festival.",
+    "More than thirty years later the song is still heard at weddings, carnival blocos and nostalgic playlists; in 2008 a DVD celebrated the album's 15th anniversary. When you listen, pay attention to the percussion, which carries the music from start to finish, and to Daniela's voice, which seems to run ahead of the band. Wherever this song goes, it arrives smelling of the streets of Salvador."
+   ],
+   "paragraphs_zh": [
+    "有些歌是用来听的，有些歌是用来“穿”的。只要在一场巴西聚会上——不管是在萨尔瓦多、圣保罗，还是科隆某个租来的大厅里——放出《城市之歌》的前几个鼓点，就会有人举起双臂，另一个人开始跳起来。很少有人记得是哪一年，但几乎人人都记得那种感觉：炎热、鼓声、挤满人的街道。",
+    "这种感觉背后是达妮埃拉·梅尔库里·德阿尔梅达，1965年7月28日生于萨尔瓦多。她1991年的第一张个人专辑已经把《Swing da Cor》送上了排行榜榜首。同样在1992年，她在圣保罗艺术博物馆（MASP）的一场免费午间演出吸引了三万多人——人多到演出因担心博物馆结构承受不住而被中断。",
+    "这首改变一切的歌由达妮埃拉与托特·吉拉创作，利米尼亚担任制作人。它成为这位歌手第二张专辑的同名主打歌，该专辑于1992年9月20日由索尼旗下的Epic厂牌在巴西发行。歌中，一个女人对伴侣说话，她没有哀求，而是宣称这座城市本身就活在她身上，带着它的色彩和音乐。有人从中听到挽留的邀请，也有人听到告别。",
+    "历史背景有助于理解它的成功。1992年，巴西正关注着对总统费尔南多·科洛尔的弹劾程序，同时面临严重的经济危机。这首歌在榜首停留了12周。记者内尔松·莫塔在《热带之夜》一书中认为，是达妮埃拉和这首歌让国家重新找回了一点欢乐和自尊。这张专辑有四首歌登上榜首，并获得钻石唱片认证，销量一百万张。",
+    "就这样，此前只与巴伊亚狂欢节联系在一起的阿谢音乐传遍了全巴西。萨尔瓦多的狂欢节获得了媒体的大量关注，达妮埃拉也开始被称为“阿谢女王”。专辑于1993年3月在欧洲和北美发行，还为意大利的舞池推出了混音版；同年7月，她登上了蒙特勒爵士音乐节。",
+    "三十多年后，这首歌依然出现在婚礼、狂欢节街头乐队和怀旧歌单里；2008年，一张DVD纪念了专辑发行15周年。听的时候，留意从头到尾撑起整首歌的打击乐，还有达妮埃拉那仿佛跑在乐队前面的嗓音。不管这首歌去到哪里，它都带着萨尔瓦多街头的气息。"
+   ],
+   "glossary": [
+    {
+     "w": "emplacar (um sucesso)",
+     "en": "to land a hit, get (a song) to the top",
+     "zh": "打造出热门（歌曲），使登上榜单"
+    },
+    {
+     "w": "as paradas (de sucesso)",
+     "en": "the charts",
+     "zh": "排行榜"
+    },
+    {
+     "w": "gratuito",
+     "en": "free of charge",
+     "zh": "免费的"
+    },
+    {
+     "w": "aguentar",
+     "en": "to bear, to hold up",
+     "zh": "承受，撑住"
+    },
+    {
+     "w": "implorar",
+     "en": "to beg, to plead",
+     "zh": "哀求"
+    },
+    {
+     "w": "a despedida",
+     "en": "farewell",
+     "zh": "告别"
+    },
+    {
+     "w": "atribuir a alguém o mérito de",
+     "en": "to credit someone with",
+     "zh": "把……的功劳归于某人"
+    },
+    {
+     "w": "a autoestima",
+     "en": "self-esteem",
+     "zh": "自尊，自信"
+    },
+    {
+     "w": "a febre (fig.)",
+     "en": "craze (lit. fever)",
+     "zh": "热潮（字面：发烧）"
+    },
+    {
+     "w": "sustentar",
+     "en": "to sustain, to carry",
+     "zh": "支撑"
+    },
+    {
+     "w": "aonde quer que",
+     "en": "wherever (with movement)",
+     "zh": "无论去到哪里"
+    }
+   ],
+   "grammar": "Onde × aonde: in careful writing, “onde” marks a fixed place (Onde você mora?), while “aonde” = a + onde and goes with verbs of movement such as ir, chegar or levar (Aonde você vai?). In everyday speech many Brazilians say “onde” for both, but the written norm keeps them apart. “Aonde quer que” (wherever) is followed by the subjunctive: “Aonde quer que essa canção vá”.",
+   "grammar_zh": "Onde 与 aonde：在规范书面语中，onde 表示固定的地点（Onde você mora? 你住在哪儿？），而 aonde = a + onde，与 ir、chegar、levar 等表示移动的动词连用（Aonde você vai? 你去哪儿？）。日常口语里很多巴西人两种情况都说 onde，但书面规范要区分。“Aonde quer que”（无论去哪里）后面接虚拟式：“Aonde quer que essa canção vá”。",
+   "questions": [
+    "Por que o show no MASP foi interrompido?",
+    "Que momento o Brasil vivia em 1992, e como isso ajuda a explicar o sucesso da canção?",
+    "Você conhece alguma música que faz todo mundo dançar numa festa da sua família? Qual?"
+   ],
+   "sources": [
+    {
+     "title": "O Canto da Cidade (song) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/O_Canto_da_Cidade_(song)",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "O Canto da Cidade (album) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/O_Canto_da_Cidade",
+     "license": "CC BY-SA 4.0"
+    }
+   ]
+  }
+ ]
 }
