@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-19",
+  "createdBy": "claude",
+  "items": [
+    {
+      "lang": "fr",
+      "level": "A2",
+      "kind": "feature",
+      "section": "Migrations",
+      "title": "Le 18 décembre, une journée pour les migrants",
+      "dek": "Chaque année, le monde parle des migrants le 18 décembre. Pourquoi cette date ? Et quels pays protègent vraiment leurs droits ?",
+      "tags": [
+        "Nations unies",
+        "droits des travailleurs",
+        "Philippines",
+        "négation au passé composé"
+      ],
+      "paragraphs": [
+        "Hier, le 18 décembre, c'était la Journée internationale des migrants. Ce jour-là, des associations organisent des marches, des concerts et des débats dans beaucoup de villes. On parle des femmes et des hommes qui ont quitté leur pays pour travailler, étudier ou vivre en sécurité.",
+        "La date n'est pas un hasard. Le 18 décembre 1990, à New York, les Nations unies ont adopté une convention pour protéger les travailleurs migrants et leurs familles. Ce texte dit, par exemple, qu'un travailleur migrant a droit au même salaire et aux mêmes conditions de travail que les travailleurs du pays. Même une personne sans papiers garde des droits fondamentaux. La convention est entrée en vigueur en 2003.",
+        "Mais qui a dit oui ? Aujourd'hui, une soixantaine de pays appliquent ce texte. Ce sont surtout des pays de départ : les Philippines, le Mexique, le Maroc, le Sénégal ou le Sri Lanka. Les grands pays d'arrivée, comme la France, l'Allemagne, les États-Unis ou les pays du Golfe, n'ont pas ratifié la convention.",
+        "C'est un paradoxe : les pays qui reçoivent le plus de travailleurs étrangers n'ont pas accepté ces règles. Demain, des millions de migrants vont continuer à construire des maisons, à cueillir des fruits et à garder des enfants partout dans le monde. Une question va rester : quand est-ce que leurs droits vont compter autant que leur travail ?"
+      ],
+      "paragraphs_en": [
+        "Yesterday, 18 December, was International Migrants Day. On that day, associations organise marches, concerts and debates in many cities. People talk about the women and men who have left their country to work, study or live in safety.",
+        "The date is no accident. On 18 December 1990, in New York, the United Nations adopted a convention to protect migrant workers and their families. The text says, for example, that a migrant worker has the right to the same pay and the same working conditions as the country's own workers. Even a person without papers keeps fundamental rights. The convention came into force in 2003.",
+        "But who said yes? Today, around sixty countries apply the text. They are mostly countries of departure: the Philippines, Mexico, Morocco, Senegal or Sri Lanka. The big countries of arrival, such as France, Germany, the United States or the Gulf states, have not ratified the convention.",
+        "It is a paradox: the countries that receive the most foreign workers have not accepted these rules. Tomorrow, millions of migrants will go on building houses, picking fruit and looking after children all over the world. One question will remain: when will their rights count as much as their work?"
+      ],
+      "paragraphs_de": [
+        "Gestern, am 18. Dezember, war der Internationale Tag der Migranten. An diesem Tag organisieren Vereine Demonstrationen, Konzerte und Diskussionen in vielen Städten. Man spricht über Frauen und Männer, die ihr Land verlassen haben, um zu arbeiten, zu studieren oder in Sicherheit zu leben.",
+        "Das Datum ist kein Zufall. Am 18. Dezember 1990 haben die Vereinten Nationen in New York eine Konvention zum Schutz der Wanderarbeiter und ihrer Familien angenommen. Der Text sagt zum Beispiel, dass ein Wanderarbeiter Anspruch auf denselben Lohn und dieselben Arbeitsbedingungen hat wie die Arbeiter des Landes. Selbst eine Person ohne Papiere behält grundlegende Rechte. Die Konvention ist 2003 in Kraft getreten.",
+        "Aber wer hat Ja gesagt? Heute wenden rund sechzig Länder den Text an. Es sind vor allem Herkunftsländer: die Philippinen, Mexiko, Marokko, Senegal oder Sri Lanka. Die großen Zielländer wie Frankreich, Deutschland, die USA oder die Golfstaaten haben die Konvention nicht ratifiziert.",
+        "Das ist ein Paradox: Die Länder, die die meisten ausländischen Arbeitskräfte aufnehmen, haben diese Regeln nicht akzeptiert. Morgen werden Millionen Migranten weiter Häuser bauen, Obst pflücken und Kinder betreuen, überall auf der Welt. Eine Frage wird bleiben: Wann zählen ihre Rechte so viel wie ihre Arbeit?"
+      ],
+      "glossary": [
+        {
+          "w": "une association",
+          "fr": "un groupe de personnes qui travaillent ensemble pour une cause, sans chercher l'argent",
+          "de": "ein Verein"
+        },
+        {
+          "w": "quitter",
+          "fr": "partir d'un lieu, laisser un pays ou une maison",
+          "de": "verlassen"
+        },
+        {
+          "w": "un hasard",
+          "fr": "quelque chose qui arrive sans raison, sans plan",
+          "de": "ein Zufall"
+        },
+        {
+          "w": "adopter (un texte)",
+          "fr": "voter et accepter officiellement un texte",
+          "de": "annehmen, verabschieden"
+        },
+        {
+          "w": "sans papiers",
+          "fr": "sans document officiel pour rester dans un pays",
+          "de": "ohne Papiere, undokumentiert"
+        },
+        {
+          "w": "entrer en vigueur",
+          "fr": "commencer à s'appliquer, devenir valable",
+          "de": "in Kraft treten"
+        },
+        {
+          "w": "ratifier",
+          "fr": "pour un pays : accepter officiellement un traité et promettre de le respecter",
+          "de": "ratifizieren"
+        },
+        {
+          "w": "cueillir",
+          "fr": "prendre des fruits ou des fleurs sur la plante",
+          "de": "pflücken"
+        }
+      ],
+      "grammar": "In the passé composé, the negation ne … pas goes around the auxiliary (avoir or être), not around the past participle: « ils n'ont pas ratifié la convention », « ils n'ont pas accepté ces règles ». Before a vowel, ne becomes n'. Compare the present tense: « ils ne ratifient pas ».",
+      "grammar_de": "Im passé composé steht die Verneinung ne … pas um das Hilfsverb (avoir oder être), nicht um das Partizip: « ils n'ont pas ratifié la convention », « ils n'ont pas accepté ces règles ». Vor einem Vokal wird ne zu n'. Vergleiche das Präsens: « ils ne ratifient pas ».",
+      "questions": [
+        "Pourquoi la Journée internationale des migrants a-t-elle lieu le 18 décembre ?",
+        "Quels pays ont ratifié la convention, et lesquels ne l'ont pas fait ?",
+        "Selon toi, pourquoi les grands pays d'arrivée n'ont-ils pas signé ce texte ?"
+      ],
+      "sources": [
+        {
+          "title": "Convention internationale sur la protection des droits de tous les travailleurs migrants et des membres de leur famille – état des ratifications (Collection des traités des Nations unies)",
+          "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20IV/IV-13.fr.pdf",
+          "license": "official"
+        },
+        {
+          "title": "Migrant Workers Convention (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Migrant_Workers_Convention",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}
