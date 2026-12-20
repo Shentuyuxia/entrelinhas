@@ -1,94 +1,201 @@
 {
-  "date": "2026-12-20",
-  "createdBy": "claude",
-  "items": [
+ "date": "2026-12-20",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "C2",
+   "kind": "feature",
+   "section": "Humanities, nature & science",
+   "title": "The price of the second-best fish",
+   "dek": "As the Yukon's salmon runs collapse, a new study shows how the substitutes on Alaska Native tables carry a hidden cost: mercury, released in part by thawing ground.",
+   "tags": [
+    "nature & Indigenous food",
+    "Grist",
+    "Alaska",
+    "inversion in conditionals"
+   ],
+   "paragraphs": [
+    "For the villages strung along the Yukon River, salmon has never been merely a source of protein. It organises the summer, fills the drying racks at fish camp and binds families to a stretch of water fished for generations. Yet the runs have been thinning for decades, worn down by a warming climate, commercial fishing, mining and other pressures, and the fishery collapsed outright in 2021. Grist's Joseph Lee, starting from the village of Beaver, about 100 miles north of Fairbanks, follows what happens to a diet once its centre has gone.",
+    "The answer, according to a study published in Nature Communications and led by Isabel Smith, a recent doctoral graduate of the University of Southern California, is that the substitutes are not neutral. Drawing on subsistence harvest records kept by the Alaska Department of Fish and Game and on data about mercury levels in traditional and store-bought foods, the team modelled what people would absorb if they replaced salmon with other local fish. Northern pike, burbot and lake trout, predators that accumulate mercury as it moves up the food chain, carry several times more of the metal than salmon do. In the scenarios the researchers ran, switching to these fish consistently raised estimated exposure, sometimes more than doubling it.",
+    "Climate change compounds the problem from below. Permafrost holds large stores of mercury, and as the frozen ground thaws, that mercury can wash into rivers and enter the food web. An earlier study in the same journal, from 2020, projected that mercury in fish of the Yukon basin could rise by somewhere between 21 and 175 percent by the end of the century, depending on how much the planet warms. Combining fish substitution with severe thaw, Smith's team found that intake in interior Alaska could climb almost sixfold, in some cases beyond public health guidelines. Mercury damages the nervous system, and pregnant people and small children are the most exposed.",
+    "What makes the study politically pointed is the way it reframes conservation. Under a 2024 agreement, Canadian-origin Chinook salmon on the Yukon are largely off-limits until at least 2030, and restrictions on both commercial and subsistence fishing have tightened. Rhonda Pitka, first chief of the Beaver Village Council, argues that the people of the river are the ones paying for these measures, though they did little to cause the decline. Were the closures to be judged only by fish counts, that burden would remain invisible; the new research puts a toxicological figure on it.",
+    "Nor are the obvious alternatives easy. Moose and caribou lowered estimated exposure in the models, but such game is not always available and does not play the same cultural role, while groceries in Beaver and other Indigenous communities are often prohibitively expensive. Smith herself cautions against imagining that communities can simply change what they eat. The researchers instead call for systematic monitoring of mercury in traditional foods and of shifts in what people actually harvest, so that food security policy rests on evidence rather than assumption.",
+    "Read from the left, the story is a familiar one told in an unfamiliar register. The costs of a warming Arctic, commercial fishing and mining are being settled at the dinner tables of people with the least responsibility for either, and environmental protection, designed without them, can deepen the injury. Science of this kind does not resolve that injustice, but it does make it measurable, which is often where a political argument has to begin."
+   ],
+   "glossary": [
     {
-      "lang": "en",
-      "level": "C2",
-      "kind": "feature",
-      "section": "Humanities, nature & science",
-      "title": "The price of the second-best fish",
-      "dek": "As the Yukon's salmon runs collapse, a new study shows how the substitutes on Alaska Native tables carry a hidden cost: mercury, released in part by thawing ground.",
-      "tags": [
-        "nature & Indigenous food",
-        "Grist",
-        "Alaska",
-        "inversion in conditionals"
-      ],
-      "paragraphs": [
-        "For the villages strung along the Yukon River, salmon has never been merely a source of protein. It organises the summer, fills the drying racks at fish camp and binds families to a stretch of water fished for generations. Yet the runs have been thinning for decades, worn down by a warming climate, commercial fishing, mining and other pressures, and the fishery collapsed outright in 2021. Grist's Joseph Lee, starting from the village of Beaver, about 100 miles north of Fairbanks, follows what happens to a diet once its centre has gone.",
-        "The answer, according to a study published in Nature Communications and led by Isabel Smith, a recent doctoral graduate of the University of Southern California, is that the substitutes are not neutral. Drawing on subsistence harvest records kept by the Alaska Department of Fish and Game and on data about mercury levels in traditional and store-bought foods, the team modelled what people would absorb if they replaced salmon with other local fish. Northern pike, burbot and lake trout, predators that accumulate mercury as it moves up the food chain, carry several times more of the metal than salmon do. In the scenarios the researchers ran, switching to these fish consistently raised estimated exposure, sometimes more than doubling it.",
-        "Climate change compounds the problem from below. Permafrost holds large stores of mercury, and as the frozen ground thaws, that mercury can wash into rivers and enter the food web. An earlier study in the same journal, from 2020, projected that mercury in fish of the Yukon basin could rise by somewhere between 21 and 175 percent by the end of the century, depending on how much the planet warms. Combining fish substitution with severe thaw, Smith's team found that intake in interior Alaska could climb almost sixfold, in some cases beyond public health guidelines. Mercury damages the nervous system, and pregnant people and small children are the most exposed.",
-        "What makes the study politically pointed is the way it reframes conservation. Under a 2024 agreement, Canadian-origin Chinook salmon on the Yukon are largely off-limits until at least 2030, and restrictions on both commercial and subsistence fishing have tightened. Rhonda Pitka, first chief of the Beaver Village Council, argues that the people of the river are the ones paying for these measures, though they did little to cause the decline. Were the closures to be judged only by fish counts, that burden would remain invisible; the new research puts a toxicological figure on it.",
-        "Nor are the obvious alternatives easy. Moose and caribou lowered estimated exposure in the models, but such game is not always available and does not play the same cultural role, while groceries in Beaver and other Indigenous communities are often prohibitively expensive. Smith herself cautions against imagining that communities can simply change what they eat. The researchers instead call for systematic monitoring of mercury in traditional foods and of shifts in what people actually harvest, so that food security policy rests on evidence rather than assumption.",
-        "Read from the left, the story is a familiar one told in an unfamiliar register. The costs of a warming Arctic, commercial fishing and mining are being settled at the dinner tables of people with the least responsibility for either, and environmental protection, designed without them, can deepen the injury. Science of this kind does not resolve that injustice, but it does make it measurable, which is often where a political argument has to begin."
-      ],
-      "glossary": [
-        {
-          "w": "subsistence harvest",
-          "en": "fish, game or plants gathered for a household's own food rather than for sale",
-          "zh": "自给性采捕"
-        },
-        {
-          "w": "to accumulate up the food chain",
-          "en": "to become more concentrated in animals at each higher level of predation",
-          "zh": "沿食物链富集"
-        },
-        {
-          "w": "to compound a problem",
-          "en": "to make an existing difficulty worse by adding another",
-          "zh": "使问题雪上加霜"
-        },
-        {
-          "w": "permafrost",
-          "en": "ground that stays frozen for at least two consecutive years",
-          "zh": "永久冻土"
-        },
-        {
-          "w": "off-limits",
-          "en": "forbidden to be used, entered or taken",
-          "zh": "禁止捕捞的；禁区的"
-        },
-        {
-          "w": "to put a figure on",
-          "en": "to express something vague in a concrete number",
-          "zh": "给……量化；给出具体数字"
-        },
-        {
-          "w": "prohibitively expensive",
-          "en": "so costly that people cannot afford it",
-          "zh": "贵得令人望而却步"
-        },
-        {
-          "w": "food security",
-          "en": "reliable access to enough affordable, nutritious food",
-          "zh": "粮食安全"
-        },
-        {
-          "w": "register",
-          "en": "a particular style or mode of expression",
-          "zh": "语域；表达方式"
-        },
-        {
-          "w": "to deepen the injury",
-          "en": "to make an existing harm or injustice worse",
-          "zh": "加深伤害"
-        }
-      ],
-      "grammar": "Paragraph four uses an inverted conditional: 'Were the closures to be judged only by fish counts, that burden would remain invisible.' This is a formal equivalent of 'If the closures were to be judged…', with 'were' moved in front of the subject and 'if' dropped. The 'were to' version presents the condition as hypothetical and slightly distant, which suits analytical prose that tests an assumption. The same inversion works with 'should' and 'had': 'Should the runs recover…', 'Had the fishery been managed differently…'.",
-      "grammar_zh": "第四段用了倒装条件句：Were the closures to be judged only by fish counts, that burden would remain invisible。它等于 If the closures were to be judged…，省去 if，把 were 提到主语前。were to 形式把条件说成假设、较遥远的情况，适合分析性文章检验某种前提。should 和 had 也可以这样倒装：Should the runs recover…，Had the fishery been managed differently…。",
-      "questions": [
-        "Why do predatory fish such as pike and burbot carry more mercury than salmon, and how does permafrost thaw add to the risk?",
-        "In what sense can a conservation measure like a fishing closure create an injustice of its own?",
-        "Why might monitoring and data be a precondition for, rather than a substitute for, political action here?"
-      ],
-      "sources": [
-        {
-          "title": "As Yukon salmon decline, mercury risks rise for Alaska Native communities (Grist, Joseph Lee, 16 Dec 2026)",
-          "url": "https://grist.org/indigenous/as-yukon-salmon-decline-mercury-risks-rise-for-alaska-native-communities/",
-          "license": "link only"
-        }
-      ]
+     "w": "subsistence harvest",
+     "en": "fish, game or plants gathered for a household's own food rather than for sale",
+     "zh": "自给性采捕"
+    },
+    {
+     "w": "to accumulate up the food chain",
+     "en": "to become more concentrated in animals at each higher level of predation",
+     "zh": "沿食物链富集"
+    },
+    {
+     "w": "to compound a problem",
+     "en": "to make an existing difficulty worse by adding another",
+     "zh": "使问题雪上加霜"
+    },
+    {
+     "w": "permafrost",
+     "en": "ground that stays frozen for at least two consecutive years",
+     "zh": "永久冻土"
+    },
+    {
+     "w": "off-limits",
+     "en": "forbidden to be used, entered or taken",
+     "zh": "禁止捕捞的；禁区的"
+    },
+    {
+     "w": "to put a figure on",
+     "en": "to express something vague in a concrete number",
+     "zh": "给……量化；给出具体数字"
+    },
+    {
+     "w": "prohibitively expensive",
+     "en": "so costly that people cannot afford it",
+     "zh": "贵得令人望而却步"
+    },
+    {
+     "w": "food security",
+     "en": "reliable access to enough affordable, nutritious food",
+     "zh": "粮食安全"
+    },
+    {
+     "w": "register",
+     "en": "a particular style or mode of expression",
+     "zh": "语域；表达方式"
+    },
+    {
+     "w": "to deepen the injury",
+     "en": "to make an existing harm or injustice worse",
+     "zh": "加深伤害"
     }
-  ]
+   ],
+   "grammar": "Paragraph four uses an inverted conditional: 'Were the closures to be judged only by fish counts, that burden would remain invisible.' This is a formal equivalent of 'If the closures were to be judged…', with 'were' moved in front of the subject and 'if' dropped. The 'were to' version presents the condition as hypothetical and slightly distant, which suits analytical prose that tests an assumption. The same inversion works with 'should' and 'had': 'Should the runs recover…', 'Had the fishery been managed differently…'.",
+   "grammar_zh": "第四段用了倒装条件句：Were the closures to be judged only by fish counts, that burden would remain invisible。它等于 If the closures were to be judged…，省去 if，把 were 提到主语前。were to 形式把条件说成假设、较遥远的情况，适合分析性文章检验某种前提。should 和 had 也可以这样倒装：Should the runs recover…，Had the fishery been managed differently…。",
+   "questions": [
+    "Why do predatory fish such as pike and burbot carry more mercury than salmon, and how does permafrost thaw add to the risk?",
+    "In what sense can a conservation measure like a fishing closure create an injustice of its own?",
+    "Why might monitoring and data be a precondition for, rather than a substitute for, political action here?"
+   ],
+   "sources": [
+    {
+     "title": "As Yukon salmon decline, mercury risks rise for Alaska Native communities (Grist, Joseph Lee, 16 Dec 2026)",
+     "url": "https://grist.org/indigenous/as-yukon-salmon-decline-mercury-risks-rise-for-alaska-native-communities/",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "feature",
+   "section": "Lugares e gente",
+   "title": "Golfinhos no meio do mar: Fernando de Noronha",
+   "dek": "Ilhas no meio do oceano, água azul e verde e golfinhos que dançam no ar. Mas atenção: aqui, os donos da casa são eles!",
+   "tags": [
+    "Pernambuco",
+    "Fernando de Noronha",
+    "golfinhos",
+    "preposições"
+   ],
+   "paragraphs": [
+    "Fernando de Noronha fica no meio do Oceano Atlântico, a mais de 350 quilômetros da costa do Brasil. São 21 ilhas e pedras, do estado de Pernambuco.",
+    "A água do mar é azul e verde. A areia das praias é branca. A Praia do Sancho é famosa no mundo todo.",
+    "Na Baía dos Golfinhos tem muitos golfinhos. Eles pulam e giram no ar. Por isso, o nome deles é golfinho-rotador. E nas praias, as tartarugas colocam os ovos na areia.",
+    "Na ilha grande moram umas três mil pessoas. Muitas trabalham com os turistas: em pousadas, em restaurantes e em barcos de mergulho. Os turistas chegam de avião, de Recife ou de Natal.",
+    "Um detalhe diferente: Noronha não quer turistas demais. Por dia, só um número pequeno de pessoas pode visitar a ilha. É para cuidar do mar, dos golfinhos e das tartarugas. Aqui, os donos da casa são os golfinhos!"
+   ],
+   "paragraphs_en": [
+    "Fernando de Noronha lies in the middle of the Atlantic Ocean, more than 350 kilometres from the coast of Brazil. It is 21 islands and rocks, belonging to the state of Pernambuco.",
+    "The sea water is blue and green. The sand on the beaches is white. Sancho Beach is famous all over the world.",
+    "In the Bay of Dolphins there are lots of dolphins. They jump and spin in the air. That's why their name is spinner dolphin. And on the beaches, the turtles lay their eggs in the sand.",
+    "About three thousand people live on the big island. Many work with the tourists: in guesthouses, in restaurants and on diving boats. The tourists arrive by plane, from Recife or from Natal.",
+    "An unusual detail: Noronha doesn't want too many tourists. Each day only a small number of people may visit the island. It's to take care of the sea, the dolphins and the turtles. Here, the dolphins are the masters of the house!"
+   ],
+   "paragraphs_zh": [
+    "费尔南多·迪诺罗尼亚位于大西洋中间，离巴西海岸三百五十多公里。它由 21 个岛屿和礁石组成，属于伯南布哥州。",
+    "海水是蓝色和绿色的。海滩上的沙子是白色的。桑舒海滩（Praia do Sancho）世界闻名。",
+    "在海豚湾有很多海豚。它们跳起来，在空中旋转。所以它们的名字叫“飞旋海豚”。在海滩上，海龟把蛋下在沙子里。",
+    "大岛上住着大约三千人。很多人为游客工作：在民宿、在餐馆、在潜水船上。游客坐飞机来，从累西腓或者纳塔尔出发。",
+    "一个特别的细节：诺罗尼亚不想要太多游客。每天只有少数人可以来岛上参观。这是为了保护大海、海豚和海龟。在这里，海豚才是家里的主人！"
+   ],
+   "paragraphs_de": [
+    "Fernando de Noronha liegt mitten im Atlantischen Ozean, mehr als 350 Kilometer von der Küste Brasiliens entfernt. Es sind 21 Inseln und Felsen, und sie gehören zum Bundesstaat Pernambuco.",
+    "Das Meerwasser ist blau und grün. Der Sand an den Stränden ist weiß. Die Praia do Sancho ist auf der ganzen Welt berühmt.",
+    "In der Bucht der Delfine gibt es viele Delfine. Sie springen und drehen sich in der Luft. Deshalb heißen sie Spinnerdelfine. Und an den Stränden legen die Schildkröten ihre Eier in den Sand.",
+    "Auf der großen Insel wohnen etwa dreitausend Menschen. Viele arbeiten mit den Touristen: in Pensionen, in Restaurants und auf Tauchbooten. Die Touristen kommen mit dem Flugzeug, aus Recife oder aus Natal.",
+    "Ein besonderes Detail: Noronha will nicht zu viele Touristen. Pro Tag darf nur eine kleine Zahl von Menschen die Insel besuchen. Das ist, um das Meer, die Delfine und die Schildkröten zu schützen. Hier sind die Delfine die Herren im Haus!"
+   ],
+   "glossary": [
+    {
+     "w": "a ilha",
+     "en": "island",
+     "zh": "岛",
+     "de": "die Insel",
+     "pt": "terra no meio da água, com mar em volta"
+    },
+    {
+     "w": "o golfinho",
+     "en": "dolphin",
+     "zh": "海豚",
+     "de": "der Delfin",
+     "pt": "um animal do mar, inteligente e alegre"
+    },
+    {
+     "w": "pular",
+     "en": "to jump",
+     "zh": "跳",
+     "de": "springen",
+     "pt": "sair do chão ou da água e voltar"
+    },
+    {
+     "w": "girar",
+     "en": "to spin, to turn round",
+     "zh": "旋转",
+     "de": "sich drehen",
+     "pt": "fazer um círculo, como uma roda"
+    },
+    {
+     "w": "a tartaruga",
+     "en": "turtle",
+     "zh": "海龟；乌龟",
+     "de": "die Schildkröte",
+     "pt": "um animal lento, com uma casa nas costas"
+    },
+    {
+     "w": "o mergulho",
+     "en": "dive, diving",
+     "zh": "潜水",
+     "de": "das Tauchen",
+     "pt": "quando você entra embaixo da água"
+    }
+   ],
+   "grammar": "De without an article says how you travel or where you come from: de avião (by plane), de Recife (from Recife). Por + a time word means 'per': por dia (per day), por semana (per week).",
+   "grammar_zh": "de 后面不加冠词，可以表示交通方式或来自哪里：de avião（坐飞机），de Recife（从累西腓来）。por + 时间词表示“每……”：por dia（每天），por semana（每周）。",
+   "grammar_de": "De ohne Artikel sagt, wie man reist oder woher man kommt: de avião (mit dem Flugzeug), de Recife (aus Recife). Por + Zeitwort bedeutet „pro“: por dia (pro Tag), por semana (pro Woche).",
+   "grammar_pt": "De sem artigo mostra como você viaja ou de onde você vem: de avião, de Recife. Por + tempo quer dizer 'cada': por dia (cada dia), por semana (cada semana).",
+   "questions": [
+    "Quantas ilhas e pedras tem Fernando de Noronha? De qual estado elas são?",
+    "O que os golfinhos fazem no ar?",
+    "E você? Você conhece uma ilha? Como ela se chama? Onde ela fica?"
+   ],
+   "sources": [
+    {
+     "title": "Fernando de Noronha (Wikipedia, via Wikiwand)",
+     "url": "https://wikiwand.com/en/articles/Fernando_de_Noronha",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Conheça o incrível lugar da Baía dos Golfinhos no Brasil – Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/cbradar/conheca-o-incrivel-lugar-da-baia-dos-golfinhos-no-brasil/",
+     "license": "link only"
+    }
+   ]
+  }
+ ]
 }

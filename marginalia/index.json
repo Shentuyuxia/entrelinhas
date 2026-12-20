@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:20:13+00:00",
+ "updated": "2026-12-20T19:00:00+00:00",
  "days": [
   {
    "date": "2026-12-20",
@@ -10,6 +10,14 @@
      "title": "The price of the second-best fish",
      "kind": "feature",
      "level": "C2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "pt",
+     "title": "Golfinhos no meio do mar: Fernando de Noronha",
+     "kind": "feature",
+     "level": "A1",
      "hour": null
     }
    ]
