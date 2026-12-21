@@ -374,6 +374,110 @@
           "license": "link only"
         }
       ]
+    },
+    {
+      "lang": "pt",
+      "level": "A1",
+      "kind": "story",
+      "section": "Diário",
+      "series": {
+        "name": "O diário da Ana",
+        "episode": 22
+      },
+      "title": "A profissão dos sonhos",
+      "dek": "Segunda-feira, última aula do ano: a professora faz uma pergunta grande — qual é a profissão dos seus sonhos? Até o Tito tem uma resposta.",
+      "tags": [
+        "segunda-feira",
+        "estudos e profissão",
+        "horas",
+        "ser + profissão"
+      ],
+      "paragraphs": [
+        "Segunda-feira, 21 de dezembro de 2026. Querido diário, hoje é a minha última aula do ano! As férias começam amanhã e terminam em fevereiro.",
+        "Na livraria, o dia é longo. Das nove às seis, muitas pessoas compram livros para o Natal.",
+        "Às sete, a aula começa. A professora tem uma pergunta para todo mundo: — Qual é a profissão dos seus sonhos?",
+        "Uma colega responde: — O meu sonho é ser veterinária. Um colega diz: — O meu é ser cozinheiro! E eu? Eu sou vendedora numa livraria, mas o meu sonho é ser escritora. Eu quero escrever livros de gatos!",
+        "— E a senhora, professora? Qual é o sonho da senhora? Ela ri: — Eu já sou professora. É o meu sonho!",
+        "Às nove e meia, eu volto para a casa amarela. O Tito dorme em cima da minha mesa de estudo. Ele também tem uma profissão: dorminhoco! Boa noite, diário."
+      ],
+      "paragraphs_en": [
+        "Monday, 21 December 2026. Dear diary, today is my last class of the year! The holidays start tomorrow and end in February.",
+        "At the bookshop, the day is long. From nine to six, lots of people buy books for Christmas.",
+        "At seven, the class begins. The teacher has a question for everyone: “What is your dream job?”",
+        "A classmate (a woman) answers: “My dream is to be a vet.” A classmate (a man) says: “Mine is to be a cook!” And me? I'm a shop assistant in a bookshop, but my dream is to be a writer. I want to write books about cats!",
+        "“And you, teacher? What is your dream?” She laughs: “I'm already a teacher. It's my dream!”",
+        "At half past nine, I go back to the yellow house. Tito is sleeping on my desk. He has a profession too: sleepyhead! Good night, diary."
+      ],
+      "paragraphs_zh": [
+        "2026年12月21日，星期一。亲爱的日记，今天是我今年的最后一节课！假期明天开始，二月结束。",
+        "在书店，这一天很长。从九点到六点，很多人来买圣诞节的书。",
+        "七点，上课了。老师给大家一个问题：“你们梦想中的职业是什么？”",
+        "一位女同学回答：“我的梦想是当兽医。”一位男同学说：“我的是当厨师！”那我呢？我是书店的店员，但我的梦想是当作家。我想写关于猫的书！",
+        "“那您呢，老师？您的梦想是什么？”她笑了：“我已经是老师了。这就是我的梦想！”",
+        "九点半，我回到黄房子。蒂托在我的书桌上睡觉。他也有一个职业：瞌睡虫！晚安，日记。"
+      ],
+      "paragraphs_de": [
+        "Montag, 21. Dezember 2026. Liebes Tagebuch, heute ist mein letzter Unterricht in diesem Jahr! Die Ferien beginnen morgen und enden im Februar.",
+        "In der Buchhandlung ist der Tag lang. Von neun bis sechs kaufen viele Leute Bücher für Weihnachten.",
+        "Um sieben beginnt der Unterricht. Die Lehrerin hat eine Frage an alle: „Was ist euer Traumberuf?“",
+        "Eine Kommilitonin antwortet: „Mein Traum ist es, Tierärztin zu sein.“ Ein Kommilitone sagt: „Meiner ist, Koch zu sein!“ Und ich? Ich bin Verkäuferin in einer Buchhandlung, aber mein Traum ist es, Schriftstellerin zu sein. Ich will Bücher über Katzen schreiben!",
+        "„Und Sie, Frau Lehrerin? Was ist Ihr Traum?“ Sie lacht: „Ich bin schon Lehrerin. Das ist mein Traum!“",
+        "Um halb zehn gehe ich zurück ins gelbe Haus. Tito schläft auf meinem Schreibtisch. Er hat auch einen Beruf: Schlafmütze! Gute Nacht, Tagebuch."
+      ],
+      "glossary": [
+        {
+          "w": "último / última",
+          "en": "last",
+          "zh": "最后的",
+          "de": "letzter / letzte",
+          "pt": "Depois dele não tem mais nenhum. Dezembro é o último mês do ano."
+        },
+        {
+          "w": "as férias",
+          "en": "holidays, vacation (always plural)",
+          "zh": "假期（总是复数）",
+          "de": "die Ferien, der Urlaub",
+          "pt": "Os dias sem aula ou sem trabalho. Nas férias, eu descanso."
+        },
+        {
+          "w": "o sonho",
+          "en": "dream",
+          "zh": "梦想；梦",
+          "de": "der Traum",
+          "pt": "Uma coisa que você quer muito na vida. A profissão dos sonhos é a profissão perfeita para você."
+        },
+        {
+          "w": "o escritor / a escritora",
+          "en": "writer, author",
+          "zh": "作家",
+          "de": "der Schriftsteller / die Schriftstellerin",
+          "pt": "A pessoa que escreve livros."
+        },
+        {
+          "w": "o cozinheiro / a cozinheira",
+          "en": "cook",
+          "zh": "厨师",
+          "de": "der Koch / die Köchin",
+          "pt": "A pessoa que faz comida, por exemplo num restaurante."
+        },
+        {
+          "w": "já",
+          "en": "already",
+          "zh": "已经",
+          "de": "schon, bereits",
+          "pt": "Agora, não depois. Ela já é professora."
+        }
+      ],
+      "grammar": "With ser, a profession comes without um / uma: Eu sou vendedora (I am a shop assistant). Ela é professora (She is a teacher). The same after ser in the infinitive: O meu sonho é ser escritora (My dream is to be a writer).",
+      "grammar_zh": "用 ser 说职业时，职业前面不加 um / uma：Eu sou vendedora（我是店员）。Ela é professora（她是老师）。在不定式 ser 后面也一样：O meu sonho é ser escritora（我的梦想是当作家）。",
+      "grammar_de": "Nach ser steht der Beruf ohne um / uma – genau wie im Deutschen: Eu sou vendedora (Ich bin Verkäuferin). Ela é professora (Sie ist Lehrerin). Auch nach dem Infinitiv ser: O meu sonho é ser escritora (Mein Traum ist es, Schriftstellerin zu sein).",
+      "grammar_pt": "Com o verbo ser, a profissão vem sem um / uma: Eu sou vendedora. Ela é professora. Também depois de ser no infinitivo: O meu sonho é ser escritora.",
+      "questions": [
+        "Quando começam as férias da Ana? Quando terminam?",
+        "Qual é a profissão da Ana? E qual é o sonho dela?",
+        "E você? Qual é a profissão dos seus sonhos?"
+      ],
+      "sources": []
     }
   ]
 }

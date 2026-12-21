@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:43:01+00:00",
+ "updated": "2026-12-21T18:53:41+00:00",
  "days": [
   {
    "date": "2026-12-21",
@@ -34,6 +34,14 @@
      "title": "Años viejos: en Ecuador, el año que termina se quema",
      "kind": "feature",
      "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "A profissão dos sonhos",
+     "kind": "story",
+     "level": "A1",
      "hour": null
     }
    ]
