@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-21",
+  "createdBy": "claude",
+  "items": [
+    {
+      "lang": "en",
+      "level": "C2",
+      "kind": "essay",
+      "section": "Society & Political Economy",
+      "title": "Thirteen ways of looking at a power line",
+      "dek": "In a sprawling essay for The Intercept, John Feffer reads America's failing grids, airports and servers as a story about public neglect, deregulation and an AI boom that needs ever more of the very infrastructure it was meant to transcend.",
+      "tags": [
+        "infrastructure & power",
+        "The Intercept",
+        "'let alone'"
+      ],
+      "paragraphs": [
+        "Infrastructure is the part of the world we notice only when it stops working. Americans had plenty of chances to notice in late 2026: according to a long essay by John Feffer, published by The Intercept with TomDispatch on 19 December, a single month brought a Microsoft software failure that rippled through the economy, an air traffic control outage that cancelled thousands of flights, nine state health-insurance exchanges knocked offline in the middle of enrolment, and millions of homes left without power after Thanksgiving storms. Feffer borrows his form from Wallace Stevens's poem \"Thirteen Ways of Looking at a Blackbird\", breaking a dreary policy subject into thirteen short meditations.",
+        "The air traffic episode serves as his emblem. As the essay relays from Associated Press reporting, the breakdown was traced to an upgrade from copper to fibre at a remote facility, a modernisation that ended up taking the whole system down. The administration blamed its predecessors and Congress for underfunding, while the head of the Federal Aviation Administration, Bryan Bedford, warned that the system would go on breaking. Feffer treats this less as an accident than as a forecast: a state that has stopped tending its own foundations should not be surprised when they give way.",
+        "The figures support the gloom, if not uniformly. The American Society of Civil Engineers gave US infrastructure a C in its 2025 report card, an improvement on the D grades of two decades earlier that Feffer credits largely to the more than one trillion dollars allocated by the Biden-era infrastructure law of 2021. Yet the same engineers identified a funding gap of 3.7 trillion dollars, and categories from dams and levees to transit and wastewater still languished in D territory. The current administration, the essay notes, plans to cut 30 billion dollars from the Department of Transportation and has cancelled clean-energy grants, many of them to Democratic-run states.",
+        "What replaces public investment, in Feffer's telling, is deregulation. He lists the repeal of emissions limits for power plants, watered-down fuel-efficiency standards and loosened nuclear-safety rules, and points to a permitting law signed in early December that eases environmental review across the board, for grid expansion and a contested New York gas pipeline alike. That some large environmental groups backed the bill shows how fraught the trade-off has become: the faster wires that renewables need may arrive on the same legal fast track as new fossil-fuel infrastructure.",
+        "The essay's sharpest argument concerns artificial intelligence. The AI boom, Feffer suggests, is not a weightless revolution in software but a vast physical buildout of data centres, chips, power plants and cooling water, a new layer of infrastructure laid on top of an old one that is already buckling. He also notes reports that hackers used advanced AI models to target unemployment-benefit systems in at least 17 states. A technology marketed as the cure for public dysfunction thus arrives as both a fresh burden on the grid and a fresh means of attacking it; it is far from clear that it can repair the public systems it strains, let alone place them under democratic control.",
+        "Infrastructure, finally, is geopolitics. Feffer contrasts American drift with China's Belt and Road Initiative, launched in 2013 to finance mines, ports, railways and power, and cites reports that Beijing spent 120 billion dollars on critical minerals over three years; in Ukraine, Russia's sustained strikes on the energy system show the same lesson in its starkest form. Read from the left, the essay's real subject is not concrete but the public itself: whether a society still believes that the things everyone shares deserve collective care, or lets them decay until a private firm offers to rebuild them at a price."
+      ],
+      "glossary": [
+        {
+          "w": "ripple through",
+          "en": "to spread outward in a chain of effects across a system",
+          "zh": "波及；连锁扩散"
+        },
+        {
+          "w": "emblem",
+          "en": "something that stands for or sums up a larger condition",
+          "zh": "象征；缩影"
+        },
+        {
+          "w": "give way",
+          "en": "to collapse or break under pressure",
+          "zh": "坍塌；垮掉"
+        },
+        {
+          "w": "languish",
+          "en": "to remain stuck in a poor or neglected state",
+          "zh": "长期停滞；陷于困境"
+        },
+        {
+          "w": "funding gap",
+          "en": "the shortfall between money needed and money available",
+          "zh": "资金缺口"
+        },
+        {
+          "w": "water down",
+          "en": "to weaken a rule or proposal by making it less strict",
+          "zh": "削弱；打折扣"
+        },
+        {
+          "w": "across the board",
+          "en": "applying to all cases or categories equally",
+          "zh": "全面地；一刀切地"
+        },
+        {
+          "w": "fraught",
+          "en": "full of tension, difficulty or risk",
+          "zh": "充满矛盾的；棘手的"
+        },
+        {
+          "w": "fast track",
+          "en": "an accelerated procedure that bypasses normal delays",
+          "zh": "快速通道"
+        },
+        {
+          "w": "buckle",
+          "en": "to bend and begin to fail under strain",
+          "zh": "不堪重负；弯折"
+        },
+        {
+          "w": "drift",
+          "en": "aimless movement without direction or policy",
+          "zh": "随波逐流；缺乏方向"
+        }
+      ],
+      "grammar": "Paragraph five ends with 'it is far from clear that it can repair the public systems it strains, let alone place them under democratic control.' 'Let alone' introduces a stronger, less likely possibility after a negative or doubtful statement: if the first thing is unlikely, the second is even more so. It needs a negative or near-negative context ('far from clear', 'hardly', 'never'), and the element after it usually mirrors the form of the one before (here two bare infinitives: 'repair … place').",
+      "grammar_zh": "第五段结尾用了 'it is far from clear that it can repair …, let alone place them under democratic control'。'let alone' 意为“更不用说”，引出一个更强、更不可能的情况：前者都难以实现，后者就更难了。它前面必须是否定或近似否定的语境（如 far from clear、hardly、never），后面的成分通常与前面结构平行（这里是两个动词原形 repair 与 place）。",
+      "questions": [
+        "Why does Feffer present the air traffic control failure as a 'forecast' rather than an accident, and is that interpretation persuasive?",
+        "In what sense is the AI boom described as an infrastructure project rather than a purely digital one?",
+        "Can you think of a case in your own city where faster permitting helped both green and fossil-fuel projects? How would you weigh the trade-off?"
+      ],
+      "sources": [
+        {
+          "title": "John Feffer, \"From AI to Imperial Decline, Infrastructure Tells the Story\" (The Intercept / TomDispatch, 19 December 2026)",
+          "url": "https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/",
+          "license": "link only"
+        }
+      ]
+    }
+  ]
+}
