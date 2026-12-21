@@ -171,6 +171,209 @@
         "And you? If you have a free day this week, what will you do?"
       ],
       "sources": []
+    },
+    {
+      "lang": "es",
+      "level": "A1",
+      "kind": "dialogue",
+      "section": "Conversación",
+      "title": "En una plaza de Caracas: ¡qué lindo tu perro!",
+      "dek": "Andrés ve a una perrita en la plaza y empieza a hablar con su dueña.",
+      "tags": [
+        "Caracas",
+        "small talk: perros y vecinos",
+        "concordancia del adjetivo"
+      ],
+      "paragraphs": [
+        "Andrés: ¡Hola! ¡Qué lindo tu perro!",
+        "Marisol: ¡Gracias! Es una perrita. Se llama Canela.",
+        "Andrés: ¡Hola, Canela! ¿Cuántos años tiene?",
+        "Marisol: Tiene dos años. Es pequeña, pero muy inquieta.",
+        "Andrés: Mi perro es grande y muy tranquilo. Se llama Tito.",
+        "Marisol: ¡Qué chévere! ¿Vives cerca de aquí?",
+        "Andrés: Sí, vivo al lado de la panadería. ¿Y tú?",
+        "Marisol: Yo vivo en el edificio blanco, enfrente de la farmacia.",
+        "Andrés: ¿Vienes mucho a esta plaza?",
+        "Marisol: Sí, vengo todas las tardes, a las seis.",
+        "Andrés: ¡Qué bien! Me llamo Andrés.",
+        "Marisol: Mucho gusto, Andrés. Yo soy Marisol. ¡Hasta mañana!",
+        "Dato curioso: en Venezuela, «¡Qué chévere!» quiere decir «¡Qué bien!». También se usa en Colombia y en otros países."
+      ],
+      "paragraphs_en": [
+        "Andrés: Hi! What a cute dog you have!",
+        "Marisol: Thanks! It's a little female dog. Her name is Canela.",
+        "Andrés: Hi, Canela! How old is she?",
+        "Marisol: She's two. She's small, but very restless.",
+        "Andrés: My dog is big and very calm. His name is Tito.",
+        "Marisol: How cool! Do you live near here?",
+        "Andrés: Yes, I live next to the bakery. And you?",
+        "Marisol: I live in the white building, across from the pharmacy.",
+        "Andrés: Do you come to this square a lot?",
+        "Marisol: Yes, I come every afternoon, at six.",
+        "Andrés: Great! My name is Andrés.",
+        "Marisol: Nice to meet you, Andrés. I'm Marisol. See you tomorrow!",
+        "Fun fact: in Venezuela, “¡Qué chévere!” means “How great!”. It is also used in Colombia and other countries."
+      ],
+      "paragraphs_de": [
+        "Andrés: Hallo! Was für ein süßer Hund!",
+        "Marisol: Danke! Es ist eine kleine Hündin. Sie heißt Canela.",
+        "Andrés: Hallo, Canela! Wie alt ist sie?",
+        "Marisol: Sie ist zwei Jahre alt. Sie ist klein, aber sehr unruhig.",
+        "Andrés: Mein Hund ist groß und sehr ruhig. Er heißt Tito.",
+        "Marisol: Wie toll! Wohnst du hier in der Nähe?",
+        "Andrés: Ja, ich wohne neben der Bäckerei. Und du?",
+        "Marisol: Ich wohne in dem weißen Haus gegenüber der Apotheke.",
+        "Andrés: Kommst du oft auf diesen Platz?",
+        "Marisol: Ja, ich komme jeden Nachmittag um sechs.",
+        "Andrés: Wie schön! Ich heiße Andrés.",
+        "Marisol: Freut mich, Andrés. Ich bin Marisol. Bis morgen!",
+        "Wissenswertes: In Venezuela bedeutet „¡Qué chévere!“ so viel wie „Wie toll!“. Man sagt es auch in Kolumbien und anderen Ländern."
+      ],
+      "glossary": [
+        {
+          "w": "¡Qué lindo!",
+          "en": "How cute! / How nice!",
+          "de": "Wie süß! / Wie schön!"
+        },
+        {
+          "w": "la perrita",
+          "en": "little (female) dog",
+          "de": "das Hündchen"
+        },
+        {
+          "w": "¿Cuántos años tiene?",
+          "en": "How old is he/she?",
+          "de": "Wie alt ist er/sie?"
+        },
+        {
+          "w": "inquieta",
+          "en": "restless, lively",
+          "de": "unruhig, lebhaft"
+        },
+        {
+          "w": "tranquilo",
+          "en": "calm",
+          "de": "ruhig"
+        },
+        {
+          "w": "cerca de aquí",
+          "en": "near here",
+          "de": "hier in der Nähe"
+        },
+        {
+          "w": "enfrente de",
+          "en": "across from",
+          "de": "gegenüber von"
+        },
+        {
+          "w": "mucho gusto",
+          "en": "nice to meet you",
+          "de": "freut mich"
+        }
+      ],
+      "grammar": "Adjectives agree with the person, animal or thing they describe. Words ending in -o change to -a for feminine nouns: “Mi perro es tranquilo”, but Canela is “pequeña” and “inquieta”. Adjectives like “grande” keep the same form for both.",
+      "grammar_de": "Adjektive richten sich nach der Person, dem Tier oder der Sache, die sie beschreiben. Endet ein Adjektiv auf -o, wird daraus bei weiblichen Wörtern -a: „Mi perro es tranquilo“, aber Canela ist „pequeña“ und „inquieta“. Adjektive wie „grande“ haben für beide dieselbe Form.",
+      "questions": [
+        "¿Cómo se llama la perrita y cuántos años tiene?",
+        "¿Dónde vive Marisol?",
+        "¿Y tú? ¿Tienes un animal en casa? ¿Cómo es?"
+      ],
+      "sources": []
+    },
+    {
+      "lang": "es",
+      "level": "A2",
+      "kind": "feature",
+      "section": "Cultura",
+      "title": "Años viejos: en Ecuador, el año que termina se quema",
+      "dek": "Muñecos, «viudas» y testamentos con humor para despedir el 31 de diciembre.",
+      "tags": [
+        "Ecuador",
+        "Año Nuevo",
+        "se impersonal"
+      ],
+      "paragraphs": [
+        "En Ecuador, el 31 de diciembre muchas familias tienen un invitado especial: el «año viejo». Es un muñeco que representa el año que termina. Normalmente se hace con ropa vieja y se rellena con papel de periódico o aserrín. Muchos muñecos llevan la máscara de un personaje famoso, por ejemplo un político.",
+        "Unos minutos antes de la medianoche, se quema el muñeco en la calle. La idea es dejar atrás las cosas malas y empezar el año nuevo con esperanza.",
+        "Durante el día aparecen también las «viudas». Son hombres vestidos de mujer que lloran de forma muy exagerada por el año viejo, su «marido». Bailan, hacen bromas y piden monedas a la gente que pasa.",
+        "En algunos barrios y casas, antes de la quema, se lee el testamento del año viejo. Es un texto con humor, a veces en verso. Habla de los momentos alegres y tristes del año y se ríe un poco de los políticos.",
+        "Dato curioso: para recibir el año, algunas personas comen doce uvas a medianoche y otras corren con una maleta. ¿Para qué? ¡Para viajar mucho!"
+      ],
+      "paragraphs_en": [
+        "In Ecuador, on 31 December many families have a special guest: the “old year”. It is a doll that stands for the year that is ending. It is usually made from old clothes and stuffed with newspaper or sawdust. Many dolls wear the mask of a famous character, for example a politician.",
+        "A few minutes before midnight, the doll is burned in the street. The idea is to leave the bad things behind and start the new year with hope.",
+        "During the day the “widows” also appear. They are men dressed as women who cry in a very exaggerated way for the old year, their “husband”. They dance, joke and ask passers-by for coins.",
+        "In some neighbourhoods and homes, before the burning, the old year's will is read aloud. It is a humorous text, sometimes in verse. It talks about the happy and sad moments of the year and pokes a bit of fun at politicians.",
+        "Fun fact: to welcome the year, some people eat twelve grapes at midnight and others run with a suitcase. What for? To travel a lot!"
+      ],
+      "paragraphs_de": [
+        "In Ecuador haben viele Familien am 31. Dezember einen besonderen Gast: das „alte Jahr“. Das ist eine Puppe, die für das zu Ende gehende Jahr steht. Normalerweise macht man sie aus alter Kleidung und stopft sie mit Zeitungspapier oder Sägemehl aus. Viele Puppen tragen die Maske einer berühmten Figur, zum Beispiel eines Politikers.",
+        "Ein paar Minuten vor Mitternacht wird die Puppe auf der Straße verbrannt. Die Idee ist, das Schlechte hinter sich zu lassen und das neue Jahr voller Hoffnung zu beginnen.",
+        "Tagsüber tauchen auch die „Witwen“ auf. Das sind als Frauen verkleidete Männer, die sehr übertrieben um das alte Jahr, ihren „Ehemann“, weinen. Sie tanzen, machen Witze und bitten die Passanten um Münzen.",
+        "In manchen Vierteln und Häusern wird vor dem Verbrennen das Testament des alten Jahres vorgelesen. Es ist ein humorvoller Text, manchmal in Versen. Er erzählt von den fröhlichen und traurigen Momenten des Jahres und macht sich ein bisschen über die Politiker lustig.",
+        "Wissenswertes: Um das neue Jahr zu begrüßen, essen manche Leute um Mitternacht zwölf Trauben, andere laufen mit einem Koffer los. Wozu? Um viel zu reisen!"
+      ],
+      "glossary": [
+        {
+          "w": "el muñeco",
+          "en": "doll, figure",
+          "de": "die Puppe"
+        },
+        {
+          "w": "se rellena",
+          "en": "is stuffed, filled",
+          "de": "wird ausgestopft"
+        },
+        {
+          "w": "el aserrín",
+          "en": "sawdust",
+          "de": "das Sägemehl"
+        },
+        {
+          "w": "la medianoche",
+          "en": "midnight",
+          "de": "die Mitternacht"
+        },
+        {
+          "w": "las viudas",
+          "en": "widows",
+          "de": "die Witwen"
+        },
+        {
+          "w": "las bromas",
+          "en": "jokes, pranks",
+          "de": "die Späße"
+        },
+        {
+          "w": "el testamento",
+          "en": "will, testament",
+          "de": "das Testament"
+        },
+        {
+          "w": "la maleta",
+          "en": "suitcase",
+          "de": "der Koffer"
+        }
+      ],
+      "grammar": "Use “se” + verb (third person) when it is not important who does the action: “se quema el muñeco” (the doll is burned). With a plural thing the verb is plural too: “se queman los muñecos”.",
+      "grammar_de": "Mit „se“ + Verb in der 3. Person sagt man, was gemacht wird, wenn es nicht wichtig ist, wer es macht: „se quema el muñeco“ (man verbrennt die Puppe). Bei der Mehrzahl steht auch das Verb im Plural: „se queman los muñecos“.",
+      "questions": [
+        "¿Con qué se hace un año viejo?",
+        "¿Quiénes son las «viudas» y qué hacen?",
+        "¿Y tú? ¿Cómo celebras el 31 de diciembre?"
+      ],
+      "sources": [
+        {
+          "title": "Primicias: Testamentos de fin de año en Ecuador",
+          "url": "https://primicias.ec/sociedad/testamentos-tradicion-ecuador-monigotes-ano-viejo-86472",
+          "license": "link only"
+        },
+        {
+          "title": "Primicias: Cábalas y tradiciones de fin de año de los ecuatorianos",
+          "url": "https://primicias.ec/noticias/sociedad/cabalas-tradiciones-fin-ano-ecuatorianos",
+          "license": "link only"
+        }
+      ]
     }
   ]
 }

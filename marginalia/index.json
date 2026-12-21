@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:22:33+00:00",
+ "updated": "2026-12-21T16:43:01+00:00",
  "days": [
   {
    "date": "2026-12-21",
@@ -17,6 +17,22 @@
      "lang": "en",
      "title": "Mia's Diary 8: A bookmark and an empty suitcase",
      "kind": "story",
+     "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En una plaza de Caracas: ¡qué lindo tu perro!",
+     "kind": "dialogue",
+     "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "Años viejos: en Ecuador, el año que termina se quema",
+     "kind": "feature",
      "level": "A2",
      "hour": null
     }
