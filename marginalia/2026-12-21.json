@@ -93,6 +93,84 @@
           "license": "link only"
         }
       ]
+    },
+    {
+      "lang": "en",
+      "level": "A2",
+      "kind": "story",
+      "section": "Diary",
+      "series": {
+        "name": "Mia's Diary",
+        "episode": 8
+      },
+      "title": "Mia's Diary 8: A bookmark and an empty suitcase",
+      "dek": "It is the shortest day of the year, and Mia has presents to open and a bag to pack.",
+      "paragraphs": [
+        "Monday, 21 December 2026. Today is the shortest day of the year. It was already dark at half past four, but the bookshop was warm and bright.",
+        "At lunchtime we opened our Secret Santa presents. I made Sam a bookmark with a little blue boat on it. He looked at it for a long time. “If you make more of these, people will buy them,” he said. “If he's right,” said Helen, “you'll be very busy in January!”",
+        "My present was inside some old newspaper. It was a small tin of English tea, with a card: “If you miss Bristol at Christmas, make a cup.” There was no name, only a drawing of a teapot. Helen says she knows nothing, but she was smiling a lot.",
+        "I'm flying to Hamburg on Wednesday, and my suitcase is still empty. If I take books for all my family, it will be too heavy. If I leave my big boots here, I'll have cold feet. What a problem!",
+        "After work I knocked on Mr Patel's door. “Will you water my plant when I'm away?” I asked. “Of course,” he said. “If you give me your key, I'll look after it.” Biscuit came to my flat with us, sniffed my suitcase and climbed into it. “If you don't watch him,” said Mr Patel, “he'll go to Germany with you.”",
+        "Mum phoned at eight. “If it snows, we'll make a snowman,” she said. “If it doesn't snow, we'll eat more cake.” Either way, I'll be happy. Good night, diary!"
+      ],
+      "paragraphs_zh": [
+        "2026年12月21日，星期一。今天是一年中白天最短的一天。下午四点半天就已经黑了，不过书店里又暖和又亮堂。",
+        "午饭时间，我们拆了“神秘圣诞老人”的礼物。我给 Sam 做了一枚书签，上面有一只蓝色的小船。他看了很久。“要是你多做一些，会有人买的，”他说。“如果他说得对，”Helen 说，“那你一月份可有得忙了！”",
+        "我的礼物包在一张旧报纸里。是一小罐英国茶，还有一张卡片：“如果圣诞节你想念布里斯托尔，就泡一杯吧。”卡片上没有名字，只画了一把茶壶。Helen 说她什么都不知道，可她笑得很厉害。",
+        "我星期三飞汉堡，行李箱却还是空的。如果给全家人都带书，箱子就太重了。如果把我那双大靴子留在这儿，我的脚会冻着。真是个难题！",
+        "下班后，我敲了 Patel 先生家的门。“我不在的时候，您能帮我给植物浇水吗？”我问。“当然可以，”他说，“你把钥匙给我，我就帮你照看它。”Biscuit 跟着我们来到我的公寓，闻了闻我的行李箱，然后爬了进去。“你要是不看着他，”Patel 先生说，“他就要跟你去德国了。”",
+        "妈妈八点打来电话。“如果下雪，我们就堆雪人，”她说，“如果不下雪，我们就多吃点蛋糕。”不管怎样，我都会很开心。晚安，日记！"
+      ],
+      "glossary": [
+        {
+          "w": "bookmark",
+          "en": "a thin piece of card that shows your page in a book",
+          "zh": "书签"
+        },
+        {
+          "w": "tin",
+          "en": "a metal box or can with a lid",
+          "zh": "金属罐；铁盒"
+        },
+        {
+          "w": "suitcase",
+          "en": "a large bag or case for clothes when you travel",
+          "zh": "行李箱"
+        },
+        {
+          "w": "water a plant",
+          "en": "to give water to a plant",
+          "zh": "给植物浇水"
+        },
+        {
+          "w": "look after",
+          "en": "to take care of someone or something",
+          "zh": "照顾；照看"
+        },
+        {
+          "w": "sniff",
+          "en": "to smell something with short breaths through your nose",
+          "zh": "（抽着鼻子）闻、嗅"
+        },
+        {
+          "w": "climb into",
+          "en": "to get inside something, using your arms and legs",
+          "zh": "爬进"
+        },
+        {
+          "w": "either way",
+          "en": "it does not matter which thing happens",
+          "zh": "不管怎样；两种情况都"
+        }
+      ],
+      "grammar": "We use the first conditional for a real possibility in the future: if + present simple, will + verb. “If you give me your key, I'll look after it.” “If it snows, we'll make a snowman.” Do not put will after if.",
+      "grammar_zh": "第一条件句表示将来很可能发生的情况：if + 一般现在时，主句用 will + 动词原形。例如：“If you give me your key, I'll look after it.” “If it snows, we'll make a snowman.” 汉语说“如果下雪，我们就……”时两边动词都不变形，但英语里 if 从句不用 will。",
+      "questions": [
+        "What was Mia's Secret Santa present?",
+        "What will happen if Mia takes books for all her family?",
+        "And you? If you have a free day this week, what will you do?"
+      ],
+      "sources": []
     }
   ]
 }
