@@ -432,6 +432,130 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "dialogue",
+   "section": "Diálogo",
+   "title": "Um panetone para cada um",
+   "dek": "Terça à noite, no supermercado: a Ana procura o panetone para a ceia de Natal. Chocolate ou frutas? E o Tito?",
+   "paragraphs": [
+    "Ana: Oi, moço! Onde fica o panetone?",
+    "Moço: No corredor três, perto do café.",
+    "Ana: Qual é bom para a ceia de Natal?",
+    "Moço: O de chocolate. É muito gostoso!",
+    "Ana: E quanto custa o panetone de chocolate?",
+    "Moço: Vinte e nove reais e noventa centavos.",
+    "Ana: Ótimo! Então dois, por favor.",
+    "Moço: Dois panetones de chocolate? Para quem?",
+    "Ana: Um para mim, um para a Dona Rosa.",
+    "Ana: E a caixa vazia é do Tito, o meu gato!"
+   ],
+   "paragraphs_en": [
+    "Ana: Hi! Where is the panettone?",
+    "Shop assistant: In aisle three, near the coffee.",
+    "Ana: Which one is good for Christmas Eve dinner?",
+    "Shop assistant: The chocolate one. It's really tasty!",
+    "Ana: And how much is the chocolate panettone?",
+    "Shop assistant: Twenty-nine reais and ninety centavos.",
+    "Ana: Great! Then two, please.",
+    "Shop assistant: Two chocolate panettones? Who for?",
+    "Ana: One for me, one for Dona Rosa.",
+    "Ana: And the empty box is Tito's, my cat!"
+   ],
+   "paragraphs_zh": [
+    "安娜：你好，小哥！潘妮托尼在哪儿？",
+    "店员：在三号货架通道，咖啡旁边。",
+    "安娜：哪种适合平安夜大餐？",
+    "店员：巧克力的。非常好吃！",
+    "安娜：那巧克力潘妮托尼多少钱？",
+    "店员：二十九雷亚尔九十分。",
+    "安娜：太好了！那就要两个，谢谢。",
+    "店员：两个巧克力潘妮托尼？给谁的？",
+    "安娜：一个给我，一个给罗莎太太。",
+    "安娜：空盒子嘛，归蒂托——我的猫！"
+   ],
+   "paragraphs_de": [
+    "Ana: Hallo! Wo ist der Panettone?",
+    "Verkäufer: In Gang drei, neben dem Kaffee.",
+    "Ana: Welcher ist gut für das Weihnachtsessen am Heiligabend?",
+    "Verkäufer: Der mit Schokolade. Er ist sehr lecker!",
+    "Ana: Und was kostet der Schokoladen-Panettone?",
+    "Verkäufer: Neunundzwanzig Reais und neunzig Centavos.",
+    "Ana: Super! Dann zwei, bitte.",
+    "Verkäufer: Zwei Schokoladen-Panettones? Für wen?",
+    "Ana: Einen für mich, einen für Dona Rosa.",
+    "Ana: Und die leere Schachtel gehört Tito, meinem Kater!"
+   ],
+   "glossary": [
+    {
+     "w": "o corredor",
+     "en": "aisle (in a shop); corridor",
+     "zh": "（超市）货架通道；走廊",
+     "de": "der Gang (im Supermarkt); der Flur",
+     "pt": "o caminho entre as prateleiras do supermercado"
+    },
+    {
+     "w": "perto de",
+     "en": "near, close to — perto do café = de + o",
+     "zh": "在……附近（perto do = perto de + o）",
+     "de": "in der Nähe von, neben (perto do = de + o)",
+     "pt": "não longe; a poucos passos"
+    },
+    {
+     "w": "a ceia de Natal",
+     "en": "Christmas Eve dinner",
+     "zh": "平安夜大餐",
+     "de": "das Weihnachtsessen am Heiligabend",
+     "pt": "o jantar grande do dia 24 de dezembro, à noite"
+    },
+    {
+     "w": "gostoso / gostosa",
+     "en": "tasty, delicious",
+     "zh": "好吃的，美味的",
+     "de": "lecker",
+     "pt": "uma comida gostosa é muito boa para comer"
+    },
+    {
+     "w": "o centavo",
+     "en": "cent (1 real = 100 centavos)",
+     "zh": "分（1雷亚尔 = 100分）",
+     "de": "der Cent (1 Real = 100 Centavos)",
+     "pt": "a parte pequena do real: cem centavos são um real"
+    },
+    {
+     "w": "então",
+     "en": "so, then",
+     "zh": "那么，那就",
+     "de": "dann, also",
+     "pt": "uma palavra para a decisão: então, eu quero dois"
+    },
+    {
+     "w": "vazio / vazia",
+     "en": "empty",
+     "zh": "空的",
+     "de": "leer",
+     "pt": "sem nada dentro: uma caixa vazia não tem panetone"
+    }
+   ],
+   "grammar": "De + noun without an article says what kind of thing it is: o panetone de chocolate (a chocolate panettone), a ceia de Natal. De + article (do, da) says whose it is: a caixa do Tito (Tito's box), o gato da Ana.",
+   "grammar_zh": "de + 不带冠词的名词表示“哪一种”：o panetone de chocolate（巧克力潘妮托尼），a ceia de Natal（平安夜大餐）。de + 冠词（do, da）表示“属于谁”：a caixa do Tito（蒂托的盒子），o gato da Ana（安娜的猫）。",
+   "grammar_de": "De + Nomen ohne Artikel sagt, was für eine Sache es ist: o panetone de chocolate (ein Schokoladen-Panettone), a ceia de Natal (das Weihnachtsessen). De + Artikel (do, da) sagt, wem etwas gehört: a caixa do Tito (Titos Schachtel), o gato da Ana (Anas Kater).",
+   "grammar_pt": "De + substantivo sem artigo diz o tipo: o panetone de chocolate, a ceia de Natal. De + artigo (do, da) diz de quem é: a caixa do Tito, o gato da Ana.",
+   "questions": [
+    "Onde fica o panetone no supermercado?",
+    "Quantos panetones a Ana compra? Para quem?",
+    "E você? Qual panetone você quer: de chocolate ou de frutas?"
+   ],
+   "sources": [],
+   "tags": [
+    "supermercado",
+    "ceia de Natal",
+    "perguntas",
+    "adjetivos",
+    "de + substantivo"
+   ]
   }
  ]
 }
