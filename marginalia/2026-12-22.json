@@ -204,6 +204,234 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "es",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En un banco de La Paz: el cajero no funciona",
+   "dek": "Clara quiere sacar dinero en La Paz, pero el cajero no funciona. Pide ayuda a un empleado del banco.",
+   "tags": [
+    "La Paz",
+    "en el banco",
+    "ya y todavía"
+   ],
+   "paragraphs": [
+    "Clara: Buenas tardes. ¿Me podría ayudar, por favor?",
+    "Rodrigo: Claro, con gusto. ¿Qué necesita?",
+    "Clara: Quiero sacar dinero, pero este cajero no funciona.",
+    "Rodrigo: ¿Ya probó con otro cajero?",
+    "Clara: Todavía no. ¿Dónde hay otro?",
+    "Rodrigo: Hay uno afuera, a la derecha de la puerta.",
+    "Clara: Disculpe, ya probé en el cajero de afuera, pero tampoco funciona.",
+    "Rodrigo: Entonces tiene que hablar con su banco. ¿Su tarjeta es de otro país?",
+    "Clara: Sí, es de Alemania.",
+    "Rodrigo: A veces el banco bloquea la tarjeta cuando uno viaja. Puede llamar por teléfono.",
+    "Clara: Mi celular todavía no tiene internet. ¿Hay un teléfono aquí?",
+    "Rodrigo: Sí, puede usar el teléfono de la ventanilla. Es gratis.",
+    "Clara: ¡Qué amable! ¿Dónde está?",
+    "Rodrigo: Siga derecho. Es la segunda ventanilla.",
+    "Clara: Mil gracias.",
+    "Dato curioso: en Bolivia la moneda se llama boliviano. Y para hablar de dinero, mucha gente en Latinoamérica dice «plata», por ejemplo en Argentina, Chile, Colombia y Bolivia."
+   ],
+   "paragraphs_en": [
+    "Clara: Good afternoon. Could you help me, please?",
+    "Rodrigo: Of course, gladly. What do you need?",
+    "Clara: I want to withdraw money, but this ATM isn't working.",
+    "Rodrigo: Have you already tried another ATM?",
+    "Clara: Not yet. Where is there another one?",
+    "Rodrigo: There is one outside, to the right of the door.",
+    "Clara: Excuse me, I already tried the ATM outside, but it doesn't work either.",
+    "Rodrigo: Then you have to talk to your bank. Is your card from another country?",
+    "Clara: Yes, it's from Germany.",
+    "Rodrigo: Sometimes the bank blocks the card when you travel. You can call them.",
+    "Clara: My cell phone doesn't have internet yet. Is there a phone here?",
+    "Rodrigo: Yes, you can use the phone at the counter. It's free.",
+    "Clara: How kind! Where is it?",
+    "Rodrigo: Go straight ahead. It's the second counter window.",
+    "Clara: Thanks a lot.",
+    "Fun fact: in Bolivia the currency is called the boliviano. And to talk about money, many people in Latin America say “plata”, for example in Argentina, Chile, Colombia and Bolivia."
+   ],
+   "paragraphs_de": [
+    "Clara: Guten Tag. Könnten Sie mir bitte helfen?",
+    "Rodrigo: Natürlich, gern. Was brauchen Sie?",
+    "Clara: Ich möchte Geld abheben, aber dieser Geldautomat funktioniert nicht.",
+    "Rodrigo: Haben Sie schon einen anderen Automaten probiert?",
+    "Clara: Noch nicht. Wo gibt es noch einen?",
+    "Rodrigo: Draußen gibt es einen, rechts neben der Tür.",
+    "Clara: Entschuldigung, ich habe den Automaten draußen schon probiert, aber der funktioniert auch nicht.",
+    "Rodrigo: Dann müssen Sie mit Ihrer Bank sprechen. Ist Ihre Karte aus einem anderen Land?",
+    "Clara: Ja, aus Deutschland.",
+    "Rodrigo: Manchmal sperrt die Bank die Karte, wenn man reist. Sie können anrufen.",
+    "Clara: Mein Handy hat noch kein Internet. Gibt es hier ein Telefon?",
+    "Rodrigo: Ja, Sie können das Telefon am Schalter benutzen. Es ist kostenlos.",
+    "Clara: Wie freundlich! Wo ist es?",
+    "Rodrigo: Gehen Sie geradeaus. Es ist der zweite Schalter.",
+    "Clara: Tausend Dank.",
+    "Wissenswert: In Bolivien heißt die Währung Boliviano. Und für „Geld“ sagen viele Leute in Lateinamerika «plata», zum Beispiel in Argentinien, Chile, Kolumbien und Bolivien."
+   ],
+   "glossary": [
+    {
+     "w": "el cajero (automático)",
+     "en": "cash machine, ATM",
+     "de": "der Geldautomat"
+    },
+    {
+     "w": "sacar dinero",
+     "en": "to withdraw money",
+     "de": "Geld abheben"
+    },
+    {
+     "w": "la ventanilla",
+     "en": "counter window (bank, post office)",
+     "de": "der Schalter"
+    },
+    {
+     "w": "la tarjeta",
+     "en": "card (bank card)",
+     "de": "die Karte"
+    },
+    {
+     "w": "todavía no",
+     "en": "not yet",
+     "de": "noch nicht"
+    },
+    {
+     "w": "tampoco",
+     "en": "neither, not … either",
+     "de": "auch nicht"
+    },
+    {
+     "w": "bloquear",
+     "en": "to block",
+     "de": "sperren"
+    },
+    {
+     "w": "gratis",
+     "en": "free, at no cost",
+     "de": "kostenlos"
+    }
+   ],
+   "grammar": "Ya or todavía? Use ya (already) when something has happened: “Ya probé en el cajero de afuera.” Use todavía no (not yet) when it has not happened yet: “Todavía no.” In a question, ¿ya…? asks whether it is done: “¿Ya probó con otro cajero?” Also note tampoco: it is the negative of también (also), so “tampoco funciona” means “it doesn't work either”.",
+   "grammar_de": "Ya oder todavía? Mit ya (schon) sagst du, dass etwas passiert ist: „Ya probé en el cajero de afuera.“ Mit todavía no (noch nicht) sagst du, dass es noch nicht passiert ist: „Todavía no.“ In der Frage fragt ¿ya…? , ob es schon erledigt ist: „¿Ya probó con otro cajero?“ Beachte auch tampoco: Es ist das Gegenteil von también (auch), „tampoco funciona“ heißt also „es funktioniert auch nicht“.",
+   "questions": [
+    "¿Y tú? ¿Sacas dinero en el cajero o pagas con tarjeta?",
+    "¿Qué haces cuando tu tarjeta no funciona cuando viajas?",
+    "¿Dónde hay un cajero cerca de tu casa?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Música",
+   "title": "Mercedes Sosa: la voz de Tucumán que volvió a cantar en 1982",
+   "dek": "La cantante argentina llenó teatros en muchos países, tuvo que irse de su país y volvió a cantar en Buenos Aires en 1982.",
+   "tags": [
+    "Argentina",
+    "música y mujeres",
+    "dejar de + infinitivo"
+   ],
+   "paragraphs": [
+    "Mercedes Sosa nació en 1935 en San Miguel de Tucumán, una ciudad del norte de Argentina. Su familia era humilde: su padre trabajaba por día y su madre lavaba ropa. Cuando tenía quince años, ganó un concurso de canto de una radio local y recibió un contrato por dos meses. Así empezó una carrera que duró más de cincuenta años.",
+    "En los años sesenta, Mercedes se convirtió en una de las voces más importantes del «nuevo cancionero», un movimiento que unía el folclore argentino con canciones sobre la vida del pueblo y la tierra. En 1965 cantó en el festival de Cosquín y mucha gente la conoció por primera vez. Desde entonces, casi todos la llamaban «la Negra», un apodo muy común en Argentina.",
+    "Sosa fue sobre todo una intérprete: cantaba canciones de muchos autores con una voz muy fuerte y profunda. En 1971 grabó un disco de homenaje a la artista chilena Violeta Parra. Una de las canciones de ese disco, «Gracias a la vida», quedó para siempre unida a su nombre.",
+    "En 1979, durante un concierto en La Plata, la policía la detuvo en el escenario, junto con el público. Cuando salió, el gobierno militar le prohibió cantar en el país. Entonces se fue a vivir a París y después a Madrid. Mercedes dejó de vivir en Argentina, pero no dejó de cantar: en Europa la recibieron como una artista internacional.",
+    "Volvió a Buenos Aires en febrero de 1982, después de unos tres años fuera. Dio una serie de conciertos en el Teatro Ópera, y esas noches se grabaron en un disco doble que se vendió muchísimo. Para muchas personas, aquel regreso fue un momento muy emotivo, y todavía hoy se recuerda.",
+    "Mercedes Sosa murió en Buenos Aires en 2009, a los 74 años. Fue embajadora de buena voluntad de la UNESCO para América Latina y el Caribe, y cantó en lugares tan famosos como el Lincoln Center de Nueva York y el Teatro Mogador de París. Todavía hoy mucha gente escucha sus discos, dentro y fuera de Latinoamérica.",
+    "Dato curioso: Tucumán, su provincia natal, es la provincia más pequeña de Argentina, pero tiene una gran tradición musical."
+   ],
+   "paragraphs_en": [
+    "Mercedes Sosa was born in 1935 in San Miguel de Tucumán, a city in the north of Argentina. Her family was humble: her father worked as a day laborer and her mother washed clothes. When she was fifteen, she won a singing contest on a local radio station and got a two-month contract. That is how a career began that lasted more than fifty years.",
+    "In the 1960s, Mercedes became one of the most important voices of the “nuevo cancionero” (new songbook), a movement that joined Argentine folklore with songs about the life of the people and the land. In 1965 she sang at the Cosquín festival and many people got to know her for the first time. From then on, almost everyone called her “la Negra”, a very common nickname in Argentina.",
+    "Sosa was above all an interpreter: she sang songs by many authors with a very strong, deep voice. In 1971 she recorded a tribute album to the Chilean artist Violeta Parra. One of the songs on that record, “Gracias a la vida”, became forever linked to her name.",
+    "In 1979, during a concert in La Plata, the police arrested her on stage, together with the audience. When she got out, the military government banned her from singing in the country. So she went to live in Paris and then in Madrid. Mercedes stopped living in Argentina, but she did not stop singing: in Europe she was welcomed as an international artist.",
+    "She returned to Buenos Aires in February 1982, after about three years away. She gave a series of concerts at the Teatro Ópera, and those nights were recorded on a double album that sold enormously. For many people, that return was a very emotional moment, and it is still remembered today.",
+    "Mercedes Sosa died in Buenos Aires in 2009, aged 74. She was a UNESCO Goodwill Ambassador for Latin America and the Caribbean, and she sang in famous places such as Lincoln Center in New York and the Théâtre Mogador in Paris. Even today many people listen to her records, in and outside Latin America.",
+    "Fun fact: Tucumán, her home province, is the smallest province in Argentina, but it has a great musical tradition."
+   ],
+   "paragraphs_de": [
+    "Mercedes Sosa wurde 1935 in San Miguel de Tucumán geboren, einer Stadt im Norden Argentiniens. Ihre Familie war einfach: Ihr Vater arbeitete als Tagelöhner und ihre Mutter wusch Wäsche. Mit fünfzehn gewann sie einen Gesangswettbewerb eines lokalen Radiosenders und bekam einen Vertrag für zwei Monate. So begann eine Karriere, die mehr als fünfzig Jahre dauerte.",
+    "In den Sechzigerjahren wurde Mercedes zu einer der wichtigsten Stimmen des «nuevo cancionero» („neues Liederbuch“), einer Bewegung, die argentinische Folklore mit Liedern über das Leben der Menschen und das Land verband. 1965 sang sie beim Festival von Cosquín, und viele Menschen lernten sie zum ersten Mal kennen. Seitdem nannten sie fast alle «la Negra», ein in Argentinien sehr häufiger Spitzname.",
+    "Sosa war vor allem eine Interpretin: Sie sang Lieder vieler Autorinnen und Autoren mit einer sehr kräftigen, tiefen Stimme. 1971 nahm sie ein Album zu Ehren der chilenischen Künstlerin Violeta Parra auf. Eines der Lieder darauf, «Gracias a la vida», blieb für immer mit ihrem Namen verbunden.",
+    "1979 nahm die Polizei sie bei einem Konzert in La Plata auf der Bühne fest, zusammen mit dem Publikum. Als sie freikam, verbot ihr die Militärregierung, im Land zu singen. Deshalb zog sie nach Paris und später nach Madrid. Mercedes hörte auf, in Argentinien zu leben, aber sie hörte nicht auf zu singen: In Europa wurde sie als internationale Künstlerin empfangen.",
+    "Im Februar 1982 kehrte sie nach Buenos Aires zurück, nach etwa drei Jahren in der Ferne. Sie gab eine Reihe von Konzerten im Teatro Ópera, und diese Abende wurden auf einem Doppelalbum aufgenommen, das sich sehr gut verkaufte. Für viele Menschen war diese Rückkehr ein sehr bewegender Moment, und man erinnert sich bis heute daran.",
+    "Mercedes Sosa starb 2009 in Buenos Aires im Alter von 74 Jahren. Sie war Sonderbotschafterin der UNESCO für Lateinamerika und die Karibik und sang an so berühmten Orten wie dem Lincoln Center in New York und dem Théâtre Mogador in Paris. Bis heute hören viele Menschen ihre Platten, in und außerhalb Lateinamerikas.",
+    "Wissenswert: Tucumán, ihre Heimatprovinz, ist die kleinste Provinz Argentiniens, hat aber eine große musikalische Tradition."
+   ],
+   "glossary": [
+    {
+     "w": "el concurso",
+     "en": "contest, competition",
+     "de": "der Wettbewerb"
+    },
+    {
+     "w": "el apodo",
+     "en": "nickname",
+     "de": "der Spitzname"
+    },
+    {
+     "w": "el homenaje",
+     "en": "tribute",
+     "de": "die Ehrung, die Hommage"
+    },
+    {
+     "w": "el escenario",
+     "en": "stage",
+     "de": "die Bühne"
+    },
+    {
+     "w": "detener",
+     "en": "to arrest, to detain",
+     "de": "festnehmen"
+    },
+    {
+     "w": "prohibir",
+     "en": "to ban, to forbid",
+     "de": "verbieten"
+    },
+    {
+     "w": "el regreso",
+     "en": "return",
+     "de": "die Rückkehr"
+    },
+    {
+     "w": "humilde",
+     "en": "humble, of modest means",
+     "de": "einfach, bescheiden"
+    },
+    {
+     "w": "la intérprete",
+     "en": "performer (of songs by others)",
+     "de": "die Interpretin"
+    },
+    {
+     "w": "la embajadora",
+     "en": "ambassador (female)",
+     "de": "die Botschafterin"
+    }
+   ],
+   "grammar": "Dejar de + infinitive (B1) means to stop doing something: “Mercedes dejó de vivir en Argentina, pero no dejó de cantar.” It works for one-time changes and for habits (“Dejé de fumar”). Do not mix it up with seguir + gerundio (to keep doing) or empezar a + infinitive (to start doing). Dejar de is always followed by an infinitive, never by a gerund.",
+   "grammar_de": "Dejar de + Infinitiv (B1) heißt „aufhören, etwas zu tun“: „Mercedes dejó de vivir en Argentina, pero no dejó de cantar.“ Es passt für einmalige Veränderungen und für Gewohnheiten („Dejé de fumar“). Verwechsle es nicht mit seguir + Gerundio (weitermachen) oder empezar a + Infinitiv (anfangen). Nach dejar de steht immer ein Infinitiv, nie ein Gerundio.",
+   "questions": [
+    "¿Conoces a alguna cantante latinoamericana? ¿Cuál te gusta?",
+    "¿Por qué crees que el regreso de Mercedes Sosa fue tan emotivo para tanta gente?",
+    "¿Y tú? ¿Hay algo que dejaste de hacer este año? ¿Qué es?"
+   ],
+   "sources": [
+    {
+     "title": "Mercedes Sosa – Wikipedia (English)",
+     "url": "https://en.wikipedia.org/wiki/Mercedes_Sosa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Mercedes Sosa y la vuelta de la democracia – Rolling Stone en Español",
+     "url": "https://es.rollingstone.com/mercedes-sosa-y-la-vuelta-de-la-democracia-el-regreso-de-la-voz-mas-importante-del-folklore-argentino",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
