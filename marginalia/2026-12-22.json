@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-22",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Dialogue",
+   "title": "Please bring a plate",
+   "dek": "A party invitation, a small misunderstanding and a lot of ifs.",
+   "paragraphs": [
+    "Chloe: Hi, Dan! Are you free on Saturday?",
+    "Dan: I think so. Why?",
+    "Chloe: I'm having a small party at my flat. Would you like to invite your brother too?",
+    "Dan: Thanks! We'd love to come. What time?",
+    "Chloe: Come at seven. And please bring a plate.",
+    "Dan: A plate? That sounds silly. Don't you have plates?",
+    "Chloe: Ha! I have plenty of plates. I mean bring a plate of food.",
+    "Dan: Oh, I see! If I make a cake, will that be OK?",
+    "Chloe: A cake is perfect. But if you bring one, tell me what's in it. My cousin doesn't eat nuts.",
+    "Dan: No worries. I'll make a lemon cake. If I have time, I'll bring some snacks too.",
+    "Chloe: Lovely. If it's cold, we'll stay inside and play games.",
+    "Dan: And if it's sunny, we can sit on your balcony.",
+    "Chloe: Good idea! But I only have two spare chairs, so you may need to borrow one from a neighbour.",
+    "Dan: First a plate, now a chair! If this goes on, I'll bring the whole kitchen.",
+    "Chloe: Please don't. Just bring the cake and your brother!",
+    "Dan: Deal. See you at seven on Saturday!"
+   ],
+   "paragraphs_zh": [
+    "Chloe：嗨，丹！你星期六有空吗？",
+    "Dan：应该有。怎么了？",
+    "Chloe：我在我的公寓办一个小派对。你想邀请你弟弟也来吗？",
+    "Dan：谢谢！我们很乐意来。几点？",
+    "Chloe：七点来。还有，请带一个盘子。",
+    "Dan：一个盘子？听起来好傻。你家没有盘子吗？",
+    "Chloe：哈！我有很多盘子。我的意思是带一盘食物。",
+    "Dan：哦，我明白了！如果我做一个蛋糕，可以吗？",
+    "Chloe：蛋糕太棒了。不过如果你带蛋糕，要告诉我里面有什么。我表妹不吃坚果。",
+    "Dan：没问题。我会做一个柠檬蛋糕。如果有时间，我还会带一些小吃。",
+    "Chloe：太好了。如果天气冷，我们就待在屋里玩游戏。",
+    "Dan：如果天气晴朗，我们可以坐在你的阳台上。",
+    "Chloe：好主意！不过我只有两把备用椅子，所以你可能需要向邻居借一把。",
+    "Dan：先是盘子，现在又是椅子！这样下去，我要把整个厨房都带来了。",
+    "Chloe：请别这样。只带蛋糕和你弟弟就行！",
+    "Dan：说定了。星期六七点见！"
+   ],
+   "glossary": [
+    {
+     "w": "plate",
+     "en": "a flat round dish for food",
+     "zh": "盘子"
+    },
+    {
+     "w": "invite",
+     "en": "to ask someone to come to an event",
+     "zh": "邀请"
+    },
+    {
+     "w": "silly",
+     "en": "not serious or not sensible",
+     "zh": "傻的；愚蠢的"
+    },
+    {
+     "w": "bring a plate",
+     "en": "to bring some food to share at a party",
+     "zh": "带一道菜（去聚会）"
+    },
+    {
+     "w": "No worries",
+     "en": "a friendly way to say 'that's fine'",
+     "zh": "没问题；别担心"
+    },
+    {
+     "w": "snack",
+     "en": "a small amount of food between meals",
+     "zh": "小吃；零食"
+    },
+    {
+     "w": "spare",
+     "en": "extra, not being used now",
+     "zh": "备用的；多余的"
+    },
+    {
+     "w": "borrow",
+     "en": "to take something and give it back later",
+     "zh": "借（入）"
+    }
+   ],
+   "grammar": "We use the first conditional for real possibilities in the future: if + present simple, will + verb. For example: \"If I make a cake, will that be OK?\" and \"If it's cold, we'll stay inside.\" Do not use will after if. The if-part can come first or second.",
+   "grammar_zh": "第一条件句用来说未来真实可能发生的事：if + 一般现在时，主句用 will + 动词原形。例如：\"If it's cold, we'll stay inside.\"（如果天气冷，我们就待在屋里。）注意 if 从句里不用 will（中文不分，英语要用现在时表示将来）。if 从句可以放在句首或句尾。",
+   "questions": [
+    "What does Dan think 'bring a plate' means at first?",
+    "What will Dan do if he has time?",
+    "And you? What do you bring when a friend invites you to a party?"
+   ],
+   "sources": []
+  }
+ ]
+}
