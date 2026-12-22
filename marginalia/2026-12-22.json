@@ -95,6 +95,115 @@
     "And you? What do you bring when a friend invites you to a party?"
    ],
    "sources": []
+  },
+  {
+   "lang": "de",
+   "level": "C1",
+   "kind": "feature",
+   "section": "Alltag",
+   "title": "Würstchen statt Gans",
+   "dek": "Am Heiligabend landet in vielen Familien das einfachste Essen des Jahres auf dem Tisch. Eine neue Umfrage zeigt, wie zäh diese Gewohnheit ist – und wo sie langsam bröckelt.",
+   "tags": [
+    "Weihnachten",
+    "Essen",
+    "Familie",
+    "je … desto"
+   ],
+   "paragraphs": [
+    "Man könnte meinen, der wichtigste Abend des Jahres verlange nach dem aufwendigsten Essen. In vielen deutschen Küchen passiert am 24. Dezember aber das Gegenteil: Es gibt Kartoffelsalat mit Würstchen. Das Gericht ist billig, schnell gemacht und lässt sich gut vorbereiten – und es ist erstaunlich beliebt.",
+    "Das bestätigt gerade wieder eine Umfrage des Prospekt-Portals kaufDA, die Anfang Dezember erschienen ist. Gut 2000 Nutzerinnen und Nutzer der App haben Ende November verraten, was bei ihnen am Heiligabend auf den Tisch kommt. Kartoffelsalat mit Würstchen liegt mit 31 Prozent vorn, Gans, Ente oder ein Braten folgen mit 23 Prozent. Fisch und Raclette kommen auf je neun Prozent, Fondue auf vier. Repräsentativ ist das nicht – zwei Drittel der Befragten sind Frauen, fast drei Viertel über 50 –, aber die Richtung ist deutlich.",
+    "Interessant wird es, wenn man nach dem Alter schaut. Je älter die Befragten, desto treuer bleiben sie dem Salat: Bei den über 65-Jährigen essen ihn 38 Prozent, bei den unter 35-Jährigen nur 16 Prozent. Die Jüngeren greifen dafür öfter zu Pizza oder Pasta, zu Fisch oder zu vegetarischen Gerichten. Und wer vegetarische Gäste hat, kann bei den Älteren nicht immer auf Rücksicht hoffen: 42 Prozent der über 65-Jährigen ändern für sie nichts am Menü.",
+    "Woher kommt die Bescheidenheit am Festabend? Der Regensburger Kulturwissenschaftler Gunther Hirschfelder erklärte dem ZDF, dass der Advent ursprünglich eine Fastenzeit war. Der Heiligabend war also der letzte Fastentag, und dazu passten schlichte Speisen wie Kartoffelsalat oder Fisch. Das große Festessen ist dagegen jünger, als man denkt: Richtig üppig wurde es erst im 20. Jahrhundert, und so richtig in Fahrt kam es mit dem Wirtschaftswunder Ende der Fünfzigerjahre.",
+    "Dazu kommt ganz praktischer Alltag. Wer nachmittags in die Kirche geht oder Kinder bei Laune halten muss, hat keine Lust, stundenlang am Herd zu stehen. Die Bayreuther Soziologin Tina Bartelmess hat im Tagesspiegel eine schöne Erklärung angeboten: Das Besondere entstehe nicht durch exklusives Essen, sondern durch den Rahmen – und gerade vertraute Gerichte gäben Halt. Ein Teller, der jedes Jahr gleich aussieht, ist eben auch ein Stück Zuhause.",
+    "Wie das Zuhause schmeckt, ist allerdings verhandelbar. In Berlin ersetzen manche Familien die Würstchen durch Bouletten oder Kasseler, sogar Weißwurst wurde schon gesichtet. Fest steht dort eigentlich nur die Mayonnaise im Salat – zugezogene Schwaben, so stichelt der Tagesspiegel augenzwinkernd, sollen sie heimlich weglassen. Bei der kaufDA-Umfrage gaben 42 Prozent an, jedes Jahr genau dasselbe zu kochen; rund 40 Prozent ändern dagegen etwas oder haben gar keinen festen Plan.",
+    "Vielleicht ist das die eigentliche Weihnachtsbotschaft aus der Küche: Tradition heißt nicht, dass alles bleibt, wie es ist. Sie lebt davon, dass jede Generation sie ein bisschen umbaut – mit Tofuwürstchen, mit der Pasta der Mitbewohnerin oder mit dem Rezept der Schwiegermutter aus einem ganz anderen Land. Hauptsache, am Ende sitzen alle zusammen und niemand muss bis Mitternacht spülen."
+   ],
+   "glossary": [
+    {
+     "w": "aufwendig",
+     "de": "mit viel Arbeit, Zeit oder Geld verbunden",
+     "zh": "费工夫的；讲究的"
+    },
+    {
+     "w": "der Prospekt",
+     "de": "Werbeheft eines Geschäfts mit Angeboten; falscher Freund: nicht ‚Aussicht‘ wie engl. prospect",
+     "zh": "（商店的）广告册、宣传单"
+    },
+    {
+     "w": "repräsentativ",
+     "de": "(Umfrage) spiegelt die ganze Bevölkerung wider",
+     "zh": "有代表性的"
+    },
+    {
+     "w": "Rücksicht nehmen auf (+ Akk.)",
+     "de": "an die Wünsche oder Bedürfnisse anderer denken",
+     "zh": "顾及；体谅"
+    },
+    {
+     "w": "die Fastenzeit",
+     "de": "Zeit, in der man (aus religiösen Gründen) wenig oder kein Fleisch isst",
+     "zh": "斋戒期"
+    },
+    {
+     "w": "üppig",
+     "de": "reichlich, in großer Menge, prächtig",
+     "zh": "丰盛的"
+    },
+    {
+     "w": "in Fahrt kommen",
+     "de": "umgangssprachlich: richtig anfangen, schwungvoll werden",
+     "zh": "（事情）兴起、起势"
+    },
+    {
+     "w": "bei Laune halten",
+     "de": "dafür sorgen, dass jemand gute Stimmung behält",
+     "zh": "让某人保持好心情"
+    },
+    {
+     "w": "Halt geben",
+     "de": "Sicherheit und Stabilität vermitteln",
+     "zh": "给人依靠和安定感"
+    },
+    {
+     "w": "die Boulette",
+     "de": "berlinerisch für ‚Frikadelle‘: gebratenes Hackfleischbällchen",
+     "zh": "（柏林方言）肉饼、炸肉丸"
+    },
+    {
+     "w": "verhandelbar",
+     "de": "man kann darüber reden und es ändern",
+     "zh": "可商量的"
+    },
+    {
+     "w": "sticheln",
+     "de": "mit kleinen, spöttischen Bemerkungen ärgern",
+     "zh": "冷嘲热讽；挖苦"
+    }
+   ],
+   "grammar": "Paragraph 3 uses the paired conjunction \"je … desto\": \"Je älter die Befragten, desto treuer bleiben sie dem Salat.\" The je-part is a subordinate clause (verb at the end — here the verb \"sind\" is simply left out, which is common in short comparisons), while desto (or umso) is followed by a comparative and then the finite verb in second position. Both halves need a comparative: älter … treuer.",
+   "grammar_zh": "第三段用了成对连词「je … desto」（越……就越……）：„Je älter die Befragten, desto treuer bleiben sie dem Salat.“ je 引导从句，动词放句末（这里省略了 sind，简短比较中很常见）；desto（也可用 umso）后面先接比较级，再接变位动词。两部分都必须用比较级：älter … treuer。",
+   "questions": [
+    "Was gibt es bei Ihnen (oder bei Ihrer Familie) an einem großen Fest traditionell zu essen – und hat sich das im Lauf der Jahre verändert?",
+    "Finden Sie, ein Festessen muss aufwendig sein? Warum (nicht)?",
+    "Welches Gericht aus einer anderen Kultur würden Sie gern in Ihre Feiertagstradition aufnehmen?"
+   ],
+   "sources": [
+    {
+     "title": "kaufDA Magazin: Festessen-Umfrage 2026 – Kartoffelsalat auf die 1",
+     "url": "https://www.kaufda.de/insights/weihnachtsessen-umfrage/",
+     "license": "link only"
+    },
+    {
+     "title": "ZDFheute: Weihnachten im Wandel – Wie sich das Weihnachtsessen verändert",
+     "url": "https://www.zdfheute.de/panorama/weihnachten-weihnachtsessen-wandel-100.html",
+     "license": "link only"
+    },
+    {
+     "title": "Tagesspiegel: Am liebsten mit Mayonnaise – Warum Berliner an Weihnachten Würstchen mit Kartoffelsalat essen",
+     "url": "https://www.tagesspiegel.de/berlin/am-liebsten-mit-mayonnaise-warum-berliner-an-weihnachten-wurstchen-mit-kartoffelsalat-essen-10950976.html",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
