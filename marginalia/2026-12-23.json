@@ -1,549 +1,657 @@
 {
-  "date": "2026-12-23",
-  "createdBy": "claude",
-  "items": [
+ "date": "2026-12-23",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "B1",
+   "kind": "feature",
+   "section": "World & Food",
+   "title": "The hāngī: a Māori dinner cooked in the ground",
+   "dek": "In New Zealand, hot stones, steam and a pile of earth turn a hole in the ground into an oven.",
+   "paragraphs": [
+    "Imagine a dinner with no oven, no pan and no gas. Instead, there is just a hole in the ground. In New Zealand, Māori people have cooked this way for centuries, and the method is called a hāngī. It is food, fire and patience, all in one.",
+    "The cooking starts with a pit. The cooks dig a hole, light a hot wood fire at the bottom and put stones on top. When the wood has burned away, they take out the embers. The stones stay very hot, and they will do the real work.",
+    "Next comes the food. Baskets of meat go on the hot stones, and the vegetables go on top. In the past, people wrapped food in flax leaves. Today, many cooks use cloth, aluminium foil and wire baskets. Traditional hāngī food included fish and kūmara, a kind of sweet potato. Now you will also find pork, lamb, potato, pumpkin and cabbage.",
+    "Then the cooks cover everything with damp cloths and throw plenty of water on top. The water turns into steam. Quickly, they cover the pit with earth to keep the steam inside. If the steam escapes, the food will not cook well. After that, everybody waits for several hours. A hāngī usually needs three to four hours, depending on how much food there is, so if you open the pit too early, dinner won't be ready.",
+    "The result is tender meat and vegetables with a smoky, earthy taste. But a hāngī is more than a way to cook. It is a social occasion, and people often prepare one for celebrations because it can feed a large crowd. It is also connected to manaakitanga, the Māori idea of hospitality: looking after your guests well.",
+    "Today, you can try a hāngī as a visitor. In Rotorua, local iwi (tribes) cook in natural steam from the ground, and places such as Whakarewarewa Living Māori Village and Te Puia offer meals. At Waitangi Treaty Grounds in the Bay of Islands, you can have a hāngī dinner and then watch a concert. If you ever go to New Zealand, you will also find hāngī in restaurants and takeaways, so you won't need your own garden to taste it."
+   ],
+   "paragraphs_zh": [
+    "想象一顿没有烤箱、没有平底锅、也没有煤气的晚餐，只有地上的一个坑。在新西兰，毛利人几百年来一直用这种方式做饭，这种方法叫“hāngī”（地坑烹饪）。它集食物、火和耐心于一身。",
+    "烹饪从一个坑开始。厨师们挖一个洞，在底部生起旺火，再在上面放石头。木柴烧完后，他们把余烬清出来。石头依然滚烫，真正的烹饪就靠它们。",
+    "接下来是食物。装着肉的篮子放在热石头上，蔬菜放在上面。过去，人们用亚麻叶包裹食物；如今，许多厨师用布、铝箔和铁丝篮。传统的hāngī食物包括鱼和kūmara（一种红薯）。现在你还能看到猪肉、羊肉、土豆、南瓜和卷心菜。",
+    "然后，厨师们用湿布盖住所有食物，再往上泼大量的水。水变成蒸汽。他们很快用土把坑盖住，把蒸汽留在里面。如果蒸汽跑掉了，食物就煮不好。之后，大家要等上几个小时。hāngī通常需要三到四个小时，取决于食物的多少，所以如果你太早打开坑，晚饭就还没熟。",
+    "成品是鲜嫩的肉和蔬菜，带着烟熏和泥土的味道。但hāngī不仅仅是一种烹饪方法。它是一种社交场合，人们常为庆祝活动准备它，因为它能喂饱很多人。它还与manaakitanga（款待之道）有关，这是毛利人关于好客的理念：好好照顾你的客人。",
+    "如今，游客也可以尝试hāngī。在罗托鲁瓦，当地的伊威（部落）用从地下冒出的天然蒸汽做饭，Whakarewarewa毛利生活村和Te Puia等地方提供餐食。在北岛海湾群岛的怀唐伊条约地（Waitangi Treaty Grounds），你可以先吃hāngī晚餐，再看一场音乐会。如果你去新西兰，在餐馆和外卖店里也能吃到hāngī，所以你不需要有自己的花园才能尝到它。"
+   ],
+   "glossary": [
     {
-      "lang": "en",
-      "level": "B1",
-      "kind": "feature",
-      "section": "World & Food",
-      "title": "The hāngī: a Māori dinner cooked in the ground",
-      "dek": "In New Zealand, hot stones, steam and a pile of earth turn a hole in the ground into an oven.",
-      "paragraphs": [
-        "Imagine a dinner with no oven, no pan and no gas. Instead, there is just a hole in the ground. In New Zealand, Māori people have cooked this way for centuries, and the method is called a hāngī. It is food, fire and patience, all in one.",
-        "The cooking starts with a pit. The cooks dig a hole, light a hot wood fire at the bottom and put stones on top. When the wood has burned away, they take out the embers. The stones stay very hot, and they will do the real work.",
-        "Next comes the food. Baskets of meat go on the hot stones, and the vegetables go on top. In the past, people wrapped food in flax leaves. Today, many cooks use cloth, aluminium foil and wire baskets. Traditional hāngī food included fish and kūmara, a kind of sweet potato. Now you will also find pork, lamb, potato, pumpkin and cabbage.",
-        "Then the cooks cover everything with damp cloths and throw plenty of water on top. The water turns into steam. Quickly, they cover the pit with earth to keep the steam inside. If the steam escapes, the food will not cook well. After that, everybody waits for several hours. A hāngī usually needs three to four hours, depending on how much food there is, so if you open the pit too early, dinner won't be ready.",
-        "The result is tender meat and vegetables with a smoky, earthy taste. But a hāngī is more than a way to cook. It is a social occasion, and people often prepare one for celebrations because it can feed a large crowd. It is also connected to manaakitanga, the Māori idea of hospitality: looking after your guests well.",
-        "Today, you can try a hāngī as a visitor. In Rotorua, local iwi (tribes) cook in natural steam from the ground, and places such as Whakarewarewa Living Māori Village and Te Puia offer meals. At Waitangi Treaty Grounds in the Bay of Islands, you can have a hāngī dinner and then watch a concert. If you ever go to New Zealand, you will also find hāngī in restaurants and takeaways, so you won't need your own garden to taste it."
-      ],
-      "paragraphs_zh": [
-        "想象一顿没有烤箱、没有平底锅、也没有煤气的晚餐，只有地上的一个坑。在新西兰，毛利人几百年来一直用这种方式做饭，这种方法叫“hāngī”（地坑烹饪）。它集食物、火和耐心于一身。",
-        "烹饪从一个坑开始。厨师们挖一个洞，在底部生起旺火，再在上面放石头。木柴烧完后，他们把余烬清出来。石头依然滚烫，真正的烹饪就靠它们。",
-        "接下来是食物。装着肉的篮子放在热石头上，蔬菜放在上面。过去，人们用亚麻叶包裹食物；如今，许多厨师用布、铝箔和铁丝篮。传统的hāngī食物包括鱼和kūmara（一种红薯）。现在你还能看到猪肉、羊肉、土豆、南瓜和卷心菜。",
-        "然后，厨师们用湿布盖住所有食物，再往上泼大量的水。水变成蒸汽。他们很快用土把坑盖住，把蒸汽留在里面。如果蒸汽跑掉了，食物就煮不好。之后，大家要等上几个小时。hāngī通常需要三到四个小时，取决于食物的多少，所以如果你太早打开坑，晚饭就还没熟。",
-        "成品是鲜嫩的肉和蔬菜，带着烟熏和泥土的味道。但hāngī不仅仅是一种烹饪方法。它是一种社交场合，人们常为庆祝活动准备它，因为它能喂饱很多人。它还与manaakitanga（款待之道）有关，这是毛利人关于好客的理念：好好照顾你的客人。",
-        "如今，游客也可以尝试hāngī。在罗托鲁瓦，当地的伊威（部落）用从地下冒出的天然蒸汽做饭，Whakarewarewa毛利生活村和Te Puia等地方提供餐食。在北岛海湾群岛的怀唐伊条约地（Waitangi Treaty Grounds），你可以先吃hāngī晚餐，再看一场音乐会。如果你去新西兰，在餐馆和外卖店里也能吃到hāngī，所以你不需要有自己的花园才能尝到它。"
-      ],
-      "glossary": [
-        {
-          "w": "pit",
-          "en": "a large hole in the ground",
-          "zh": "坑；地洞"
-        },
-        {
-          "w": "embers",
-          "en": "small pieces of wood that are still hot and red after a fire",
-          "zh": "余烬"
-        },
-        {
-          "w": "wrap",
-          "en": "to cover something completely with cloth, paper or leaves",
-          "zh": "包裹"
-        },
-        {
-          "w": "steam",
-          "en": "hot gas that comes from boiling water",
-          "zh": "蒸汽"
-        },
-        {
-          "w": "tender",
-          "en": "soft and easy to cut or chew",
-          "zh": "鲜嫩的；软的"
-        },
-        {
-          "w": "crowd",
-          "en": "a large group of people",
-          "zh": "一大群人"
-        },
-        {
-          "w": "occasion",
-          "en": "a special event or time",
-          "zh": "场合；盛事"
-        },
-        {
-          "w": "hospitality",
-          "en": "being kind and generous to guests",
-          "zh": "好客；款待"
-        },
-        {
-          "w": "take out",
-          "en": "to remove something from a place",
-          "zh": "取出；拿出"
-        },
-        {
-          "w": "depending on",
-          "en": "changing according to something else",
-          "zh": "取决于"
-        }
-      ],
-      "grammar": "We use the first conditional for a real possibility in the future: if + present simple, will + verb. The if-part is the possible situation, and the will-part is the result. For example: “If the steam escapes, the food will not cook well.” You can also put the result first: “You will also find hāngī in restaurants if you go.”",
-      "grammar_zh": "第一条件句用来说将来真实可能发生的情况：if + 一般现在时，主句用 will + 动词原形。if 从句说可能发生的情况，will 的部分说结果。例如：“If the steam escapes, the food will not cook well.”（如果蒸汽跑掉，食物就煮不好。）结果也可以放在前面，如 “You will also find hāngī in restaurants if you go.”。注意：if 从句里不用 will，这一点和中文“如果……就……”不同。",
-      "questions": [
-        "Why do the cooks cover the pit with earth quickly?",
-        "What does manaakitanga mean?",
-        "And you? If you could try one traditional food from another country, what would you choose?"
-      ],
-      "sources": [
-        {
-          "title": "Inside a hāngī – Te Ara, the Encyclopedia of New Zealand",
-          "url": "https://teara.govt.nz/en/artwork/40267/inside-a-hangi",
-          "license": "link only"
-        },
-        {
-          "title": "Māori hāngī – newzealand.com",
-          "url": "https://www.newzealand.com/uk/feature/maori-hangi/",
-          "license": "link only"
-        }
-      ]
+     "w": "pit",
+     "en": "a large hole in the ground",
+     "zh": "坑；地洞"
     },
     {
-      "lang": "fr",
-      "level": "B1",
-      "kind": "feature",
-      "section": "Musique",
-      "title": "Thomas Mapfumo, la guitare qui chante comme une mbira",
-      "dek": "Au Zimbabwe, un chanteur a branché la musique des ancêtres sur un amplificateur. Il l'a mise au service de la lutte contre le colonialisme, puis contre la corruption, et il l'a payé par la prison et par l'exil.",
-      "tags": [
-        "Zimbabwe",
-        "chimurenga",
-        "musique et politique",
-        "plus-que-parfait"
-      ],
-      "paragraphs": [
-        "La mbira est un petit instrument du peuple shona, au Zimbabwe : des lames de métal fixées sur une planche de bois, que l'on pince avec les pouces. Depuis des siècles, elle accompagne les cérémonies où l'on appelle les esprits des ancêtres. Dans les années 1970, un jeune chanteur né en 1945 à Marondera, Thomas Mapfumo, a eu une idée simple mais révolutionnaire : faire jouer ces mélodies par une guitare électrique.",
-        "À cette époque, le pays s'appelait encore la Rhodésie. Une minorité blanche gouvernait, et une guerre de libération avait commencé quelques années plus tôt. Mapfumo a choisi de chanter surtout en shona, et non en anglais, et il a donné un nom à son style : chimurenga, le mot shona pour la lutte révolutionnaire. En 1979, le gouvernement a interdit une de ses chansons à la radio d'État et l'a enfermé dans un camp pendant plusieurs mois, sans inculpation.",
-        "En 1980, le Zimbabwe est devenu indépendant. Avec le guitariste Jonah Sithole, Mapfumo a perfectionné ce son où la guitare imite les notes rapides et circulaires de la mbira. Mais le chanteur n'est pas devenu le musicien officiel du nouveau pouvoir. À la fin des années 1980, il a enregistré « Corruption », une de ses rares chansons en anglais, contre les abus du gouvernement de Robert Mugabe, l'ancien héros de la libération.",
-        "Ces critiques lui ont coûté cher. Harcelé par les autorités, Mapfumo a quitté son pays et s'est installé à Eugene, dans l'Oregon, aux États-Unis, autour de l'an 2000. Il y a vécu en exil pendant près de vingt ans. En 2018, après la chute de Mugabe, il est revenu chanter à Harare ; selon le site African Arguments, le concert s'est terminé au lever du soleil. En 2023, il a donné son dernier concert à Leicester, en Angleterre, après cinq décennies sur scène.",
-        "On peut lire l'histoire de Mapfumo comme une leçon : une musique « traditionnelle » n'est pas forcément tournée vers le passé. En branchant la mbira sur un amplificateur, il a montré que la culture des colonisés pouvait être moderne. Et il est resté fidèle à l'idée de libération, même quand les libérateurs étaient devenus, à leur tour, le pouvoir."
-      ],
-      "paragraphs_en": [
-        "The mbira is a small instrument of the Shona people in Zimbabwe: metal keys fixed to a wooden board, plucked with the thumbs. For centuries it has accompanied ceremonies in which the spirits of the ancestors are called. In the 1970s a young singer born in 1945 in Marondera, Thomas Mapfumo, had a simple but revolutionary idea: to have these melodies played on an electric guitar.",
-        "At that time the country was still called Rhodesia. A white minority ruled, and a war of liberation had begun a few years earlier. Mapfumo chose to sing mostly in Shona rather than English, and he gave his style a name: chimurenga, the Shona word for revolutionary struggle. In 1979 the government banned one of his songs from state radio and held him in a camp for several months, without charge.",
-        "In 1980 Zimbabwe became independent. With the guitarist Jonah Sithole, Mapfumo perfected this sound in which the guitar imitates the quick, circular notes of the mbira. But the singer did not become the official musician of the new power. In the late 1980s he recorded 'Corruption', one of his few songs in English, against the abuses of Robert Mugabe's government, the former hero of liberation.",
-        "This criticism cost him dearly. Harassed by the authorities, Mapfumo left his country and settled in Eugene, Oregon, in the United States, around the year 2000. He lived there in exile for nearly twenty years. In 2018, after Mugabe's fall, he came back to sing in Harare; according to the site African Arguments, the concert ended at sunrise. In 2023 he gave his last concert in Leicester, England, after five decades on stage.",
-        "Mapfumo's story can be read as a lesson: 'traditional' music does not necessarily look to the past. By plugging the mbira into an amplifier, he showed that the culture of the colonised could be modern. And he stayed faithful to the idea of liberation, even when the liberators had, in turn, become the power."
-      ],
-      "paragraphs_de": [
-        "Die Mbira ist ein kleines Instrument der Shona in Simbabwe: Metallzungen auf einem Holzbrett, die man mit den Daumen zupft. Seit Jahrhunderten begleitet sie Zeremonien, bei denen die Geister der Ahnen gerufen werden. In den 1970er-Jahren hatte ein junger Sänger, 1945 in Marondera geboren, Thomas Mapfumo, eine einfache, aber revolutionäre Idee: diese Melodien auf einer E-Gitarre spielen zu lassen.",
-        "Damals hieß das Land noch Rhodesien. Eine weiße Minderheit regierte, und ein Befreiungskrieg hatte einige Jahre zuvor begonnen. Mapfumo entschied sich, vor allem auf Shona statt auf Englisch zu singen, und gab seinem Stil einen Namen: Chimurenga, das Shona-Wort für revolutionären Kampf. 1979 verbot die Regierung eines seiner Lieder im Staatsradio und hielt ihn mehrere Monate ohne Anklage in einem Lager fest.",
-        "1980 wurde Simbabwe unabhängig. Mit dem Gitarristen Jonah Sithole perfektionierte Mapfumo diesen Klang, bei dem die Gitarre die schnellen, kreisenden Töne der Mbira nachahmt. Doch der Sänger wurde nicht zum offiziellen Musiker der neuen Macht. Ende der 1980er-Jahre nahm er „Corruption“ auf, einen seiner wenigen Songs auf Englisch, gegen die Missstände der Regierung von Robert Mugabe, dem einstigen Helden der Befreiung.",
-        "Diese Kritik kam ihn teuer zu stehen. Von den Behörden schikaniert, verließ Mapfumo sein Land und ließ sich um das Jahr 2000 in Eugene, Oregon, in den USA nieder. Dort lebte er fast zwanzig Jahre im Exil. 2018, nach Mugabes Sturz, kam er zurück, um in Harare zu singen; laut der Website African Arguments endete das Konzert bei Sonnenaufgang. 2023 gab er nach fünf Jahrzehnten auf der Bühne sein letztes Konzert in Leicester, England.",
-        "Man kann Mapfumos Geschichte als Lehre lesen: „Traditionelle“ Musik ist nicht zwangsläufig rückwärtsgewandt. Indem er die Mbira an einen Verstärker anschloss, zeigte er, dass die Kultur der Kolonisierten modern sein konnte. Und er blieb der Idee der Befreiung treu, selbst als die Befreier ihrerseits zur Macht geworden waren."
-      ],
-      "glossary": [
-        {
-          "w": "une lame",
-          "fr": "une partie plate et fine, en métal",
-          "de": "die Zunge, die Lamelle"
-        },
-        {
-          "w": "pincer",
-          "fr": "tirer une corde ou une lame avec le doigt pour faire un son",
-          "de": "zupfen"
-        },
-        {
-          "w": "un ancêtre",
-          "fr": "une personne de la famille qui a vécu il y a très longtemps",
-          "de": "der Ahne, der Vorfahr"
-        },
-        {
-          "w": "brancher",
-          "fr": "relier un appareil au courant électrique",
-          "de": "anschließen, einstecken"
-        },
-        {
-          "w": "la lutte",
-          "fr": "le combat pour obtenir quelque chose",
-          "de": "der Kampf"
-        },
-        {
-          "w": "interdire",
-          "fr": "dire qu'on n'a pas le droit de faire quelque chose",
-          "de": "verbieten"
-        },
-        {
-          "w": "enfermer",
-          "fr": "mettre quelqu'un dans un lieu fermé, sans liberté",
-          "de": "einsperren"
-        },
-        {
-          "w": "sans inculpation",
-          "fr": "sans accusation officielle devant la justice",
-          "de": "ohne Anklage"
-        },
-        {
-          "w": "imiter",
-          "fr": "faire comme quelqu'un ou quelque chose",
-          "de": "nachahmen"
-        },
-        {
-          "w": "coûter cher",
-          "fr": "avoir des conséquences graves",
-          "de": "teuer zu stehen kommen"
-        },
-        {
-          "w": "harcelé",
-          "fr": "attaqué ou dérangé sans arrêt",
-          "de": "schikaniert, bedrängt"
-        },
-        {
-          "w": "fidèle à",
-          "fr": "qui ne change pas, qui reste avec une idée ou une personne",
-          "de": "treu"
-        }
-      ],
-      "grammar": "The plus-que-parfait (imparfait of avoir or être + past participle) describes an action that happened before another past moment: « une guerre de libération avait commencé quelques années plus tôt » – the war started before the 1970s scene being told. In the last paragraph, « les libérateurs étaient devenus le pouvoir » uses être because devenir is one of the être verbs, so the participle agrees: devenus.",
-      "grammar_de": "Das plus-que-parfait (Imparfait von avoir oder être + Partizip) entspricht dem deutschen Plusquamperfekt: Es beschreibt etwas, das vor einem anderen Moment in der Vergangenheit geschah – « une guerre de libération avait commencé » („ein Befreiungskrieg hatte begonnen“). Bei « les libérateurs étaient devenus le pouvoir » steht être, weil devenir mit être gebildet wird; deshalb wird das Partizip angeglichen: devenus.",
-      "questions": [
-        "Pourquoi est-ce que Mapfumo a choisi de chanter surtout en shona ?",
-        "Qu'est-ce qui s'est passé pour lui en 1979, puis à la fin des années 1980 ?",
-        "Connaissez-vous d'autres musiciens qui ont dû partir en exil à cause de leurs chansons ?"
-      ],
-      "sources": [
-        {
-          "title": "Zimbabwean legend, Thomas Mapfumo retires in exile (African Arguments)",
-          "url": "https://africanarguments.org/2023/07/zimbabwean-legend-thomas-mapfumo-retires-in-exile/",
-          "license": "link only"
-        },
-        {
-          "title": "Thomas Mapfumo (Wikipedia)",
-          "url": "https://en.wikipedia.org/wiki/Thomas_Mapfumo",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "Thomas Mapfumo: Zimbabwe's Cultural Advocate In Exile (NPR)",
-          "url": "https://www.npr.org/2015/05/28/410251736/thomas-mapfumo-zimbabwes-cultural-advocate-in-exile",
-          "license": "link only"
-        }
-      ]
+     "w": "embers",
+     "en": "small pieces of wood that are still hot and red after a fire",
+     "zh": "余烬"
     },
     {
-      "lang": "es",
-      "level": "A1",
-      "kind": "dialogue",
-      "section": "Conversación",
-      "title": "En Cochabamba: ¿cuántos años tienes?",
-      "dek": "Dos vecinos se conocen en la escalera de un edificio de Cochabamba, Bolivia, y hablan de dónde viven, qué hacen y cuántos años tienen.",
-      "tags": [
-        "Cochabamba",
-        "small talk: vecinos",
-        "tener + años"
-      ],
-      "paragraphs": [
-        "Camila: ¡Hola! Soy Camila. Vivo en el segundo piso.",
-        "Diego: ¡Hola, Camila! Mucho gusto. Me llamo Diego.",
-        "Camila: ¿De dónde eres, Diego?",
-        "Diego: Soy de Santa Cruz, pero ahora vivo aquí, en Cochabamba.",
-        "Camila: ¿Y qué haces? ¿Trabajas o estudias?",
-        "Diego: Estudio medicina. ¿Y tú?",
-        "Camila: Trabajo en una escuela. Soy profesora.",
-        "Diego: ¡Qué bien! ¿Cuántos años tienes?",
-        "Camila: Tengo veintiocho años. ¿Y tú?",
-        "Diego: Yo tengo veinte años. Mi hermana tiene catorce y vive con mis papás en Santa Cruz.",
-        "Camila: ¡Nos vemos, Diego!",
-        "Dato curioso: a Cochabamba la llaman «la ciudad de la eterna primavera» porque su clima es suave durante gran parte del año."
-      ],
-      "paragraphs_en": [
-        "Camila: Hi! I'm Camila. I live on the second floor.",
-        "Diego: Hi, Camila! Nice to meet you. My name is Diego.",
-        "Camila: Where are you from, Diego?",
-        "Diego: I'm from Santa Cruz, but now I live here, in Cochabamba.",
-        "Camila: And what do you do? Do you work or study?",
-        "Diego: I study medicine. And you?",
-        "Camila: I work at a school. I'm a teacher.",
-        "Diego: How nice! How old are you?",
-        "Camila: I'm twenty-eight years old. And you?",
-        "Diego: I'm twenty years old. My sister is fourteen and lives with my parents in Santa Cruz.",
-        "Camila: See you, Diego!",
-        "Fun fact: Cochabamba is called \"the city of eternal spring\" because its climate is mild for much of the year."
-      ],
-      "paragraphs_de": [
-        "Camila: Hallo! Ich bin Camila. Ich wohne im zweiten Stock.",
-        "Diego: Hallo, Camila! Freut mich. Ich heiße Diego.",
-        "Camila: Woher kommst du, Diego?",
-        "Diego: Ich komme aus Santa Cruz, aber jetzt wohne ich hier in Cochabamba.",
-        "Camila: Und was machst du? Arbeitest du oder studierst du?",
-        "Diego: Ich studiere Medizin. Und du?",
-        "Camila: Ich arbeite an einer Schule. Ich bin Lehrerin.",
-        "Diego: Wie schön! Wie alt bist du?",
-        "Camila: Ich bin achtundzwanzig Jahre alt. Und du?",
-        "Diego: Ich bin zwanzig Jahre alt. Meine Schwester ist vierzehn und wohnt mit meinen Eltern in Santa Cruz.",
-        "Camila: Bis bald, Diego!",
-        "Wissenswertes: Cochabamba nennt man „die Stadt des ewigen Frühlings“, weil das Klima dort einen großen Teil des Jahres mild ist."
-      ],
-      "glossary": [
-        {
-          "w": "Vivo",
-          "en": "I live (vivir)",
-          "de": "ich wohne / lebe"
-        },
-        {
-          "w": "Mucho gusto",
-          "en": "nice to meet you",
-          "de": "freut mich"
-        },
-        {
-          "w": "¿De dónde eres?",
-          "en": "where are you from?",
-          "de": "woher kommst du?"
-        },
-        {
-          "w": "la profesora",
-          "en": "the (female) teacher",
-          "de": "die Lehrerin"
-        },
-        {
-          "w": "¿Cuántos años tienes?",
-          "en": "how old are you?",
-          "de": "wie alt bist du?"
-        },
-        {
-          "w": "la hermana",
-          "en": "the sister",
-          "de": "die Schwester"
-        },
-        {
-          "w": "los papás",
-          "en": "the parents (Latin American)",
-          "de": "die Eltern"
-        },
-        {
-          "w": "¡Nos vemos!",
-          "en": "see you!",
-          "de": "bis bald!"
-        }
-      ],
-      "grammar": "To say your age, Spanish uses tener (to have), not ser: “Tengo veintiocho años” literally means “I have twenty-eight years.” Always keep the word años. To ask, say ¿Cuántos años tienes? In the text: “Mi hermana tiene catorce.”",
-      "grammar_de": "Das Alter sagt man im Spanischen mit tener (haben), nicht mit ser: „Tengo veintiocho años“ heißt wörtlich „Ich habe achtundzwanzig Jahre“. Das Wort años bleibt immer dabei. Fragen: ¿Cuántos años tienes? Im Text: „Mi hermana tiene catorce.“",
-      "questions": [
-        "¿Y tú? ¿Cuántos años tienes y dónde vives?",
-        "¿De dónde es Diego y qué estudia?",
-        "¿Y tú? ¿Trabajas o estudias?"
-      ],
-      "sources": []
+     "w": "wrap",
+     "en": "to cover something completely with cloth, paper or leaves",
+     "zh": "包裹"
     },
     {
-      "lang": "es",
-      "level": "B1",
-      "kind": "feature",
-      "section": "Comida",
-      "title": "Panetón y chocolatada: la Nochebuena peruana tiene acento italiano",
-      "dek": "Pavo, chocolate caliente y un pan dulce que llegó desde Italia: así se vive la Nochebuena en el Perú.",
-      "tags": [
-        "Perú",
-        "Nochebuena y panetón",
-        "lo que"
-      ],
-      "paragraphs": [
-        "En el Perú, la Nochebuena, el 24 de diciembre, es la noche más importante de la Navidad. Muchas familias se reúnen para cenar y esperan juntas la medianoche. Cuando llegan las doce, la gente se abraza, se saluda y se desea feliz Navidad, mientras los fuegos artificiales iluminan el cielo. Para los niños, ese momento también es la señal para abrir los regalos junto al árbol.",
-        "En la mesa, lo que más se ve es el pavo al horno. Según un reportaje de la agencia Andina, a veces lo acompañan el lechón y el pollo a la brasa. Algunas familias empiezan a cenar más temprano, hacia las diez de la noche, para no comer demasiado tarde. Después llega la chocolatada: chocolate caliente que se sirve con una rebanada de panetón. Las tradiciones cambian un poco de una región a otra.",
-        "El panetón es un pan dulce con pasas y frutas confitadas. Lo que mucha gente no sabe es que su historia en el Perú viene de Italia. Un historiador explica que alrededor del 90 % de los inmigrantes italianos que llegaron al Perú en la segunda mitad del siglo XIX venía de Liguria y salía del puerto de Génova. Con ellos llegaron también la pasta, el minestrone y el pesto, que en el Perú se convirtió en una salsa verde.",
-        "Hoy el panetón es muy fácil de encontrar: se vende en supermercados y en tiendas pequeñas, y muchas empresas lo regalan a sus empleados. Como la producción industrial lo hizo más barato, su consumo masivo empezó en la década de 1980. El árbol de Navidad y el pavo, en cambio, se añadieron a la cena en los años cincuenta y sesenta, por la influencia de las películas y la televisión de Estados Unidos. Así, la mesa peruana es una mezcla de historias.",
-        "Hoy existen panetones con maca, cacao nativo, harina de quinua o aguaymanto deshidratado. Además, el panetón viaja: entre enero y octubre de 2025 se exportó por más de siete millones de dólares, sobre todo a Estados Unidos y Chile. Dato curioso: Perú e Italia están a más de 10.000 kilómetros de distancia, pero comparten el panetón en la mesa de Navidad."
-      ],
-      "paragraphs_en": [
-        "In Peru, Nochebuena, on 24 December, is the most important night of Christmas. Many families get together for dinner and wait for midnight together. When twelve o'clock arrives, people hug, greet each other and wish each other a merry Christmas, while fireworks light up the sky. For children, that moment is also the signal to open presents next to the tree.",
-        "On the table, what you see most is roast turkey. According to a report by the Andina agency, it is sometimes joined by roast suckling pig and rotisserie chicken. Some families start dinner earlier, around ten at night, so as not to eat too late. Then comes the chocolatada: hot chocolate served with a slice of panetón. Traditions change a little from one region to another.",
-        "Panetón is a sweet bread with raisins and candied fruit. What many people don't know is that its history in Peru comes from Italy. A historian explains that around 90% of the Italian immigrants who came to Peru in the second half of the 19th century were from Liguria and left from the port of Genoa. With them came pasta, minestrone and pesto, which in Peru turned into a green sauce.",
-        "Today panetón is very easy to find: it is sold in supermarkets and small shops, and many companies give it to their employees. Because industrial production made it cheaper, mass consumption began in the 1980s. The Christmas tree and the turkey, on the other hand, were added to the dinner in the 1950s and 1960s, influenced by American films and television. So the Peruvian table is a mix of stories.",
-        "Today there are panettones with maca, native cacao, quinoa flour or dehydrated aguaymanto (golden berry). Panetón also travels: between January and October 2025 more than seven million dollars' worth was exported, mainly to the United States and Chile. Fun fact: Peru and Italy are more than 10,000 kilometres apart, but they share panetón at the Christmas table."
-      ],
-      "paragraphs_de": [
-        "In Peru ist die Nochebuena, der 24. Dezember, die wichtigste Nacht von Weihnachten. Viele Familien kommen zum Essen zusammen und warten gemeinsam auf Mitternacht. Wenn es zwölf Uhr schlägt, umarmen und begrüßen sich die Leute und wünschen sich frohe Weihnachten, während Feuerwerk den Himmel erleuchtet. Für die Kinder ist dieser Moment auch das Zeichen, die Geschenke neben dem Baum auszupacken.",
-        "Auf dem Tisch sieht man am häufigsten den Truthahn aus dem Ofen. Laut einem Bericht der Agentur Andina gibt es manchmal auch gebratenes Spanferkel und Brathähnchen (pollo a la brasa) dazu. Manche Familien beginnen früher mit dem Essen, gegen zehn Uhr abends, um nicht zu spät zu essen. Danach kommt die chocolatada: heiße Schokolade, die mit einer Scheibe Panetón serviert wird. Die Bräuche ändern sich ein wenig von Region zu Region.",
-        "Panetón ist ein süßes Brot mit Rosinen und kandierten Früchten. Was viele nicht wissen: Seine Geschichte in Peru kommt aus Italien. Ein Historiker erklärt, dass etwa 90 % der italienischen Einwanderer, die in der zweiten Hälfte des 19. Jahrhunderts nach Peru kamen, aus Ligurien stammten und vom Hafen Genua abfuhren. Mit ihnen kamen auch Pasta, Minestrone und Pesto, das in Peru zu einer grünen Soße wurde.",
-        "Heute findet man Panetón sehr leicht: Er wird in Supermärkten und kleinen Läden verkauft, und viele Firmen schenken ihn ihren Angestellten. Weil die industrielle Produktion ihn billiger machte, begann der Massenkonsum in den 1980er-Jahren. Weihnachtsbaum und Truthahn kamen dagegen in den 1950er- und 1960er-Jahren zum Essen dazu, beeinflusst von Filmen und Fernsehen aus den USA. So ist der peruanische Tisch eine Mischung aus Geschichten.",
-        "Heute gibt es Panetón mit Maca, einheimischem Kakao, Quinoamehl oder getrockneter Aguaymanto (Kapstachelbeere). Außerdem reist der Panetón: Zwischen Januar und Oktober 2025 wurde er für mehr als sieben Millionen Dollar exportiert, vor allem in die USA und nach Chile. Wissenswertes: Peru und Italien liegen mehr als 10.000 Kilometer auseinander, aber sie teilen den Panetón auf dem Weihnachtstisch."
-      ],
-      "glossary": [
-        {
-          "w": "la Nochebuena",
-          "en": "Christmas Eve",
-          "de": "der Heiligabend"
-        },
-        {
-          "w": "la medianoche",
-          "en": "midnight",
-          "de": "die Mitternacht"
-        },
-        {
-          "w": "los fuegos artificiales",
-          "en": "fireworks",
-          "de": "das Feuerwerk"
-        },
-        {
-          "w": "el pavo",
-          "en": "turkey",
-          "de": "der Truthahn"
-        },
-        {
-          "w": "el lechón",
-          "en": "suckling pig",
-          "de": "das Spanferkel"
-        },
-        {
-          "w": "la rebanada",
-          "en": "slice",
-          "de": "die Scheibe"
-        },
-        {
-          "w": "las pasas",
-          "en": "raisins",
-          "de": "die Rosinen"
-        },
-        {
-          "w": "confitado/a",
-          "en": "candied",
-          "de": "kandiert"
-        },
-        {
-          "w": "el inmigrante",
-          "en": "immigrant",
-          "de": "der Einwanderer"
-        },
-        {
-          "w": "regalar",
-          "en": "to give as a present",
-          "de": "schenken"
-        },
-        {
-          "w": "la harina",
-          "en": "flour",
-          "de": "das Mehl"
-        },
-        {
-          "w": "exportar",
-          "en": "to export",
-          "de": "exportieren"
-        }
-      ],
-      "grammar": "Lo que means “what / the thing that” and points to an idea, not to a noun. “Lo que más se ve es el pavo” = the thing you see most is the turkey. “Lo que mucha gente no sabe es que…” introduces a surprising fact. Use que alone when a noun comes before it: “el pan que…”.",
-      "grammar_de": "Lo que bedeutet „das, was“ und verweist auf eine Idee, nicht auf ein Nomen. „Lo que más se ve es el pavo“ = Was man am häufigsten sieht, ist der Truthahn. „Lo que mucha gente no sabe es que…“ leitet eine überraschende Tatsache ein. Steht ein Nomen davor, benutzt man nur que: „el pan que…“.",
-      "questions": [
-        "¿Qué se come en tu casa en una cena especial de diciembre?",
-        "¿Qué cosas de tu cultura llegaron de otro país, como el panetón llegó de Italia?",
-        "¿Y tú? ¿Qué haces a la medianoche del 24 de diciembre?"
-      ],
-      "sources": [
-        {
-          "title": "Peruanos reciben la Navidad: una fiesta de tradiciones y diversidad (Andina)",
-          "url": "https://andina.pe/agencia/noticia-peruanos-reciben-navidad-una-fiesta-tradiciones-y-diversidad-967980.aspx",
-          "license": "link only"
-        },
-        {
-          "title": "El panetón es el gran protagonista de la Navidad en el Perú (Andina)",
-          "url": "https://andina.pe/agencia/noticia-el-paneton-es-gran-protagonista-de-navidad-el-peru-1056813.aspx",
-          "license": "link only"
-        }
-      ]
+     "w": "steam",
+     "en": "hot gas that comes from boiling water",
+     "zh": "蒸汽"
     },
     {
-      "lang": "pt",
-      "level": "A1",
-      "kind": "feature",
-      "section": "Cultura",
-      "title": "Quarta-feira é dia de feijoada",
-      "dek": "Feijão preto, carne de porco e quatro amigos no prato: um almoço sem pressa.",
-      "tags": [
-        "feijoada",
-        "São Paulo",
-        "comida",
-        "números"
-      ],
-      "paragraphs": [
-        "Hoje é quarta-feira. Em São Paulo, quarta-feira é dia de feijoada! Muitos restaurantes servem feijoada às quartas e aos sábados. No Rio de Janeiro, o dia é sexta-feira.",
-        "O que é a feijoada? É um prato de feijão preto com carne de porco e carne de boi. É uma comida quente, forte e muito gostosa. Na Bahia, o feijão é muitas vezes marrom ou vermelho.",
-        "Com a feijoada vêm quatro amigos: arroz branco, couve, farofa e laranja. Por que laranja? Porque a feijoada é pesada, e a laranja ajuda.",
-        "A feijoada não é comida rápida. É um almoço longo, com a família ou com os amigos. A gente come, conversa e come mais um pouco. Às vezes, o almoço começa à uma da tarde e termina às quatro!",
-        "A feijoada não é nova: em 1827, ela já existe em Recife. São quase duzentos anos de feijão! E depois do almoço? Muita gente quer só uma coisa: o sofá."
-      ],
-      "paragraphs_en": [
-        "Today is Wednesday. In São Paulo, Wednesday is feijoada day! Many restaurants serve feijoada on Wednesdays and Saturdays. In Rio de Janeiro, the day is Friday.",
-        "What is feijoada? It is a dish of black beans with pork and beef. It is a hot, strong and very tasty meal. In Bahia, the beans are often brown or red.",
-        "Feijoada comes with four friends: white rice, collard greens, farofa and orange. Why orange? Because feijoada is heavy, and the orange helps.",
-        "Feijoada is not fast food. It is a long lunch, with family or with friends. People eat, talk and eat a little more. Sometimes lunch starts at one in the afternoon and ends at four!",
-        "Feijoada is not new: in 1827 it already exists in Recife. That's almost two hundred years of beans! And after lunch? Lots of people want just one thing: the sofa."
-      ],
-      "paragraphs_zh": [
-        "今天是星期三。在圣保罗，星期三是吃 feijoada（黑豆炖肉）的日子！很多餐馆每周三和周六供应 feijoada。在里约热内卢，这一天是星期五。",
-        "feijoada 是什么？它是一道黑豆炖猪肉和牛肉的菜。这是一道热乎乎、味道浓、非常好吃的饭菜。在巴伊亚州，豆子常常是棕色或红色的。",
-        "feijoada 有四个“朋友”陪着：白米饭、羽衣甘蓝、木薯粉（farofa）和橙子。为什么有橙子？因为 feijoada 很油腻厚重，橙子能帮忙解腻。",
-        "feijoada 不是快餐。它是一顿很长的午饭，和家人或朋友一起吃。大家吃一吃、聊一聊，再多吃一点。有时候，午饭下午一点开始，四点才结束！",
-        "feijoada 可不新：1827年，累西腓就已经有了它。差不多两百年的黑豆！那吃完午饭呢？很多人只想要一样东西：沙发。"
-      ],
-      "paragraphs_de": [
-        "Heute ist Mittwoch. In São Paulo ist Mittwoch Feijoada-Tag! Viele Restaurants servieren mittwochs und samstags Feijoada. In Rio de Janeiro ist der Tag Freitag.",
-        "Was ist Feijoada? Ein Gericht aus schwarzen Bohnen mit Schweinefleisch und Rindfleisch. Es ist ein heißes, kräftiges und sehr leckeres Essen. In Bahia sind die Bohnen oft braun oder rot.",
-        "Zur Feijoada kommen vier Freunde: weißer Reis, Blattkohl, Farofa und Orange. Warum Orange? Weil Feijoada schwer ist, und die Orange hilft.",
-        "Feijoada ist kein schnelles Essen. Es ist ein langes Mittagessen, mit der Familie oder mit Freunden. Man isst, redet und isst noch ein bisschen. Manchmal beginnt das Mittagessen um eins und endet um vier!",
-        "Feijoada ist nicht neu: 1827 gibt es sie in Recife schon. Das sind fast zweihundert Jahre Bohnen! Und nach dem Mittagessen? Viele Leute wollen nur eins: das Sofa."
-      ],
-      "glossary": [
-        {
-          "w": "a feijoada",
-          "en": "Brazilian black-bean stew with pork and beef",
-          "zh": "巴西黑豆炖肉",
-          "de": "brasilianischer Eintopf aus schwarzen Bohnen und Fleisch",
-          "pt": "um prato de feijão preto com carne, para o almoço"
-        },
-        {
-          "w": "o feijão preto",
-          "en": "black beans",
-          "zh": "黑豆",
-          "de": "die schwarzen Bohnen",
-          "pt": "um feijão pequeno e escuro; o Brasil come feijão todo dia"
-        },
-        {
-          "w": "a carne de porco",
-          "en": "pork",
-          "zh": "猪肉",
-          "de": "das Schweinefleisch",
-          "pt": "a carne do porco, um animal da fazenda"
-        },
-        {
-          "w": "a couve",
-          "en": "collard greens (kale-like leaves)",
-          "zh": "羽衣甘蓝（巴西绿叶菜）",
-          "de": "der Blattkohl (Grünkohl-Art)",
-          "pt": "uma folha verde; com a feijoada, ela vem em tiras finas"
-        },
-        {
-          "w": "a farofa",
-          "en": "toasted cassava flour, a crunchy side dish",
-          "zh": "炒木薯粉（巴西配菜）",
-          "de": "geröstetes Maniokmehl (Beilage)",
-          "pt": "farinha de mandioca com manteiga, amarela e crocante"
-        },
-        {
-          "w": "pesado / pesada",
-          "en": "heavy — a comida pesada = filling, rich food",
-          "zh": "重的；（食物）油腻、不好消化",
-          "de": "schwer — schweres Essen",
-          "pt": "o contrário de leve; depois de comida pesada, a gente quer dormir"
-        }
-      ],
-      "grammar": "Hundreds from 200 to 900 change for gender, like adjectives: duzentos anos (200 years), duzentas pessoas (200 people). Years are read as one number: 1827 = mil oitocentos e vinte e sete.",
-      "grammar_zh": "200 到 900 的整百数像形容词一样有阴阳性变化：duzentos anos（两百年），duzentas pessoas（两百个人）。年份当作一个整数来读：1827 = mil oitocentos e vinte e sete。",
-      "grammar_de": "Die Hunderter von 200 bis 900 richten sich wie Adjektive nach dem Geschlecht: duzentos anos (200 Jahre), duzentas pessoas (200 Personen). Jahreszahlen liest man als eine Zahl: 1827 = mil oitocentos e vinte e sete.",
-      "grammar_pt": "Os números de 200 a 900 mudam com o gênero: duzentos anos, duzentas pessoas. O ano é um número só: 1827 = mil oitocentos e vinte e sete.",
-      "questions": [
-        "Em que dias os restaurantes de São Paulo servem feijoada?",
-        "Quais são os quatro amigos da feijoada?",
-        "E você? O que você gosta de comer no almoço de sábado?"
-      ],
-      "sources": [
-        {
-          "title": "Wikipedia — Feijoada (Brazilian dish)",
-          "url": "https://en.wikipedia.org/wiki/Feijoada_(Brazilian_dish)",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "InfoEscola — Feijoada",
-          "url": "https://www.infoescola.com/alimentos/feijoada/",
-          "license": "link only"
-        }
-      ]
+     "w": "tender",
+     "en": "soft and easy to cut or chew",
+     "zh": "鲜嫩的；软的"
+    },
+    {
+     "w": "crowd",
+     "en": "a large group of people",
+     "zh": "一大群人"
+    },
+    {
+     "w": "occasion",
+     "en": "a special event or time",
+     "zh": "场合；盛事"
+    },
+    {
+     "w": "hospitality",
+     "en": "being kind and generous to guests",
+     "zh": "好客；款待"
+    },
+    {
+     "w": "take out",
+     "en": "to remove something from a place",
+     "zh": "取出；拿出"
+    },
+    {
+     "w": "depending on",
+     "en": "changing according to something else",
+     "zh": "取决于"
     }
-  ]
+   ],
+   "grammar": "We use the first conditional for a real possibility in the future: if + present simple, will + verb. The if-part is the possible situation, and the will-part is the result. For example: “If the steam escapes, the food will not cook well.” You can also put the result first: “You will also find hāngī in restaurants if you go.”",
+   "grammar_zh": "第一条件句用来说将来真实可能发生的情况：if + 一般现在时，主句用 will + 动词原形。if 从句说可能发生的情况，will 的部分说结果。例如：“If the steam escapes, the food will not cook well.”（如果蒸汽跑掉，食物就煮不好。）结果也可以放在前面，如 “You will also find hāngī in restaurants if you go.”。注意：if 从句里不用 will，这一点和中文“如果……就……”不同。",
+   "questions": [
+    "Why do the cooks cover the pit with earth quickly?",
+    "What does manaakitanga mean?",
+    "And you? If you could try one traditional food from another country, what would you choose?"
+   ],
+   "sources": [
+    {
+     "title": "Inside a hāngī – Te Ara, the Encyclopedia of New Zealand",
+     "url": "https://teara.govt.nz/en/artwork/40267/inside-a-hangi",
+     "license": "link only"
+    },
+    {
+     "title": "Māori hāngī – newzealand.com",
+     "url": "https://www.newzealand.com/uk/feature/maori-hangi/",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Musique",
+   "title": "Thomas Mapfumo, la guitare qui chante comme une mbira",
+   "dek": "Au Zimbabwe, un chanteur a branché la musique des ancêtres sur un amplificateur. Il l'a mise au service de la lutte contre le colonialisme, puis contre la corruption, et il l'a payé par la prison et par l'exil.",
+   "tags": [
+    "Zimbabwe",
+    "chimurenga",
+    "musique et politique",
+    "plus-que-parfait"
+   ],
+   "paragraphs": [
+    "La mbira est un petit instrument du peuple shona, au Zimbabwe : des lames de métal fixées sur une planche de bois, que l'on pince avec les pouces. Depuis des siècles, elle accompagne les cérémonies où l'on appelle les esprits des ancêtres. Dans les années 1970, un jeune chanteur né en 1945 à Marondera, Thomas Mapfumo, a eu une idée simple mais révolutionnaire : faire jouer ces mélodies par une guitare électrique.",
+    "À cette époque, le pays s'appelait encore la Rhodésie. Une minorité blanche gouvernait, et une guerre de libération avait commencé quelques années plus tôt. Mapfumo a choisi de chanter surtout en shona, et non en anglais, et il a donné un nom à son style : chimurenga, le mot shona pour la lutte révolutionnaire. En 1979, le gouvernement a interdit une de ses chansons à la radio d'État et l'a enfermé dans un camp pendant plusieurs mois, sans inculpation.",
+    "En 1980, le Zimbabwe est devenu indépendant. Avec le guitariste Jonah Sithole, Mapfumo a perfectionné ce son où la guitare imite les notes rapides et circulaires de la mbira. Mais le chanteur n'est pas devenu le musicien officiel du nouveau pouvoir. À la fin des années 1980, il a enregistré « Corruption », une de ses rares chansons en anglais, contre les abus du gouvernement de Robert Mugabe, l'ancien héros de la libération.",
+    "Ces critiques lui ont coûté cher. Harcelé par les autorités, Mapfumo a quitté son pays et s'est installé à Eugene, dans l'Oregon, aux États-Unis, autour de l'an 2000. Il y a vécu en exil pendant près de vingt ans. En 2018, après la chute de Mugabe, il est revenu chanter à Harare ; selon le site African Arguments, le concert s'est terminé au lever du soleil. En 2023, il a donné son dernier concert à Leicester, en Angleterre, après cinq décennies sur scène.",
+    "On peut lire l'histoire de Mapfumo comme une leçon : une musique « traditionnelle » n'est pas forcément tournée vers le passé. En branchant la mbira sur un amplificateur, il a montré que la culture des colonisés pouvait être moderne. Et il est resté fidèle à l'idée de libération, même quand les libérateurs étaient devenus, à leur tour, le pouvoir."
+   ],
+   "paragraphs_en": [
+    "The mbira is a small instrument of the Shona people in Zimbabwe: metal keys fixed to a wooden board, plucked with the thumbs. For centuries it has accompanied ceremonies in which the spirits of the ancestors are called. In the 1970s a young singer born in 1945 in Marondera, Thomas Mapfumo, had a simple but revolutionary idea: to have these melodies played on an electric guitar.",
+    "At that time the country was still called Rhodesia. A white minority ruled, and a war of liberation had begun a few years earlier. Mapfumo chose to sing mostly in Shona rather than English, and he gave his style a name: chimurenga, the Shona word for revolutionary struggle. In 1979 the government banned one of his songs from state radio and held him in a camp for several months, without charge.",
+    "In 1980 Zimbabwe became independent. With the guitarist Jonah Sithole, Mapfumo perfected this sound in which the guitar imitates the quick, circular notes of the mbira. But the singer did not become the official musician of the new power. In the late 1980s he recorded 'Corruption', one of his few songs in English, against the abuses of Robert Mugabe's government, the former hero of liberation.",
+    "This criticism cost him dearly. Harassed by the authorities, Mapfumo left his country and settled in Eugene, Oregon, in the United States, around the year 2000. He lived there in exile for nearly twenty years. In 2018, after Mugabe's fall, he came back to sing in Harare; according to the site African Arguments, the concert ended at sunrise. In 2023 he gave his last concert in Leicester, England, after five decades on stage.",
+    "Mapfumo's story can be read as a lesson: 'traditional' music does not necessarily look to the past. By plugging the mbira into an amplifier, he showed that the culture of the colonised could be modern. And he stayed faithful to the idea of liberation, even when the liberators had, in turn, become the power."
+   ],
+   "paragraphs_de": [
+    "Die Mbira ist ein kleines Instrument der Shona in Simbabwe: Metallzungen auf einem Holzbrett, die man mit den Daumen zupft. Seit Jahrhunderten begleitet sie Zeremonien, bei denen die Geister der Ahnen gerufen werden. In den 1970er-Jahren hatte ein junger Sänger, 1945 in Marondera geboren, Thomas Mapfumo, eine einfache, aber revolutionäre Idee: diese Melodien auf einer E-Gitarre spielen zu lassen.",
+    "Damals hieß das Land noch Rhodesien. Eine weiße Minderheit regierte, und ein Befreiungskrieg hatte einige Jahre zuvor begonnen. Mapfumo entschied sich, vor allem auf Shona statt auf Englisch zu singen, und gab seinem Stil einen Namen: Chimurenga, das Shona-Wort für revolutionären Kampf. 1979 verbot die Regierung eines seiner Lieder im Staatsradio und hielt ihn mehrere Monate ohne Anklage in einem Lager fest.",
+    "1980 wurde Simbabwe unabhängig. Mit dem Gitarristen Jonah Sithole perfektionierte Mapfumo diesen Klang, bei dem die Gitarre die schnellen, kreisenden Töne der Mbira nachahmt. Doch der Sänger wurde nicht zum offiziellen Musiker der neuen Macht. Ende der 1980er-Jahre nahm er „Corruption“ auf, einen seiner wenigen Songs auf Englisch, gegen die Missstände der Regierung von Robert Mugabe, dem einstigen Helden der Befreiung.",
+    "Diese Kritik kam ihn teuer zu stehen. Von den Behörden schikaniert, verließ Mapfumo sein Land und ließ sich um das Jahr 2000 in Eugene, Oregon, in den USA nieder. Dort lebte er fast zwanzig Jahre im Exil. 2018, nach Mugabes Sturz, kam er zurück, um in Harare zu singen; laut der Website African Arguments endete das Konzert bei Sonnenaufgang. 2023 gab er nach fünf Jahrzehnten auf der Bühne sein letztes Konzert in Leicester, England.",
+    "Man kann Mapfumos Geschichte als Lehre lesen: „Traditionelle“ Musik ist nicht zwangsläufig rückwärtsgewandt. Indem er die Mbira an einen Verstärker anschloss, zeigte er, dass die Kultur der Kolonisierten modern sein konnte. Und er blieb der Idee der Befreiung treu, selbst als die Befreier ihrerseits zur Macht geworden waren."
+   ],
+   "glossary": [
+    {
+     "w": "une lame",
+     "fr": "une partie plate et fine, en métal",
+     "de": "die Zunge, die Lamelle"
+    },
+    {
+     "w": "pincer",
+     "fr": "tirer une corde ou une lame avec le doigt pour faire un son",
+     "de": "zupfen"
+    },
+    {
+     "w": "un ancêtre",
+     "fr": "une personne de la famille qui a vécu il y a très longtemps",
+     "de": "der Ahne, der Vorfahr"
+    },
+    {
+     "w": "brancher",
+     "fr": "relier un appareil au courant électrique",
+     "de": "anschließen, einstecken"
+    },
+    {
+     "w": "la lutte",
+     "fr": "le combat pour obtenir quelque chose",
+     "de": "der Kampf"
+    },
+    {
+     "w": "interdire",
+     "fr": "dire qu'on n'a pas le droit de faire quelque chose",
+     "de": "verbieten"
+    },
+    {
+     "w": "enfermer",
+     "fr": "mettre quelqu'un dans un lieu fermé, sans liberté",
+     "de": "einsperren"
+    },
+    {
+     "w": "sans inculpation",
+     "fr": "sans accusation officielle devant la justice",
+     "de": "ohne Anklage"
+    },
+    {
+     "w": "imiter",
+     "fr": "faire comme quelqu'un ou quelque chose",
+     "de": "nachahmen"
+    },
+    {
+     "w": "coûter cher",
+     "fr": "avoir des conséquences graves",
+     "de": "teuer zu stehen kommen"
+    },
+    {
+     "w": "harcelé",
+     "fr": "attaqué ou dérangé sans arrêt",
+     "de": "schikaniert, bedrängt"
+    },
+    {
+     "w": "fidèle à",
+     "fr": "qui ne change pas, qui reste avec une idée ou une personne",
+     "de": "treu"
+    }
+   ],
+   "grammar": "The plus-que-parfait (imparfait of avoir or être + past participle) describes an action that happened before another past moment: « une guerre de libération avait commencé quelques années plus tôt » – the war started before the 1970s scene being told. In the last paragraph, « les libérateurs étaient devenus le pouvoir » uses être because devenir is one of the être verbs, so the participle agrees: devenus.",
+   "grammar_de": "Das plus-que-parfait (Imparfait von avoir oder être + Partizip) entspricht dem deutschen Plusquamperfekt: Es beschreibt etwas, das vor einem anderen Moment in der Vergangenheit geschah – « une guerre de libération avait commencé » („ein Befreiungskrieg hatte begonnen“). Bei « les libérateurs étaient devenus le pouvoir » steht être, weil devenir mit être gebildet wird; deshalb wird das Partizip angeglichen: devenus.",
+   "questions": [
+    "Pourquoi est-ce que Mapfumo a choisi de chanter surtout en shona ?",
+    "Qu'est-ce qui s'est passé pour lui en 1979, puis à la fin des années 1980 ?",
+    "Connaissez-vous d'autres musiciens qui ont dû partir en exil à cause de leurs chansons ?"
+   ],
+   "sources": [
+    {
+     "title": "Zimbabwean legend, Thomas Mapfumo retires in exile (African Arguments)",
+     "url": "https://africanarguments.org/2023/07/zimbabwean-legend-thomas-mapfumo-retires-in-exile/",
+     "license": "link only"
+    },
+    {
+     "title": "Thomas Mapfumo (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Thomas_Mapfumo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Thomas Mapfumo: Zimbabwe's Cultural Advocate In Exile (NPR)",
+     "url": "https://www.npr.org/2015/05/28/410251736/thomas-mapfumo-zimbabwes-cultural-advocate-in-exile",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "es",
+   "level": "A1",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En Cochabamba: ¿cuántos años tienes?",
+   "dek": "Dos vecinos se conocen en la escalera de un edificio de Cochabamba, Bolivia, y hablan de dónde viven, qué hacen y cuántos años tienen.",
+   "tags": [
+    "Cochabamba",
+    "small talk: vecinos",
+    "tener + años"
+   ],
+   "paragraphs": [
+    "Camila: ¡Hola! Soy Camila. Vivo en el segundo piso.",
+    "Diego: ¡Hola, Camila! Mucho gusto. Me llamo Diego.",
+    "Camila: ¿De dónde eres, Diego?",
+    "Diego: Soy de Santa Cruz, pero ahora vivo aquí, en Cochabamba.",
+    "Camila: ¿Y qué haces? ¿Trabajas o estudias?",
+    "Diego: Estudio medicina. ¿Y tú?",
+    "Camila: Trabajo en una escuela. Soy profesora.",
+    "Diego: ¡Qué bien! ¿Cuántos años tienes?",
+    "Camila: Tengo veintiocho años. ¿Y tú?",
+    "Diego: Yo tengo veinte años. Mi hermana tiene catorce y vive con mis papás en Santa Cruz.",
+    "Camila: ¡Nos vemos, Diego!",
+    "Dato curioso: a Cochabamba la llaman «la ciudad de la eterna primavera» porque su clima es suave durante gran parte del año."
+   ],
+   "paragraphs_en": [
+    "Camila: Hi! I'm Camila. I live on the second floor.",
+    "Diego: Hi, Camila! Nice to meet you. My name is Diego.",
+    "Camila: Where are you from, Diego?",
+    "Diego: I'm from Santa Cruz, but now I live here, in Cochabamba.",
+    "Camila: And what do you do? Do you work or study?",
+    "Diego: I study medicine. And you?",
+    "Camila: I work at a school. I'm a teacher.",
+    "Diego: How nice! How old are you?",
+    "Camila: I'm twenty-eight years old. And you?",
+    "Diego: I'm twenty years old. My sister is fourteen and lives with my parents in Santa Cruz.",
+    "Camila: See you, Diego!",
+    "Fun fact: Cochabamba is called \"the city of eternal spring\" because its climate is mild for much of the year."
+   ],
+   "paragraphs_de": [
+    "Camila: Hallo! Ich bin Camila. Ich wohne im zweiten Stock.",
+    "Diego: Hallo, Camila! Freut mich. Ich heiße Diego.",
+    "Camila: Woher kommst du, Diego?",
+    "Diego: Ich komme aus Santa Cruz, aber jetzt wohne ich hier in Cochabamba.",
+    "Camila: Und was machst du? Arbeitest du oder studierst du?",
+    "Diego: Ich studiere Medizin. Und du?",
+    "Camila: Ich arbeite an einer Schule. Ich bin Lehrerin.",
+    "Diego: Wie schön! Wie alt bist du?",
+    "Camila: Ich bin achtundzwanzig Jahre alt. Und du?",
+    "Diego: Ich bin zwanzig Jahre alt. Meine Schwester ist vierzehn und wohnt mit meinen Eltern in Santa Cruz.",
+    "Camila: Bis bald, Diego!",
+    "Wissenswertes: Cochabamba nennt man „die Stadt des ewigen Frühlings“, weil das Klima dort einen großen Teil des Jahres mild ist."
+   ],
+   "glossary": [
+    {
+     "w": "Vivo",
+     "en": "I live (vivir)",
+     "de": "ich wohne / lebe"
+    },
+    {
+     "w": "Mucho gusto",
+     "en": "nice to meet you",
+     "de": "freut mich"
+    },
+    {
+     "w": "¿De dónde eres?",
+     "en": "where are you from?",
+     "de": "woher kommst du?"
+    },
+    {
+     "w": "la profesora",
+     "en": "the (female) teacher",
+     "de": "die Lehrerin"
+    },
+    {
+     "w": "¿Cuántos años tienes?",
+     "en": "how old are you?",
+     "de": "wie alt bist du?"
+    },
+    {
+     "w": "la hermana",
+     "en": "the sister",
+     "de": "die Schwester"
+    },
+    {
+     "w": "los papás",
+     "en": "the parents (Latin American)",
+     "de": "die Eltern"
+    },
+    {
+     "w": "¡Nos vemos!",
+     "en": "see you!",
+     "de": "bis bald!"
+    }
+   ],
+   "grammar": "To say your age, Spanish uses tener (to have), not ser: “Tengo veintiocho años” literally means “I have twenty-eight years.” Always keep the word años. To ask, say ¿Cuántos años tienes? In the text: “Mi hermana tiene catorce.”",
+   "grammar_de": "Das Alter sagt man im Spanischen mit tener (haben), nicht mit ser: „Tengo veintiocho años“ heißt wörtlich „Ich habe achtundzwanzig Jahre“. Das Wort años bleibt immer dabei. Fragen: ¿Cuántos años tienes? Im Text: „Mi hermana tiene catorce.“",
+   "questions": [
+    "¿Y tú? ¿Cuántos años tienes y dónde vives?",
+    "¿De dónde es Diego y qué estudia?",
+    "¿Y tú? ¿Trabajas o estudias?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Comida",
+   "title": "Panetón y chocolatada: la Nochebuena peruana tiene acento italiano",
+   "dek": "Pavo, chocolate caliente y un pan dulce que llegó desde Italia: así se vive la Nochebuena en el Perú.",
+   "tags": [
+    "Perú",
+    "Nochebuena y panetón",
+    "lo que"
+   ],
+   "paragraphs": [
+    "En el Perú, la Nochebuena, el 24 de diciembre, es la noche más importante de la Navidad. Muchas familias se reúnen para cenar y esperan juntas la medianoche. Cuando llegan las doce, la gente se abraza, se saluda y se desea feliz Navidad, mientras los fuegos artificiales iluminan el cielo. Para los niños, ese momento también es la señal para abrir los regalos junto al árbol.",
+    "En la mesa, lo que más se ve es el pavo al horno. Según un reportaje de la agencia Andina, a veces lo acompañan el lechón y el pollo a la brasa. Algunas familias empiezan a cenar más temprano, hacia las diez de la noche, para no comer demasiado tarde. Después llega la chocolatada: chocolate caliente que se sirve con una rebanada de panetón. Las tradiciones cambian un poco de una región a otra.",
+    "El panetón es un pan dulce con pasas y frutas confitadas. Lo que mucha gente no sabe es que su historia en el Perú viene de Italia. Un historiador explica que alrededor del 90 % de los inmigrantes italianos que llegaron al Perú en la segunda mitad del siglo XIX venía de Liguria y salía del puerto de Génova. Con ellos llegaron también la pasta, el minestrone y el pesto, que en el Perú se convirtió en una salsa verde.",
+    "Hoy el panetón es muy fácil de encontrar: se vende en supermercados y en tiendas pequeñas, y muchas empresas lo regalan a sus empleados. Como la producción industrial lo hizo más barato, su consumo masivo empezó en la década de 1980. El árbol de Navidad y el pavo, en cambio, se añadieron a la cena en los años cincuenta y sesenta, por la influencia de las películas y la televisión de Estados Unidos. Así, la mesa peruana es una mezcla de historias.",
+    "Hoy existen panetones con maca, cacao nativo, harina de quinua o aguaymanto deshidratado. Además, el panetón viaja: entre enero y octubre de 2025 se exportó por más de siete millones de dólares, sobre todo a Estados Unidos y Chile. Dato curioso: Perú e Italia están a más de 10.000 kilómetros de distancia, pero comparten el panetón en la mesa de Navidad."
+   ],
+   "paragraphs_en": [
+    "In Peru, Nochebuena, on 24 December, is the most important night of Christmas. Many families get together for dinner and wait for midnight together. When twelve o'clock arrives, people hug, greet each other and wish each other a merry Christmas, while fireworks light up the sky. For children, that moment is also the signal to open presents next to the tree.",
+    "On the table, what you see most is roast turkey. According to a report by the Andina agency, it is sometimes joined by roast suckling pig and rotisserie chicken. Some families start dinner earlier, around ten at night, so as not to eat too late. Then comes the chocolatada: hot chocolate served with a slice of panetón. Traditions change a little from one region to another.",
+    "Panetón is a sweet bread with raisins and candied fruit. What many people don't know is that its history in Peru comes from Italy. A historian explains that around 90% of the Italian immigrants who came to Peru in the second half of the 19th century were from Liguria and left from the port of Genoa. With them came pasta, minestrone and pesto, which in Peru turned into a green sauce.",
+    "Today panetón is very easy to find: it is sold in supermarkets and small shops, and many companies give it to their employees. Because industrial production made it cheaper, mass consumption began in the 1980s. The Christmas tree and the turkey, on the other hand, were added to the dinner in the 1950s and 1960s, influenced by American films and television. So the Peruvian table is a mix of stories.",
+    "Today there are panettones with maca, native cacao, quinoa flour or dehydrated aguaymanto (golden berry). Panetón also travels: between January and October 2025 more than seven million dollars' worth was exported, mainly to the United States and Chile. Fun fact: Peru and Italy are more than 10,000 kilometres apart, but they share panetón at the Christmas table."
+   ],
+   "paragraphs_de": [
+    "In Peru ist die Nochebuena, der 24. Dezember, die wichtigste Nacht von Weihnachten. Viele Familien kommen zum Essen zusammen und warten gemeinsam auf Mitternacht. Wenn es zwölf Uhr schlägt, umarmen und begrüßen sich die Leute und wünschen sich frohe Weihnachten, während Feuerwerk den Himmel erleuchtet. Für die Kinder ist dieser Moment auch das Zeichen, die Geschenke neben dem Baum auszupacken.",
+    "Auf dem Tisch sieht man am häufigsten den Truthahn aus dem Ofen. Laut einem Bericht der Agentur Andina gibt es manchmal auch gebratenes Spanferkel und Brathähnchen (pollo a la brasa) dazu. Manche Familien beginnen früher mit dem Essen, gegen zehn Uhr abends, um nicht zu spät zu essen. Danach kommt die chocolatada: heiße Schokolade, die mit einer Scheibe Panetón serviert wird. Die Bräuche ändern sich ein wenig von Region zu Region.",
+    "Panetón ist ein süßes Brot mit Rosinen und kandierten Früchten. Was viele nicht wissen: Seine Geschichte in Peru kommt aus Italien. Ein Historiker erklärt, dass etwa 90 % der italienischen Einwanderer, die in der zweiten Hälfte des 19. Jahrhunderts nach Peru kamen, aus Ligurien stammten und vom Hafen Genua abfuhren. Mit ihnen kamen auch Pasta, Minestrone und Pesto, das in Peru zu einer grünen Soße wurde.",
+    "Heute findet man Panetón sehr leicht: Er wird in Supermärkten und kleinen Läden verkauft, und viele Firmen schenken ihn ihren Angestellten. Weil die industrielle Produktion ihn billiger machte, begann der Massenkonsum in den 1980er-Jahren. Weihnachtsbaum und Truthahn kamen dagegen in den 1950er- und 1960er-Jahren zum Essen dazu, beeinflusst von Filmen und Fernsehen aus den USA. So ist der peruanische Tisch eine Mischung aus Geschichten.",
+    "Heute gibt es Panetón mit Maca, einheimischem Kakao, Quinoamehl oder getrockneter Aguaymanto (Kapstachelbeere). Außerdem reist der Panetón: Zwischen Januar und Oktober 2025 wurde er für mehr als sieben Millionen Dollar exportiert, vor allem in die USA und nach Chile. Wissenswertes: Peru und Italien liegen mehr als 10.000 Kilometer auseinander, aber sie teilen den Panetón auf dem Weihnachtstisch."
+   ],
+   "glossary": [
+    {
+     "w": "la Nochebuena",
+     "en": "Christmas Eve",
+     "de": "der Heiligabend"
+    },
+    {
+     "w": "la medianoche",
+     "en": "midnight",
+     "de": "die Mitternacht"
+    },
+    {
+     "w": "los fuegos artificiales",
+     "en": "fireworks",
+     "de": "das Feuerwerk"
+    },
+    {
+     "w": "el pavo",
+     "en": "turkey",
+     "de": "der Truthahn"
+    },
+    {
+     "w": "el lechón",
+     "en": "suckling pig",
+     "de": "das Spanferkel"
+    },
+    {
+     "w": "la rebanada",
+     "en": "slice",
+     "de": "die Scheibe"
+    },
+    {
+     "w": "las pasas",
+     "en": "raisins",
+     "de": "die Rosinen"
+    },
+    {
+     "w": "confitado/a",
+     "en": "candied",
+     "de": "kandiert"
+    },
+    {
+     "w": "el inmigrante",
+     "en": "immigrant",
+     "de": "der Einwanderer"
+    },
+    {
+     "w": "regalar",
+     "en": "to give as a present",
+     "de": "schenken"
+    },
+    {
+     "w": "la harina",
+     "en": "flour",
+     "de": "das Mehl"
+    },
+    {
+     "w": "exportar",
+     "en": "to export",
+     "de": "exportieren"
+    }
+   ],
+   "grammar": "Lo que means “what / the thing that” and points to an idea, not to a noun. “Lo que más se ve es el pavo” = the thing you see most is the turkey. “Lo que mucha gente no sabe es que…” introduces a surprising fact. Use que alone when a noun comes before it: “el pan que…”.",
+   "grammar_de": "Lo que bedeutet „das, was“ und verweist auf eine Idee, nicht auf ein Nomen. „Lo que más se ve es el pavo“ = Was man am häufigsten sieht, ist der Truthahn. „Lo que mucha gente no sabe es que…“ leitet eine überraschende Tatsache ein. Steht ein Nomen davor, benutzt man nur que: „el pan que…“.",
+   "questions": [
+    "¿Qué se come en tu casa en una cena especial de diciembre?",
+    "¿Qué cosas de tu cultura llegaron de otro país, como el panetón llegó de Italia?",
+    "¿Y tú? ¿Qué haces a la medianoche del 24 de diciembre?"
+   ],
+   "sources": [
+    {
+     "title": "Peruanos reciben la Navidad: una fiesta de tradiciones y diversidad (Andina)",
+     "url": "https://andina.pe/agencia/noticia-peruanos-reciben-navidad-una-fiesta-tradiciones-y-diversidad-967980.aspx",
+     "license": "link only"
+    },
+    {
+     "title": "El panetón es el gran protagonista de la Navidad en el Perú (Andina)",
+     "url": "https://andina.pe/agencia/noticia-el-paneton-es-gran-protagonista-de-navidad-el-peru-1056813.aspx",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "feature",
+   "section": "Cultura",
+   "title": "Quarta-feira é dia de feijoada",
+   "dek": "Feijão preto, carne de porco e quatro amigos no prato: um almoço sem pressa.",
+   "tags": [
+    "feijoada",
+    "São Paulo",
+    "comida",
+    "números"
+   ],
+   "paragraphs": [
+    "Hoje é quarta-feira. Em São Paulo, quarta-feira é dia de feijoada! Muitos restaurantes servem feijoada às quartas e aos sábados. No Rio de Janeiro, o dia é sexta-feira.",
+    "O que é a feijoada? É um prato de feijão preto com carne de porco e carne de boi. É uma comida quente, forte e muito gostosa. Na Bahia, o feijão é muitas vezes marrom ou vermelho.",
+    "Com a feijoada vêm quatro amigos: arroz branco, couve, farofa e laranja. Por que laranja? Porque a feijoada é pesada, e a laranja ajuda.",
+    "A feijoada não é comida rápida. É um almoço longo, com a família ou com os amigos. A gente come, conversa e come mais um pouco. Às vezes, o almoço começa à uma da tarde e termina às quatro!",
+    "A feijoada não é nova: em 1827, ela já existe em Recife. São quase duzentos anos de feijão! E depois do almoço? Muita gente quer só uma coisa: o sofá."
+   ],
+   "paragraphs_en": [
+    "Today is Wednesday. In São Paulo, Wednesday is feijoada day! Many restaurants serve feijoada on Wednesdays and Saturdays. In Rio de Janeiro, the day is Friday.",
+    "What is feijoada? It is a dish of black beans with pork and beef. It is a hot, strong and very tasty meal. In Bahia, the beans are often brown or red.",
+    "Feijoada comes with four friends: white rice, collard greens, farofa and orange. Why orange? Because feijoada is heavy, and the orange helps.",
+    "Feijoada is not fast food. It is a long lunch, with family or with friends. People eat, talk and eat a little more. Sometimes lunch starts at one in the afternoon and ends at four!",
+    "Feijoada is not new: in 1827 it already exists in Recife. That's almost two hundred years of beans! And after lunch? Lots of people want just one thing: the sofa."
+   ],
+   "paragraphs_zh": [
+    "今天是星期三。在圣保罗，星期三是吃 feijoada（黑豆炖肉）的日子！很多餐馆每周三和周六供应 feijoada。在里约热内卢，这一天是星期五。",
+    "feijoada 是什么？它是一道黑豆炖猪肉和牛肉的菜。这是一道热乎乎、味道浓、非常好吃的饭菜。在巴伊亚州，豆子常常是棕色或红色的。",
+    "feijoada 有四个“朋友”陪着：白米饭、羽衣甘蓝、木薯粉（farofa）和橙子。为什么有橙子？因为 feijoada 很油腻厚重，橙子能帮忙解腻。",
+    "feijoada 不是快餐。它是一顿很长的午饭，和家人或朋友一起吃。大家吃一吃、聊一聊，再多吃一点。有时候，午饭下午一点开始，四点才结束！",
+    "feijoada 可不新：1827年，累西腓就已经有了它。差不多两百年的黑豆！那吃完午饭呢？很多人只想要一样东西：沙发。"
+   ],
+   "paragraphs_de": [
+    "Heute ist Mittwoch. In São Paulo ist Mittwoch Feijoada-Tag! Viele Restaurants servieren mittwochs und samstags Feijoada. In Rio de Janeiro ist der Tag Freitag.",
+    "Was ist Feijoada? Ein Gericht aus schwarzen Bohnen mit Schweinefleisch und Rindfleisch. Es ist ein heißes, kräftiges und sehr leckeres Essen. In Bahia sind die Bohnen oft braun oder rot.",
+    "Zur Feijoada kommen vier Freunde: weißer Reis, Blattkohl, Farofa und Orange. Warum Orange? Weil Feijoada schwer ist, und die Orange hilft.",
+    "Feijoada ist kein schnelles Essen. Es ist ein langes Mittagessen, mit der Familie oder mit Freunden. Man isst, redet und isst noch ein bisschen. Manchmal beginnt das Mittagessen um eins und endet um vier!",
+    "Feijoada ist nicht neu: 1827 gibt es sie in Recife schon. Das sind fast zweihundert Jahre Bohnen! Und nach dem Mittagessen? Viele Leute wollen nur eins: das Sofa."
+   ],
+   "glossary": [
+    {
+     "w": "a feijoada",
+     "en": "Brazilian black-bean stew with pork and beef",
+     "zh": "巴西黑豆炖肉",
+     "de": "brasilianischer Eintopf aus schwarzen Bohnen und Fleisch",
+     "pt": "um prato de feijão preto com carne, para o almoço"
+    },
+    {
+     "w": "o feijão preto",
+     "en": "black beans",
+     "zh": "黑豆",
+     "de": "die schwarzen Bohnen",
+     "pt": "um feijão pequeno e escuro; o Brasil come feijão todo dia"
+    },
+    {
+     "w": "a carne de porco",
+     "en": "pork",
+     "zh": "猪肉",
+     "de": "das Schweinefleisch",
+     "pt": "a carne do porco, um animal da fazenda"
+    },
+    {
+     "w": "a couve",
+     "en": "collard greens (kale-like leaves)",
+     "zh": "羽衣甘蓝（巴西绿叶菜）",
+     "de": "der Blattkohl (Grünkohl-Art)",
+     "pt": "uma folha verde; com a feijoada, ela vem em tiras finas"
+    },
+    {
+     "w": "a farofa",
+     "en": "toasted cassava flour, a crunchy side dish",
+     "zh": "炒木薯粉（巴西配菜）",
+     "de": "geröstetes Maniokmehl (Beilage)",
+     "pt": "farinha de mandioca com manteiga, amarela e crocante"
+    },
+    {
+     "w": "pesado / pesada",
+     "en": "heavy — a comida pesada = filling, rich food",
+     "zh": "重的；（食物）油腻、不好消化",
+     "de": "schwer — schweres Essen",
+     "pt": "o contrário de leve; depois de comida pesada, a gente quer dormir"
+    }
+   ],
+   "grammar": "Hundreds from 200 to 900 change for gender, like adjectives: duzentos anos (200 years), duzentas pessoas (200 people). Years are read as one number: 1827 = mil oitocentos e vinte e sete.",
+   "grammar_zh": "200 到 900 的整百数像形容词一样有阴阳性变化：duzentos anos（两百年），duzentas pessoas（两百个人）。年份当作一个整数来读：1827 = mil oitocentos e vinte e sete。",
+   "grammar_de": "Die Hunderter von 200 bis 900 richten sich wie Adjektive nach dem Geschlecht: duzentos anos (200 Jahre), duzentas pessoas (200 Personen). Jahreszahlen liest man als eine Zahl: 1827 = mil oitocentos e vinte e sete.",
+   "grammar_pt": "Os números de 200 a 900 mudam com o gênero: duzentos anos, duzentas pessoas. O ano é um número só: 1827 = mil oitocentos e vinte e sete.",
+   "questions": [
+    "Em que dias os restaurantes de São Paulo servem feijoada?",
+    "Quais são os quatro amigos da feijoada?",
+    "E você? O que você gosta de comer no almoço de sábado?"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia — Feijoada (Brazilian dish)",
+     "url": "https://en.wikipedia.org/wiki/Feijoada_(Brazilian_dish)",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "InfoEscola — Feijoada",
+     "url": "https://www.infoescola.com/alimentos/feijoada/",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "level": "B2",
+   "kind": "essay",
+   "section": "Crônica",
+   "title": "O amigo secreto",
+   "dek": "Três nomes para a mesma brincadeira, dois hemisférios e uma tia que vai fingir surpresa.",
+   "tags": [
+    "Natal",
+    "Brasil e Alemanha",
+    "família",
+    "colocação pronominal"
+   ],
+   "paragraphs": [
+    "Todo ano, no começo de dezembro, minha tia Nilce abre o grupo da família com a mesma mensagem: chegou a hora do sorteio. Ela mora em Belo Horizonte e chama a brincadeira de amigo oculto, como se diz em Minas; minha mãe, que é paulista, insiste em amigo secreto. A discussão sobre o nome dura mais que o próprio sorteio. Eu, que cresci em Colônia, aprendi cedo que os alemães têm a sua versão, o Wichteln, com duendes no lugar dos amigos. Três nomes para a mesma ideia: alguém pensa em você em silêncio, e o mistério é o presente que vem antes do presente.",
+    "Nos últimos anos, o sorteio passou a ser feito por aplicativo, porque metade da família está em Minas e a outra metade se espalhou entre Colônia e Hamburgo. Os presentes viajam pelo correio, com um limite de valor que ninguém respeita. Lembro-me do ano em que tirei meu primo Caio, então com catorze anos, e lhe mandei um cachecol de lã. Em Belo Horizonte fazia trinta graus. Ele me agradeceu com uma foto, de cachecol e bermuda, na frente do ventilador. A foto continua presa na geladeira da minha mãe.",
+    "O mais bonito do amigo secreto, porém, não é o presente: é a revelação. Na noite do dia 24, depois da ceia — o peru, a farofa, as rabanadas que minha mãe frita como se o mundo fosse acabar —, cada um se levanta e descreve a pessoa que tirou, sem dizer o nome. “Meu amigo secreto chega sempre atrasado, mas com sobremesa.” Todos adivinham na primeira frase, mas a regra manda fingir. A família inteira vira plateia de um teatro em que ninguém se surpreende e todo mundo aplaude.",
+    "Em casa, fazemos uma mistura. A ceia é brasileira, à meia-noite, quando os vizinhos alemães já trocaram os presentes, cantaram e foram dormir. A revelação, por sua vez, é por videochamada, e aí o fuso horário entra na brincadeira: a nossa meia-noite são oito da noite em Belo Horizonte, e minha tia ainda está de avental, entre o forno e o celular. Disseram-me uma vez que é impossível celebrar o Natal em dois hemisférios ao mesmo tempo. Quem disse isso nunca viu minha mãe erguer a taça de espumante para a tela, de suéter, enquanto do outro lado alguém se abana com um prato de papel.",
+    "Este ano tirei a própria tia Nilce. É a primeira vez, e confesso que estou nervoso. Ela é quem descreve os outros com mais graça, e merece uma descrição à altura. Passei dias rascunhando frases num caderno, como quem prepara um discurso: “Minha amiga secreta organiza a vida dos outros com a mesma energia com que esquece a própria senha.” Apaguei. “Minha amiga secreta acha que Minas é o centro do mundo.” Apaguei também — isso descreveria metade da família.",
+    "Talvez seja esta a pequena lição do amigo secreto: descrever alguém sem dizer o nome obriga a gente a prestar atenção. Passamos o ano inteiro trocando figurinhas e áudios de dois minutos, mas só em dezembro paramos para pensar em quem cada um é de verdade. O presente vai pelo correio e chega atrasado, como sempre. A descrição, não. Essa eu entrego ao vivo, à meia-noite daqui, às oito de lá, para uma tia de avental que vai fingir, com todo o talento mineiro, que não fazia a menor ideia."
+   ],
+   "paragraphs_en": [
+    "Every year, at the beginning of December, my aunt Nilce opens the family group chat with the same message: it's time for the draw. She lives in Belo Horizonte and calls the game amigo oculto, as they say in Minas; my mother, who is from São Paulo, insists on amigo secreto. The argument about the name lasts longer than the draw itself. I grew up in Cologne and learned early that the Germans have their own version, Wichteln, with little elves instead of friends. Three names for the same idea: someone thinks of you in silence, and the mystery is the gift that comes before the gift.",
+    "In recent years the draw has been done with an app, because half the family is in Minas and the other half has scattered between Cologne and Hamburg. The presents travel by post, with a price limit that nobody respects. I remember the year I drew my cousin Caio, fourteen at the time, and sent him a wool scarf. In Belo Horizonte it was thirty degrees. He thanked me with a photo, in the scarf and shorts, in front of the fan. The photo is still stuck on my mother's fridge.",
+    "The most beautiful part of amigo secreto, though, isn't the present: it's the reveal. On the night of the 24th, after the Christmas Eve supper — the turkey, the farofa, the rabanadas my mother fries as if the world were about to end — each person stands up and describes the one they drew, without saying the name. “My secret friend always arrives late, but with dessert.” Everyone guesses at the first sentence, but the rules say you must pretend. The whole family becomes the audience of a play in which nobody is surprised and everybody applauds.",
+    "At home we do a mix. The supper is Brazilian, at midnight, when the German neighbours have already exchanged presents, sung and gone to bed. The reveal, on the other hand, is by video call, and that's where the time difference joins the game: our midnight is eight in the evening in Belo Horizonte, and my aunt is still in her apron, between the oven and her phone. Someone once told me it's impossible to celebrate Christmas in two hemispheres at once. Whoever said that never saw my mother raise her glass of sparkling wine to the screen, in a sweater, while on the other side someone fans themselves with a paper plate.",
+    "This year I drew Aunt Nilce herself. It's the first time, and I confess I'm nervous. She's the one who describes everyone else most wittily, and she deserves a description to match. I spent days drafting sentences in a notebook, like someone preparing a speech: “My secret friend organises other people's lives with the same energy she uses to forget her own password.” Deleted. “My secret friend thinks Minas is the centre of the world.” Deleted too — that would describe half the family.",
+    "Maybe this is the small lesson of amigo secreto: describing someone without saying their name forces us to pay attention. We spend the whole year swapping stickers and two-minute voice messages, but only in December do we stop to think about who each of us really is. The present goes by post and arrives late, as always. The description doesn't. That one I deliver live, at midnight here, at eight there, to an aunt in an apron who will pretend, with all her Minas Gerais talent, that she had no idea at all."
+   ],
+   "paragraphs_zh": [
+    "每年十二月初，我的姑妈妮尔塞都会在家庭群里发同一条消息：抽签的时候到了。她住在贝洛奥里藏特，按米纳斯的说法把这个游戏叫作 amigo oculto（“隐藏的朋友”）；我妈妈是圣保罗人，坚持叫 amigo secreto（“秘密朋友”）。关于名字的争论比抽签本身还要长。我在科隆长大，很早就知道德国人也有自己的版本，叫 Wichteln，只不过朋友换成了小精灵。同一个主意，三个名字：有人在默默地想着你，而这份神秘，就是礼物之前的那份礼物。",
+    "这几年，抽签改用手机应用来做，因为家里一半人在米纳斯，另一半散落在科隆和汉堡之间。礼物通过邮局寄送，大家约定了价格上限，却没人遵守。我记得有一年我抽到了表弟卡伊奥，他当时十四岁，我给他寄了一条羊毛围巾。那时贝洛奥里藏特三十度。他发来一张照片表示感谢：围着围巾、穿着短裤，站在电风扇前面。那张照片至今还贴在我妈妈的冰箱上。",
+    "不过，秘密朋友游戏最美的部分不是礼物，而是揭晓。二十四日晚上，平安夜大餐之后——火鸡、木薯粉炒料（farofa），还有妈妈像世界末日要来了一样拼命煎的法式甜面包（rabanada）——每个人都站起来，描述自己抽到的那个人，但不说名字。“我的秘密朋友总是迟到，但总带着甜点来。”大家听到第一句就猜出来了，可规矩要求装作不知道。整个家变成了一场戏的观众：没有人惊讶，人人都鼓掌。",
+    "在家里，我们是混搭的。大餐是巴西式的，在午夜吃，那时德国邻居们早已交换完礼物、唱完歌、上床睡觉了。而揭晓则通过视频通话进行，这时时差也加入了游戏：我们的午夜是贝洛奥里藏特的晚上八点，姑妈还系着围裙，在烤箱和手机之间来回忙。曾经有人对我说，不可能同时在两个半球过圣诞节。说这话的人一定没见过我妈妈穿着毛衣、对着屏幕举起起泡酒杯，而屏幕另一边有人正拿纸盘子扇风。",
+    "今年我抽到的正是妮尔塞姑妈本人。这是第一次，我承认我很紧张。她是描述别人最风趣的那个人，理应得到一段配得上她的描述。我花了好几天在本子上打草稿，像准备演讲一样：“我的秘密朋友安排别人的生活，和她忘记自己密码时用的是同样的劲头。”删掉。“我的秘密朋友认为米纳斯是世界的中心。”也删掉——这句话能形容家里一半的人。",
+    "也许这就是秘密朋友游戏的小小启示：描述一个人而不说出名字，会逼着我们用心观察。我们一整年都在互发表情贴图和两分钟的语音，却只有在十二月，才停下来想一想每个人究竟是谁。礼物经邮局寄出，照例会迟到。描述不会。这一份我要亲口当面交付——在这里的午夜，那里的八点——交给一位系着围裙的姑妈，她会凭着米纳斯人的全部天赋，假装自己完全不知道。"
+   ],
+   "glossary": [
+    {
+     "w": "o sorteio",
+     "en": "draw, raffle",
+     "zh": "抽签，抽奖"
+    },
+    {
+     "w": "amigo oculto / amigo secreto",
+     "en": "Secret Santa (oculto is the usual word in Minas and Rio)",
+     "zh": "秘密朋友（交换礼物游戏；米纳斯和里约多说 oculto）"
+    },
+    {
+     "w": "tirar (alguém no sorteio)",
+     "en": "to draw (someone's name)",
+     "zh": "抽到（某人）"
+    },
+    {
+     "w": "o cachecol",
+     "en": "scarf",
+     "zh": "围巾"
+    },
+    {
+     "w": "a ceia",
+     "en": "(late) supper; a ceia de Natal = Christmas Eve dinner",
+     "zh": "晚餐，夜宵；ceia de Natal＝平安夜大餐"
+    },
+    {
+     "w": "a rabanada",
+     "en": "Brazilian Christmas French toast, fried and sugared",
+     "zh": "巴西圣诞炸甜面包（类似法式吐司）"
+    },
+    {
+     "w": "a plateia",
+     "en": "audience",
+     "zh": "观众"
+    },
+    {
+     "w": "o fuso horário",
+     "en": "time zone; time difference",
+     "zh": "时区；时差"
+    },
+    {
+     "w": "abanar-se",
+     "en": "to fan oneself",
+     "zh": "给自己扇风"
+    },
+    {
+     "w": "à altura",
+     "en": "worthy of, up to the standard",
+     "zh": "配得上的，相称的"
+    },
+    {
+     "w": "rascunhar",
+     "en": "to draft, to sketch out",
+     "zh": "打草稿"
+    },
+    {
+     "w": "não fazer a menor ideia",
+     "en": "to have no idea at all",
+     "zh": "完全不知道"
+    }
+   ],
+   "grammar": "Look at “Lembro-me do ano…” and “Disseram-me uma vez…”. In speech, Brazilians start sentences with the unstressed pronoun (“Me lembro”, “Me disseram”), but the written norm avoids beginning a sentence with me, te, lhe, se, so the pronoun goes after the verb with a hyphen. When a subject or an “attracting” word such as que, não or nunca comes before the verb, the pronoun moves in front of it, as in “Ele me agradeceu” and “o ano em que… lhe mandei”.",
+   "grammar_zh": "请看 “Lembro-me do ano…” 和 “Disseram-me uma vez…”。巴西人说话时常把非重读代词放在句首（“Me lembro”“Me disseram”），但书面规范避免用 me、te、lhe、se 开头，所以代词放在动词后面，用连字符连接。如果动词前面有主语，或有 que、não、nunca 等“吸引词”，代词就移到动词前面，例如 “Ele me agradeceu” 和 “o ano em que… lhe mandei”。",
+   "questions": [
+    "Por que a família discute o nome da brincadeira, e quais são os três nomes que aparecem no texto?",
+    "Como o fuso horário entre a Alemanha e o Brasil muda a noite de Natal do narrador?",
+    "Na sua opinião, por que descrever alguém sem dizer o nome “obriga a gente a prestar atenção”?"
+   ],
+   "sources": []
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:59:37+00:00",
+ "updated": "2026-12-23T20:25:10+00:00",
  "days": [
   {
    "date": "2026-12-23",
@@ -42,6 +42,14 @@
      "title": "Quarta-feira é dia de feijoada",
      "kind": "feature",
      "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 5,
+     "lang": "pt",
+     "title": "O amigo secreto",
+     "kind": "essay",
+     "level": "B2",
      "hour": null
     }
    ]
