@@ -437,6 +437,113 @@
           "license": "link only"
         }
       ]
+    },
+    {
+      "lang": "pt",
+      "level": "A1",
+      "kind": "feature",
+      "section": "Cultura",
+      "title": "Quarta-feira é dia de feijoada",
+      "dek": "Feijão preto, carne de porco e quatro amigos no prato: um almoço sem pressa.",
+      "tags": [
+        "feijoada",
+        "São Paulo",
+        "comida",
+        "números"
+      ],
+      "paragraphs": [
+        "Hoje é quarta-feira. Em São Paulo, quarta-feira é dia de feijoada! Muitos restaurantes servem feijoada às quartas e aos sábados. No Rio de Janeiro, o dia é sexta-feira.",
+        "O que é a feijoada? É um prato de feijão preto com carne de porco e carne de boi. É uma comida quente, forte e muito gostosa. Na Bahia, o feijão é muitas vezes marrom ou vermelho.",
+        "Com a feijoada vêm quatro amigos: arroz branco, couve, farofa e laranja. Por que laranja? Porque a feijoada é pesada, e a laranja ajuda.",
+        "A feijoada não é comida rápida. É um almoço longo, com a família ou com os amigos. A gente come, conversa e come mais um pouco. Às vezes, o almoço começa à uma da tarde e termina às quatro!",
+        "A feijoada não é nova: em 1827, ela já existe em Recife. São quase duzentos anos de feijão! E depois do almoço? Muita gente quer só uma coisa: o sofá."
+      ],
+      "paragraphs_en": [
+        "Today is Wednesday. In São Paulo, Wednesday is feijoada day! Many restaurants serve feijoada on Wednesdays and Saturdays. In Rio de Janeiro, the day is Friday.",
+        "What is feijoada? It is a dish of black beans with pork and beef. It is a hot, strong and very tasty meal. In Bahia, the beans are often brown or red.",
+        "Feijoada comes with four friends: white rice, collard greens, farofa and orange. Why orange? Because feijoada is heavy, and the orange helps.",
+        "Feijoada is not fast food. It is a long lunch, with family or with friends. People eat, talk and eat a little more. Sometimes lunch starts at one in the afternoon and ends at four!",
+        "Feijoada is not new: in 1827 it already exists in Recife. That's almost two hundred years of beans! And after lunch? Lots of people want just one thing: the sofa."
+      ],
+      "paragraphs_zh": [
+        "今天是星期三。在圣保罗，星期三是吃 feijoada（黑豆炖肉）的日子！很多餐馆每周三和周六供应 feijoada。在里约热内卢，这一天是星期五。",
+        "feijoada 是什么？它是一道黑豆炖猪肉和牛肉的菜。这是一道热乎乎、味道浓、非常好吃的饭菜。在巴伊亚州，豆子常常是棕色或红色的。",
+        "feijoada 有四个“朋友”陪着：白米饭、羽衣甘蓝、木薯粉（farofa）和橙子。为什么有橙子？因为 feijoada 很油腻厚重，橙子能帮忙解腻。",
+        "feijoada 不是快餐。它是一顿很长的午饭，和家人或朋友一起吃。大家吃一吃、聊一聊，再多吃一点。有时候，午饭下午一点开始，四点才结束！",
+        "feijoada 可不新：1827年，累西腓就已经有了它。差不多两百年的黑豆！那吃完午饭呢？很多人只想要一样东西：沙发。"
+      ],
+      "paragraphs_de": [
+        "Heute ist Mittwoch. In São Paulo ist Mittwoch Feijoada-Tag! Viele Restaurants servieren mittwochs und samstags Feijoada. In Rio de Janeiro ist der Tag Freitag.",
+        "Was ist Feijoada? Ein Gericht aus schwarzen Bohnen mit Schweinefleisch und Rindfleisch. Es ist ein heißes, kräftiges und sehr leckeres Essen. In Bahia sind die Bohnen oft braun oder rot.",
+        "Zur Feijoada kommen vier Freunde: weißer Reis, Blattkohl, Farofa und Orange. Warum Orange? Weil Feijoada schwer ist, und die Orange hilft.",
+        "Feijoada ist kein schnelles Essen. Es ist ein langes Mittagessen, mit der Familie oder mit Freunden. Man isst, redet und isst noch ein bisschen. Manchmal beginnt das Mittagessen um eins und endet um vier!",
+        "Feijoada ist nicht neu: 1827 gibt es sie in Recife schon. Das sind fast zweihundert Jahre Bohnen! Und nach dem Mittagessen? Viele Leute wollen nur eins: das Sofa."
+      ],
+      "glossary": [
+        {
+          "w": "a feijoada",
+          "en": "Brazilian black-bean stew with pork and beef",
+          "zh": "巴西黑豆炖肉",
+          "de": "brasilianischer Eintopf aus schwarzen Bohnen und Fleisch",
+          "pt": "um prato de feijão preto com carne, para o almoço"
+        },
+        {
+          "w": "o feijão preto",
+          "en": "black beans",
+          "zh": "黑豆",
+          "de": "die schwarzen Bohnen",
+          "pt": "um feijão pequeno e escuro; o Brasil come feijão todo dia"
+        },
+        {
+          "w": "a carne de porco",
+          "en": "pork",
+          "zh": "猪肉",
+          "de": "das Schweinefleisch",
+          "pt": "a carne do porco, um animal da fazenda"
+        },
+        {
+          "w": "a couve",
+          "en": "collard greens (kale-like leaves)",
+          "zh": "羽衣甘蓝（巴西绿叶菜）",
+          "de": "der Blattkohl (Grünkohl-Art)",
+          "pt": "uma folha verde; com a feijoada, ela vem em tiras finas"
+        },
+        {
+          "w": "a farofa",
+          "en": "toasted cassava flour, a crunchy side dish",
+          "zh": "炒木薯粉（巴西配菜）",
+          "de": "geröstetes Maniokmehl (Beilage)",
+          "pt": "farinha de mandioca com manteiga, amarela e crocante"
+        },
+        {
+          "w": "pesado / pesada",
+          "en": "heavy — a comida pesada = filling, rich food",
+          "zh": "重的；（食物）油腻、不好消化",
+          "de": "schwer — schweres Essen",
+          "pt": "o contrário de leve; depois de comida pesada, a gente quer dormir"
+        }
+      ],
+      "grammar": "Hundreds from 200 to 900 change for gender, like adjectives: duzentos anos (200 years), duzentas pessoas (200 people). Years are read as one number: 1827 = mil oitocentos e vinte e sete.",
+      "grammar_zh": "200 到 900 的整百数像形容词一样有阴阳性变化：duzentos anos（两百年），duzentas pessoas（两百个人）。年份当作一个整数来读：1827 = mil oitocentos e vinte e sete。",
+      "grammar_de": "Die Hunderter von 200 bis 900 richten sich wie Adjektive nach dem Geschlecht: duzentos anos (200 Jahre), duzentas pessoas (200 Personen). Jahreszahlen liest man als eine Zahl: 1827 = mil oitocentos e vinte e sete.",
+      "grammar_pt": "Os números de 200 a 900 mudam com o gênero: duzentos anos, duzentas pessoas. O ano é um número só: 1827 = mil oitocentos e vinte e sete.",
+      "questions": [
+        "Em que dias os restaurantes de São Paulo servem feijoada?",
+        "Quais são os quatro amigos da feijoada?",
+        "E você? O que você gosta de comer no almoço de sábado?"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Feijoada (Brazilian dish)",
+          "url": "https://en.wikipedia.org/wiki/Feijoada_(Brazilian_dish)",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "InfoEscola — Feijoada",
+          "url": "https://www.infoescola.com/alimentos/feijoada/",
+          "license": "link only"
+        }
+      ]
     }
   ]
 }

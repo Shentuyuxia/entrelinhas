@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:43:21+00:00",
+ "updated": "2026-12-23T18:59:37+00:00",
  "days": [
   {
    "date": "2026-12-23",
@@ -34,6 +34,14 @@
      "title": "Panetón y chocolatada: la Nochebuena peruana tiene acento italiano",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "Quarta-feira é dia de feijoada",
+     "kind": "feature",
+     "level": "A1",
      "hour": null
     }
    ]
