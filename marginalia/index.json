@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:53:23+00:00",
+ "updated": "2026-12-23T16:43:21+00:00",
  "days": [
   {
    "date": "2026-12-23",
@@ -16,6 +16,22 @@
      "i": 1,
      "lang": "fr",
      "title": "Thomas Mapfumo, la guitare qui chante comme une mbira",
+     "kind": "feature",
+     "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En Cochabamba: ¿cuántos años tienes?",
+     "kind": "dialogue",
+     "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "Panetón y chocolatada: la Nochebuena peruana tiene acento italiano",
      "kind": "feature",
      "level": "B1",
      "hour": null

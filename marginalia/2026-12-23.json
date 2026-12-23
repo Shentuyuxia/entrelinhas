@@ -217,6 +217,226 @@
           "license": "link only"
         }
       ]
+    },
+    {
+      "lang": "es",
+      "level": "A1",
+      "kind": "dialogue",
+      "section": "Conversación",
+      "title": "En Cochabamba: ¿cuántos años tienes?",
+      "dek": "Dos vecinos se conocen en la escalera de un edificio de Cochabamba, Bolivia, y hablan de dónde viven, qué hacen y cuántos años tienen.",
+      "tags": [
+        "Cochabamba",
+        "small talk: vecinos",
+        "tener + años"
+      ],
+      "paragraphs": [
+        "Camila: ¡Hola! Soy Camila. Vivo en el segundo piso.",
+        "Diego: ¡Hola, Camila! Mucho gusto. Me llamo Diego.",
+        "Camila: ¿De dónde eres, Diego?",
+        "Diego: Soy de Santa Cruz, pero ahora vivo aquí, en Cochabamba.",
+        "Camila: ¿Y qué haces? ¿Trabajas o estudias?",
+        "Diego: Estudio medicina. ¿Y tú?",
+        "Camila: Trabajo en una escuela. Soy profesora.",
+        "Diego: ¡Qué bien! ¿Cuántos años tienes?",
+        "Camila: Tengo veintiocho años. ¿Y tú?",
+        "Diego: Yo tengo veinte años. Mi hermana tiene catorce y vive con mis papás en Santa Cruz.",
+        "Camila: ¡Nos vemos, Diego!",
+        "Dato curioso: a Cochabamba la llaman «la ciudad de la eterna primavera» porque su clima es suave durante gran parte del año."
+      ],
+      "paragraphs_en": [
+        "Camila: Hi! I'm Camila. I live on the second floor.",
+        "Diego: Hi, Camila! Nice to meet you. My name is Diego.",
+        "Camila: Where are you from, Diego?",
+        "Diego: I'm from Santa Cruz, but now I live here, in Cochabamba.",
+        "Camila: And what do you do? Do you work or study?",
+        "Diego: I study medicine. And you?",
+        "Camila: I work at a school. I'm a teacher.",
+        "Diego: How nice! How old are you?",
+        "Camila: I'm twenty-eight years old. And you?",
+        "Diego: I'm twenty years old. My sister is fourteen and lives with my parents in Santa Cruz.",
+        "Camila: See you, Diego!",
+        "Fun fact: Cochabamba is called \"the city of eternal spring\" because its climate is mild for much of the year."
+      ],
+      "paragraphs_de": [
+        "Camila: Hallo! Ich bin Camila. Ich wohne im zweiten Stock.",
+        "Diego: Hallo, Camila! Freut mich. Ich heiße Diego.",
+        "Camila: Woher kommst du, Diego?",
+        "Diego: Ich komme aus Santa Cruz, aber jetzt wohne ich hier in Cochabamba.",
+        "Camila: Und was machst du? Arbeitest du oder studierst du?",
+        "Diego: Ich studiere Medizin. Und du?",
+        "Camila: Ich arbeite an einer Schule. Ich bin Lehrerin.",
+        "Diego: Wie schön! Wie alt bist du?",
+        "Camila: Ich bin achtundzwanzig Jahre alt. Und du?",
+        "Diego: Ich bin zwanzig Jahre alt. Meine Schwester ist vierzehn und wohnt mit meinen Eltern in Santa Cruz.",
+        "Camila: Bis bald, Diego!",
+        "Wissenswertes: Cochabamba nennt man „die Stadt des ewigen Frühlings“, weil das Klima dort einen großen Teil des Jahres mild ist."
+      ],
+      "glossary": [
+        {
+          "w": "Vivo",
+          "en": "I live (vivir)",
+          "de": "ich wohne / lebe"
+        },
+        {
+          "w": "Mucho gusto",
+          "en": "nice to meet you",
+          "de": "freut mich"
+        },
+        {
+          "w": "¿De dónde eres?",
+          "en": "where are you from?",
+          "de": "woher kommst du?"
+        },
+        {
+          "w": "la profesora",
+          "en": "the (female) teacher",
+          "de": "die Lehrerin"
+        },
+        {
+          "w": "¿Cuántos años tienes?",
+          "en": "how old are you?",
+          "de": "wie alt bist du?"
+        },
+        {
+          "w": "la hermana",
+          "en": "the sister",
+          "de": "die Schwester"
+        },
+        {
+          "w": "los papás",
+          "en": "the parents (Latin American)",
+          "de": "die Eltern"
+        },
+        {
+          "w": "¡Nos vemos!",
+          "en": "see you!",
+          "de": "bis bald!"
+        }
+      ],
+      "grammar": "To say your age, Spanish uses tener (to have), not ser: “Tengo veintiocho años” literally means “I have twenty-eight years.” Always keep the word años. To ask, say ¿Cuántos años tienes? In the text: “Mi hermana tiene catorce.”",
+      "grammar_de": "Das Alter sagt man im Spanischen mit tener (haben), nicht mit ser: „Tengo veintiocho años“ heißt wörtlich „Ich habe achtundzwanzig Jahre“. Das Wort años bleibt immer dabei. Fragen: ¿Cuántos años tienes? Im Text: „Mi hermana tiene catorce.“",
+      "questions": [
+        "¿Y tú? ¿Cuántos años tienes y dónde vives?",
+        "¿De dónde es Diego y qué estudia?",
+        "¿Y tú? ¿Trabajas o estudias?"
+      ],
+      "sources": []
+    },
+    {
+      "lang": "es",
+      "level": "B1",
+      "kind": "feature",
+      "section": "Comida",
+      "title": "Panetón y chocolatada: la Nochebuena peruana tiene acento italiano",
+      "dek": "Pavo, chocolate caliente y un pan dulce que llegó desde Italia: así se vive la Nochebuena en el Perú.",
+      "tags": [
+        "Perú",
+        "Nochebuena y panetón",
+        "lo que"
+      ],
+      "paragraphs": [
+        "En el Perú, la Nochebuena, el 24 de diciembre, es la noche más importante de la Navidad. Muchas familias se reúnen para cenar y esperan juntas la medianoche. Cuando llegan las doce, la gente se abraza, se saluda y se desea feliz Navidad, mientras los fuegos artificiales iluminan el cielo. Para los niños, ese momento también es la señal para abrir los regalos junto al árbol.",
+        "En la mesa, lo que más se ve es el pavo al horno. Según un reportaje de la agencia Andina, a veces lo acompañan el lechón y el pollo a la brasa. Algunas familias empiezan a cenar más temprano, hacia las diez de la noche, para no comer demasiado tarde. Después llega la chocolatada: chocolate caliente que se sirve con una rebanada de panetón. Las tradiciones cambian un poco de una región a otra.",
+        "El panetón es un pan dulce con pasas y frutas confitadas. Lo que mucha gente no sabe es que su historia en el Perú viene de Italia. Un historiador explica que alrededor del 90 % de los inmigrantes italianos que llegaron al Perú en la segunda mitad del siglo XIX venía de Liguria y salía del puerto de Génova. Con ellos llegaron también la pasta, el minestrone y el pesto, que en el Perú se convirtió en una salsa verde.",
+        "Hoy el panetón es muy fácil de encontrar: se vende en supermercados y en tiendas pequeñas, y muchas empresas lo regalan a sus empleados. Como la producción industrial lo hizo más barato, su consumo masivo empezó en la década de 1980. El árbol de Navidad y el pavo, en cambio, se añadieron a la cena en los años cincuenta y sesenta, por la influencia de las películas y la televisión de Estados Unidos. Así, la mesa peruana es una mezcla de historias.",
+        "Hoy existen panetones con maca, cacao nativo, harina de quinua o aguaymanto deshidratado. Además, el panetón viaja: entre enero y octubre de 2025 se exportó por más de siete millones de dólares, sobre todo a Estados Unidos y Chile. Dato curioso: Perú e Italia están a más de 10.000 kilómetros de distancia, pero comparten el panetón en la mesa de Navidad."
+      ],
+      "paragraphs_en": [
+        "In Peru, Nochebuena, on 24 December, is the most important night of Christmas. Many families get together for dinner and wait for midnight together. When twelve o'clock arrives, people hug, greet each other and wish each other a merry Christmas, while fireworks light up the sky. For children, that moment is also the signal to open presents next to the tree.",
+        "On the table, what you see most is roast turkey. According to a report by the Andina agency, it is sometimes joined by roast suckling pig and rotisserie chicken. Some families start dinner earlier, around ten at night, so as not to eat too late. Then comes the chocolatada: hot chocolate served with a slice of panetón. Traditions change a little from one region to another.",
+        "Panetón is a sweet bread with raisins and candied fruit. What many people don't know is that its history in Peru comes from Italy. A historian explains that around 90% of the Italian immigrants who came to Peru in the second half of the 19th century were from Liguria and left from the port of Genoa. With them came pasta, minestrone and pesto, which in Peru turned into a green sauce.",
+        "Today panetón is very easy to find: it is sold in supermarkets and small shops, and many companies give it to their employees. Because industrial production made it cheaper, mass consumption began in the 1980s. The Christmas tree and the turkey, on the other hand, were added to the dinner in the 1950s and 1960s, influenced by American films and television. So the Peruvian table is a mix of stories.",
+        "Today there are panettones with maca, native cacao, quinoa flour or dehydrated aguaymanto (golden berry). Panetón also travels: between January and October 2025 more than seven million dollars' worth was exported, mainly to the United States and Chile. Fun fact: Peru and Italy are more than 10,000 kilometres apart, but they share panetón at the Christmas table."
+      ],
+      "paragraphs_de": [
+        "In Peru ist die Nochebuena, der 24. Dezember, die wichtigste Nacht von Weihnachten. Viele Familien kommen zum Essen zusammen und warten gemeinsam auf Mitternacht. Wenn es zwölf Uhr schlägt, umarmen und begrüßen sich die Leute und wünschen sich frohe Weihnachten, während Feuerwerk den Himmel erleuchtet. Für die Kinder ist dieser Moment auch das Zeichen, die Geschenke neben dem Baum auszupacken.",
+        "Auf dem Tisch sieht man am häufigsten den Truthahn aus dem Ofen. Laut einem Bericht der Agentur Andina gibt es manchmal auch gebratenes Spanferkel und Brathähnchen (pollo a la brasa) dazu. Manche Familien beginnen früher mit dem Essen, gegen zehn Uhr abends, um nicht zu spät zu essen. Danach kommt die chocolatada: heiße Schokolade, die mit einer Scheibe Panetón serviert wird. Die Bräuche ändern sich ein wenig von Region zu Region.",
+        "Panetón ist ein süßes Brot mit Rosinen und kandierten Früchten. Was viele nicht wissen: Seine Geschichte in Peru kommt aus Italien. Ein Historiker erklärt, dass etwa 90 % der italienischen Einwanderer, die in der zweiten Hälfte des 19. Jahrhunderts nach Peru kamen, aus Ligurien stammten und vom Hafen Genua abfuhren. Mit ihnen kamen auch Pasta, Minestrone und Pesto, das in Peru zu einer grünen Soße wurde.",
+        "Heute findet man Panetón sehr leicht: Er wird in Supermärkten und kleinen Läden verkauft, und viele Firmen schenken ihn ihren Angestellten. Weil die industrielle Produktion ihn billiger machte, begann der Massenkonsum in den 1980er-Jahren. Weihnachtsbaum und Truthahn kamen dagegen in den 1950er- und 1960er-Jahren zum Essen dazu, beeinflusst von Filmen und Fernsehen aus den USA. So ist der peruanische Tisch eine Mischung aus Geschichten.",
+        "Heute gibt es Panetón mit Maca, einheimischem Kakao, Quinoamehl oder getrockneter Aguaymanto (Kapstachelbeere). Außerdem reist der Panetón: Zwischen Januar und Oktober 2025 wurde er für mehr als sieben Millionen Dollar exportiert, vor allem in die USA und nach Chile. Wissenswertes: Peru und Italien liegen mehr als 10.000 Kilometer auseinander, aber sie teilen den Panetón auf dem Weihnachtstisch."
+      ],
+      "glossary": [
+        {
+          "w": "la Nochebuena",
+          "en": "Christmas Eve",
+          "de": "der Heiligabend"
+        },
+        {
+          "w": "la medianoche",
+          "en": "midnight",
+          "de": "die Mitternacht"
+        },
+        {
+          "w": "los fuegos artificiales",
+          "en": "fireworks",
+          "de": "das Feuerwerk"
+        },
+        {
+          "w": "el pavo",
+          "en": "turkey",
+          "de": "der Truthahn"
+        },
+        {
+          "w": "el lechón",
+          "en": "suckling pig",
+          "de": "das Spanferkel"
+        },
+        {
+          "w": "la rebanada",
+          "en": "slice",
+          "de": "die Scheibe"
+        },
+        {
+          "w": "las pasas",
+          "en": "raisins",
+          "de": "die Rosinen"
+        },
+        {
+          "w": "confitado/a",
+          "en": "candied",
+          "de": "kandiert"
+        },
+        {
+          "w": "el inmigrante",
+          "en": "immigrant",
+          "de": "der Einwanderer"
+        },
+        {
+          "w": "regalar",
+          "en": "to give as a present",
+          "de": "schenken"
+        },
+        {
+          "w": "la harina",
+          "en": "flour",
+          "de": "das Mehl"
+        },
+        {
+          "w": "exportar",
+          "en": "to export",
+          "de": "exportieren"
+        }
+      ],
+      "grammar": "Lo que means “what / the thing that” and points to an idea, not to a noun. “Lo que más se ve es el pavo” = the thing you see most is the turkey. “Lo que mucha gente no sabe es que…” introduces a surprising fact. Use que alone when a noun comes before it: “el pan que…”.",
+      "grammar_de": "Lo que bedeutet „das, was“ und verweist auf eine Idee, nicht auf ein Nomen. „Lo que más se ve es el pavo“ = Was man am häufigsten sieht, ist der Truthahn. „Lo que mucha gente no sabe es que…“ leitet eine überraschende Tatsache ein. Steht ein Nomen davor, benutzt man nur que: „el pan que…“.",
+      "questions": [
+        "¿Qué se come en tu casa en una cena especial de diciembre?",
+        "¿Qué cosas de tu cultura llegaron de otro país, como el panetón llegó de Italia?",
+        "¿Y tú? ¿Qué haces a la medianoche del 24 de diciembre?"
+      ],
+      "sources": [
+        {
+          "title": "Peruanos reciben la Navidad: una fiesta de tradiciones y diversidad (Andina)",
+          "url": "https://andina.pe/agencia/noticia-peruanos-reciben-navidad-una-fiesta-tradiciones-y-diversidad-967980.aspx",
+          "license": "link only"
+        },
+        {
+          "title": "El panetón es el gran protagonista de la Navidad en el Perú (Andina)",
+          "url": "https://andina.pe/agencia/noticia-el-paneton-es-gran-protagonista-de-navidad-el-peru-1056813.aspx",
+          "license": "link only"
+        }
+      ]
     }
   ]
 }
