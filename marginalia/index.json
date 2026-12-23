@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:28:17+00:00",
+ "updated": "2026-12-23T15:53:23+00:00",
  "days": [
   {
    "date": "2026-12-23",
@@ -8,6 +8,14 @@
      "i": 0,
      "lang": "en",
      "title": "The hāngī: a Māori dinner cooked in the ground",
+     "kind": "feature",
+     "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "fr",
+     "title": "Thomas Mapfumo, la guitare qui chante comme une mbira",
      "kind": "feature",
      "level": "B1",
      "hour": null
