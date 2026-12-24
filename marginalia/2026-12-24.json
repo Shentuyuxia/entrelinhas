@@ -179,6 +179,236 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "es",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En Santa Cruz de la Sierra: ¿está lejos la farmacia?",
+   "dek": "Hannah está en la plaza principal de Santa Cruz, en Bolivia, y le pide direcciones a una vecina.",
+   "tags": [
+    "Santa Cruz de la Sierra",
+    "direcciones",
+    "al lado de, enfrente de"
+   ],
+   "paragraphs": [
+    "Hannah: Disculpe, señora, ¿me podría ayudar?",
+    "Rosa: Claro, con gusto. ¿Qué busca?",
+    "Hannah: Busco una farmacia. ¿Hay una cerca de la plaza?",
+    "Rosa: Sí, hay una muy cerca. Queda en la calle Libertad, al lado de un banco.",
+    "Hannah: Perdón, ¿en qué calle?",
+    "Rosa: En la calle Libertad. Siga derecho una cuadra y doble a la izquierda.",
+    "Hannah: Siga derecho una cuadra y doble a la izquierda. ¿Correcto?",
+    "Rosa: Correcto. La farmacia está al lado del banco y enfrente de un café.",
+    "Hannah: ¡Perfecto! ¿Está lejos?",
+    "Rosa: No, está a cinco minutos a pie.",
+    "Hannah: Muchas gracias. También busco un cajero automático.",
+    "Rosa: El banco tiene uno. Está entre la farmacia y la panadería.",
+    "Hannah: ¡Qué suerte! ¿Usted vive por aquí?",
+    "Rosa: Sí, vivo cerca de la plaza. Bienvenida a Santa Cruz.",
+    "Hannah: Gracias, es usted muy amable.",
+    "Dato curioso: en Bolivia, a las personas del oriente del país, como Santa Cruz, se les llama «cambas», y a las del altiplano, «collas»."
+   ],
+   "paragraphs_en": [
+    "Hannah: Excuse me, ma'am, could you help me?",
+    "Rosa: Of course, gladly. What are you looking for?",
+    "Hannah: I'm looking for a pharmacy. Is there one near the square?",
+    "Rosa: Yes, there is one very close. It's on Libertad Street, next to a bank.",
+    "Hannah: Sorry, on which street?",
+    "Rosa: On Libertad Street. Go straight for one block and turn left.",
+    "Hannah: Go straight for one block and turn left. Right?",
+    "Rosa: Right. The pharmacy is next to the bank and across from a café.",
+    "Hannah: Perfect! Is it far?",
+    "Rosa: No, it's five minutes on foot.",
+    "Hannah: Thank you very much. I'm also looking for an ATM.",
+    "Rosa: The bank has one. It's between the pharmacy and the bakery.",
+    "Hannah: Lucky me! Do you live around here?",
+    "Rosa: Yes, I live near the square. Welcome to Santa Cruz.",
+    "Hannah: Thank you, you are very kind.",
+    "Fun fact: in Bolivia, people from the east of the country, like Santa Cruz, are called “cambas”, and people from the highlands “collas”."
+   ],
+   "paragraphs_de": [
+    "Hannah: Entschuldigen Sie, Señora, könnten Sie mir helfen?",
+    "Rosa: Natürlich, gern. Was suchen Sie?",
+    "Hannah: Ich suche eine Apotheke. Gibt es eine in der Nähe des Platzes?",
+    "Rosa: Ja, es gibt eine ganz in der Nähe. Sie liegt in der Calle Libertad, neben einer Bank.",
+    "Hannah: Verzeihung, in welcher Straße?",
+    "Rosa: In der Calle Libertad. Gehen Sie einen Block geradeaus und biegen Sie links ab.",
+    "Hannah: Einen Block geradeaus und links abbiegen. Richtig?",
+    "Rosa: Richtig. Die Apotheke ist neben der Bank und gegenüber von einem Café.",
+    "Hannah: Perfekt! Ist es weit?",
+    "Rosa: Nein, es sind fünf Minuten zu Fuß.",
+    "Hannah: Vielen Dank. Ich suche auch einen Geldautomaten.",
+    "Rosa: Die Bank hat einen. Er ist zwischen der Apotheke und der Bäckerei.",
+    "Hannah: So ein Glück! Wohnen Sie hier in der Nähe?",
+    "Rosa: Ja, ich wohne in der Nähe des Platzes. Willkommen in Santa Cruz.",
+    "Hannah: Danke, Sie sind sehr freundlich.",
+    "Kurioses: In Bolivien nennt man die Menschen aus dem Osten des Landes, etwa aus Santa Cruz, „cambas“, und die aus dem Hochland „collas“."
+   ],
+   "glossary": [
+    {
+     "w": "la cuadra",
+     "en": "block (distance between two corners)",
+     "de": "der Häuserblock"
+    },
+    {
+     "w": "al lado de",
+     "en": "next to",
+     "de": "neben"
+    },
+    {
+     "w": "enfrente de",
+     "en": "across from, opposite",
+     "de": "gegenüber von"
+    },
+    {
+     "w": "cerca de",
+     "en": "near",
+     "de": "in der Nähe von"
+    },
+    {
+     "w": "entre",
+     "en": "between",
+     "de": "zwischen"
+    },
+    {
+     "w": "el cajero automático",
+     "en": "ATM",
+     "de": "der Geldautomat"
+    },
+    {
+     "w": "doble",
+     "en": "turn (usted command)",
+     "de": "biegen Sie ab"
+    },
+    {
+     "w": "siga derecho",
+     "en": "go straight (usted command)",
+     "de": "gehen Sie geradeaus"
+    }
+   ],
+   "grammar": "Place words like al lado de, enfrente de, cerca de and lejos de always end in de before a noun: “al lado de un banco”. With el, de + el becomes del: “al lado del banco”. Use estar or quedar (common in Latin America) with them: “La farmacia está enfrente de un café.” Entre (between) needs no de: “entre la farmacia y la panadería”.",
+   "grammar_de": "Ortsangaben wie al lado de, enfrente de, cerca de und lejos de enden vor einem Nomen immer auf de: „al lado de un banco“. Mit el wird de + el zu del: „al lado del banco“. Dazu passen estar oder quedar (in Lateinamerika häufig): „La farmacia está enfrente de un café.“ Entre (zwischen) braucht kein de: „entre la farmacia y la panadería“.",
+   "questions": [
+    "¿Qué busca Hannah primero y qué busca después?",
+    "¿Dónde está la farmacia exactamente?",
+    "¿Y tú? ¿Qué hay cerca de tu casa: una farmacia, un banco, un café?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B2",
+   "kind": "feature",
+   "section": "Mujeres y feminismo",
+   "title": "Lastesis: una coreografía que salió de Valparaíso y recorrió el mundo",
+   "dek": "Cuatro mujeres de un colectivo de arte chileno crearon una intervención que miles de personas repitieron en muchos países.",
+   "tags": [
+    "Chile",
+    "Lastesis, arte y feminismo",
+    "pretérito perfecto de subjuntivo"
+   ],
+   "paragraphs": [
+    "Desde el 18 de octubre de 2019, miles de personas salían a las calles de Chile para protestar, y en medio de ese ambiente apareció una intervención artística que nadie había previsto. Un grupo de mujeres se reunía en un lugar público, se ponía una venda en los ojos y hacía una breve coreografía con un texto cantado. Se llamaba «Un violador en tu camino» y, desde entonces, su nombre ha recorrido el mundo.",
+    "Detrás de la idea está el colectivo Lastesis, formado por Dafne Valdés, Paula Cometa, Sibila Sotomayor y Lea Cáceres. Se definen como un colectivo de arte, no como un movimiento oficial ni como heroínas del feminismo. Su primera intervención tuvo lugar en Valparaíso y, según contaron en diciembre de 2019, el grupo existía desde hacía año y medio. Su objetivo era llevar a la práctica las tesis feministas que leían. Su primer proyecto se inspiró en el libro «Calibán y la bruja», de Silvia Federici, mientras que esta obra nació de la lectura de los textos de la antropóloga argentina Rita Segato.",
+    "Cada detalle tiene un significado. Según Dafne Valdés, las sentadillas se refieren a los desnudos forzados que sufrían algunas personas detenidas, y las vendas recuerdan las lesiones en los ojos que muchas personas sufrieron durante las protestas. La ropa también dice algo: ninguna forma de vestir justifica una violación. Además, la obra critica la manera en que algunos medios hablan de las víctimas. Es posible que, al verla por primera vez, uno piense que solo es una canción, pero cada gesto lleva un mensaje.",
+    "Lo que pasó después sorprendió a las propias autoras. Miles de mujeres repitieron la intervención en distintas partes del mundo, y el colectivo reconoció que no había imaginado hasta dónde llegaría. Es increíble que una obra pensada para algunas calles de Chile se haya convertido en un fenómeno internacional en tan poco tiempo. Algunas participantes la describieron como un ritual de sanación, de denuncia y de encuentro.",
+    "No todo fueron aplausos. Lastesis criticó que algunos hombres usaran su nombre sin permiso, un uso comercial que Valdés calificó de capitalista; ellas insisten en que son un colectivo de arte y que no buscan hacerse ricas. El 12 de diciembre de 2019, más de 200 personas asistieron a un evento del grupo en el centro cultural GAM, en Santiago. Las integrantes dijeron que iban a seguir trabajando en el proyecto. En la entrevista, las integrantes explicaron que no esperaban que la obra llegara tan lejos y que no se sienten heroínas. Sibila Sotomayor insistió en que la violencia contra las mujeres no puede seguir en silencio, y esa idea resume bien el sentido de todo el proyecto.",
+    "Dato curioso: el nombre del colectivo se escribe en una sola palabra, «Lastesis», y recuerda su idea de llevar a la práctica las «tesis» feministas que leen."
+   ],
+   "paragraphs_en": [
+    "Since 18 October 2019, thousands of people had been taking to the streets of Chile to protest, and in the middle of that atmosphere an artistic intervention appeared that nobody had foreseen. A group of women would gather in a public place, put a blindfold over their eyes and perform a short choreography with a sung text. It was called “Un violador en tu camino” and, since then, its name has travelled the world.",
+    "Behind the idea is the collective Lastesis, made up of Dafne Valdés, Paula Cometa, Sibila Sotomayor and Lea Cáceres. They describe themselves as an art collective, not as an official movement or as heroines of feminism. Their first intervention took place in Valparaíso and, as they said in December 2019, the group had existed for a year and a half. Their aim was to put into practice the feminist theses they read. Their first project was inspired by Silvia Federici's book “Caliban and the Witch”, whereas this work grew out of reading texts by the Argentine anthropologist Rita Segato.",
+    "Every detail has a meaning. According to Dafne Valdés, the squats refer to the forced stripping that some detained people suffered, and the blindfolds recall the eye injuries many people suffered during the protests. The clothing also says something: no way of dressing justifies rape. In addition, the work criticises the way some media talk about victims. It is possible that, when seeing it for the first time, someone thinks it is just a song, but every gesture carries a message.",
+    "What happened next surprised the authors themselves. Thousands of women repeated the intervention in different parts of the world, and the collective admitted that it had not imagined how far it would go. It is incredible that a work conceived for a few streets in Chile has become an international phenomenon in so little time. Some participants described it as a ritual of healing, of denunciation and of coming together.",
+    "Not everything was applause. Lastesis criticised that some men used their name without permission, a commercial use that Valdés called capitalist; they insist that they are an art collective and do not seek to get rich. On 12 December 2019, more than 200 people attended an event by the group at the GAM cultural centre in Santiago. The members said they would keep working on the project. In the interview, the members explained that they had not expected the work to go so far and that they do not see themselves as heroines. Sibila Sotomayor insisted that violence against women cannot go on in silence, and that idea sums up the meaning of the whole project well.",
+    "Fun fact: the collective's name is written as one word, “Lastesis”, and recalls their idea of putting the feminist “theses” they read into practice."
+   ],
+   "paragraphs_de": [
+    "Seit dem 18. Oktober 2019 gingen in Chile Tausende Menschen zum Protest auf die Straße, und mitten in dieser Stimmung entstand eine künstlerische Aktion, die niemand vorhergesehen hatte. Eine Gruppe von Frauen traf sich an einem öffentlichen Ort, band sich eine Augenbinde um und führte eine kurze Choreografie mit einem gesungenen Text auf. Sie hieß „Un violador en tu camino“, und ihr Name ist seither um die Welt gegangen.",
+    "Hinter der Idee steht das Kollektiv Lastesis, bestehend aus Dafne Valdés, Paula Cometa, Sibila Sotomayor und Lea Cáceres. Sie bezeichnen sich als Kunstkollektiv, nicht als offizielle Bewegung und nicht als Heldinnen des Feminismus. Ihre erste Aktion fand in Valparaíso statt, und wie sie im Dezember 2019 erzählten, gab es die Gruppe seit anderthalb Jahren. Ihr Ziel war es, die feministischen Thesen, die sie lasen, in die Praxis umzusetzen. Ihr erstes Projekt war von Silvia Federicis Buch „Caliban und die Hexe“ inspiriert, während dieses Werk aus der Lektüre von Texten der argentinischen Anthropologin Rita Segato entstand.",
+    "Jedes Detail hat eine Bedeutung. Laut Dafne Valdés verweisen die Kniebeugen auf das erzwungene Entkleiden, das manche festgenommene Menschen erlitten, und die Augenbinden erinnern an die Augenverletzungen, die viele Menschen bei den Protesten davontrugen. Auch die Kleidung sagt etwas: Keine Art, sich zu kleiden, rechtfertigt eine Vergewaltigung. Außerdem kritisiert das Werk, wie manche Medien über Opfer sprechen. Möglicherweise denkt man beim ersten Sehen, es sei nur ein Lied, aber jede Geste trägt eine Botschaft.",
+    "Was danach geschah, überraschte die Urheberinnen selbst. Tausende Frauen wiederholten die Aktion in verschiedenen Teilen der Welt, und das Kollektiv räumte ein, dass es sich nicht vorgestellt hatte, wie weit sie reichen würde. Es ist unglaublich, dass ein Werk, das für ein paar Straßen in Chile gedacht war, in so kurzer Zeit zu einem internationalen Phänomen geworden ist. Manche Teilnehmerinnen beschrieben sie als Ritual der Heilung, der Anklage und der Begegnung.",
+    "Nicht alles war Applaus. Lastesis kritisierte, dass einige Männer ihren Namen ohne Erlaubnis benutzten, eine kommerzielle Nutzung, die Valdés als kapitalistisch bezeichnete; sie betonen, dass sie ein Kunstkollektiv seien und nicht reich werden wollten. Am 12. Dezember 2019 besuchten mehr als 200 Menschen eine Veranstaltung der Gruppe im Kulturzentrum GAM in Santiago. Die Mitglieder sagten, sie würden an dem Projekt weiterarbeiten. Im Interview erklärten die Mitglieder, dass sie nicht erwartet hatten, dass das Werk so weit reichen würde, und dass sie sich nicht als Heldinnen sehen. Sibila Sotomayor betonte, dass die Gewalt gegen Frauen nicht länger verschwiegen werden dürfe, und dieser Gedanke fasst den Sinn des ganzen Projekts gut zusammen.",
+    "Kurioses: Der Name des Kollektivs wird in einem Wort geschrieben, „Lastesis“, und erinnert an ihre Idee, die feministischen „Thesen“, die sie lesen, in die Praxis umzusetzen."
+   ],
+   "glossary": [
+    {
+     "w": "la venda",
+     "en": "blindfold, bandage",
+     "de": "die Augenbinde, die Binde"
+    },
+    {
+     "w": "la sentadilla",
+     "en": "squat",
+     "de": "die Kniebeuge"
+    },
+    {
+     "w": "la intervención",
+     "en": "artistic action in public space; intervention",
+     "de": "die Aktion, der Eingriff"
+    },
+    {
+     "w": "el colectivo",
+     "en": "collective (group of artists)",
+     "de": "das Kollektiv"
+    },
+    {
+     "w": "detenido/a",
+     "en": "detained, arrested",
+     "de": "festgenommen"
+    },
+    {
+     "w": "la lesión",
+     "en": "injury",
+     "de": "die Verletzung"
+    },
+    {
+     "w": "la víctima",
+     "en": "victim",
+     "de": "das Opfer"
+    },
+    {
+     "w": "la sanación",
+     "en": "healing",
+     "de": "die Heilung"
+    },
+    {
+     "w": "la denuncia",
+     "en": "public accusation, report of a crime",
+     "de": "die Anzeige, die Anklage"
+    },
+    {
+     "w": "llevar a la práctica",
+     "en": "to put into practice",
+     "de": "in die Praxis umsetzen"
+    },
+    {
+     "w": "recorrer",
+     "en": "to travel across, to go all over",
+     "de": "durchreisen, durchziehen"
+    },
+    {
+     "w": "sin permiso",
+     "en": "without permission",
+     "de": "ohne Erlaubnis"
+    }
+   ],
+   "grammar": "Pretérito perfecto de subjuntivo (B2): haya + past participle. Use it after expressions of emotion or judgement when the action is already completed: “Es increíble que una obra… se haya convertido en un fenómeno internacional.” Compare the present subjunctive, which talks about now or the future: “Es increíble que se convierta…”. It also follows words such as me alegra que, es una pena que, dudo que.",
+   "grammar_de": "Pretérito perfecto de subjuntivo (B2): haya + Partizip. Man verwendet es nach Ausdrücken von Gefühl oder Urteil, wenn die Handlung schon abgeschlossen ist: „Es increíble que una obra… se haya convertido en un fenómeno internacional.“ Der Subjuntivo Präsens dagegen bezieht sich auf Gegenwart oder Zukunft: „Es increíble que se convierta…“. Auch nach me alegra que, es una pena que, dudo que steht diese Form.",
+   "questions": [
+    "¿Qué significan las vendas y las sentadillas, según Dafne Valdés?",
+    "¿Qué diferencia hay entre un colectivo de arte y un movimiento oficial, según el texto?",
+    "¿Conoces una obra de arte que haya cambiado la conversación en tu país? ¿Cuál?"
+   ],
+   "sources": [
+    {
+     "title": "Colectivo Lastesis: «No se puede seguir callando» (Radio Universidad de Chile, 14.12.2019)",
+     "url": "https://radio.uchile.cl/2019/12/14/colectivo-lastesis-no-se-puede-seguir-callando/",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
