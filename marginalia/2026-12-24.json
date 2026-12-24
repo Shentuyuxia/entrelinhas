@@ -409,6 +409,114 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "brief",
+   "section": "Textinho",
+   "title": "Convite: a ceia de Natal da Dona Rosa",
+   "dek": "Hoje é 24 de dezembro. Na porta da casa amarela, um convite da vizinha — e uma piada de Natal muito velha.",
+   "paragraphs": [
+    "🎄 CONVITE 🎄",
+    "Querida Ana, a ceia de Natal é na minha casa!",
+    "Quando? Hoje, 24 de dezembro, às nove da noite.",
+    "O meu prato: peru com farofa. O seu: rabanada, por favor!",
+    "O Tito também é convidado. Ele é amigo do meu Bolinha!",
+    "À meia-noite: presentes! 🎁",
+    "Um abraço, Dona Rosa",
+    "P.S.: E o pavê do Seu João? É pavê ou pra comer? 😂"
+   ],
+   "paragraphs_en": [
+    "🎄 INVITATION 🎄",
+    "Dear Ana, the Christmas Eve dinner is at my house!",
+    "When? Today, 24 December, at nine in the evening.",
+    "My dish: turkey with farofa. Yours: rabanada (Brazilian French toast), please!",
+    "Tito is invited too. He is my Bolinha's friend!",
+    "At midnight: presents! 🎁",
+    "Hugs, Dona Rosa",
+    "P.S.: And Seu João's pavê? Is it pavê – \"to look at\" – or to eat? 😂"
+   ],
+   "paragraphs_zh": [
+    "🎄 邀请 🎄",
+    "亲爱的安娜，平安夜晚餐在我家！",
+    "什么时候？今天，12月24日，晚上九点。",
+    "我的菜：火鸡配木薯粉（farofa）。你的：法式吐司（rabanada），拜托啦！",
+    "蒂托也被邀请了。它是我家波林亚的朋友！",
+    "午夜：拆礼物！🎁",
+    "抱抱你，罗莎太太",
+    "附言：那若昂先生的 pavê（甜点）呢？是 pavê（“用来看的”）还是用来吃的？😂"
+   ],
+   "paragraphs_de": [
+    "🎄 EINLADUNG 🎄",
+    "Liebe Ana, das Heiligabend-Essen ist bei mir zu Hause!",
+    "Wann? Heute, am 24. Dezember, um neun Uhr abends.",
+    "Mein Gericht: Truthahn mit Farofa. Deins: Rabanada (Arme Ritter), bitte!",
+    "Tito ist auch eingeladen. Er ist der Freund von meinem Bolinha!",
+    "Um Mitternacht: Geschenke! 🎁",
+    "Liebe Grüße, Dona Rosa",
+    "P.S.: Und der Pavê von Seu João? Ist das Pavê – „zum Anschauen“ – oder zum Essen? 😂"
+   ],
+   "glossary": [
+    {
+     "w": "convidado / convidada",
+     "en": "invited; a guest",
+     "zh": "被邀请的；客人",
+     "de": "eingeladen; der Gast",
+     "pt": "Uma pessoa com convite para a festa. Exemplo: Você é convidada!"
+    },
+    {
+     "w": "o abraço",
+     "en": "hug; \"Um abraço\" = warm regards (end of a message)",
+     "zh": "拥抱；Um abraço 用在信尾，意为“抱抱/祝好”",
+     "de": "die Umarmung; „Um abraço“ = liebe Grüße",
+     "pt": "Os braços em volta de outra pessoa, com carinho. No fim de uma mensagem: Um abraço!"
+    },
+    {
+     "w": "o pavê",
+     "en": "pavê, a cold layered dessert of biscuits and cream",
+     "zh": "pavê（饼干和奶油层叠的冷甜点）",
+     "de": "Pavê, kalte Schichtspeise aus Keksen und Creme",
+     "pt": "Um doce frio de biscoito e creme. No Natal, muitas famílias comem pavê."
+    },
+    {
+     "w": "É pavê ou pra comer?",
+     "en": "\"Is it pavê or to eat?\" – a pun: pavê sounds like pra ver (to look at)",
+     "zh": "“是 pavê 还是用来吃的？”——谐音笑话：pavê 听起来像 pra ver（用来看的）",
+     "de": "„Ist das Pavê oder zum Essen?“ – Wortspiel: pavê klingt wie pra ver (zum Anschauen)",
+     "pt": "Uma piada de Natal: pavê parece “pra ver”. Pra = para. Todo ano, um tio faz essa piada!"
+    },
+    {
+     "w": "o peru",
+     "en": "turkey",
+     "zh": "火鸡",
+     "de": "der Truthahn",
+     "pt": "Uma ave grande. No Natal, muita gente come peru."
+    },
+    {
+     "w": "a rabanada",
+     "en": "rabanada, Brazilian French toast with sugar and cinnamon",
+     "zh": "rabanada（巴西法式吐司，撒糖和肉桂）",
+     "de": "Rabanada, Arme Ritter mit Zucker und Zimt",
+     "pt": "Pão com leite e ovo, frito, com açúcar e canela. É um doce de Natal."
+    }
+   ],
+   "grammar": "Possessives agree with the thing owned: o meu prato, a minha casa. When the noun is already clear, the possessive can stand alone: O meu prato é peru. O seu? (Yours?)",
+   "grammar_zh": "物主代词的阴阳性跟着“被拥有的东西”走：o meu prato（我的菜），a minha casa（我的家）。名词已经很清楚时，可以省略名词，只留物主代词：O meu prato é peru. O seu?（你的呢？）",
+   "grammar_de": "Possessivpronomen richten sich nach der Sache, die man besitzt: o meu prato (mein Gericht), a minha casa (mein Haus). Ist das Nomen schon klar, steht das Possessiv allein: O meu prato é peru. O seu? (Und deins?)",
+   "grammar_pt": "Meu e minha mudam com a coisa: o meu prato, a minha casa. Quando a palavra já está clara, o possessivo fica sozinho: O meu prato é peru. E o seu?",
+   "questions": [
+    "Onde é a ceia de Natal? A que horas?",
+    "Qual é o prato da Dona Rosa? E o prato da Ana?",
+    "E você? Qual é o seu prato de Natal?"
+   ],
+   "tags": [
+    "convite",
+    "Natal",
+    "ceia",
+    "possessivos"
+   ],
+   "sources": []
   }
  ]
 }

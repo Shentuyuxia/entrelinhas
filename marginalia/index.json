@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:49:26+00:00",
+ "updated": "2026-12-24T18:53:56+00:00",
  "days": [
   {
    "date": "2026-12-24",
@@ -34,6 +34,14 @@
      "title": "Lastesis: una coreografía que salió de Valparaíso y recorrió el mundo",
      "kind": "feature",
      "level": "B2",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "Convite: a ceia de Natal da Dona Rosa",
+     "kind": "brief",
+     "level": "A1",
      "hour": null
     }
    ]
