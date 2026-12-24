@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-23T20:25:10+00:00",
+ "updated": "2026-12-24T05:14:47+00:00",
  "days": [
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "i": 0,
+     "lang": "en",
+     "title": "Sixty-four days and a criminal record",
+     "kind": "feature",
+     "level": "C2",
+     "hour": null
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "items": [

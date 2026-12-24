@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-24",
+  "createdBy": "claude",
+  "items": [
+    {
+      "lang": "en",
+      "level": "C2",
+      "kind": "feature",
+      "section": "Migration",
+      "title": "Sixty-four days and a criminal record",
+      "dek": "Border crossings are at multi-decade lows, yet federal courts in the Southwest are drowning in migration prosecutions. A Marshall Project analysis shows what the policy of charging everyone actually produces.",
+      "tags": [
+        "migration",
+        "The Marshall Project",
+        "border courts",
+        "'even as'"
+      ],
+      "paragraphs": [
+        "In a federal courtroom in Las Cruces, New Mexico, a judge whose home court is in Wyoming, some 700 miles away, takes a guilty plea from a man from Ecuador. John David Montero-Tenelema admitted to re-entering the United States after deportation, was sentenced to the 64 days he had already spent in custody, and was handed back to immigration authorities to be removed once more. Reporters Geoff Hing and Lauren Villagran open their analysis for The Marshall Project with this scene because it is not exceptional. It is, increasingly, the ordinary business of the federal courts along the southern border.",
+        "The numbers they assemble from federal data are stark. In the 2026 fiscal year, nearly 18,000 people in border districts were charged with misdemeanour illegal entry, more than three times the figure for the last fiscal year of the Biden administration, while felony re-entry cases rose by almost 60 per cent to more than 26,000. In New Mexico alone, entry prosecutions climbed to over 4,800, eight times the level of two years earlier. All this is happening even as Border Patrol encounters sit at their lowest in decades: the state of the border has not driven the surge, policy has.",
+        "That policy has a clear origin. According to the reporters, the president instructed prosecutors in January 2025 to charge every unauthorised crosser, and the attorney general, Pam Bondi, withdrew the discretion that had previously let offices focus on people with serious or violent records. The approach is not new so much as revived. Operation Streamline, launched in 2005 under George W. Bush, processed as many as 80 defendants in a single day; mass hearings faded and largely stopped during the pandemic, only to return now in places such as Tucson, where defendants can be woken in the small hours and bussed from a private prison in Florence for group proceedings.",
+        "What the system produces is less justice than a conveyor belt. Defendants typically plead guilty, receive time served after weeks or months behind bars, and are passed to ICE for deportation. The conviction itself is the lasting penalty, since it all but forecloses any future lawful return. Defence lawyers quoted in the piece describe dockets of around 90 cases, arraignments of dozens of people with no prosecutor in the room, and a New Mexico prosecutors' office that, by one former prosecutor's account, has lost about half of its roughly 20 lawyers; the US Attorney's office declined to give staffing figures.",
+        "The cost is borne elsewhere, too. Border-crossing offences made up 69 per cent of federal sentences in New Mexico in fiscal 2024 and 87 per cent in fiscal 2026, while sentences for crimes such as firearms offences and money laundering fell. Former prosecutors and defenders argue that more serious cases are being crowded out; the government disputes this, and spokespeople for the Department of Homeland Security and the New Mexico US Attorney defend the prosecutions as enforcement of the law.",
+        "Read from the left, the story is a lesson in how criminal law becomes a tool of migration politics. Crossing a border, an administrative matter in much of the world, is turned into a crime so that deportation can arrive stamped with a conviction, and the symbolic message of toughness is paid for with the time of judges, the careers of public defenders and the futures of people who will now carry a record wherever they go. The data cannot settle whether the policy deters anyone; what it does show is a court system reorganised around the least dangerous people who come before it."
+      ],
+      "glossary": [
+        {
+          "w": "stark",
+          "en": "severe and unmistakably clear",
+          "zh": "鲜明的；严峻的"
+        },
+        {
+          "w": "to sit at a low",
+          "en": "to remain at a low level",
+          "zh": "处于低位"
+        },
+        {
+          "w": "prosecutorial discretion",
+          "en": "a prosecutor's power to decide whether and what to charge",
+          "zh": "检察裁量权"
+        },
+        {
+          "w": "in the small hours",
+          "en": "in the very early morning, after midnight",
+          "zh": "凌晨时分"
+        },
+        {
+          "w": "conveyor belt",
+          "en": "(figurative) a process that moves people through mechanically and without care",
+          "zh": "流水线（比喻机械处理）"
+        },
+        {
+          "w": "to all but foreclose",
+          "en": "to make almost impossible",
+          "zh": "几乎断绝（可能性）"
+        },
+        {
+          "w": "docket",
+          "en": "a court's list of cases to be heard",
+          "zh": "案件日程表"
+        },
+        {
+          "w": "arraignment",
+          "en": "a court hearing where a defendant is formally charged and enters a plea",
+          "zh": "提审；传讯"
+        },
+        {
+          "w": "to crowd out",
+          "en": "to push aside by taking up all the available space or resources",
+          "zh": "挤占；排挤"
+        },
+        {
+          "w": "time served",
+          "en": "a sentence equal to the time already spent in custody",
+          "zh": "以已羁押期抵刑"
+        }
+      ],
+      "grammar": "Paragraph two uses 'even as' to set two simultaneous facts against each other: prosecutions are surging 'even as Border Patrol encounters sit at their lowest in decades'. 'Even as' combines time (while) and contrast (although), and it implies that the second fact should logically have changed the first. It is more pointed than 'while' and more elegant than 'at the same time as'.",
+      "grammar_zh": "第二段用了 even as 把两件同时发生的事对照起来：起诉激增，even as 边境拦截量处于几十年来最低。even as 同时包含“当……时”（时间）和“尽管”（让步）的意思，暗示后一个事实本应改变前一个。它比 while 更有锋芒，也比 at the same time as 更简洁。",
+      "questions": [
+        "Why do the reporters stress that border encounters are at multi-decade lows? What does this imply about the cause of the prosecution surge?",
+        "The piece argues that the conviction, not the short sentence, is the lasting penalty. Explain why.",
+        "Which claims in the article are data-based and which are attributed to interested parties? How does that distinction affect your reading?"
+      ],
+      "sources": [
+        {
+          "title": "Prosecutors Criminally Charge More Migrants Crossing Border, Overwhelming Federal Courts (The Marshall Project, Geoff Hing & Lauren Villagran, 21 Dec 2026)",
+          "url": "https://www.themarshallproject.org/2026/12/21/border-federal-courts-migrants-crimes-entry",
+          "license": "link only"
+        }
+      ]
+    }
+  ]
+}
