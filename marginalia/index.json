@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:14:47+00:00",
+ "updated": "2026-12-24T05:28:45+00:00",
  "days": [
   {
    "date": "2026-12-24",
@@ -10,6 +10,14 @@
      "title": "Sixty-four days and a criminal record",
      "kind": "feature",
      "level": "C2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "en",
+     "title": "Epictetus: the freedom to choose how you think",
+     "kind": "feature",
+     "level": "B1",
      "hour": null
     }
    ]

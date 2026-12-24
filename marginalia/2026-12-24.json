@@ -1,94 +1,184 @@
 {
-  "date": "2026-12-24",
-  "createdBy": "claude",
-  "items": [
+ "date": "2026-12-24",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "C2",
+   "kind": "feature",
+   "section": "Migration",
+   "title": "Sixty-four days and a criminal record",
+   "dek": "Border crossings are at multi-decade lows, yet federal courts in the Southwest are drowning in migration prosecutions. A Marshall Project analysis shows what the policy of charging everyone actually produces.",
+   "tags": [
+    "migration",
+    "The Marshall Project",
+    "border courts",
+    "'even as'"
+   ],
+   "paragraphs": [
+    "In a federal courtroom in Las Cruces, New Mexico, a judge whose home court is in Wyoming, some 700 miles away, takes a guilty plea from a man from Ecuador. John David Montero-Tenelema admitted to re-entering the United States after deportation, was sentenced to the 64 days he had already spent in custody, and was handed back to immigration authorities to be removed once more. Reporters Geoff Hing and Lauren Villagran open their analysis for The Marshall Project with this scene because it is not exceptional. It is, increasingly, the ordinary business of the federal courts along the southern border.",
+    "The numbers they assemble from federal data are stark. In the 2026 fiscal year, nearly 18,000 people in border districts were charged with misdemeanour illegal entry, more than three times the figure for the last fiscal year of the Biden administration, while felony re-entry cases rose by almost 60 per cent to more than 26,000. In New Mexico alone, entry prosecutions climbed to over 4,800, eight times the level of two years earlier. All this is happening even as Border Patrol encounters sit at their lowest in decades: the state of the border has not driven the surge, policy has.",
+    "That policy has a clear origin. According to the reporters, the president instructed prosecutors in January 2025 to charge every unauthorised crosser, and the attorney general, Pam Bondi, withdrew the discretion that had previously let offices focus on people with serious or violent records. The approach is not new so much as revived. Operation Streamline, launched in 2005 under George W. Bush, processed as many as 80 defendants in a single day; mass hearings faded and largely stopped during the pandemic, only to return now in places such as Tucson, where defendants can be woken in the small hours and bussed from a private prison in Florence for group proceedings.",
+    "What the system produces is less justice than a conveyor belt. Defendants typically plead guilty, receive time served after weeks or months behind bars, and are passed to ICE for deportation. The conviction itself is the lasting penalty, since it all but forecloses any future lawful return. Defence lawyers quoted in the piece describe dockets of around 90 cases, arraignments of dozens of people with no prosecutor in the room, and a New Mexico prosecutors' office that, by one former prosecutor's account, has lost about half of its roughly 20 lawyers; the US Attorney's office declined to give staffing figures.",
+    "The cost is borne elsewhere, too. Border-crossing offences made up 69 per cent of federal sentences in New Mexico in fiscal 2024 and 87 per cent in fiscal 2026, while sentences for crimes such as firearms offences and money laundering fell. Former prosecutors and defenders argue that more serious cases are being crowded out; the government disputes this, and spokespeople for the Department of Homeland Security and the New Mexico US Attorney defend the prosecutions as enforcement of the law.",
+    "Read from the left, the story is a lesson in how criminal law becomes a tool of migration politics. Crossing a border, an administrative matter in much of the world, is turned into a crime so that deportation can arrive stamped with a conviction, and the symbolic message of toughness is paid for with the time of judges, the careers of public defenders and the futures of people who will now carry a record wherever they go. The data cannot settle whether the policy deters anyone; what it does show is a court system reorganised around the least dangerous people who come before it."
+   ],
+   "glossary": [
     {
-      "lang": "en",
-      "level": "C2",
-      "kind": "feature",
-      "section": "Migration",
-      "title": "Sixty-four days and a criminal record",
-      "dek": "Border crossings are at multi-decade lows, yet federal courts in the Southwest are drowning in migration prosecutions. A Marshall Project analysis shows what the policy of charging everyone actually produces.",
-      "tags": [
-        "migration",
-        "The Marshall Project",
-        "border courts",
-        "'even as'"
-      ],
-      "paragraphs": [
-        "In a federal courtroom in Las Cruces, New Mexico, a judge whose home court is in Wyoming, some 700 miles away, takes a guilty plea from a man from Ecuador. John David Montero-Tenelema admitted to re-entering the United States after deportation, was sentenced to the 64 days he had already spent in custody, and was handed back to immigration authorities to be removed once more. Reporters Geoff Hing and Lauren Villagran open their analysis for The Marshall Project with this scene because it is not exceptional. It is, increasingly, the ordinary business of the federal courts along the southern border.",
-        "The numbers they assemble from federal data are stark. In the 2026 fiscal year, nearly 18,000 people in border districts were charged with misdemeanour illegal entry, more than three times the figure for the last fiscal year of the Biden administration, while felony re-entry cases rose by almost 60 per cent to more than 26,000. In New Mexico alone, entry prosecutions climbed to over 4,800, eight times the level of two years earlier. All this is happening even as Border Patrol encounters sit at their lowest in decades: the state of the border has not driven the surge, policy has.",
-        "That policy has a clear origin. According to the reporters, the president instructed prosecutors in January 2025 to charge every unauthorised crosser, and the attorney general, Pam Bondi, withdrew the discretion that had previously let offices focus on people with serious or violent records. The approach is not new so much as revived. Operation Streamline, launched in 2005 under George W. Bush, processed as many as 80 defendants in a single day; mass hearings faded and largely stopped during the pandemic, only to return now in places such as Tucson, where defendants can be woken in the small hours and bussed from a private prison in Florence for group proceedings.",
-        "What the system produces is less justice than a conveyor belt. Defendants typically plead guilty, receive time served after weeks or months behind bars, and are passed to ICE for deportation. The conviction itself is the lasting penalty, since it all but forecloses any future lawful return. Defence lawyers quoted in the piece describe dockets of around 90 cases, arraignments of dozens of people with no prosecutor in the room, and a New Mexico prosecutors' office that, by one former prosecutor's account, has lost about half of its roughly 20 lawyers; the US Attorney's office declined to give staffing figures.",
-        "The cost is borne elsewhere, too. Border-crossing offences made up 69 per cent of federal sentences in New Mexico in fiscal 2024 and 87 per cent in fiscal 2026, while sentences for crimes such as firearms offences and money laundering fell. Former prosecutors and defenders argue that more serious cases are being crowded out; the government disputes this, and spokespeople for the Department of Homeland Security and the New Mexico US Attorney defend the prosecutions as enforcement of the law.",
-        "Read from the left, the story is a lesson in how criminal law becomes a tool of migration politics. Crossing a border, an administrative matter in much of the world, is turned into a crime so that deportation can arrive stamped with a conviction, and the symbolic message of toughness is paid for with the time of judges, the careers of public defenders and the futures of people who will now carry a record wherever they go. The data cannot settle whether the policy deters anyone; what it does show is a court system reorganised around the least dangerous people who come before it."
-      ],
-      "glossary": [
-        {
-          "w": "stark",
-          "en": "severe and unmistakably clear",
-          "zh": "鲜明的；严峻的"
-        },
-        {
-          "w": "to sit at a low",
-          "en": "to remain at a low level",
-          "zh": "处于低位"
-        },
-        {
-          "w": "prosecutorial discretion",
-          "en": "a prosecutor's power to decide whether and what to charge",
-          "zh": "检察裁量权"
-        },
-        {
-          "w": "in the small hours",
-          "en": "in the very early morning, after midnight",
-          "zh": "凌晨时分"
-        },
-        {
-          "w": "conveyor belt",
-          "en": "(figurative) a process that moves people through mechanically and without care",
-          "zh": "流水线（比喻机械处理）"
-        },
-        {
-          "w": "to all but foreclose",
-          "en": "to make almost impossible",
-          "zh": "几乎断绝（可能性）"
-        },
-        {
-          "w": "docket",
-          "en": "a court's list of cases to be heard",
-          "zh": "案件日程表"
-        },
-        {
-          "w": "arraignment",
-          "en": "a court hearing where a defendant is formally charged and enters a plea",
-          "zh": "提审；传讯"
-        },
-        {
-          "w": "to crowd out",
-          "en": "to push aside by taking up all the available space or resources",
-          "zh": "挤占；排挤"
-        },
-        {
-          "w": "time served",
-          "en": "a sentence equal to the time already spent in custody",
-          "zh": "以已羁押期抵刑"
-        }
-      ],
-      "grammar": "Paragraph two uses 'even as' to set two simultaneous facts against each other: prosecutions are surging 'even as Border Patrol encounters sit at their lowest in decades'. 'Even as' combines time (while) and contrast (although), and it implies that the second fact should logically have changed the first. It is more pointed than 'while' and more elegant than 'at the same time as'.",
-      "grammar_zh": "第二段用了 even as 把两件同时发生的事对照起来：起诉激增，even as 边境拦截量处于几十年来最低。even as 同时包含“当……时”（时间）和“尽管”（让步）的意思，暗示后一个事实本应改变前一个。它比 while 更有锋芒，也比 at the same time as 更简洁。",
-      "questions": [
-        "Why do the reporters stress that border encounters are at multi-decade lows? What does this imply about the cause of the prosecution surge?",
-        "The piece argues that the conviction, not the short sentence, is the lasting penalty. Explain why.",
-        "Which claims in the article are data-based and which are attributed to interested parties? How does that distinction affect your reading?"
-      ],
-      "sources": [
-        {
-          "title": "Prosecutors Criminally Charge More Migrants Crossing Border, Overwhelming Federal Courts (The Marshall Project, Geoff Hing & Lauren Villagran, 21 Dec 2026)",
-          "url": "https://www.themarshallproject.org/2026/12/21/border-federal-courts-migrants-crimes-entry",
-          "license": "link only"
-        }
-      ]
+     "w": "stark",
+     "en": "severe and unmistakably clear",
+     "zh": "鲜明的；严峻的"
+    },
+    {
+     "w": "to sit at a low",
+     "en": "to remain at a low level",
+     "zh": "处于低位"
+    },
+    {
+     "w": "prosecutorial discretion",
+     "en": "a prosecutor's power to decide whether and what to charge",
+     "zh": "检察裁量权"
+    },
+    {
+     "w": "in the small hours",
+     "en": "in the very early morning, after midnight",
+     "zh": "凌晨时分"
+    },
+    {
+     "w": "conveyor belt",
+     "en": "(figurative) a process that moves people through mechanically and without care",
+     "zh": "流水线（比喻机械处理）"
+    },
+    {
+     "w": "to all but foreclose",
+     "en": "to make almost impossible",
+     "zh": "几乎断绝（可能性）"
+    },
+    {
+     "w": "docket",
+     "en": "a court's list of cases to be heard",
+     "zh": "案件日程表"
+    },
+    {
+     "w": "arraignment",
+     "en": "a court hearing where a defendant is formally charged and enters a plea",
+     "zh": "提审；传讯"
+    },
+    {
+     "w": "to crowd out",
+     "en": "to push aside by taking up all the available space or resources",
+     "zh": "挤占；排挤"
+    },
+    {
+     "w": "time served",
+     "en": "a sentence equal to the time already spent in custody",
+     "zh": "以已羁押期抵刑"
     }
-  ]
+   ],
+   "grammar": "Paragraph two uses 'even as' to set two simultaneous facts against each other: prosecutions are surging 'even as Border Patrol encounters sit at their lowest in decades'. 'Even as' combines time (while) and contrast (although), and it implies that the second fact should logically have changed the first. It is more pointed than 'while' and more elegant than 'at the same time as'.",
+   "grammar_zh": "第二段用了 even as 把两件同时发生的事对照起来：起诉激增，even as 边境拦截量处于几十年来最低。even as 同时包含“当……时”（时间）和“尽管”（让步）的意思，暗示后一个事实本应改变前一个。它比 while 更有锋芒，也比 at the same time as 更简洁。",
+   "questions": [
+    "Why do the reporters stress that border encounters are at multi-decade lows? What does this imply about the cause of the prosecution surge?",
+    "The piece argues that the conviction, not the short sentence, is the lasting penalty. Explain why.",
+    "Which claims in the article are data-based and which are attributed to interested parties? How does that distinction affect your reading?"
+   ],
+   "sources": [
+    {
+     "title": "Prosecutors Criminally Charge More Migrants Crossing Border, Overwhelming Federal Courts (The Marshall Project, Geoff Hing & Lauren Villagran, 21 Dec 2026)",
+     "url": "https://www.themarshallproject.org/2026/12/21/border-federal-courts-migrants-crimes-entry",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Ideas",
+   "title": "Epictetus: the freedom to choose how you think",
+   "dek": "A former slave and teacher gives surprisingly modern advice for stressful days.",
+   "paragraphs": [
+    "Imagine it is the evening before a big family dinner. The turkey is late, your train is delayed, and your uncle is already telling the same old story. If you let every small problem upset you, you will be tired before the meal begins. A thinker who lived almost two thousand years ago has some advice for you.",
+    "His name was Epictetus. He was born around 50 CE in Hierapolis, in a region called Phrygia, which is now part of Turkey. His mother was an enslaved woman, so he was born into slavery too. Later he lived in Rome, where his master, a man called Epaphroditus, worked for the emperor Nero.",
+    "After Nero died in 68 CE, Epaphroditus set Epictetus free. He then opened a school in Rome and taught philosophy. But in 89 CE the emperor Domitian banished the philosophers from the city. Epictetus moved to Nicopolis, in Greece, started a new school there, and lived there until he died around 130 CE.",
+    "Epictetus apparently never wrote anything down. His student Arrian took notes during the lessons and later collected them in a long work called the Discourses and in a short guide called the Enchiridion, which means \"handbook\". Thanks to Arrian, we can still read the teacher's ideas today.",
+    "The main idea is simple. Epictetus said that people are not upset by the things that happen, but by the way they think about them. He knew from his own life how little control a person can have over events. Even so, he believed that we always keep one kind of freedom: we can choose how to think about what happens to us.",
+    "You can try this at home. If the train is late, you cannot make it go faster, but you can decide how to react. If you stay calm, you will enjoy the evening more. If you shout at the driver, nothing will change. Of course, this is not always easy, and some people think Epictetus asks too much. Still, many readers like his habit of asking one question first: \"Can I change this?\""
+   ],
+   "paragraphs_zh": [
+    "想象一下，今天是盛大家庭晚宴的前一晚。火鸡还没送到，你的火车晚点了，叔叔已经在讲那个老掉牙的故事。如果你让每一件小事都惹你心烦，那么还没开饭你就已经累了。一位生活在近两千年前的思想家，有一些建议要送给你。",
+    "他的名字叫爱比克泰德。他大约于公元50年出生在弗里吉亚地区的希拉波利斯，那里如今属于土耳其。他的母亲是一名女奴，所以他生来就是奴隶。后来他住在罗马，他的主人名叫以巴弗提，为尼禄皇帝工作。",
+    "尼禄于公元68年去世后，以巴弗提给了爱比克泰德自由。他随后在罗马开办了一所学校，教授哲学。但在公元89年，图密善皇帝把哲学家们赶出了这座城市。爱比克泰德搬到了希腊的尼科波利斯，在那里开了一所新学校，一直住到大约公元130年去世。",
+    "爱比克泰德似乎从来没有写下任何东西。他的学生阿里安在课上做笔记，后来把它们整理成篇幅很长的《论说集》，以及一本名为《手册》（Enchiridion，意思是“手册”）的简短指南。多亏了阿里安，我们今天仍然可以读到老师的思想。",
+    "核心思想很简单。爱比克泰德说，让人们心烦的不是发生的事情本身，而是他们对这些事的想法。他从自己的人生中深知，一个人对事情的掌控可能多么有限。即便如此，他相信我们始终保有一种自由：我们可以选择如何看待发生在自己身上的事。",
+    "你在家就可以试试。如果火车晚点，你没法让它开得更快，但你可以决定怎么应对。如果你保持冷静，就会更享受这个夜晚。如果你对司机大喊大叫，什么也不会改变。当然，这并不总是容易，也有人觉得爱比克泰德要求太高。不过，许多读者喜欢他的习惯：先问一个问题——“这件事我能改变吗？”"
+   ],
+   "glossary": [
+    {
+     "w": "delayed",
+     "en": "late because of a problem",
+     "zh": "晚点的；延误的"
+    },
+    {
+     "w": "advice",
+     "en": "a helpful idea about what someone should do",
+     "zh": "建议"
+    },
+    {
+     "w": "enslaved",
+     "en": "not free; owned by another person",
+     "zh": "被奴役的"
+    },
+    {
+     "w": "set (someone) free",
+     "en": "to give a person their freedom",
+     "zh": "释放；还其自由"
+    },
+    {
+     "w": "banish",
+     "en": "to order someone to leave a place",
+     "zh": "放逐；驱逐"
+    },
+    {
+     "w": "upset",
+     "en": "unhappy or worried because of something",
+     "zh": "心烦的；难过的"
+    },
+    {
+     "w": "control",
+     "en": "the power to decide what happens",
+     "zh": "控制；掌控"
+    },
+    {
+     "w": "react",
+     "en": "to do or feel something because of an event",
+     "zh": "作出反应"
+    },
+    {
+     "w": "calm",
+     "en": "quiet and not angry or afraid",
+     "zh": "冷静的"
+    },
+    {
+     "w": "handbook",
+     "en": "a short book with useful guidance",
+     "zh": "手册"
+    }
+   ],
+   "grammar": "We use the first conditional for real possibilities in the future: if + present simple, will + base verb. \"If you stay calm, you will enjoy the evening more.\" Do not use will after if: say \"If the train is late\", not \"If the train will be late\".",
+   "grammar_zh": "第一条件句用来谈将来真实可能发生的情况：if + 一般现在时，主句用 will + 动词原形。例如：“If you stay calm, you will enjoy the evening more.”（如果你保持冷静，你会更享受这个夜晚。）注意 if 从句里不用 will：说 “If the train is late”，不说 “If the train will be late”。与中文“如果……就……”相似，但英语要用现在时表示将来。",
+   "questions": [
+    "Why did Epictetus think our thoughts matter so much?",
+    "If Epictetus lived today, what everyday problem might he talk about?",
+    "And you? What do you do if you feel stressed before a big family event?"
+   ],
+   "sources": [
+    {
+     "title": "Epictetus – World History Encyclopedia",
+     "url": "https://www.worldhistory.org/Epictetus/",
+     "license": "link only"
+    }
+   ]
+  }
+ ]
 }
