@@ -183,6 +183,246 @@
     "Welche Rückfrage am Satzende benutzt du selbst am liebsten: ne, oder oder gell?"
    ],
    "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En un café de Bogotá: ¿me regala un tinto?",
+   "dek": "Camila pide un café y algo de comer en un café de Bogotá, Colombia, y hace algunas preguntas.",
+   "tags": [
+    "Bogotá",
+    "en el café",
+    "algo / nada / nadie"
+   ],
+   "paragraphs": [
+    "Camila: Buenos días. ¿Me regala un tinto, por favor?",
+    "Andrés: Claro que sí. ¿Quiere algo para comer?",
+    "Camila: ¿Tienen algo sin carne? Soy vegetariana.",
+    "Andrés: Sí. La arepa con queso y el pan de bono no llevan carne.",
+    "Camila: Perfecto. Una arepa con queso, por favor.",
+    "Andrés: Muy bien. ¿Algo más? ¿Un jugo, tal vez?",
+    "Camila: No, nada más, gracias. ¿Dónde me puedo sentar?",
+    "Andrés: Hay mesas libres en el patio. Ahora no hay nadie allí.",
+    "Camila: Qué bien. ¿Hay wifi?",
+    "Andrés: Sí, la clave está en el menú.",
+    "Camila: Una última pregunta: ¿cuánto es todo?",
+    "Andrés: Son siete mil quinientos pesos. Puede pagar ahora o después.",
+    "Camila: Pago después. ¡Muchas gracias!",
+    "Andrés: Con gusto. Ya le llevo todo a la mesa.",
+    "Dato curioso: en Colombia, un tinto es un café negro, no un vino. Y «¿Me regala…?» es una forma amable de pedir algo: no es un regalo, ¡se paga!"
+   ],
+   "paragraphs_en": [
+    "Camila: Good morning. Could I have a black coffee, please?",
+    "Andrés: Of course. Would you like something to eat?",
+    "Camila: Do you have anything without meat? I'm vegetarian.",
+    "Andrés: Yes. The arepa with cheese and the pan de bono have no meat.",
+    "Camila: Perfect. One arepa with cheese, please.",
+    "Andrés: Very well. Anything else? A juice, maybe?",
+    "Camila: No, nothing else, thanks. Where can I sit?",
+    "Andrés: There are free tables in the patio. There is nobody there right now.",
+    "Camila: Great. Is there wifi?",
+    "Andrés: Yes, the password is on the menu.",
+    "Camila: One last question: how much is everything?",
+    "Andrés: It's seven thousand five hundred pesos. You can pay now or later.",
+    "Camila: I'll pay later. Thank you very much!",
+    "Andrés: My pleasure. I'll bring everything to your table right away.",
+    "Fun fact: in Colombia, a tinto is a black coffee, not a wine. And “¿Me regala…?” is a friendly way to ask for something: it is not a gift, you pay for it!"
+   ],
+   "paragraphs_de": [
+    "Camila: Guten Morgen. Kann ich bitte einen schwarzen Kaffee haben?",
+    "Andrés: Natürlich. Möchten Sie etwas essen?",
+    "Camila: Haben Sie etwas ohne Fleisch? Ich bin Vegetarierin.",
+    "Andrés: Ja. Die Arepa mit Käse und das Pan de bono haben kein Fleisch.",
+    "Camila: Perfekt. Eine Arepa mit Käse, bitte.",
+    "Andrés: Sehr gut. Noch etwas? Vielleicht einen Saft?",
+    "Camila: Nein, sonst nichts, danke. Wo kann ich mich hinsetzen?",
+    "Andrés: Im Innenhof sind Tische frei. Dort ist jetzt niemand.",
+    "Camila: Schön. Gibt es WLAN?",
+    "Andrés: Ja, das Passwort steht auf der Speisekarte.",
+    "Camila: Eine letzte Frage: Wie viel kostet alles?",
+    "Andrés: Das macht siebentausendfünfhundert Pesos. Sie können jetzt oder später bezahlen.",
+    "Camila: Ich zahle später. Vielen Dank!",
+    "Andrés: Gern geschehen. Ich bringe alles gleich an Ihren Tisch.",
+    "Kleine Kuriosität: In Kolumbien ist ein „tinto“ ein schwarzer Kaffee, kein Wein. Und „¿Me regala…?“ ist eine freundliche Art, um etwas zu bitten: Es ist kein Geschenk, man bezahlt dafür!"
+   ],
+   "glossary": [
+    {
+     "w": "el tinto",
+     "en": "black coffee (Colombia); in Spain, red wine",
+     "de": "der schwarze Kaffee (Kolumbien)"
+    },
+    {
+     "w": "¿Me regala…?",
+     "en": "polite request: could I have…? (Colombia)",
+     "de": "höfliche Bitte: Könnte ich … haben?"
+    },
+    {
+     "w": "algo",
+     "en": "something, anything",
+     "de": "etwas"
+    },
+    {
+     "w": "nada",
+     "en": "nothing, not anything",
+     "de": "nichts"
+    },
+    {
+     "w": "nadie",
+     "en": "nobody, no one",
+     "de": "niemand"
+    },
+    {
+     "w": "llevar",
+     "en": "to contain; to bring, carry",
+     "de": "enthalten; bringen, tragen"
+    },
+    {
+     "w": "la clave",
+     "en": "password, code",
+     "de": "das Passwort"
+    },
+    {
+     "w": "la mesa",
+     "en": "table",
+     "de": "der Tisch"
+    },
+    {
+     "w": "Con gusto",
+     "en": "my pleasure, you're welcome",
+     "de": "gern geschehen"
+    }
+   ],
+   "grammar": "Algo, nada, alguien and nadie: algo = something, nada = nothing, alguien = someone, nadie = no one. In Spanish a negative sentence can have two negatives: “No hay nadie allí” (there is nobody there) and “No quiero nada” (I don't want anything). When nada or nadie come first, you do not need no: “Nada más, gracias.”",
+   "grammar_de": "Algo, nada, alguien und nadie: algo = etwas, nada = nichts, alguien = jemand, nadie = niemand. Im Spanischen kann ein verneinter Satz zwei Verneinungen haben: „No hay nadie allí“ (Dort ist niemand) und „No quiero nada“ (Ich will nichts). Steht nada oder nadie am Anfang, braucht man kein no: „Nada más, gracias.“",
+   "questions": [
+    "¿Qué pide Camila para comer?",
+    "¿Dónde hay mesas libres?",
+    "¿Y tú? ¿Qué pides normalmente en un café? ¿Tomas café, té o jugo?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Mujeres y feminismo",
+   "title": "Alfonsina Storni: la poeta que nació en Suiza y escribió sobre Buenos Aires",
+   "dek": "Una mujer que trabajó desde niña, fue madre soltera y se hizo un lugar en la literatura argentina.",
+   "tags": [
+    "Argentina",
+    "mujeres escritoras",
+    "gerundio de modo"
+   ],
+   "paragraphs": [
+    "Alfonsina Storni es una de las poetas más importantes de Argentina, pero no nació allí. Nació en 1892 en Suiza, en un pueblo donde se habla italiano, porque sus padres, que vivían en la provincia de San Juan, habían vuelto a Europa por un tiempo. Cuando tenía cuatro años, la familia regresó a Argentina, y en 1901 se mudó a la ciudad de Rosario.",
+    "Su juventud no fue fácil. Después de la muerte de su padre, en 1906, Alfonsina trabajó en una fábrica de sombreros. También viajó con una compañía de teatro y estudió para ser maestra rural; recibió el título en 1910. En esos años ya escribía para revistas de Rosario, y así empezó su camino como autora.",
+    "En 1912 se instaló en Buenos Aires. Era madre soltera, algo muy difícil en esa época, y tenía que mantenerse sola. Se ganaba la vida dando clases, trabajando en una tienda y escribiendo para periódicos y revistas. Con tantos trabajos, no le quedaba mucho tiempo, pero siguió escribiendo poemas.",
+    "Su primer libro, La inquietud del rosal, salió en 1916. Después publicó El dulce daño (1918), Irremediablemente (1919) y Languidez (1920), que ganó dos premios importantes. En sus poemas hablaba del amor, pero también de la libertad de las mujeres y de lo difícil que era ser una mujer independiente. Algunos críticos no aceptaron esos temas, y otras personas los defendieron.",
+    "Storni formó parte del mundo literario de su época. Fue amiga del escritor uruguayo Horacio Quiroga, y la poeta chilena Gabriela Mistral la visitó en su casa de Buenos Aires. Además de poesía, escribió teatro: su obra El amo del mundo se estrenó en 1927. Murió en Mar del Plata en 1938, a los 46 años.",
+    "Hoy mucha gente conoce su nombre por la canción «Alfonsina y el mar», con música de Ariel Ramírez y letra de Félix Luna. Pero sus libros siguen vivos en las escuelas y en las bibliotecas, y muchas lectoras la recuerdan como una mujer que escribió con valentía sobre su tiempo.",
+    "Dato curioso: Sala Capriasca, el pueblo suizo donde nació Storni, está en el cantón del Tesino, la parte de Suiza donde se habla italiano."
+   ],
+   "paragraphs_en": [
+    "Alfonsina Storni is one of the most important poets of Argentina, but she was not born there. She was born in 1892 in Switzerland, in a village where Italian is spoken, because her parents, who lived in the province of San Juan, had gone back to Europe for a while. When she was four, the family returned to Argentina, and in 1901 it moved to the city of Rosario.",
+    "Her youth was not easy. After her father died in 1906, Alfonsina worked in a hat factory. She also travelled with a theatre company and studied to become a rural teacher; she received her diploma in 1910. In those years she was already writing for magazines in Rosario, and that is how her path as an author began.",
+    "In 1912 she settled in Buenos Aires. She was a single mother, which was very hard at that time, and she had to support herself alone. She earned her living by giving classes, working in a shop and writing for newspapers and magazines. With so many jobs she did not have much time, but she kept writing poems.",
+    "Her first book, La inquietud del rosal, came out in 1916. Then she published El dulce daño (1918), Irremediablemente (1919) and Languidez (1920), which won two important prizes. In her poems she spoke about love, but also about women's freedom and how hard it was to be an independent woman. Some critics did not accept those themes, and other people defended them.",
+    "Storni was part of the literary world of her time. She was a friend of the Uruguayan writer Horacio Quiroga, and the Chilean poet Gabriela Mistral visited her at her home in Buenos Aires. Besides poetry she wrote theatre: her play El amo del mundo premiered in 1927. She died in Mar del Plata in 1938, aged 46.",
+    "Today many people know her name from the song “Alfonsina y el mar”, with music by Ariel Ramírez and words by Félix Luna. But her books are still alive in schools and libraries, and many women readers remember her as a woman who wrote bravely about her time.",
+    "Fun fact: Sala Capriasca, the Swiss village where Storni was born, is in the canton of Ticino, the part of Switzerland where Italian is spoken."
+   ],
+   "paragraphs_de": [
+    "Alfonsina Storni ist eine der wichtigsten Dichterinnen Argentiniens, aber sie wurde nicht dort geboren. Sie kam 1892 in der Schweiz zur Welt, in einem Dorf, in dem Italienisch gesprochen wird, weil ihre Eltern, die in der Provinz San Juan lebten, für eine Zeit nach Europa zurückgekehrt waren. Als sie vier Jahre alt war, kehrte die Familie nach Argentinien zurück und zog 1901 in die Stadt Rosario.",
+    "Ihre Jugend war nicht leicht. Nach dem Tod ihres Vaters 1906 arbeitete Alfonsina in einer Hutfabrik. Sie reiste auch mit einer Theatergruppe und studierte, um Landlehrerin zu werden; 1910 bekam sie ihr Diplom. In diesen Jahren schrieb sie schon für Zeitschriften in Rosario, und so begann ihr Weg als Autorin.",
+    "1912 ließ sie sich in Buenos Aires nieder. Sie war alleinerziehende Mutter, was damals sehr schwer war, und musste sich allein versorgen. Sie verdiente ihr Geld, indem sie Unterricht gab, in einem Geschäft arbeitete und für Zeitungen und Zeitschriften schrieb. Bei so vielen Jobs hatte sie wenig Zeit, aber sie schrieb weiter Gedichte.",
+    "Ihr erstes Buch, La inquietud del rosal, erschien 1916. Danach veröffentlichte sie El dulce daño (1918), Irremediablemente (1919) und Languidez (1920), das zwei wichtige Preise gewann. In ihren Gedichten sprach sie über die Liebe, aber auch über die Freiheit der Frauen und darüber, wie schwer es war, eine unabhängige Frau zu sein. Einige Kritiker akzeptierten diese Themen nicht, andere Menschen verteidigten sie.",
+    "Storni war Teil der literarischen Welt ihrer Zeit. Sie war mit dem uruguayischen Schriftsteller Horacio Quiroga befreundet, und die chilenische Dichterin Gabriela Mistral besuchte sie in ihrem Haus in Buenos Aires. Neben Lyrik schrieb sie Theater: Ihr Stück El amo del mundo wurde 1927 uraufgeführt. Sie starb 1938 in Mar del Plata im Alter von 46 Jahren.",
+    "Heute kennen viele Menschen ihren Namen durch das Lied „Alfonsina y el mar“, mit Musik von Ariel Ramírez und Text von Félix Luna. Aber ihre Bücher leben in Schulen und Bibliotheken weiter, und viele Leserinnen erinnern sich an sie als eine Frau, die mutig über ihre Zeit schrieb.",
+    "Kleine Kuriosität: Sala Capriasca, das Schweizer Dorf, in dem Storni geboren wurde, liegt im Kanton Tessin, dem Teil der Schweiz, in dem Italienisch gesprochen wird."
+   ],
+   "glossary": [
+    {
+     "w": "la poeta",
+     "en": "the (woman) poet",
+     "de": "die Dichterin"
+    },
+    {
+     "w": "mudarse",
+     "en": "to move (to another home)",
+     "de": "umziehen"
+    },
+    {
+     "w": "la fábrica de sombreros",
+     "en": "hat factory",
+     "de": "die Hutfabrik"
+    },
+    {
+     "w": "la maestra rural",
+     "en": "rural schoolteacher (woman)",
+     "de": "die Landlehrerin"
+    },
+    {
+     "w": "el título",
+     "en": "diploma, degree",
+     "de": "der Abschluss"
+    },
+    {
+     "w": "la madre soltera",
+     "en": "single mother",
+     "de": "die alleinerziehende Mutter"
+    },
+    {
+     "w": "ganarse la vida",
+     "en": "to earn one's living",
+     "de": "seinen Lebensunterhalt verdienen"
+    },
+    {
+     "w": "mantenerse",
+     "en": "to support oneself",
+     "de": "sich selbst versorgen"
+    },
+    {
+     "w": "el crítico",
+     "en": "critic",
+     "de": "der Kritiker"
+    },
+    {
+     "w": "estrenarse",
+     "en": "to premiere (a play, a film)",
+     "de": "uraufgeführt werden"
+    },
+    {
+     "w": "la valentía",
+     "en": "courage, bravery",
+     "de": "der Mut"
+    },
+    {
+     "w": "la letra",
+     "en": "lyrics, words of a song",
+     "de": "der Liedtext"
+    }
+   ],
+   "grammar": "Gerundio of manner (B1): the gerundio (-ando, -iendo) can say how or by what means you do something. “Se ganaba la vida dando clases y escribiendo para periódicos” means she earned her living by giving classes and by writing. Use it with ganarse la vida, aprender, mejorar and similar verbs; it does not change with gender or number.",
+   "grammar_de": "Gerundio der Art und Weise (B1): Das Gerundio (-ando, -iendo) kann sagen, wie oder wodurch man etwas tut. „Se ganaba la vida dando clases y escribiendo para periódicos“ heißt: Sie verdiente ihren Lebensunterhalt, indem sie Unterricht gab und schrieb. Man benutzt es mit ganarse la vida, aprender, mejorar und ähnlichen Verben; es verändert sich nicht nach Geschlecht oder Zahl.",
+   "questions": [
+    "¿De qué manera se ganaba la vida Alfonsina en Buenos Aires?",
+    "¿De qué temas hablaba en sus poemas?",
+    "¿Y tú? ¿Conoces a una mujer escritora o artista de tu país? ¿Qué hizo?"
+   ],
+   "sources": [
+    {
+     "title": "Alfonsina Storni (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Alfonsina_Storni",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Alfonsina Storni: ¿sabías que no nació en Argentina? (Billiken)",
+     "url": "https://billiken.lat/mi-pais/alfonsina-storni-sabias-que-no-nacio-en-argentina/",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:53:05+00:00",
+ "updated": "2026-12-25T16:43:48+00:00",
  "days": [
   {
    "date": "2026-12-25",
@@ -18,6 +18,22 @@
      "title": "Einmal um den Block – der Verdauungsspaziergang",
      "kind": "dialogue",
      "level": "B2",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En un café de Bogotá: ¿me regala un tinto?",
+     "kind": "dialogue",
+     "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "Alfonsina Storni: la poeta que nació en Suiza y escribió sobre Buenos Aires",
+     "kind": "feature",
+     "level": "B1",
      "hour": null
     }
    ]
