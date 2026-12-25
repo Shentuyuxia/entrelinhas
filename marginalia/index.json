@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:28:13+00:00",
+ "updated": "2026-12-25T10:53:05+00:00",
  "days": [
   {
    "date": "2026-12-25",
@@ -10,6 +10,14 @@
      "title": "The Atacama Desert: where rain is a rare guest",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "de",
+     "title": "Einmal um den Block – der Verdauungsspaziergang",
+     "kind": "dialogue",
+     "level": "B2",
      "hour": null
     }
    ]

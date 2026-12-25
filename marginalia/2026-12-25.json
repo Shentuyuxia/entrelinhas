@@ -86,6 +86,103 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "de",
+   "level": "B2",
+   "kind": "dialogue",
+   "section": "Alltagsdeutsch",
+   "title": "Einmal um den Block – der Verdauungsspaziergang",
+   "dek": "Erster Weihnachtsfeiertag, alle sind satt. Lena und ihr Bruder Can drehen eine Runde ums Haus der Eltern – und reden über Pullover, Reste und den Nachtisch, der noch wartet.",
+   "tags": [
+    "Weihnachten",
+    "Familie",
+    "Spaziergang",
+    "Rückfragen mit ne/oder/gell"
+   ],
+   "paragraphs": [
+    "Lena: Boah, ich kann mich kaum bewegen. Gut, dass Mama uns rausgeschickt hat, ne?",
+    "Can: Rausgeschickt ist gut. Die wollte nur in Ruhe die Küche aufräumen, ohne dass wir im Weg stehen.",
+    "Lena: Auch egal. Einmal um den Block, und dann passt wieder was rein.",
+    "Can: Du denkst schon wieder an den Nachtisch, oder?",
+    "Lena: Logisch. Tante Nesrin hat doch ihre Baklava mitgebracht. Die lass ich mir nicht entgehen.",
+    "Can: Sag mal, wie findest du eigentlich meinen neuen Pulli? Ehrlich jetzt.",
+    "Lena: Na ja … das Rentier schielt ein bisschen. Aber er ist warm, gell?",
+    "Can: Warm schon. Nur die Ärmel hören irgendwo am Ellbogen auf. Ich glaub, Papa hat Größe S erwischt.",
+    "Lena: Dann tausch ihn halt um. Der Kassenzettel liegt bestimmt noch in der Tüte.",
+    "Can: Am Siebenundzwanzigsten, zusammen mit halb Deutschland? Nee, danke. Da steh ich mir die Beine in den Bauch.",
+    "Lena: Oder du schenkst ihn mir. Ich steh auf schielende Rentiere.",
+    "Can: Abgemacht. Und wir hatten doch gesagt: dieses Jahr keine Geschenke, oder?",
+    "Lena: Hat sich halt keiner dran gehalten. Wie jedes Jahr.",
+    "Can: Stimmt. Und Mama hat wieder für zwanzig Leute gekocht, obwohl wir acht sind.",
+    "Lena: Heißt: Resteessen bis Silvester. Ich beschwer mich nicht.",
+    "Can: Komm, noch 'ne Runde. Sonst schaff ich die Baklava nicht."
+   ],
+   "glossary": [
+    {
+     "w": "der Verdauungsspaziergang",
+     "de": "kurzer Spaziergang nach einem großen Essen, damit der Bauch sich besser fühlt",
+     "zh": "饭后散步（帮助消化）"
+    },
+    {
+     "w": "boah",
+     "de": "umgangssprachlicher Ausruf, wenn etwas viel, stark oder anstrengend ist",
+     "zh": "哇／天哪"
+    },
+    {
+     "w": "Rausgeschickt ist gut.",
+     "de": "ironisch: Das Wort passt nicht ganz, die Wahrheit ist etwas anders.",
+     "zh": "说是“赶出来”还真客气"
+    },
+    {
+     "w": "sich etwas nicht entgehen lassen",
+     "de": "eine gute Gelegenheit auf keinen Fall verpassen",
+     "zh": "绝不错过"
+    },
+    {
+     "w": "der Pulli",
+     "de": "umgangssprachlich für „der Pullover“",
+     "zh": "毛衣"
+    },
+    {
+     "w": "etwas erwischen",
+     "de": "umgangssprachlich: (zufällig) bekommen oder nehmen, oft das Falsche",
+     "zh": "（碰巧）拿到、弄成"
+    },
+    {
+     "w": "umtauschen",
+     "de": "etwas Gekauftes zurück ins Geschäft bringen und etwas anderes dafür bekommen",
+     "zh": "（退）换货"
+    },
+    {
+     "w": "sich die Beine in den Bauch stehen",
+     "de": "Redewendung: sehr lange warten müssen, meist im Stehen",
+     "zh": "站着干等很久"
+    },
+    {
+     "w": "auf etwas stehen",
+     "de": "umgangssprachlich für „etwas toll finden, mögen“",
+     "zh": "喜欢、迷"
+    },
+    {
+     "w": "Abgemacht.",
+     "de": "Einverstanden, so machen wir es.",
+     "zh": "一言为定"
+    },
+    {
+     "w": "das Resteessen",
+     "de": "Mahlzeit aus dem Essen, das vom Vortag übrig geblieben ist",
+     "zh": "吃剩菜"
+    }
+   ],
+   "grammar": "Spoken German loves little tags at the end of a sentence that turn a statement into a request for agreement, like English \"right?\" or \"isn't it?\": \"Gut, dass Mama uns rausgeschickt hat, ne?\", \"Du denkst an den Nachtisch, oder?\", \"Er ist warm, gell?\". \"Ne\" (from nicht) is common in the north, \"gell\" mostly in the south and southwest, and \"oder\" works everywhere. Unlike English, the tag never changes with the verb or subject.",
+   "grammar_zh": "德语口语很喜欢在句尾加一个小词，把陈述句变成征求对方同意的语气，类似英语的 \"right?\"：„Gut, dass Mama uns rausgeschickt hat, ne?“、„Du denkst an den Nachtisch, oder?“、„Er ist warm, gell?“。„ne“（来自 nicht）多见于北部，„gell“主要用于南部和西南部，„oder“则到处都通用。和英语的反意疑问句不同，这个小词不随动词或主语变化。",
+   "questions": [
+    "Was macht man bei dir in der Familie nach einem großen Festessen – spazieren gehen, spielen, schlafen?",
+    "Hast du schon mal ein Geschenk bekommen, das gar nicht gepasst hat? Was hast du damit gemacht?",
+    "Welche Rückfrage am Satzende benutzt du selbst am liebsten: ne, oder oder gell?"
+   ],
+   "sources": []
   }
  ]
 }
