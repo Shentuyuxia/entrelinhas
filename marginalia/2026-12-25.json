@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-25",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Places",
+   "title": "The Atacama Desert: where rain is a rare guest",
+   "dek": "A strip of Chile where some places get a few millimetres of rain a year, and where flowers sometimes cover the stones.",
+   "paragraphs": [
+    "Imagine a place where it may not rain for years. In the Atacama Desert, in northern Chile, that is normal. The desert is a long strip of land, more than 1,000 kilometres from north to south, between the Andes mountains and the Pacific Ocean. It covers about 105,000 square kilometres.",
+    "It is one of the driest places on Earth outside the polar regions. On average, only about 15 millimetres of rain fall there in a year. The Sahara gets about 75, and London about 600. In some parts of the Atacama, the yearly rainfall is just one to three millimetres, and a few weather stations in the driest areas have never recorded any rain at all.",
+    "There are two main reasons. The Andes block the wet air that comes from the Amazon in the east. In the west, the cold Humboldt Current cools the air over the Pacific, so the clouds rarely turn into rain. But if you stand near the coast at the right time, you will see a thick fog rolling in from the sea. It is called camanchaca. This fog gives just enough moisture for small green areas, known as lomas, where insects, birds and plants can live.",
+    "Life also finds other ways to survive. Humboldt penguins live on the coast all year, and Andean flamingos visit the salt flats inland. Tough plants such as llareta and tamarugo grow here too. Other places are so dry that almost nothing lives there, and scientists use parts of the desert to test equipment for Mars.",
+    "Then, now and then, the desert surprises everyone. If enough rain falls in winter, between about 15 and 30 millimetres, mainly in June and July, and the nights are cold enough, the seeds under the stony ground wake up. A few months later the land is covered with flowers: more than 200 kinds. This is called a desert bloom. It does not happen every year, so nobody can be sure when it will come.",
+    "The same dry, clear air is a gift for science. With high mountains and very little light pollution, the Atacama is one of the best places on Earth to look at the stars, and the ALMA observatory stands here. People have lived in the desert for more than 11,000 years. If you ever visit, bring water, a hat and warm clothes for the cold nights, and remember to look up."
+   ],
+   "paragraphs_zh": [
+    "想象一个可能好几年都不下雨的地方。在智利北部的阿塔卡马沙漠，这很正常。这片沙漠是一条狭长的土地，从北到南长达1000多公里，位于安第斯山脉和太平洋之间，面积约10.5万平方公里。",
+    "它是地球上除极地之外最干燥的地方之一。那里平均一年只有大约15毫米的降雨。撒哈拉大约是75毫米，伦敦大约是600毫米。在阿塔卡马的一些地区，年降雨量只有一到三毫米，最干燥地区的少数气象站甚至从来没有记录到过降雨。",
+    "主要有两个原因。安第斯山脉挡住了来自东边亚马孙的潮湿空气。在西边，寒冷的洪堡寒流使太平洋上空的空气变冷，所以云很少变成雨。但是，如果你在合适的时间站在海岸附近，就会看到浓雾从海上滚滚而来。它叫做“卡曼查卡”（camanchaca）。这种雾带来刚好够用的水分，形成一小片一小片的绿地，叫做“洛马斯”（lomas），昆虫、鸟类和植物可以在那里生活。",
+    "生命还有其他的生存方式。洪堡企鹅全年生活在海岸，安第斯火烈鸟会来到内陆的盐滩。像llareta和tamarugo这样顽强的植物也在这里生长。另一些地方干燥得几乎没有任何生物，科学家还利用沙漠的一部分来测试火星探测设备。",
+    "然后，时不时地，沙漠会给所有人一个惊喜。如果冬天下了足够的雨（大约15到30毫米，主要在六月和七月），而且夜晚足够寒冷，石质地面下的种子就会苏醒。几个月后，大地被花朵覆盖：有200多种。这叫做沙漠花开。它不是每年都会发生，所以没有人能确定它什么时候来。",
+    "同样干燥而清澈的空气对科学是一份礼物。这里有高山，光污染又很少，阿塔卡马是地球上观星的最佳地点之一，ALMA天文台就在这里。人们在这片沙漠里生活了1万1千多年。如果你有机会去，要带上水、帽子和夜里御寒的衣服，还要记得抬头看看天空。"
+   ],
+   "glossary": [
+    {
+     "w": "strip",
+     "en": "a long, narrow piece of land",
+     "zh": "狭长地带"
+    },
+    {
+     "w": "rainfall",
+     "en": "the amount of rain that falls in a place",
+     "zh": "降雨量"
+    },
+    {
+     "w": "moisture",
+     "en": "a small amount of water in the air or ground",
+     "zh": "水分；湿气"
+    },
+    {
+     "w": "fog",
+     "en": "thick cloud close to the ground that is hard to see through",
+     "zh": "雾"
+    },
+    {
+     "w": "bloom",
+     "en": "a time when many flowers open; to produce flowers",
+     "zh": "花开；开花期"
+    },
+    {
+     "w": "seed",
+     "en": "the small part of a plant that can grow into a new plant",
+     "zh": "种子"
+    },
+    {
+     "w": "wake up",
+     "en": "to stop sleeping; here, to start to grow again",
+     "zh": "苏醒；醒来"
+    },
+    {
+     "w": "light pollution",
+     "en": "too much artificial light at night, which hides the stars",
+     "zh": "光污染"
+    },
+    {
+     "w": "observatory",
+     "en": "a building with big telescopes for studying the stars",
+     "zh": "天文台"
+    }
+   ],
+   "grammar": "We use the first conditional for real possibilities in the future: if + present simple, will + verb. “If enough rain falls in winter, … the seeds … wake up” talks about something that can really happen. “If you stand near the coast at the right time, you will see a thick fog” is another example. After if, we do not use will.",
+   "grammar_zh": "第一条件句用来谈将来真实可能发生的事：if + 一般现在时，主句用 will + 动词原形。例如 “If you stand near the coast at the right time, you will see a thick fog”（如果你在合适的时间站在海岸附近，就会看到浓雾），说的是真的可能发生的事。注意 if 从句里不用 will，而用一般现在时，这点和中文不同，中文没有这样的时态变化。",
+   "questions": [
+    "Why does so little rain fall in the Atacama Desert?",
+    "What happens to the seeds if enough rain falls and the nights are cold?",
+    "What do you think? Would you like to visit a desert like this, and what would you bring?"
+   ],
+   "sources": [
+    {
+     "title": "Atacama Desert guide, Discover Wildlife",
+     "url": "https://www.discoverwildlife.com/environment/atacama-desert-chile-guide",
+     "license": "link only"
+    }
+   ]
+  }
+ ]
+}

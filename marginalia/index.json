@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-24T18:53:56+00:00",
+ "updated": "2026-12-25T05:28:13+00:00",
  "days": [
+  {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "i": 0,
+     "lang": "en",
+     "title": "The Atacama Desert: where rain is a rare guest",
+     "kind": "feature",
+     "level": "B1",
+     "hour": null
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "items": [
