@@ -1,428 +1,532 @@
 {
- "date": "2026-12-25",
- "createdBy": "claude",
- "items": [
-  {
-   "lang": "en",
-   "level": "B1",
-   "kind": "feature",
-   "section": "Places",
-   "title": "The Atacama Desert: where rain is a rare guest",
-   "dek": "A strip of Chile where some places get a few millimetres of rain a year, and where flowers sometimes cover the stones.",
-   "paragraphs": [
-    "Imagine a place where it may not rain for years. In the Atacama Desert, in northern Chile, that is normal. The desert is a long strip of land, more than 1,000 kilometres from north to south, between the Andes mountains and the Pacific Ocean. It covers about 105,000 square kilometres.",
-    "It is one of the driest places on Earth outside the polar regions. On average, only about 15 millimetres of rain fall there in a year. The Sahara gets about 75, and London about 600. In some parts of the Atacama, the yearly rainfall is just one to three millimetres, and a few weather stations in the driest areas have never recorded any rain at all.",
-    "There are two main reasons. The Andes block the wet air that comes from the Amazon in the east. In the west, the cold Humboldt Current cools the air over the Pacific, so the clouds rarely turn into rain. But if you stand near the coast at the right time, you will see a thick fog rolling in from the sea. It is called camanchaca. This fog gives just enough moisture for small green areas, known as lomas, where insects, birds and plants can live.",
-    "Life also finds other ways to survive. Humboldt penguins live on the coast all year, and Andean flamingos visit the salt flats inland. Tough plants such as llareta and tamarugo grow here too. Other places are so dry that almost nothing lives there, and scientists use parts of the desert to test equipment for Mars.",
-    "Then, now and then, the desert surprises everyone. If enough rain falls in winter, between about 15 and 30 millimetres, mainly in June and July, and the nights are cold enough, the seeds under the stony ground wake up. A few months later the land is covered with flowers: more than 200 kinds. This is called a desert bloom. It does not happen every year, so nobody can be sure when it will come.",
-    "The same dry, clear air is a gift for science. With high mountains and very little light pollution, the Atacama is one of the best places on Earth to look at the stars, and the ALMA observatory stands here. People have lived in the desert for more than 11,000 years. If you ever visit, bring water, a hat and warm clothes for the cold nights, and remember to look up."
-   ],
-   "paragraphs_zh": [
-    "想象一个可能好几年都不下雨的地方。在智利北部的阿塔卡马沙漠，这很正常。这片沙漠是一条狭长的土地，从北到南长达1000多公里，位于安第斯山脉和太平洋之间，面积约10.5万平方公里。",
-    "它是地球上除极地之外最干燥的地方之一。那里平均一年只有大约15毫米的降雨。撒哈拉大约是75毫米，伦敦大约是600毫米。在阿塔卡马的一些地区，年降雨量只有一到三毫米，最干燥地区的少数气象站甚至从来没有记录到过降雨。",
-    "主要有两个原因。安第斯山脉挡住了来自东边亚马孙的潮湿空气。在西边，寒冷的洪堡寒流使太平洋上空的空气变冷，所以云很少变成雨。但是，如果你在合适的时间站在海岸附近，就会看到浓雾从海上滚滚而来。它叫做“卡曼查卡”（camanchaca）。这种雾带来刚好够用的水分，形成一小片一小片的绿地，叫做“洛马斯”（lomas），昆虫、鸟类和植物可以在那里生活。",
-    "生命还有其他的生存方式。洪堡企鹅全年生活在海岸，安第斯火烈鸟会来到内陆的盐滩。像llareta和tamarugo这样顽强的植物也在这里生长。另一些地方干燥得几乎没有任何生物，科学家还利用沙漠的一部分来测试火星探测设备。",
-    "然后，时不时地，沙漠会给所有人一个惊喜。如果冬天下了足够的雨（大约15到30毫米，主要在六月和七月），而且夜晚足够寒冷，石质地面下的种子就会苏醒。几个月后，大地被花朵覆盖：有200多种。这叫做沙漠花开。它不是每年都会发生，所以没有人能确定它什么时候来。",
-    "同样干燥而清澈的空气对科学是一份礼物。这里有高山，光污染又很少，阿塔卡马是地球上观星的最佳地点之一，ALMA天文台就在这里。人们在这片沙漠里生活了1万1千多年。如果你有机会去，要带上水、帽子和夜里御寒的衣服，还要记得抬头看看天空。"
-   ],
-   "glossary": [
+  "date": "2026-12-25",
+  "createdBy": "claude",
+  "items": [
     {
-     "w": "strip",
-     "en": "a long, narrow piece of land",
-     "zh": "狭长地带"
+      "lang": "en",
+      "level": "B1",
+      "kind": "feature",
+      "section": "Places",
+      "title": "The Atacama Desert: where rain is a rare guest",
+      "dek": "A strip of Chile where some places get a few millimetres of rain a year, and where flowers sometimes cover the stones.",
+      "paragraphs": [
+        "Imagine a place where it may not rain for years. In the Atacama Desert, in northern Chile, that is normal. The desert is a long strip of land, more than 1,000 kilometres from north to south, between the Andes mountains and the Pacific Ocean. It covers about 105,000 square kilometres.",
+        "It is one of the driest places on Earth outside the polar regions. On average, only about 15 millimetres of rain fall there in a year. The Sahara gets about 75, and London about 600. In some parts of the Atacama, the yearly rainfall is just one to three millimetres, and a few weather stations in the driest areas have never recorded any rain at all.",
+        "There are two main reasons. The Andes block the wet air that comes from the Amazon in the east. In the west, the cold Humboldt Current cools the air over the Pacific, so the clouds rarely turn into rain. But if you stand near the coast at the right time, you will see a thick fog rolling in from the sea. It is called camanchaca. This fog gives just enough moisture for small green areas, known as lomas, where insects, birds and plants can live.",
+        "Life also finds other ways to survive. Humboldt penguins live on the coast all year, and Andean flamingos visit the salt flats inland. Tough plants such as llareta and tamarugo grow here too. Other places are so dry that almost nothing lives there, and scientists use parts of the desert to test equipment for Mars.",
+        "Then, now and then, the desert surprises everyone. If enough rain falls in winter, between about 15 and 30 millimetres, mainly in June and July, and the nights are cold enough, the seeds under the stony ground wake up. A few months later the land is covered with flowers: more than 200 kinds. This is called a desert bloom. It does not happen every year, so nobody can be sure when it will come.",
+        "The same dry, clear air is a gift for science. With high mountains and very little light pollution, the Atacama is one of the best places on Earth to look at the stars, and the ALMA observatory stands here. People have lived in the desert for more than 11,000 years. If you ever visit, bring water, a hat and warm clothes for the cold nights, and remember to look up."
+      ],
+      "paragraphs_zh": [
+        "想象一个可能好几年都不下雨的地方。在智利北部的阿塔卡马沙漠，这很正常。这片沙漠是一条狭长的土地，从北到南长达1000多公里，位于安第斯山脉和太平洋之间，面积约10.5万平方公里。",
+        "它是地球上除极地之外最干燥的地方之一。那里平均一年只有大约15毫米的降雨。撒哈拉大约是75毫米，伦敦大约是600毫米。在阿塔卡马的一些地区，年降雨量只有一到三毫米，最干燥地区的少数气象站甚至从来没有记录到过降雨。",
+        "主要有两个原因。安第斯山脉挡住了来自东边亚马孙的潮湿空气。在西边，寒冷的洪堡寒流使太平洋上空的空气变冷，所以云很少变成雨。但是，如果你在合适的时间站在海岸附近，就会看到浓雾从海上滚滚而来。它叫做“卡曼查卡”（camanchaca）。这种雾带来刚好够用的水分，形成一小片一小片的绿地，叫做“洛马斯”（lomas），昆虫、鸟类和植物可以在那里生活。",
+        "生命还有其他的生存方式。洪堡企鹅全年生活在海岸，安第斯火烈鸟会来到内陆的盐滩。像llareta和tamarugo这样顽强的植物也在这里生长。另一些地方干燥得几乎没有任何生物，科学家还利用沙漠的一部分来测试火星探测设备。",
+        "然后，时不时地，沙漠会给所有人一个惊喜。如果冬天下了足够的雨（大约15到30毫米，主要在六月和七月），而且夜晚足够寒冷，石质地面下的种子就会苏醒。几个月后，大地被花朵覆盖：有200多种。这叫做沙漠花开。它不是每年都会发生，所以没有人能确定它什么时候来。",
+        "同样干燥而清澈的空气对科学是一份礼物。这里有高山，光污染又很少，阿塔卡马是地球上观星的最佳地点之一，ALMA天文台就在这里。人们在这片沙漠里生活了1万1千多年。如果你有机会去，要带上水、帽子和夜里御寒的衣服，还要记得抬头看看天空。"
+      ],
+      "glossary": [
+        {
+          "w": "strip",
+          "en": "a long, narrow piece of land",
+          "zh": "狭长地带"
+        },
+        {
+          "w": "rainfall",
+          "en": "the amount of rain that falls in a place",
+          "zh": "降雨量"
+        },
+        {
+          "w": "moisture",
+          "en": "a small amount of water in the air or ground",
+          "zh": "水分；湿气"
+        },
+        {
+          "w": "fog",
+          "en": "thick cloud close to the ground that is hard to see through",
+          "zh": "雾"
+        },
+        {
+          "w": "bloom",
+          "en": "a time when many flowers open; to produce flowers",
+          "zh": "花开；开花期"
+        },
+        {
+          "w": "seed",
+          "en": "the small part of a plant that can grow into a new plant",
+          "zh": "种子"
+        },
+        {
+          "w": "wake up",
+          "en": "to stop sleeping; here, to start to grow again",
+          "zh": "苏醒；醒来"
+        },
+        {
+          "w": "light pollution",
+          "en": "too much artificial light at night, which hides the stars",
+          "zh": "光污染"
+        },
+        {
+          "w": "observatory",
+          "en": "a building with big telescopes for studying the stars",
+          "zh": "天文台"
+        }
+      ],
+      "grammar": "We use the first conditional for real possibilities in the future: if + present simple, will + verb. “If enough rain falls in winter, … the seeds … wake up” talks about something that can really happen. “If you stand near the coast at the right time, you will see a thick fog” is another example. After if, we do not use will.",
+      "grammar_zh": "第一条件句用来谈将来真实可能发生的事：if + 一般现在时，主句用 will + 动词原形。例如 “If you stand near the coast at the right time, you will see a thick fog”（如果你在合适的时间站在海岸附近，就会看到浓雾），说的是真的可能发生的事。注意 if 从句里不用 will，而用一般现在时，这点和中文不同，中文没有这样的时态变化。",
+      "questions": [
+        "Why does so little rain fall in the Atacama Desert?",
+        "What happens to the seeds if enough rain falls and the nights are cold?",
+        "What do you think? Would you like to visit a desert like this, and what would you bring?"
+      ],
+      "sources": [
+        {
+          "title": "Atacama Desert guide, Discover Wildlife",
+          "url": "https://www.discoverwildlife.com/environment/atacama-desert-chile-guide",
+          "license": "link only"
+        }
+      ]
     },
     {
-     "w": "rainfall",
-     "en": "the amount of rain that falls in a place",
-     "zh": "降雨量"
+      "lang": "de",
+      "level": "B2",
+      "kind": "dialogue",
+      "section": "Alltagsdeutsch",
+      "title": "Einmal um den Block – der Verdauungsspaziergang",
+      "dek": "Erster Weihnachtsfeiertag, alle sind satt. Lena und ihr Bruder Can drehen eine Runde ums Haus der Eltern – und reden über Pullover, Reste und den Nachtisch, der noch wartet.",
+      "tags": [
+        "Weihnachten",
+        "Familie",
+        "Spaziergang",
+        "Rückfragen mit ne/oder/gell"
+      ],
+      "paragraphs": [
+        "Lena: Boah, ich kann mich kaum bewegen. Gut, dass Mama uns rausgeschickt hat, ne?",
+        "Can: Rausgeschickt ist gut. Die wollte nur in Ruhe die Küche aufräumen, ohne dass wir im Weg stehen.",
+        "Lena: Auch egal. Einmal um den Block, und dann passt wieder was rein.",
+        "Can: Du denkst schon wieder an den Nachtisch, oder?",
+        "Lena: Logisch. Tante Nesrin hat doch ihre Baklava mitgebracht. Die lass ich mir nicht entgehen.",
+        "Can: Sag mal, wie findest du eigentlich meinen neuen Pulli? Ehrlich jetzt.",
+        "Lena: Na ja … das Rentier schielt ein bisschen. Aber er ist warm, gell?",
+        "Can: Warm schon. Nur die Ärmel hören irgendwo am Ellbogen auf. Ich glaub, Papa hat Größe S erwischt.",
+        "Lena: Dann tausch ihn halt um. Der Kassenzettel liegt bestimmt noch in der Tüte.",
+        "Can: Am Siebenundzwanzigsten, zusammen mit halb Deutschland? Nee, danke. Da steh ich mir die Beine in den Bauch.",
+        "Lena: Oder du schenkst ihn mir. Ich steh auf schielende Rentiere.",
+        "Can: Abgemacht. Und wir hatten doch gesagt: dieses Jahr keine Geschenke, oder?",
+        "Lena: Hat sich halt keiner dran gehalten. Wie jedes Jahr.",
+        "Can: Stimmt. Und Mama hat wieder für zwanzig Leute gekocht, obwohl wir acht sind.",
+        "Lena: Heißt: Resteessen bis Silvester. Ich beschwer mich nicht.",
+        "Can: Komm, noch 'ne Runde. Sonst schaff ich die Baklava nicht."
+      ],
+      "glossary": [
+        {
+          "w": "der Verdauungsspaziergang",
+          "de": "kurzer Spaziergang nach einem großen Essen, damit der Bauch sich besser fühlt",
+          "zh": "饭后散步（帮助消化）"
+        },
+        {
+          "w": "boah",
+          "de": "umgangssprachlicher Ausruf, wenn etwas viel, stark oder anstrengend ist",
+          "zh": "哇／天哪"
+        },
+        {
+          "w": "Rausgeschickt ist gut.",
+          "de": "ironisch: Das Wort passt nicht ganz, die Wahrheit ist etwas anders.",
+          "zh": "说是“赶出来”还真客气"
+        },
+        {
+          "w": "sich etwas nicht entgehen lassen",
+          "de": "eine gute Gelegenheit auf keinen Fall verpassen",
+          "zh": "绝不错过"
+        },
+        {
+          "w": "der Pulli",
+          "de": "umgangssprachlich für „der Pullover“",
+          "zh": "毛衣"
+        },
+        {
+          "w": "etwas erwischen",
+          "de": "umgangssprachlich: (zufällig) bekommen oder nehmen, oft das Falsche",
+          "zh": "（碰巧）拿到、弄成"
+        },
+        {
+          "w": "umtauschen",
+          "de": "etwas Gekauftes zurück ins Geschäft bringen und etwas anderes dafür bekommen",
+          "zh": "（退）换货"
+        },
+        {
+          "w": "sich die Beine in den Bauch stehen",
+          "de": "Redewendung: sehr lange warten müssen, meist im Stehen",
+          "zh": "站着干等很久"
+        },
+        {
+          "w": "auf etwas stehen",
+          "de": "umgangssprachlich für „etwas toll finden, mögen“",
+          "zh": "喜欢、迷"
+        },
+        {
+          "w": "Abgemacht.",
+          "de": "Einverstanden, so machen wir es.",
+          "zh": "一言为定"
+        },
+        {
+          "w": "das Resteessen",
+          "de": "Mahlzeit aus dem Essen, das vom Vortag übrig geblieben ist",
+          "zh": "吃剩菜"
+        }
+      ],
+      "grammar": "Spoken German loves little tags at the end of a sentence that turn a statement into a request for agreement, like English \"right?\" or \"isn't it?\": \"Gut, dass Mama uns rausgeschickt hat, ne?\", \"Du denkst an den Nachtisch, oder?\", \"Er ist warm, gell?\". \"Ne\" (from nicht) is common in the north, \"gell\" mostly in the south and southwest, and \"oder\" works everywhere. Unlike English, the tag never changes with the verb or subject.",
+      "grammar_zh": "德语口语很喜欢在句尾加一个小词，把陈述句变成征求对方同意的语气，类似英语的 \"right?\"：„Gut, dass Mama uns rausgeschickt hat, ne?“、„Du denkst an den Nachtisch, oder?“、„Er ist warm, gell?“。„ne“（来自 nicht）多见于北部，„gell“主要用于南部和西南部，„oder“则到处都通用。和英语的反意疑问句不同，这个小词不随动词或主语变化。",
+      "questions": [
+        "Was macht man bei dir in der Familie nach einem großen Festessen – spazieren gehen, spielen, schlafen?",
+        "Hast du schon mal ein Geschenk bekommen, das gar nicht gepasst hat? Was hast du damit gemacht?",
+        "Welche Rückfrage am Satzende benutzt du selbst am liebsten: ne, oder oder gell?"
+      ],
+      "sources": []
     },
     {
-     "w": "moisture",
-     "en": "a small amount of water in the air or ground",
-     "zh": "水分；湿气"
+      "lang": "es",
+      "level": "A2",
+      "kind": "dialogue",
+      "section": "Conversación",
+      "title": "En un café de Bogotá: ¿me regala un tinto?",
+      "dek": "Camila pide un café y algo de comer en un café de Bogotá, Colombia, y hace algunas preguntas.",
+      "tags": [
+        "Bogotá",
+        "en el café",
+        "algo / nada / nadie"
+      ],
+      "paragraphs": [
+        "Camila: Buenos días. ¿Me regala un tinto, por favor?",
+        "Andrés: Claro que sí. ¿Quiere algo para comer?",
+        "Camila: ¿Tienen algo sin carne? Soy vegetariana.",
+        "Andrés: Sí. La arepa con queso y el pan de bono no llevan carne.",
+        "Camila: Perfecto. Una arepa con queso, por favor.",
+        "Andrés: Muy bien. ¿Algo más? ¿Un jugo, tal vez?",
+        "Camila: No, nada más, gracias. ¿Dónde me puedo sentar?",
+        "Andrés: Hay mesas libres en el patio. Ahora no hay nadie allí.",
+        "Camila: Qué bien. ¿Hay wifi?",
+        "Andrés: Sí, la clave está en el menú.",
+        "Camila: Una última pregunta: ¿cuánto es todo?",
+        "Andrés: Son siete mil quinientos pesos. Puede pagar ahora o después.",
+        "Camila: Pago después. ¡Muchas gracias!",
+        "Andrés: Con gusto. Ya le llevo todo a la mesa.",
+        "Dato curioso: en Colombia, un tinto es un café negro, no un vino. Y «¿Me regala…?» es una forma amable de pedir algo: no es un regalo, ¡se paga!"
+      ],
+      "paragraphs_en": [
+        "Camila: Good morning. Could I have a black coffee, please?",
+        "Andrés: Of course. Would you like something to eat?",
+        "Camila: Do you have anything without meat? I'm vegetarian.",
+        "Andrés: Yes. The arepa with cheese and the pan de bono have no meat.",
+        "Camila: Perfect. One arepa with cheese, please.",
+        "Andrés: Very well. Anything else? A juice, maybe?",
+        "Camila: No, nothing else, thanks. Where can I sit?",
+        "Andrés: There are free tables in the patio. There is nobody there right now.",
+        "Camila: Great. Is there wifi?",
+        "Andrés: Yes, the password is on the menu.",
+        "Camila: One last question: how much is everything?",
+        "Andrés: It's seven thousand five hundred pesos. You can pay now or later.",
+        "Camila: I'll pay later. Thank you very much!",
+        "Andrés: My pleasure. I'll bring everything to your table right away.",
+        "Fun fact: in Colombia, a tinto is a black coffee, not a wine. And “¿Me regala…?” is a friendly way to ask for something: it is not a gift, you pay for it!"
+      ],
+      "paragraphs_de": [
+        "Camila: Guten Morgen. Kann ich bitte einen schwarzen Kaffee haben?",
+        "Andrés: Natürlich. Möchten Sie etwas essen?",
+        "Camila: Haben Sie etwas ohne Fleisch? Ich bin Vegetarierin.",
+        "Andrés: Ja. Die Arepa mit Käse und das Pan de bono haben kein Fleisch.",
+        "Camila: Perfekt. Eine Arepa mit Käse, bitte.",
+        "Andrés: Sehr gut. Noch etwas? Vielleicht einen Saft?",
+        "Camila: Nein, sonst nichts, danke. Wo kann ich mich hinsetzen?",
+        "Andrés: Im Innenhof sind Tische frei. Dort ist jetzt niemand.",
+        "Camila: Schön. Gibt es WLAN?",
+        "Andrés: Ja, das Passwort steht auf der Speisekarte.",
+        "Camila: Eine letzte Frage: Wie viel kostet alles?",
+        "Andrés: Das macht siebentausendfünfhundert Pesos. Sie können jetzt oder später bezahlen.",
+        "Camila: Ich zahle später. Vielen Dank!",
+        "Andrés: Gern geschehen. Ich bringe alles gleich an Ihren Tisch.",
+        "Kleine Kuriosität: In Kolumbien ist ein „tinto“ ein schwarzer Kaffee, kein Wein. Und „¿Me regala…?“ ist eine freundliche Art, um etwas zu bitten: Es ist kein Geschenk, man bezahlt dafür!"
+      ],
+      "glossary": [
+        {
+          "w": "el tinto",
+          "en": "black coffee (Colombia); in Spain, red wine",
+          "de": "der schwarze Kaffee (Kolumbien)"
+        },
+        {
+          "w": "¿Me regala…?",
+          "en": "polite request: could I have…? (Colombia)",
+          "de": "höfliche Bitte: Könnte ich … haben?"
+        },
+        {
+          "w": "algo",
+          "en": "something, anything",
+          "de": "etwas"
+        },
+        {
+          "w": "nada",
+          "en": "nothing, not anything",
+          "de": "nichts"
+        },
+        {
+          "w": "nadie",
+          "en": "nobody, no one",
+          "de": "niemand"
+        },
+        {
+          "w": "llevar",
+          "en": "to contain; to bring, carry",
+          "de": "enthalten; bringen, tragen"
+        },
+        {
+          "w": "la clave",
+          "en": "password, code",
+          "de": "das Passwort"
+        },
+        {
+          "w": "la mesa",
+          "en": "table",
+          "de": "der Tisch"
+        },
+        {
+          "w": "Con gusto",
+          "en": "my pleasure, you're welcome",
+          "de": "gern geschehen"
+        }
+      ],
+      "grammar": "Algo, nada, alguien and nadie: algo = something, nada = nothing, alguien = someone, nadie = no one. In Spanish a negative sentence can have two negatives: “No hay nadie allí” (there is nobody there) and “No quiero nada” (I don't want anything). When nada or nadie come first, you do not need no: “Nada más, gracias.”",
+      "grammar_de": "Algo, nada, alguien und nadie: algo = etwas, nada = nichts, alguien = jemand, nadie = niemand. Im Spanischen kann ein verneinter Satz zwei Verneinungen haben: „No hay nadie allí“ (Dort ist niemand) und „No quiero nada“ (Ich will nichts). Steht nada oder nadie am Anfang, braucht man kein no: „Nada más, gracias.“",
+      "questions": [
+        "¿Qué pide Camila para comer?",
+        "¿Dónde hay mesas libres?",
+        "¿Y tú? ¿Qué pides normalmente en un café? ¿Tomas café, té o jugo?"
+      ],
+      "sources": []
     },
     {
-     "w": "fog",
-     "en": "thick cloud close to the ground that is hard to see through",
-     "zh": "雾"
+      "lang": "es",
+      "level": "B1",
+      "kind": "feature",
+      "section": "Mujeres y feminismo",
+      "title": "Alfonsina Storni: la poeta que nació en Suiza y escribió sobre Buenos Aires",
+      "dek": "Una mujer que trabajó desde niña, fue madre soltera y se hizo un lugar en la literatura argentina.",
+      "tags": [
+        "Argentina",
+        "mujeres escritoras",
+        "gerundio de modo"
+      ],
+      "paragraphs": [
+        "Alfonsina Storni es una de las poetas más importantes de Argentina, pero no nació allí. Nació en 1892 en Suiza, en un pueblo donde se habla italiano, porque sus padres, que vivían en la provincia de San Juan, habían vuelto a Europa por un tiempo. Cuando tenía cuatro años, la familia regresó a Argentina, y en 1901 se mudó a la ciudad de Rosario.",
+        "Su juventud no fue fácil. Después de la muerte de su padre, en 1906, Alfonsina trabajó en una fábrica de sombreros. También viajó con una compañía de teatro y estudió para ser maestra rural; recibió el título en 1910. En esos años ya escribía para revistas de Rosario, y así empezó su camino como autora.",
+        "En 1912 se instaló en Buenos Aires. Era madre soltera, algo muy difícil en esa época, y tenía que mantenerse sola. Se ganaba la vida dando clases, trabajando en una tienda y escribiendo para periódicos y revistas. Con tantos trabajos, no le quedaba mucho tiempo, pero siguió escribiendo poemas.",
+        "Su primer libro, La inquietud del rosal, salió en 1916. Después publicó El dulce daño (1918), Irremediablemente (1919) y Languidez (1920), que ganó dos premios importantes. En sus poemas hablaba del amor, pero también de la libertad de las mujeres y de lo difícil que era ser una mujer independiente. Algunos críticos no aceptaron esos temas, y otras personas los defendieron.",
+        "Storni formó parte del mundo literario de su época. Fue amiga del escritor uruguayo Horacio Quiroga, y la poeta chilena Gabriela Mistral la visitó en su casa de Buenos Aires. Además de poesía, escribió teatro: su obra El amo del mundo se estrenó en 1927. Murió en Mar del Plata en 1938, a los 46 años.",
+        "Hoy mucha gente conoce su nombre por la canción «Alfonsina y el mar», con música de Ariel Ramírez y letra de Félix Luna. Pero sus libros siguen vivos en las escuelas y en las bibliotecas, y muchas lectoras la recuerdan como una mujer que escribió con valentía sobre su tiempo.",
+        "Dato curioso: Sala Capriasca, el pueblo suizo donde nació Storni, está en el cantón del Tesino, la parte de Suiza donde se habla italiano."
+      ],
+      "paragraphs_en": [
+        "Alfonsina Storni is one of the most important poets of Argentina, but she was not born there. She was born in 1892 in Switzerland, in a village where Italian is spoken, because her parents, who lived in the province of San Juan, had gone back to Europe for a while. When she was four, the family returned to Argentina, and in 1901 it moved to the city of Rosario.",
+        "Her youth was not easy. After her father died in 1906, Alfonsina worked in a hat factory. She also travelled with a theatre company and studied to become a rural teacher; she received her diploma in 1910. In those years she was already writing for magazines in Rosario, and that is how her path as an author began.",
+        "In 1912 she settled in Buenos Aires. She was a single mother, which was very hard at that time, and she had to support herself alone. She earned her living by giving classes, working in a shop and writing for newspapers and magazines. With so many jobs she did not have much time, but she kept writing poems.",
+        "Her first book, La inquietud del rosal, came out in 1916. Then she published El dulce daño (1918), Irremediablemente (1919) and Languidez (1920), which won two important prizes. In her poems she spoke about love, but also about women's freedom and how hard it was to be an independent woman. Some critics did not accept those themes, and other people defended them.",
+        "Storni was part of the literary world of her time. She was a friend of the Uruguayan writer Horacio Quiroga, and the Chilean poet Gabriela Mistral visited her at her home in Buenos Aires. Besides poetry she wrote theatre: her play El amo del mundo premiered in 1927. She died in Mar del Plata in 1938, aged 46.",
+        "Today many people know her name from the song “Alfonsina y el mar”, with music by Ariel Ramírez and words by Félix Luna. But her books are still alive in schools and libraries, and many women readers remember her as a woman who wrote bravely about her time.",
+        "Fun fact: Sala Capriasca, the Swiss village where Storni was born, is in the canton of Ticino, the part of Switzerland where Italian is spoken."
+      ],
+      "paragraphs_de": [
+        "Alfonsina Storni ist eine der wichtigsten Dichterinnen Argentiniens, aber sie wurde nicht dort geboren. Sie kam 1892 in der Schweiz zur Welt, in einem Dorf, in dem Italienisch gesprochen wird, weil ihre Eltern, die in der Provinz San Juan lebten, für eine Zeit nach Europa zurückgekehrt waren. Als sie vier Jahre alt war, kehrte die Familie nach Argentinien zurück und zog 1901 in die Stadt Rosario.",
+        "Ihre Jugend war nicht leicht. Nach dem Tod ihres Vaters 1906 arbeitete Alfonsina in einer Hutfabrik. Sie reiste auch mit einer Theatergruppe und studierte, um Landlehrerin zu werden; 1910 bekam sie ihr Diplom. In diesen Jahren schrieb sie schon für Zeitschriften in Rosario, und so begann ihr Weg als Autorin.",
+        "1912 ließ sie sich in Buenos Aires nieder. Sie war alleinerziehende Mutter, was damals sehr schwer war, und musste sich allein versorgen. Sie verdiente ihr Geld, indem sie Unterricht gab, in einem Geschäft arbeitete und für Zeitungen und Zeitschriften schrieb. Bei so vielen Jobs hatte sie wenig Zeit, aber sie schrieb weiter Gedichte.",
+        "Ihr erstes Buch, La inquietud del rosal, erschien 1916. Danach veröffentlichte sie El dulce daño (1918), Irremediablemente (1919) und Languidez (1920), das zwei wichtige Preise gewann. In ihren Gedichten sprach sie über die Liebe, aber auch über die Freiheit der Frauen und darüber, wie schwer es war, eine unabhängige Frau zu sein. Einige Kritiker akzeptierten diese Themen nicht, andere Menschen verteidigten sie.",
+        "Storni war Teil der literarischen Welt ihrer Zeit. Sie war mit dem uruguayischen Schriftsteller Horacio Quiroga befreundet, und die chilenische Dichterin Gabriela Mistral besuchte sie in ihrem Haus in Buenos Aires. Neben Lyrik schrieb sie Theater: Ihr Stück El amo del mundo wurde 1927 uraufgeführt. Sie starb 1938 in Mar del Plata im Alter von 46 Jahren.",
+        "Heute kennen viele Menschen ihren Namen durch das Lied „Alfonsina y el mar“, mit Musik von Ariel Ramírez und Text von Félix Luna. Aber ihre Bücher leben in Schulen und Bibliotheken weiter, und viele Leserinnen erinnern sich an sie als eine Frau, die mutig über ihre Zeit schrieb.",
+        "Kleine Kuriosität: Sala Capriasca, das Schweizer Dorf, in dem Storni geboren wurde, liegt im Kanton Tessin, dem Teil der Schweiz, in dem Italienisch gesprochen wird."
+      ],
+      "glossary": [
+        {
+          "w": "la poeta",
+          "en": "the (woman) poet",
+          "de": "die Dichterin"
+        },
+        {
+          "w": "mudarse",
+          "en": "to move (to another home)",
+          "de": "umziehen"
+        },
+        {
+          "w": "la fábrica de sombreros",
+          "en": "hat factory",
+          "de": "die Hutfabrik"
+        },
+        {
+          "w": "la maestra rural",
+          "en": "rural schoolteacher (woman)",
+          "de": "die Landlehrerin"
+        },
+        {
+          "w": "el título",
+          "en": "diploma, degree",
+          "de": "der Abschluss"
+        },
+        {
+          "w": "la madre soltera",
+          "en": "single mother",
+          "de": "die alleinerziehende Mutter"
+        },
+        {
+          "w": "ganarse la vida",
+          "en": "to earn one's living",
+          "de": "seinen Lebensunterhalt verdienen"
+        },
+        {
+          "w": "mantenerse",
+          "en": "to support oneself",
+          "de": "sich selbst versorgen"
+        },
+        {
+          "w": "el crítico",
+          "en": "critic",
+          "de": "der Kritiker"
+        },
+        {
+          "w": "estrenarse",
+          "en": "to premiere (a play, a film)",
+          "de": "uraufgeführt werden"
+        },
+        {
+          "w": "la valentía",
+          "en": "courage, bravery",
+          "de": "der Mut"
+        },
+        {
+          "w": "la letra",
+          "en": "lyrics, words of a song",
+          "de": "der Liedtext"
+        }
+      ],
+      "grammar": "Gerundio of manner (B1): the gerundio (-ando, -iendo) can say how or by what means you do something. “Se ganaba la vida dando clases y escribiendo para periódicos” means she earned her living by giving classes and by writing. Use it with ganarse la vida, aprender, mejorar and similar verbs; it does not change with gender or number.",
+      "grammar_de": "Gerundio der Art und Weise (B1): Das Gerundio (-ando, -iendo) kann sagen, wie oder wodurch man etwas tut. „Se ganaba la vida dando clases y escribiendo para periódicos“ heißt: Sie verdiente ihren Lebensunterhalt, indem sie Unterricht gab und schrieb. Man benutzt es mit ganarse la vida, aprender, mejorar und ähnlichen Verben; es verändert sich nicht nach Geschlecht oder Zahl.",
+      "questions": [
+        "¿De qué manera se ganaba la vida Alfonsina en Buenos Aires?",
+        "¿De qué temas hablaba en sus poemas?",
+        "¿Y tú? ¿Conoces a una mujer escritora o artista de tu país? ¿Qué hizo?"
+      ],
+      "sources": [
+        {
+          "title": "Alfonsina Storni (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Alfonsina_Storni",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Alfonsina Storni: ¿sabías que no nació en Argentina? (Billiken)",
+          "url": "https://billiken.lat/mi-pais/alfonsina-storni-sabias-que-no-nacio-en-argentina/",
+          "license": "link only"
+        }
+      ]
     },
     {
-     "w": "bloom",
-     "en": "a time when many flowers open; to produce flowers",
-     "zh": "花开；开花期"
-    },
-    {
-     "w": "seed",
-     "en": "the small part of a plant that can grow into a new plant",
-     "zh": "种子"
-    },
-    {
-     "w": "wake up",
-     "en": "to stop sleeping; here, to start to grow again",
-     "zh": "苏醒；醒来"
-    },
-    {
-     "w": "light pollution",
-     "en": "too much artificial light at night, which hides the stars",
-     "zh": "光污染"
-    },
-    {
-     "w": "observatory",
-     "en": "a building with big telescopes for studying the stars",
-     "zh": "天文台"
+      "lang": "pt",
+      "level": "A1",
+      "kind": "story",
+      "section": "Diário",
+      "series": {
+        "name": "O diário da Ana",
+        "episode": 23
+      },
+      "title": "Um presente para quem?",
+      "dek": "Manhã de Natal: uma caixa azul na mesa, um cartão do Bolinha… e um gato que prefere a caixa ao presente.",
+      "tags": [
+        "sexta-feira",
+        "perguntas",
+        "Natal",
+        "ser / estar"
+      ],
+      "paragraphs": [
+        "Sexta-feira, 25 de dezembro de 2026. Feliz Natal, diário! Hoje é feriado, e a livraria está fechada.",
+        "São dez da manhã. Eu tomo café e penso na ceia de ontem: o peru da Dona Rosa, a minha rabanada, o pavê do Seu João. Que gostoso!",
+        "Na mesa, tem uma caixa azul com um cartão. Para quem é? “Para o Tito, com amor. Do Bolinha.” Um presente de cachorro para gato!",
+        "Eu abro a caixa. O que tem dentro? Uma bola pequena e vermelha. Mas o Tito não quer a bola. Por quê? Porque ele quer a caixa! Agora ele está dentro da caixa, muito feliz.",
+        "Às onze, a Dona Rosa e o Bolinha batem na porta. — Onde está o Tito? — Na caixa, claro! E o Bolinha brinca com a bola na sala.",
+        "Que Natal feliz! Boa noite, diário."
+      ],
+      "paragraphs_en": [
+        "Friday, 25 December 2026. Merry Christmas, diary! Today is a holiday, and the bookshop is closed.",
+        "It's ten in the morning. I have coffee and think about last night's Christmas dinner: Dona Rosa's turkey, my rabanada, Seu João's pavê. How tasty!",
+        "On the table there is a blue box with a card. Who is it for? “For Tito, with love. From Bolinha.” A present from a dog to a cat!",
+        "I open the box. What's inside? A small red ball. But Tito doesn't want the ball. Why? Because he wants the box! Now he is inside the box, very happy.",
+        "At eleven, Dona Rosa and Bolinha knock on the door. “Where is Tito?” “In the box, of course!” And Bolinha plays with the ball in the living room.",
+        "What a happy Christmas! Good night, diary."
+      ],
+      "paragraphs_zh": [
+        "2026年12月25日，星期五。圣诞快乐，日记！今天是节假日，书店关门了。",
+        "上午十点。我喝着咖啡，想着昨天的圣诞晚餐：罗莎太太的火鸡、我做的法式炸面包（rabanada）、若昂先生的帕韦甜点。真好吃！",
+        "桌子上有一个蓝色的盒子，还有一张卡片。是给谁的？“给蒂托，爱你的波林尼亚。”一份狗送给猫的礼物！",
+        "我打开盒子。里面有什么？一个红色的小球。可是蒂托不要球。为什么？因为他要盒子！现在他在盒子里，非常开心。",
+        "十一点，罗莎太太和波林尼亚来敲门。“蒂托在哪儿？”“在盒子里，当然啦！”波林尼亚在客厅里玩球。",
+        "多么快乐的圣诞节！晚安，日记。"
+      ],
+      "paragraphs_de": [
+        "Freitag, 25. Dezember 2026. Frohe Weihnachten, liebes Tagebuch! Heute ist Feiertag, und die Buchhandlung ist geschlossen.",
+        "Es ist zehn Uhr morgens. Ich trinke Kaffee und denke an das Weihnachtsessen von gestern: Dona Rosas Truthahn, meine Rabanada, Seu Joãos Pavê. Wie lecker!",
+        "Auf dem Tisch steht eine blaue Schachtel mit einer Karte. Für wen ist sie? „Für Tito, in Liebe. Von Bolinha.“ Ein Geschenk von Hund zu Katze!",
+        "Ich öffne die Schachtel. Was ist drin? Ein kleiner roter Ball. Aber Tito will den Ball nicht. Warum? Weil er die Schachtel will! Jetzt sitzt er in der Schachtel, sehr glücklich.",
+        "Um elf klopfen Dona Rosa und Bolinha an die Tür. „Wo ist Tito?“ – „In der Schachtel, natürlich!“ Und Bolinha spielt im Wohnzimmer mit dem Ball.",
+        "Was für ein schönes Weihnachten! Gute Nacht, Tagebuch."
+      ],
+      "glossary": [
+        {
+          "w": "fechado / fechada",
+          "en": "closed",
+          "zh": "关着的；关门的",
+          "de": "geschlossen",
+          "pt": "Não está aberto. No Natal, a livraria está fechada."
+        },
+        {
+          "w": "pensar em (eu penso na ceia)",
+          "en": "to think about",
+          "zh": "想（某事）",
+          "de": "denken an",
+          "pt": "Ter uma coisa na cabeça. Eu penso na ceia de ontem."
+        },
+        {
+          "w": "o amor",
+          "en": "love",
+          "zh": "爱",
+          "de": "die Liebe",
+          "pt": "Um sentimento muito bonito. No fim de um cartão: “com amor”."
+        },
+        {
+          "w": "abrir (eu abro)",
+          "en": "to open",
+          "zh": "打开",
+          "de": "öffnen, aufmachen",
+          "pt": "O contrário de fechar. Eu abro a caixa e vejo o presente."
+        },
+        {
+          "w": "brincar (com)",
+          "en": "to play (with)",
+          "zh": "玩（某物）",
+          "de": "spielen (mit)",
+          "pt": "Fazer uma coisa divertida, como as crianças e os animais. O cachorro brinca com a bola."
+        },
+        {
+          "w": "estar (está fechada, está dentro)",
+          "en": "to be (how or where something is right now)",
+          "zh": "是，在（表示现在的状态或位置）",
+          "de": "sein (wie oder wo etwas gerade ist)",
+          "pt": "Para dizer como uma coisa está agora ou onde ela está: a livraria está fechada; o Tito está na caixa."
+        }
+      ],
+      "grammar": "Two small questions from Ana's morning: Para quem é? (Who is it for?) — the answer keeps para: Para o Tito. Por quê? (Why?) takes an accent when it ends the question, and the answer starts with porque (because): Porque ele quer a caixa. Prévia: next you will learn ser vs estar — notice “a livraria está fechada” and “ele está dentro da caixa” (how or where something is now), but “hoje é feriado” (what today is).",
+      "grammar_zh": "安娜早上的两个小问题：Para quem é?（是给谁的？）—— 回答时保留 para：Para o Tito（给蒂托）。Por quê?（为什么？）放在句末时要加重音符号，回答用 porque（因为）开头：Porque ele quer a caixa（因为他要盒子）。预告：接下来你会学 ser 和 estar —— 注意 “a livraria está fechada”“ele está dentro da caixa”（现在怎么样、在哪儿），但是 “hoje é feriado”（今天是什么日子）。",
+      "grammar_de": "Zwei kleine Fragen aus Anas Morgen: Para quem é? (Für wen ist es?) – die Antwort behält para: Para o Tito (Für Tito). Por quê? (Warum?) bekommt am Ende der Frage einen Akzent, und die Antwort beginnt mit porque (weil): Porque ele quer a caixa (Weil er die Schachtel will). Vorschau: Als Nächstes lernst du ser und estar – achte auf „a livraria está fechada“ und „ele está dentro da caixa“ (wie oder wo etwas gerade ist), aber „hoje é feriado“ (was heute ist).",
+      "grammar_pt": "Duas perguntas pequenas da manhã da Ana: Para quem é? — a resposta repete para: Para o Tito. Por quê? tem acento no fim da pergunta, e a resposta começa com porque: Porque ele quer a caixa. Prévia: depois você vai aprender ser e estar — veja “a livraria está fechada” e “ele está dentro da caixa” (como ou onde está agora), mas “hoje é feriado” (o que hoje é).",
+      "questions": [
+        "Para quem é a caixa azul?",
+        "O que tem dentro da caixa? E o Tito, o que ele quer?",
+        "E você? O que você come no Natal? Onde você está hoje?"
+      ],
+      "sources": []
     }
-   ],
-   "grammar": "We use the first conditional for real possibilities in the future: if + present simple, will + verb. “If enough rain falls in winter, … the seeds … wake up” talks about something that can really happen. “If you stand near the coast at the right time, you will see a thick fog” is another example. After if, we do not use will.",
-   "grammar_zh": "第一条件句用来谈将来真实可能发生的事：if + 一般现在时，主句用 will + 动词原形。例如 “If you stand near the coast at the right time, you will see a thick fog”（如果你在合适的时间站在海岸附近，就会看到浓雾），说的是真的可能发生的事。注意 if 从句里不用 will，而用一般现在时，这点和中文不同，中文没有这样的时态变化。",
-   "questions": [
-    "Why does so little rain fall in the Atacama Desert?",
-    "What happens to the seeds if enough rain falls and the nights are cold?",
-    "What do you think? Would you like to visit a desert like this, and what would you bring?"
-   ],
-   "sources": [
-    {
-     "title": "Atacama Desert guide, Discover Wildlife",
-     "url": "https://www.discoverwildlife.com/environment/atacama-desert-chile-guide",
-     "license": "link only"
-    }
-   ]
-  },
-  {
-   "lang": "de",
-   "level": "B2",
-   "kind": "dialogue",
-   "section": "Alltagsdeutsch",
-   "title": "Einmal um den Block – der Verdauungsspaziergang",
-   "dek": "Erster Weihnachtsfeiertag, alle sind satt. Lena und ihr Bruder Can drehen eine Runde ums Haus der Eltern – und reden über Pullover, Reste und den Nachtisch, der noch wartet.",
-   "tags": [
-    "Weihnachten",
-    "Familie",
-    "Spaziergang",
-    "Rückfragen mit ne/oder/gell"
-   ],
-   "paragraphs": [
-    "Lena: Boah, ich kann mich kaum bewegen. Gut, dass Mama uns rausgeschickt hat, ne?",
-    "Can: Rausgeschickt ist gut. Die wollte nur in Ruhe die Küche aufräumen, ohne dass wir im Weg stehen.",
-    "Lena: Auch egal. Einmal um den Block, und dann passt wieder was rein.",
-    "Can: Du denkst schon wieder an den Nachtisch, oder?",
-    "Lena: Logisch. Tante Nesrin hat doch ihre Baklava mitgebracht. Die lass ich mir nicht entgehen.",
-    "Can: Sag mal, wie findest du eigentlich meinen neuen Pulli? Ehrlich jetzt.",
-    "Lena: Na ja … das Rentier schielt ein bisschen. Aber er ist warm, gell?",
-    "Can: Warm schon. Nur die Ärmel hören irgendwo am Ellbogen auf. Ich glaub, Papa hat Größe S erwischt.",
-    "Lena: Dann tausch ihn halt um. Der Kassenzettel liegt bestimmt noch in der Tüte.",
-    "Can: Am Siebenundzwanzigsten, zusammen mit halb Deutschland? Nee, danke. Da steh ich mir die Beine in den Bauch.",
-    "Lena: Oder du schenkst ihn mir. Ich steh auf schielende Rentiere.",
-    "Can: Abgemacht. Und wir hatten doch gesagt: dieses Jahr keine Geschenke, oder?",
-    "Lena: Hat sich halt keiner dran gehalten. Wie jedes Jahr.",
-    "Can: Stimmt. Und Mama hat wieder für zwanzig Leute gekocht, obwohl wir acht sind.",
-    "Lena: Heißt: Resteessen bis Silvester. Ich beschwer mich nicht.",
-    "Can: Komm, noch 'ne Runde. Sonst schaff ich die Baklava nicht."
-   ],
-   "glossary": [
-    {
-     "w": "der Verdauungsspaziergang",
-     "de": "kurzer Spaziergang nach einem großen Essen, damit der Bauch sich besser fühlt",
-     "zh": "饭后散步（帮助消化）"
-    },
-    {
-     "w": "boah",
-     "de": "umgangssprachlicher Ausruf, wenn etwas viel, stark oder anstrengend ist",
-     "zh": "哇／天哪"
-    },
-    {
-     "w": "Rausgeschickt ist gut.",
-     "de": "ironisch: Das Wort passt nicht ganz, die Wahrheit ist etwas anders.",
-     "zh": "说是“赶出来”还真客气"
-    },
-    {
-     "w": "sich etwas nicht entgehen lassen",
-     "de": "eine gute Gelegenheit auf keinen Fall verpassen",
-     "zh": "绝不错过"
-    },
-    {
-     "w": "der Pulli",
-     "de": "umgangssprachlich für „der Pullover“",
-     "zh": "毛衣"
-    },
-    {
-     "w": "etwas erwischen",
-     "de": "umgangssprachlich: (zufällig) bekommen oder nehmen, oft das Falsche",
-     "zh": "（碰巧）拿到、弄成"
-    },
-    {
-     "w": "umtauschen",
-     "de": "etwas Gekauftes zurück ins Geschäft bringen und etwas anderes dafür bekommen",
-     "zh": "（退）换货"
-    },
-    {
-     "w": "sich die Beine in den Bauch stehen",
-     "de": "Redewendung: sehr lange warten müssen, meist im Stehen",
-     "zh": "站着干等很久"
-    },
-    {
-     "w": "auf etwas stehen",
-     "de": "umgangssprachlich für „etwas toll finden, mögen“",
-     "zh": "喜欢、迷"
-    },
-    {
-     "w": "Abgemacht.",
-     "de": "Einverstanden, so machen wir es.",
-     "zh": "一言为定"
-    },
-    {
-     "w": "das Resteessen",
-     "de": "Mahlzeit aus dem Essen, das vom Vortag übrig geblieben ist",
-     "zh": "吃剩菜"
-    }
-   ],
-   "grammar": "Spoken German loves little tags at the end of a sentence that turn a statement into a request for agreement, like English \"right?\" or \"isn't it?\": \"Gut, dass Mama uns rausgeschickt hat, ne?\", \"Du denkst an den Nachtisch, oder?\", \"Er ist warm, gell?\". \"Ne\" (from nicht) is common in the north, \"gell\" mostly in the south and southwest, and \"oder\" works everywhere. Unlike English, the tag never changes with the verb or subject.",
-   "grammar_zh": "德语口语很喜欢在句尾加一个小词，把陈述句变成征求对方同意的语气，类似英语的 \"right?\"：„Gut, dass Mama uns rausgeschickt hat, ne?“、„Du denkst an den Nachtisch, oder?“、„Er ist warm, gell?“。„ne“（来自 nicht）多见于北部，„gell“主要用于南部和西南部，„oder“则到处都通用。和英语的反意疑问句不同，这个小词不随动词或主语变化。",
-   "questions": [
-    "Was macht man bei dir in der Familie nach einem großen Festessen – spazieren gehen, spielen, schlafen?",
-    "Hast du schon mal ein Geschenk bekommen, das gar nicht gepasst hat? Was hast du damit gemacht?",
-    "Welche Rückfrage am Satzende benutzt du selbst am liebsten: ne, oder oder gell?"
-   ],
-   "sources": []
-  },
-  {
-   "lang": "es",
-   "level": "A2",
-   "kind": "dialogue",
-   "section": "Conversación",
-   "title": "En un café de Bogotá: ¿me regala un tinto?",
-   "dek": "Camila pide un café y algo de comer en un café de Bogotá, Colombia, y hace algunas preguntas.",
-   "tags": [
-    "Bogotá",
-    "en el café",
-    "algo / nada / nadie"
-   ],
-   "paragraphs": [
-    "Camila: Buenos días. ¿Me regala un tinto, por favor?",
-    "Andrés: Claro que sí. ¿Quiere algo para comer?",
-    "Camila: ¿Tienen algo sin carne? Soy vegetariana.",
-    "Andrés: Sí. La arepa con queso y el pan de bono no llevan carne.",
-    "Camila: Perfecto. Una arepa con queso, por favor.",
-    "Andrés: Muy bien. ¿Algo más? ¿Un jugo, tal vez?",
-    "Camila: No, nada más, gracias. ¿Dónde me puedo sentar?",
-    "Andrés: Hay mesas libres en el patio. Ahora no hay nadie allí.",
-    "Camila: Qué bien. ¿Hay wifi?",
-    "Andrés: Sí, la clave está en el menú.",
-    "Camila: Una última pregunta: ¿cuánto es todo?",
-    "Andrés: Son siete mil quinientos pesos. Puede pagar ahora o después.",
-    "Camila: Pago después. ¡Muchas gracias!",
-    "Andrés: Con gusto. Ya le llevo todo a la mesa.",
-    "Dato curioso: en Colombia, un tinto es un café negro, no un vino. Y «¿Me regala…?» es una forma amable de pedir algo: no es un regalo, ¡se paga!"
-   ],
-   "paragraphs_en": [
-    "Camila: Good morning. Could I have a black coffee, please?",
-    "Andrés: Of course. Would you like something to eat?",
-    "Camila: Do you have anything without meat? I'm vegetarian.",
-    "Andrés: Yes. The arepa with cheese and the pan de bono have no meat.",
-    "Camila: Perfect. One arepa with cheese, please.",
-    "Andrés: Very well. Anything else? A juice, maybe?",
-    "Camila: No, nothing else, thanks. Where can I sit?",
-    "Andrés: There are free tables in the patio. There is nobody there right now.",
-    "Camila: Great. Is there wifi?",
-    "Andrés: Yes, the password is on the menu.",
-    "Camila: One last question: how much is everything?",
-    "Andrés: It's seven thousand five hundred pesos. You can pay now or later.",
-    "Camila: I'll pay later. Thank you very much!",
-    "Andrés: My pleasure. I'll bring everything to your table right away.",
-    "Fun fact: in Colombia, a tinto is a black coffee, not a wine. And “¿Me regala…?” is a friendly way to ask for something: it is not a gift, you pay for it!"
-   ],
-   "paragraphs_de": [
-    "Camila: Guten Morgen. Kann ich bitte einen schwarzen Kaffee haben?",
-    "Andrés: Natürlich. Möchten Sie etwas essen?",
-    "Camila: Haben Sie etwas ohne Fleisch? Ich bin Vegetarierin.",
-    "Andrés: Ja. Die Arepa mit Käse und das Pan de bono haben kein Fleisch.",
-    "Camila: Perfekt. Eine Arepa mit Käse, bitte.",
-    "Andrés: Sehr gut. Noch etwas? Vielleicht einen Saft?",
-    "Camila: Nein, sonst nichts, danke. Wo kann ich mich hinsetzen?",
-    "Andrés: Im Innenhof sind Tische frei. Dort ist jetzt niemand.",
-    "Camila: Schön. Gibt es WLAN?",
-    "Andrés: Ja, das Passwort steht auf der Speisekarte.",
-    "Camila: Eine letzte Frage: Wie viel kostet alles?",
-    "Andrés: Das macht siebentausendfünfhundert Pesos. Sie können jetzt oder später bezahlen.",
-    "Camila: Ich zahle später. Vielen Dank!",
-    "Andrés: Gern geschehen. Ich bringe alles gleich an Ihren Tisch.",
-    "Kleine Kuriosität: In Kolumbien ist ein „tinto“ ein schwarzer Kaffee, kein Wein. Und „¿Me regala…?“ ist eine freundliche Art, um etwas zu bitten: Es ist kein Geschenk, man bezahlt dafür!"
-   ],
-   "glossary": [
-    {
-     "w": "el tinto",
-     "en": "black coffee (Colombia); in Spain, red wine",
-     "de": "der schwarze Kaffee (Kolumbien)"
-    },
-    {
-     "w": "¿Me regala…?",
-     "en": "polite request: could I have…? (Colombia)",
-     "de": "höfliche Bitte: Könnte ich … haben?"
-    },
-    {
-     "w": "algo",
-     "en": "something, anything",
-     "de": "etwas"
-    },
-    {
-     "w": "nada",
-     "en": "nothing, not anything",
-     "de": "nichts"
-    },
-    {
-     "w": "nadie",
-     "en": "nobody, no one",
-     "de": "niemand"
-    },
-    {
-     "w": "llevar",
-     "en": "to contain; to bring, carry",
-     "de": "enthalten; bringen, tragen"
-    },
-    {
-     "w": "la clave",
-     "en": "password, code",
-     "de": "das Passwort"
-    },
-    {
-     "w": "la mesa",
-     "en": "table",
-     "de": "der Tisch"
-    },
-    {
-     "w": "Con gusto",
-     "en": "my pleasure, you're welcome",
-     "de": "gern geschehen"
-    }
-   ],
-   "grammar": "Algo, nada, alguien and nadie: algo = something, nada = nothing, alguien = someone, nadie = no one. In Spanish a negative sentence can have two negatives: “No hay nadie allí” (there is nobody there) and “No quiero nada” (I don't want anything). When nada or nadie come first, you do not need no: “Nada más, gracias.”",
-   "grammar_de": "Algo, nada, alguien und nadie: algo = etwas, nada = nichts, alguien = jemand, nadie = niemand. Im Spanischen kann ein verneinter Satz zwei Verneinungen haben: „No hay nadie allí“ (Dort ist niemand) und „No quiero nada“ (Ich will nichts). Steht nada oder nadie am Anfang, braucht man kein no: „Nada más, gracias.“",
-   "questions": [
-    "¿Qué pide Camila para comer?",
-    "¿Dónde hay mesas libres?",
-    "¿Y tú? ¿Qué pides normalmente en un café? ¿Tomas café, té o jugo?"
-   ],
-   "sources": []
-  },
-  {
-   "lang": "es",
-   "level": "B1",
-   "kind": "feature",
-   "section": "Mujeres y feminismo",
-   "title": "Alfonsina Storni: la poeta que nació en Suiza y escribió sobre Buenos Aires",
-   "dek": "Una mujer que trabajó desde niña, fue madre soltera y se hizo un lugar en la literatura argentina.",
-   "tags": [
-    "Argentina",
-    "mujeres escritoras",
-    "gerundio de modo"
-   ],
-   "paragraphs": [
-    "Alfonsina Storni es una de las poetas más importantes de Argentina, pero no nació allí. Nació en 1892 en Suiza, en un pueblo donde se habla italiano, porque sus padres, que vivían en la provincia de San Juan, habían vuelto a Europa por un tiempo. Cuando tenía cuatro años, la familia regresó a Argentina, y en 1901 se mudó a la ciudad de Rosario.",
-    "Su juventud no fue fácil. Después de la muerte de su padre, en 1906, Alfonsina trabajó en una fábrica de sombreros. También viajó con una compañía de teatro y estudió para ser maestra rural; recibió el título en 1910. En esos años ya escribía para revistas de Rosario, y así empezó su camino como autora.",
-    "En 1912 se instaló en Buenos Aires. Era madre soltera, algo muy difícil en esa época, y tenía que mantenerse sola. Se ganaba la vida dando clases, trabajando en una tienda y escribiendo para periódicos y revistas. Con tantos trabajos, no le quedaba mucho tiempo, pero siguió escribiendo poemas.",
-    "Su primer libro, La inquietud del rosal, salió en 1916. Después publicó El dulce daño (1918), Irremediablemente (1919) y Languidez (1920), que ganó dos premios importantes. En sus poemas hablaba del amor, pero también de la libertad de las mujeres y de lo difícil que era ser una mujer independiente. Algunos críticos no aceptaron esos temas, y otras personas los defendieron.",
-    "Storni formó parte del mundo literario de su época. Fue amiga del escritor uruguayo Horacio Quiroga, y la poeta chilena Gabriela Mistral la visitó en su casa de Buenos Aires. Además de poesía, escribió teatro: su obra El amo del mundo se estrenó en 1927. Murió en Mar del Plata en 1938, a los 46 años.",
-    "Hoy mucha gente conoce su nombre por la canción «Alfonsina y el mar», con música de Ariel Ramírez y letra de Félix Luna. Pero sus libros siguen vivos en las escuelas y en las bibliotecas, y muchas lectoras la recuerdan como una mujer que escribió con valentía sobre su tiempo.",
-    "Dato curioso: Sala Capriasca, el pueblo suizo donde nació Storni, está en el cantón del Tesino, la parte de Suiza donde se habla italiano."
-   ],
-   "paragraphs_en": [
-    "Alfonsina Storni is one of the most important poets of Argentina, but she was not born there. She was born in 1892 in Switzerland, in a village where Italian is spoken, because her parents, who lived in the province of San Juan, had gone back to Europe for a while. When she was four, the family returned to Argentina, and in 1901 it moved to the city of Rosario.",
-    "Her youth was not easy. After her father died in 1906, Alfonsina worked in a hat factory. She also travelled with a theatre company and studied to become a rural teacher; she received her diploma in 1910. In those years she was already writing for magazines in Rosario, and that is how her path as an author began.",
-    "In 1912 she settled in Buenos Aires. She was a single mother, which was very hard at that time, and she had to support herself alone. She earned her living by giving classes, working in a shop and writing for newspapers and magazines. With so many jobs she did not have much time, but she kept writing poems.",
-    "Her first book, La inquietud del rosal, came out in 1916. Then she published El dulce daño (1918), Irremediablemente (1919) and Languidez (1920), which won two important prizes. In her poems she spoke about love, but also about women's freedom and how hard it was to be an independent woman. Some critics did not accept those themes, and other people defended them.",
-    "Storni was part of the literary world of her time. She was a friend of the Uruguayan writer Horacio Quiroga, and the Chilean poet Gabriela Mistral visited her at her home in Buenos Aires. Besides poetry she wrote theatre: her play El amo del mundo premiered in 1927. She died in Mar del Plata in 1938, aged 46.",
-    "Today many people know her name from the song “Alfonsina y el mar”, with music by Ariel Ramírez and words by Félix Luna. But her books are still alive in schools and libraries, and many women readers remember her as a woman who wrote bravely about her time.",
-    "Fun fact: Sala Capriasca, the Swiss village where Storni was born, is in the canton of Ticino, the part of Switzerland where Italian is spoken."
-   ],
-   "paragraphs_de": [
-    "Alfonsina Storni ist eine der wichtigsten Dichterinnen Argentiniens, aber sie wurde nicht dort geboren. Sie kam 1892 in der Schweiz zur Welt, in einem Dorf, in dem Italienisch gesprochen wird, weil ihre Eltern, die in der Provinz San Juan lebten, für eine Zeit nach Europa zurückgekehrt waren. Als sie vier Jahre alt war, kehrte die Familie nach Argentinien zurück und zog 1901 in die Stadt Rosario.",
-    "Ihre Jugend war nicht leicht. Nach dem Tod ihres Vaters 1906 arbeitete Alfonsina in einer Hutfabrik. Sie reiste auch mit einer Theatergruppe und studierte, um Landlehrerin zu werden; 1910 bekam sie ihr Diplom. In diesen Jahren schrieb sie schon für Zeitschriften in Rosario, und so begann ihr Weg als Autorin.",
-    "1912 ließ sie sich in Buenos Aires nieder. Sie war alleinerziehende Mutter, was damals sehr schwer war, und musste sich allein versorgen. Sie verdiente ihr Geld, indem sie Unterricht gab, in einem Geschäft arbeitete und für Zeitungen und Zeitschriften schrieb. Bei so vielen Jobs hatte sie wenig Zeit, aber sie schrieb weiter Gedichte.",
-    "Ihr erstes Buch, La inquietud del rosal, erschien 1916. Danach veröffentlichte sie El dulce daño (1918), Irremediablemente (1919) und Languidez (1920), das zwei wichtige Preise gewann. In ihren Gedichten sprach sie über die Liebe, aber auch über die Freiheit der Frauen und darüber, wie schwer es war, eine unabhängige Frau zu sein. Einige Kritiker akzeptierten diese Themen nicht, andere Menschen verteidigten sie.",
-    "Storni war Teil der literarischen Welt ihrer Zeit. Sie war mit dem uruguayischen Schriftsteller Horacio Quiroga befreundet, und die chilenische Dichterin Gabriela Mistral besuchte sie in ihrem Haus in Buenos Aires. Neben Lyrik schrieb sie Theater: Ihr Stück El amo del mundo wurde 1927 uraufgeführt. Sie starb 1938 in Mar del Plata im Alter von 46 Jahren.",
-    "Heute kennen viele Menschen ihren Namen durch das Lied „Alfonsina y el mar“, mit Musik von Ariel Ramírez und Text von Félix Luna. Aber ihre Bücher leben in Schulen und Bibliotheken weiter, und viele Leserinnen erinnern sich an sie als eine Frau, die mutig über ihre Zeit schrieb.",
-    "Kleine Kuriosität: Sala Capriasca, das Schweizer Dorf, in dem Storni geboren wurde, liegt im Kanton Tessin, dem Teil der Schweiz, in dem Italienisch gesprochen wird."
-   ],
-   "glossary": [
-    {
-     "w": "la poeta",
-     "en": "the (woman) poet",
-     "de": "die Dichterin"
-    },
-    {
-     "w": "mudarse",
-     "en": "to move (to another home)",
-     "de": "umziehen"
-    },
-    {
-     "w": "la fábrica de sombreros",
-     "en": "hat factory",
-     "de": "die Hutfabrik"
-    },
-    {
-     "w": "la maestra rural",
-     "en": "rural schoolteacher (woman)",
-     "de": "die Landlehrerin"
-    },
-    {
-     "w": "el título",
-     "en": "diploma, degree",
-     "de": "der Abschluss"
-    },
-    {
-     "w": "la madre soltera",
-     "en": "single mother",
-     "de": "die alleinerziehende Mutter"
-    },
-    {
-     "w": "ganarse la vida",
-     "en": "to earn one's living",
-     "de": "seinen Lebensunterhalt verdienen"
-    },
-    {
-     "w": "mantenerse",
-     "en": "to support oneself",
-     "de": "sich selbst versorgen"
-    },
-    {
-     "w": "el crítico",
-     "en": "critic",
-     "de": "der Kritiker"
-    },
-    {
-     "w": "estrenarse",
-     "en": "to premiere (a play, a film)",
-     "de": "uraufgeführt werden"
-    },
-    {
-     "w": "la valentía",
-     "en": "courage, bravery",
-     "de": "der Mut"
-    },
-    {
-     "w": "la letra",
-     "en": "lyrics, words of a song",
-     "de": "der Liedtext"
-    }
-   ],
-   "grammar": "Gerundio of manner (B1): the gerundio (-ando, -iendo) can say how or by what means you do something. “Se ganaba la vida dando clases y escribiendo para periódicos” means she earned her living by giving classes and by writing. Use it with ganarse la vida, aprender, mejorar and similar verbs; it does not change with gender or number.",
-   "grammar_de": "Gerundio der Art und Weise (B1): Das Gerundio (-ando, -iendo) kann sagen, wie oder wodurch man etwas tut. „Se ganaba la vida dando clases y escribiendo para periódicos“ heißt: Sie verdiente ihren Lebensunterhalt, indem sie Unterricht gab und schrieb. Man benutzt es mit ganarse la vida, aprender, mejorar und ähnlichen Verben; es verändert sich nicht nach Geschlecht oder Zahl.",
-   "questions": [
-    "¿De qué manera se ganaba la vida Alfonsina en Buenos Aires?",
-    "¿De qué temas hablaba en sus poemas?",
-    "¿Y tú? ¿Conoces a una mujer escritora o artista de tu país? ¿Qué hizo?"
-   ],
-   "sources": [
-    {
-     "title": "Alfonsina Storni (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/Alfonsina_Storni",
-     "license": "CC BY-SA 4.0"
-    },
-    {
-     "title": "Alfonsina Storni: ¿sabías que no nació en Argentina? (Billiken)",
-     "url": "https://billiken.lat/mi-pais/alfonsina-storni-sabias-que-no-nacio-en-argentina/",
-     "license": "link only"
-    }
-   ]
-  }
- ]
+  ]
 }

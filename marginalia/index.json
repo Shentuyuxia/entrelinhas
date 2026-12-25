@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:43:48+00:00",
+ "updated": "2026-12-25T18:53:49+00:00",
  "days": [
   {
    "date": "2026-12-25",
@@ -34,6 +34,14 @@
      "title": "Alfonsina Storni: la poeta que nació en Suiza y escribió sobre Buenos Aires",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "Um presente para quem?",
+     "kind": "story",
+     "level": "A1",
      "hour": null
     }
    ]
