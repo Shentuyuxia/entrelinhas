@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:53:47+00:00",
+ "updated": "2026-12-26T20:31:09+00:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -8,6 +8,22 @@
      "i": 0,
      "lang": "fr",
      "title": "Carthage a soixante ans : le Sud se regarde à l'écran",
+     "kind": "feature",
+     "level": "B2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "pt",
+     "title": "As Rosas Não Falam: o samba triste de Cartola",
+     "kind": "feature",
+     "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "pt",
+     "title": "As Rosas Não Falam: a obra-prima de um estreante de 67 anos",
      "kind": "feature",
      "level": "B2",
      "hour": null

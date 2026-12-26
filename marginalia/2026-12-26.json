@@ -122,6 +122,227 @@
           "license": "link only"
         }
       ]
+    },
+    {
+      "lang": "pt",
+      "level": "A1",
+      "kind": "feature",
+      "section": "Histórias de canções",
+      "title": "As Rosas Não Falam: o samba triste de Cartola",
+      "dek": "Um samba de 1976. Um homem, um jardim e rosas que não falam.",
+      "tags": [
+        "As Rosas Não Falam",
+        "samba",
+        "Rio de Janeiro",
+        "ter + anos (idade)"
+      ],
+      "paragraphs": [
+        "“As Rosas Não Falam” é um samba. O cantor e compositor é Cartola. O nome verdadeiro dele é Angenor de Oliveira.",
+        "Cartola nasce no Rio de Janeiro, em 1908. Ele mora muitos anos no morro da Mangueira. Em 1928, ele ajuda a criar uma escola de samba: a Mangueira. As cores da escola são verde e rosa.",
+        "Cartola escreve sambas bonitos, mas ele não é famoso. O primeiro disco dele é só de 1974. Nesse ano, Cartola tem 65 anos!",
+        "O samba “As Rosas Não Falam” é de 1976. Está no segundo disco de Cartola. Ele tem 67 anos. Na capa do disco, ele está numa janela com a esposa, Dona Zica.",
+        "Sobre o que é a canção? É sobre um amor que acaba. O homem está triste. Ele tem perguntas, mas as rosas do jardim não falam.",
+        "A música é calma e simples: um violão e uma flauta. Por que as pessoas amam esse samba? Porque é curto, triste e muito bonito. Hoje, 50 anos depois, o Brasil ainda canta “As Rosas Não Falam”."
+      ],
+      "paragraphs_en": [
+        "“As Rosas Não Falam” (The Roses Don't Talk) is a samba. The singer and songwriter is Cartola. His real name is Angenor de Oliveira.",
+        "Cartola is born in Rio de Janeiro in 1908. He lives for many years on the Mangueira hill. In 1928 he helps create a samba school: Mangueira. The school's colours are green and pink.",
+        "Cartola writes beautiful sambas, but he is not famous. His first record only comes in 1974. That year Cartola is 65 years old!",
+        "The samba “As Rosas Não Falam” is from 1976. It is on Cartola's second record. He is 67. On the record cover he is at a window with his wife, Dona Zica.",
+        "What is the song about? It is about a love that ends. The man is sad. He has questions, but the roses in the garden don't talk.",
+        "The music is calm and simple: a guitar and a flute. Why do people love this samba? Because it is short, sad and very beautiful. Today, 50 years later, Brazil still sings “As Rosas Não Falam”."
+      ],
+      "paragraphs_zh": [
+        "《As Rosas Não Falam》（玫瑰不会说话）是一首桑巴。演唱者和作曲者是 Cartola。他的真名叫 Angenor de Oliveira。",
+        "Cartola 1908 年生于里约热内卢。他在曼盖拉山丘上住了很多年。1928 年，他参与创建了一所桑巴学校：曼盖拉。这所学校的颜色是绿色和粉色。",
+        "Cartola 写的桑巴很美，但他并不出名。他的第一张唱片直到 1974 年才出。那一年，Cartola 已经 65 岁了！",
+        "《As Rosas Não Falam》是 1976 年的歌，收在 Cartola 的第二张唱片里。那时他 67 岁。唱片封面上，他和妻子 Dona Zica 一起在一扇窗前。",
+        "这首歌讲什么？讲一段结束了的爱情。男人很难过。他有许多问题，可是花园里的玫瑰不会说话。",
+        "音乐安静而简单：一把吉他和一支长笛。人们为什么爱这首桑巴？因为它短、忧伤，又非常美。50 年后的今天，巴西人还在唱《As Rosas Não Falam》。"
+      ],
+      "glossary": [
+        {
+          "w": "a rosa",
+          "en": "rose; (colour) pink",
+          "zh": "玫瑰；粉色"
+        },
+        {
+          "w": "falar",
+          "en": "to speak, to talk",
+          "zh": "说话"
+        },
+        {
+          "w": "o jardim",
+          "en": "garden",
+          "zh": "花园"
+        },
+        {
+          "w": "triste",
+          "en": "sad",
+          "zh": "难过的，忧伤的"
+        },
+        {
+          "w": "o disco",
+          "en": "record, album",
+          "zh": "唱片"
+        },
+        {
+          "w": "a esposa",
+          "en": "wife",
+          "zh": "妻子"
+        },
+        {
+          "w": "a janela",
+          "en": "window",
+          "zh": "窗户"
+        },
+        {
+          "w": "a flauta",
+          "en": "flute",
+          "zh": "长笛"
+        }
+      ],
+      "grammar": "Age in Portuguese uses ter (to have), not ser (to be): “Cartola tem 65 anos” = Cartola is 65 (literally: has 65 years). Always add “anos”. The question is “Quantos anos você tem?” — How old are you?",
+      "grammar_zh": "葡萄牙语说年龄用 ter（有），不用 ser（是）：“Cartola tem 65 anos” = Cartola 65 岁（字面：有 65 年）。后面一定要加 “anos”。问年龄说 “Quantos anos você tem?”——你多大了？",
+      "questions": [
+        "Em que ano Cartola nasce?",
+        "Quantos anos Cartola tem em 1974?",
+        "Quem está na capa do disco com Cartola?"
+      ],
+      "sources": [
+        {
+          "title": "Cartola – biografia (eBiografia)",
+          "url": "https://www.ebiografia.com/cartola/",
+          "license": "link only"
+        },
+        {
+          "title": "Álbum de Cartola completa 50 anos e é relançado em vinil (Alma Preta)",
+          "url": "https://almapreta.com.br/sessao/cultura/album-de-cartola-completa-50-anos-e-e-relancado-em-vinil/",
+          "license": "link only"
+        }
+      ]
+    },
+    {
+      "lang": "pt",
+      "level": "B2",
+      "kind": "feature",
+      "section": "Histórias de canções",
+      "title": "As Rosas Não Falam: a obra-prima de um estreante de 67 anos",
+      "dek": "Cartola passou meio século compondo para os outros. Quando finalmente gravou a própria voz, deixou ao Brasil um dos sambas mais delicados que existem.",
+      "tags": [
+        "As Rosas Não Falam",
+        "Cartola",
+        "samba / Mangueira",
+        "colocação pronominal (ênclise)"
+      ],
+      "paragraphs": [
+        "Há canções que parecem ter existido sempre, como se ninguém as tivesse escrito — bastaria abrir a janela para ouvi-las. “As Rosas Não Falam” é uma delas. Trata-se de um samba curto, quase sussurrado, e no entanto quem o escuta pela primeira vez tem a estranha sensação de reconhecê-lo. Talvez porque o Brasil o venha cantando, de roda em roda, há meio século.",
+        "Seu autor, Angenor de Oliveira, nasceu em 1908 no Catete, no Rio de Janeiro. Ainda rapaz, trabalhando como pedreiro, usava um chapéu-coco para proteger a cabeça do cimento — daí o apelido que o acompanharia pela vida inteira: Cartola. No morro da Mangueira, ao lado de Carlos Cachaça e dos amigos do Bloco dos Arengueiros, ajudou a fundar em 1928 a Estação Primeira de Mangueira, e consta que foi dele a ideia do verde e rosa.",
+        "Durante décadas, porém, Cartola foi mais conhecido entre os sambistas do que pelo grande público. Seus sambas eram gravados por outras vozes, e houve longos períodos de esquecimento. Foi Dona Zica, sua companheira — com quem se casou oficialmente em 1964 —, quem ajudou a reaproximá-lo da Mangueira. Na casa do casal, e depois no lendário restaurante Zicartola, no Centro do Rio, a comida de Zica reunia gente como Nelson Cavaquinho, Zé Kéti e um jovem Paulinho da Viola.",
+        "O primeiro disco solo só veio em 1974, quando Cartola já tinha 65 anos. Dois anos depois, pelo mesmo selo Marcus Pereira e com produção de Juarez Barroso, saiu o segundo LP, também chamado simplesmente “Cartola”. Na capa, ele e Dona Zica aparecem emoldurados por uma janela. No lado B, entre outras pérolas, estava “As Rosas Não Falam”, composta por um homem de 67 anos que escrevia com a frescura de quem acaba de se apaixonar — ou de sofrer.",
+        "O tema é antigo como o próprio samba-canção: um amor que se desfaz e alguém que, sozinho no jardim, busca respostas que as flores não podem dar. O que impressiona é a contenção. Não há gritos nem exageros; a dor é dita em voz baixa, com imagens simples e uma melodia que sobe e desce como quem respira fundo.",
+        "Ao ouvir, preste atenção no acompanhamento: o violão de sete cordas desenha os baixos, enquanto a flauta de Altamiro Carrilho comenta a voz, como um amigo discreto. E repare na própria voz de Cartola, já gasta, sem nenhuma pretensão de virtuose — é justamente essa fragilidade que dá verdade ao samba.",
+        "Em 2026, quando o disco completou cinquenta anos, a Universal Music relançou-o em vinil. Cartola morreu em 1980, poucos anos depois de ser descoberto pelo país. Teve pouco tempo de glória, mas o suficiente para provar que, às vezes, as rosas não falam — e os sambistas falam por elas."
+      ],
+      "paragraphs_en": [
+        "There are songs that seem to have always existed, as if nobody had written them — you would only need to open the window to hear them. “As Rosas Não Falam” is one of them. It is a short samba, almost whispered, and yet whoever hears it for the first time has the strange feeling of recognising it. Perhaps because Brazil has been singing it, from circle to circle, for half a century.",
+        "Its author, Angenor de Oliveira, was born in 1908 in Catete, in Rio de Janeiro. As a young man working as a bricklayer, he wore a bowler hat to protect his head from the cement — hence the nickname that would follow him all his life: Cartola (top hat). On the Mangueira hill, with Carlos Cachaça and the friends of the Bloco dos Arengueiros, he helped found the Estação Primeira de Mangueira in 1928, and it is said that the green-and-pink colours were his idea.",
+        "For decades, however, Cartola was better known among sambistas than by the wider public. His sambas were recorded by other voices, and there were long periods of oblivion. It was Dona Zica, his partner — whom he officially married in 1964 — who helped bring him back to Mangueira. In the couple's home, and later in the legendary Zicartola restaurant in central Rio, Zica's cooking brought together people like Nelson Cavaquinho, Zé Kéti and a young Paulinho da Viola.",
+        "His first solo record only came in 1974, when Cartola was already 65. Two years later, on the same Marcus Pereira label and produced by Juarez Barroso, came the second LP, also simply called “Cartola”. On the cover, he and Dona Zica appear framed by a window. On side B, among other gems, was “As Rosas Não Falam”, composed by a 67-year-old man who wrote with the freshness of someone who has just fallen in love — or just been hurt.",
+        "The theme is as old as the samba-canção itself: a love that falls apart and someone who, alone in the garden, looks for answers the flowers cannot give. What is striking is the restraint. There is no shouting and no exaggeration; the pain is spoken softly, with simple images and a melody that rises and falls like someone taking a deep breath.",
+        "When you listen, pay attention to the accompaniment: the seven-string guitar draws the bass lines, while Altamiro Carrilho's flute comments on the voice like a discreet friend. And notice Cartola's own voice, already worn, without any claim to virtuosity — it is precisely this fragility that makes the samba ring true.",
+        "In 2026, when the album turned fifty, Universal Music reissued it on vinyl. Cartola died in 1980, only a few years after the country discovered him. He had little time in the spotlight, but enough to prove that sometimes the roses don't talk — and the sambistas speak for them."
+      ],
+      "paragraphs_zh": [
+        "有些歌仿佛一直都在，好像没有人写过它们——只要打开窗户就能听见。《As Rosas Não Falam》（玫瑰不会说话）就是这样一首歌。这是一首短小、近乎低语的桑巴，可第一次听到的人却会有一种奇怪的熟悉感。也许是因为半个世纪以来，巴西人在一个又一个圈子里一直唱着它。",
+        "它的作者 Angenor de Oliveira 1908 年生于里约热内卢的卡特蒂区。年轻时他做泥瓦匠，戴一顶圆顶礼帽挡水泥——由此得了一个伴随他一生的外号：Cartola（高礼帽）。在曼盖拉山丘上，他和 Carlos Cachaça 以及 Arengueiros 狂欢团的朋友们在 1928 年一起创立了曼盖拉桑巴学校（Estação Primeira de Mangueira），据说绿粉两色就是他的主意。",
+        "然而几十年里，Cartola 在桑巴圈内比在大众中更有名。他的桑巴由别人演唱录制，他也有过长期被遗忘的时光。是他的伴侣 Dona Zica——两人在 1964 年正式结婚——帮他重新回到曼盖拉。在夫妇俩的家里，后来又在里约市中心传奇的 Zicartola 餐馆里，Zica 的饭菜聚起了 Nelson Cavaquinho、Zé Kéti 和年轻的 Paulinho da Viola 等人。",
+        "他的第一张个人唱片直到 1974 年才问世，那时 Cartola 已经 65 岁。两年后，同样在 Marcus Pereira 唱片公司、由 Juarez Barroso 制作，第二张 LP 发行了，名字也只叫《Cartola》。封面上，他和 Dona Zica 被一扇窗框住。B 面的众多珍品中，就有《As Rosas Não Falam》——一位 67 岁的老人写下的歌，却带着刚刚坠入爱河、或刚刚受伤的人那种新鲜感。",
+        "主题和桑巴抒情曲本身一样古老：一段破碎的爱情，一个人独自在花园里，寻找花朵无法给出的答案。令人动容的是它的克制。没有呼喊，没有夸张；痛苦被轻声说出，用的是简单的意象，旋律起伏如同一次深呼吸。",
+        "听的时候，留意伴奏：七弦吉他勾勒出低音，Altamiro Carrilho 的长笛像一位低调的朋友，在一旁回应歌声。再听听 Cartola 自己的嗓音，已经沧桑，毫无炫技之意——正是这份脆弱让这首桑巴显得真切。",
+        "2026 年，这张唱片满五十周年，环球音乐将它重新发行为黑胶。Cartola 于 1980 年去世，距离被全国发现不过几年。他享受荣光的时间很短，但足以证明：有时候玫瑰不会说话——而桑巴人替它们说。"
+      ],
+      "glossary": [
+        {
+          "w": "tratar-se de",
+          "en": "to be about, to be a matter of (impersonal: trata-se de…)",
+          "zh": "是……；涉及（无人称用法）"
+        },
+        {
+          "w": "sussurrado",
+          "en": "whispered",
+          "zh": "低声细语的"
+        },
+        {
+          "w": "o chapéu-coco",
+          "en": "bowler hat",
+          "zh": "圆顶礼帽"
+        },
+        {
+          "w": "daí",
+          "en": "hence, that's why",
+          "zh": "由此，因此"
+        },
+        {
+          "w": "consta que",
+          "en": "it is said / recorded that",
+          "zh": "据说，据记载"
+        },
+        {
+          "w": "reaproximar",
+          "en": "to bring closer again, reconnect",
+          "zh": "使重新接近"
+        },
+        {
+          "w": "o selo",
+          "en": "record label",
+          "zh": "唱片公司，厂牌"
+        },
+        {
+          "w": "emoldurado",
+          "en": "framed",
+          "zh": "被框住的"
+        },
+        {
+          "w": "desfazer-se",
+          "en": "to fall apart, come undone",
+          "zh": "破碎，瓦解"
+        },
+        {
+          "w": "a contenção",
+          "en": "restraint",
+          "zh": "克制"
+        },
+        {
+          "w": "o virtuose",
+          "en": "virtuoso",
+          "zh": "技艺超群的人"
+        },
+        {
+          "w": "relançar",
+          "en": "to reissue, relaunch",
+          "zh": "再版，重新发行"
+        }
+      ],
+      "grammar": "In written Portuguese a sentence should not begin with an unstressed pronoun: speech says “Me chamo…”, writing says “Chamo-me…”; hence “Trata-se de um samba” and “a Universal relançou-o”. With a negative or a relative word the pronoun moves before the verb (próclise): “como se ninguém as tivesse escrito”, “com quem se casou”. Spoken Brazilian Portuguese almost always uses próclise, so ênclise is the mark of careful writing.",
+      "grammar_zh": "书面葡语里，句子不应以非重读代词开头：口语说 “Me chamo…”，书面写 “Chamo-me…”；所以文中写 “Trata-se de um samba”“a Universal relançou-o”。遇到否定词或关系词时，代词要移到动词前（前置）：“como se ninguém as tivesse escrito”“com quem se casou”。巴西口语几乎总用前置，所以后置（ênclise）是认真书面语的标志。",
+      "questions": [
+        "Por que Angenor de Oliveira ganhou o apelido de Cartola?",
+        "Qual foi o papel de Dona Zica na vida e na carreira de Cartola?",
+        "Segundo o texto, o que torna “As Rosas Não Falam” tão comovente?"
+      ],
+      "sources": [
+        {
+          "title": "Cartola – biografia (eBiografia)",
+          "url": "https://www.ebiografia.com/cartola/",
+          "license": "link only"
+        },
+        {
+          "title": "Álbum de Cartola completa 50 anos e é relançado em vinil (Alma Preta)",
+          "url": "https://almapreta.com.br/sessao/cultura/album-de-cartola-completa-50-anos-e-e-relancado-em-vinil/",
+          "license": "link only"
+        }
+      ]
     }
   ]
 }
