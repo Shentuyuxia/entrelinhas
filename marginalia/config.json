@@ -4,21 +4,19 @@
   "en": "C2",
   "pt": "A1",
   "fr": {
-   "Mon": [
-    "A1"
-   ],
-   "Tue": [
-    "A2"
-   ],
-   "Wed": [
-    "B1"
-   ],
-   "Thu": [
-    "B2"
-   ],
-   "Fri": [
-    "C1"
-   ]
+   "daily": {
+    "Mon": "A1",
+    "Tue": "A1",
+    "Wed": "A2",
+    "Thu": "A1",
+    "Fri": "A1",
+    "Sat": "A2",
+    "Sun": "A2"
+   },
+   "extra": {
+    "Wed": "B1 or B2",
+    "Sat": "B1 or B2"
+   }
   },
   "es": {
    "Mon": [
@@ -215,7 +213,7 @@
  "schedule": {
   "en": "Advanced: one C2 long read on Mon, Thu, Sun (themes rotate). Beginner A2–B1 track for a friend: Mon–Fri one item (Chinese help only). In the app all English articles are together; a reading filter (全部 / 初级 A1–B1 / 高阶 B2–C2) narrows the list.",
   "de": "Tue: one C1 feature (themes rotate) · Fri: one B2 item (Alltagsdeutsch or Deutschland kurios, alternating).",
-  "fr": "Wed and Sat: one article; level cycles A2 → B1 → B2 → C1, themes rotate.",
+  "fr": "A1–A2 learning track every day (fr_focus: weekly grammar syllabus, Le journal de Marta on Mon/Fri). Wed and Sat: one extra B1 or B2 article (alternating B1 → B2), left-liberal society & arts themes. No more C1.",
   "pt": "ONE A1 item a day for the owner (Portuguese is the main language of the app). Mon Diário da Ana · Tue Diálogo · Wed Cultura (customs, festivals, food) · Thu Textinho · Fri Diário da Ana · Sat Música (A1 song story, Saturday task) · Sun Lugares e gente (landscapes, regions and the people who live there). B1/B2 extras for the heritage-speaker friend: Wed crônica, Sat B1/B2 song story.",
   "picks": "PAUSED since 2026-11-03 together with English and German.",
   "weekend": "Saturday and Sunday: no new English, German or French texts (no weekly review).",
@@ -408,5 +406,49 @@
    "Thu": "rotate: art (a painting, an artist, a museum), music (a genre, an instrument, a musician), ideas (a simple philosophical question or thinker, explained gently)",
    "Fri": "rotate: landscapes & geography (a mountain, a desert, a river, an island), the outdoors (hiking, swimming in lakes, birdwatching), or a 'magazine story' — an original, New Yorker-style portrait of a person, place or object, written from open sources"
   }
+ },
+ "fr_focus": {
+  "who": "Adult beginners starting French from zero (the owner and friends). Helper languages: Simplified Chinese, English and German (the app shows the one each reader picks).",
+  "start": "2026-12-28",
+  "current_point_rule": "The CURRENT grammar point = syllabus line number (whole weeks since 'start' + 1). After the last line, cycle through the whole syllabus again as review (one line per week). Every A1 text uses only grammar from lines 1…CURRENT (plus fixed chunks such as je voudrais, il y a, s'il vous plaît, ça va ?); A2 texts may use everything up to CURRENT and a little beyond, glossed. Each item's grammar note explains the CURRENT point as it appears in the text. On FRIDAY the diary also uses the NEXT point 1–2 times in a very simple, glossed way, and the grammar note ends with a one-sentence 'Aperçu' pointing it out.",
+  "syllabus": [
+   "1 être et avoir au présent · articles un/une/des, le/la/l'/les · c'est / il y a",
+   "2 verbes en -er au présent (parler, habiter, aimer) · négation ne … pas",
+   "3 adjectifs : accord (petit / petite / petits) et place (un grand café, une maison bleue)",
+   "4 poser des questions : est-ce que, qui, où, quand, comment, combien, pourquoi / parce que, quel / quelle",
+   "5 nombres, l'heure et la date (il est huit heures et demie, le lundi 4 janvier)",
+   "6 aller, venir, faire, prendre au présent · à + le = au, de + le = du",
+   "7 possessifs : mon / ma / mes, ton / ta / tes, son / sa / ses, notre, votre, leur",
+   "8 partitif et quantités : du pain, de la confiture, des fruits, pas de, un kilo de, beaucoup de",
+   "9 futur proche (je vais partir) et passé récent (je viens de manger)",
+   "10 verbes pronominaux au présent : se lever, s'appeler, se promener",
+   "11 impératif : instructions, recettes, directions (tournez à gauche, ajoutez le sucre)",
+   "12 passé composé avec avoir (j'ai mangé, j'ai vu, j'ai fait)",
+   "13 passé composé avec être (je suis allée, il est né, nous sommes rentrés)",
+   "14 imparfait pour décrire le passé (il faisait beau, j'avais dix ans)",
+   "15 imparfait ou passé composé dans un petit récit",
+   "16 pronoms COD et COI : le, la, les, lui, leur",
+   "17 pronoms y et en (j'y vais, j'en prends deux)",
+   "18 comparatif et superlatif (plus … que, moins … que, aussi … que, le meilleur)",
+   "19 futur simple (je partirai, il fera beau)",
+   "20 pronoms relatifs qui, que, où",
+   "21 conditionnel présent : politesse et souhaits (je voudrais, j'aimerais, pourriez-vous)",
+   "22 il faut que + subjonctif présent (premiers verbes)"
+  ],
+  "story": "Le journal de Marta: Marta (30, from Porto, Portugal) has just moved to Lyon for a new job at a small bakery-café, « Le Petit Canut », on the Croix-Rousse hill. She lives in a small flat on the 4th floor with a view of the roofs. Neighbour: Madame Girard (72, retired teacher) and her grey cat Pistache. Colleague and friend: Karim (27, from Marseille, likes football and jazz). Her boss: Monsieur Duval, a calm baker who starts work at 5 a.m. Her French course is on Tuesday and Thursday evenings; her classmate Yuki (from Osaka) becomes a friend. Places: the Saturday market on the boulevard de la Croix-Rousse, the Saône and the Rhône, Vieux Lyon, the funicular. Marta learns French as the reader does, makes small mistakes, and is warm and a little funny.",
+  "weekly": {
+   "Mon": "A1 · Le journal de Marta (kind story, section « Journal »)",
+   "Tue": "A1 · Dialogue — an everyday situation (café, bakery, market, train station, doctor's, phone, neighbours, asking the way)",
+   "Wed": "A2 · Culture — one custom, festival or dish of ONE French-speaking place at a time (French regions, Québec, Belgique, Suisse, Luxembourg, Sénégal, Côte d'Ivoire, Maroc, Tunisie, Madagascar, Martinique, Guadeloupe, La Réunion, Haïti, Liban …) — plus the separate B1/B2 article",
+   "Thu": "A1 · Petit texte (kind brief): an SMS chat, a note on the door, a menu or price list, a postcard, a sign, an invitation, an e-mail to the landlord — written as the real thing",
+   "Fri": "A1 · Le journal de Marta (with the 'Aperçu' of next week's point)",
+   "Sat": "A2 · Chansons et films: the story behind ONE French-language song or film (never quote lyrics) — plus the separate B1/B2 article",
+   "Sun": "A2 · Lieux et gens: ONE landscape, city or region of the French-speaking world and the people who live there"
+  },
+  "length": {
+   "A1": "diary 4–6 short paragraphs, 80–130 words; dialogue 8–12 lines of 3–10 words; petit texte 30–70 words",
+   "A2": "4–6 paragraphs, 150–230 words"
+  },
+  "fields": "lang fr; paragraphs_en, paragraphs_zh, paragraphs_de (same count as paragraphs); glossary {w,en,zh,de,fr}; grammar (English), grammar_zh, grammar_de, grammar_fr (very simple French); questions in French, at least one about the reader (« Et vous ? … »); tags incl. the grammar point."
  }
 }
