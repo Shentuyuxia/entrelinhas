@@ -1,99 +1,206 @@
 {
-  "date": "2026-12-27",
-  "createdBy": "claude",
-  "items": [
+ "date": "2026-12-27",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "C2",
+   "kind": "feature",
+   "section": "Music",
+   "title": "Call it beat, not funk",
+   "dek": "Two Cuban hip-hop pioneers have assembled a compilation of 1970s Havana grooves and, with it, a quarrel with the foreign crate-diggers who named the music. Bandcamp Daily's Rebecca Bodenheimer follows the argument into censorship, rooftop antennas and unpaid royalties.",
+   "tags": [
+    "music & politics",
+    "Bandcamp Daily",
+    "Cuba",
+    "'lest' + subjunctive"
+   ],
+   "paragraphs": [
+    "For two decades, record shops in Europe and North America have sold compilations of hard-hitting Cuban dance music from the 1970s under a convenient label: Cuban funk. The DJ and producer Garo, born Edgar González, says he never once heard Cubans use the term, and he treats it as something of an in-joke among them. Together with AfroQbano, born Harold Medina, a fellow pioneer of Cuban hip-hop in the 1990s who, like him, now lives in the United States, he has put together Cuban Beat & Fantasia (1970–1980). As Rebecca Bodenheimer reports for Bandcamp Daily, the record is meant as both a playlist and a correction.",
+    "The correction rests on how the music was made. In the early decades after 1959, Bodenheimer writes, the revolutionary government treated American jazz, soul and funk with suspicion, as the sound of the enemy and a vehicle of cultural imperialism, and rock was kept off national radio and television. Musicians who absorbed those sounds anyway were careful not to advertise the debt, lest they be marked out as cultural dissidents. So their records carried a different word, 'beat', often fused with a Cuban form: bolero beat, son beat. The euphemism did double duty, slipping past the censors while describing, with some accuracy, a genuinely hybrid music.",
+    "Listening itself required ingenuity. Garo recalls Havana residents rigging antennas on their rooftops to catch Miami radio stations, an education in getting around prohibition that later fed the island's hip-hop scene. The word 'fantasia', in his reading, is deliberately vague and carries a quiet critique of life under a repressive system. The compilation opens with notes by the pianist Chucho Valdés, one of the few figures from that era able to explain these terms, who presents the music as indifferent to the borders between genres.",
+    "The tracks bear him out. Bodenheimer hears in Grupo Candombe's 'El Bailador de Mi Cuba' an unmistakable debt to soul, organised nonetheless around Cuban polyrhythm and call-and-response. Felipe Dulzaides y Los Armónicos recorded 'Juan Antonio', a version of a 1973 song by the Brazilian duo Antônio Carlos & Jocafi that a Miami group had already popularised in 1976. Covering Cuban exiles would have been politically impossible, the article suggests, but a Brazilian original gave cover, provided its religious references were removed. Grupo V.C., an alternate name for Conjunto Villa Clara, contributes 'K.1.', an instrumental with a rock guitar solo that Garo considers the purest expression of the style; AfroQbano had to restore the recording before it could be played at all.",
+    "The sharpest grievance concerns ownership. Los Bocucos recorded 'Mi Quimbin' in 1972, a song by their vocalist José Couto; a year later Roberto Roena recut it for Fania Records as 'Que Se Sepa', and it went on to become a salsa standard and a staple for breakdancers. Garo says Couto died without receiving any money for it, and that Fania often credited Cuban compositions as if no one owned them. The article ties this to the US embargo, which left Cuban writers with little means of claiming what was theirs. Garo intends to pay royalties from the new compilation to Couto's daughter.",
+    "What emerges is a story in which Cuban musicians were squeezed from two directions at once: by a state at home that policed foreign influence, and by a foreign industry that harvested their work without paying for it. Garo's complaint about the 'Cuban funk' compilations, none of which he says were curated by Cubans, belongs to the second problem. To name a music from outside, however affectionately, is to decide what it means, and the compilers' insistence on 'beat' is a modest attempt to hand that decision back to the people who played it."
+   ],
+   "glossary": [
     {
-      "lang": "en",
-      "level": "C2",
-      "kind": "feature",
-      "section": "Music",
-      "title": "Call it beat, not funk",
-      "dek": "Two Cuban hip-hop pioneers have assembled a compilation of 1970s Havana grooves and, with it, a quarrel with the foreign crate-diggers who named the music. Bandcamp Daily's Rebecca Bodenheimer follows the argument into censorship, rooftop antennas and unpaid royalties.",
-      "tags": [
-        "music & politics",
-        "Bandcamp Daily",
-        "Cuba",
-        "'lest' + subjunctive"
-      ],
-      "paragraphs": [
-        "For two decades, record shops in Europe and North America have sold compilations of hard-hitting Cuban dance music from the 1970s under a convenient label: Cuban funk. The DJ and producer Garo, born Edgar González, says he never once heard Cubans use the term, and he treats it as something of an in-joke among them. Together with AfroQbano, born Harold Medina, a fellow pioneer of Cuban hip-hop in the 1990s who, like him, now lives in the United States, he has put together Cuban Beat & Fantasia (1970–1980). As Rebecca Bodenheimer reports for Bandcamp Daily, the record is meant as both a playlist and a correction.",
-        "The correction rests on how the music was made. In the early decades after 1959, Bodenheimer writes, the revolutionary government treated American jazz, soul and funk with suspicion, as the sound of the enemy and a vehicle of cultural imperialism, and rock was kept off national radio and television. Musicians who absorbed those sounds anyway were careful not to advertise the debt, lest they be marked out as cultural dissidents. So their records carried a different word, 'beat', often fused with a Cuban form: bolero beat, son beat. The euphemism did double duty, slipping past the censors while describing, with some accuracy, a genuinely hybrid music.",
-        "Listening itself required ingenuity. Garo recalls Havana residents rigging antennas on their rooftops to catch Miami radio stations, an education in getting around prohibition that later fed the island's hip-hop scene. The word 'fantasia', in his reading, is deliberately vague and carries a quiet critique of life under a repressive system. The compilation opens with notes by the pianist Chucho Valdés, one of the few figures from that era able to explain these terms, who presents the music as indifferent to the borders between genres.",
-        "The tracks bear him out. Bodenheimer hears in Grupo Candombe's 'El Bailador de Mi Cuba' an unmistakable debt to soul, organised nonetheless around Cuban polyrhythm and call-and-response. Felipe Dulzaides y Los Armónicos recorded 'Juan Antonio', a version of a 1973 song by the Brazilian duo Antônio Carlos & Jocafi that a Miami group had already popularised in 1976. Covering Cuban exiles would have been politically impossible, the article suggests, but a Brazilian original gave cover, provided its religious references were removed. Grupo V.C., an alternate name for Conjunto Villa Clara, contributes 'K.1.', an instrumental with a rock guitar solo that Garo considers the purest expression of the style; AfroQbano had to restore the recording before it could be played at all.",
-        "The sharpest grievance concerns ownership. Los Bocucos recorded 'Mi Quimbin' in 1972, a song by their vocalist José Couto; a year later Roberto Roena recut it for Fania Records as 'Que Se Sepa', and it went on to become a salsa standard and a staple for breakdancers. Garo says Couto died without receiving any money for it, and that Fania often credited Cuban compositions as if no one owned them. The article ties this to the US embargo, which left Cuban writers with little means of claiming what was theirs. Garo intends to pay royalties from the new compilation to Couto's daughter.",
-        "What emerges is a story in which Cuban musicians were squeezed from two directions at once: by a state at home that policed foreign influence, and by a foreign industry that harvested their work without paying for it. Garo's complaint about the 'Cuban funk' compilations, none of which he says were curated by Cubans, belongs to the second problem. To name a music from outside, however affectionately, is to decide what it means, and the compilers' insistence on 'beat' is a modest attempt to hand that decision back to the people who played it."
-      ],
-      "glossary": [
-        {
-          "w": "crate-digger",
-          "en": "a collector who searches through old records for forgotten music, often to reissue or sample it",
-          "zh": "淘碟人；挖掘冷门老唱片的收藏者"
-        },
-        {
-          "w": "in-joke",
-          "en": "a joke understood only by members of a particular group",
-          "zh": "圈内笑话"
-        },
-        {
-          "w": "to advertise a debt",
-          "en": "to make an influence openly visible or acknowledge it publicly",
-          "zh": "公开承认所受的影响"
-        },
-        {
-          "w": "to be marked out as",
-          "en": "to be singled out and identified as a particular, often suspect, type of person",
-          "zh": "被认定为；被打上……标签"
-        },
-        {
-          "w": "to do double duty",
-          "en": "to serve two purposes at the same time",
-          "zh": "一举两得；身兼二职"
-        },
-        {
-          "w": "to rig",
-          "en": "to set up equipment in a makeshift or improvised way",
-          "zh": "临时搭建；拼装"
-        },
-        {
-          "w": "to bear someone out",
-          "en": "to confirm that what someone said is true",
-          "zh": "证实某人的说法"
-        },
-        {
-          "w": "to give cover",
-          "en": "to provide protection or a respectable excuse that hides something risky",
-          "zh": "提供掩护"
-        },
-        {
-          "w": "to recut",
-          "en": "to record a song again in a new version",
-          "zh": "重新录制"
-        },
-        {
-          "w": "to be squeezed from two directions",
-          "en": "to be under pressure from two opposing forces at once",
-          "zh": "腹背受压；两头受挤"
-        },
-        {
-          "w": "to harvest",
-          "en": "(figurative) to gather and profit from something produced by others",
-          "zh": "攫取；收割（他人成果）"
-        }
-      ],
-      "grammar": "Paragraph two says musicians hid their influences 'lest they be marked out as cultural dissidents'. 'Lest' is a formal conjunction meaning 'for fear that' or 'so as to avoid the risk that', and it is traditionally followed by the bare subjunctive ('they be', not 'they are'). British English also allows 'lest they should be'. The structure sounds literary, which suits analytical prose about danger and caution.",
-      "grammar_zh": "第二段写道，音乐人隐瞒所受的影响，“lest they be marked out as cultural dissidents”。lest 是正式的连词，意思是“以免、唯恐”，传统上后接虚拟语气的动词原形（they be，而不是 they are）。英式英语也可以说 lest they should be。这个结构带有书面色彩，适合用于谈论危险与谨慎的分析性文字。",
-      "questions": [
-        "Why, according to Garo, did Cuban musicians of the 1970s prefer the label 'beat' to 'funk'?",
-        "The piece argues Cuban musicians were squeezed from two directions. Which details support each side of that claim?",
-        "Is a name given to a music by outsiders necessarily a distortion, or can it also help a music travel? Use an example you know."
-      ],
-      "sources": [
-        {
-          "title": "Rebecca Bodenheimer, “'Cuban Funk' Is A Myth. 'Beat & Fantasia' Has the Receipts.” Bandcamp Daily, 1 December 2026",
-          "url": "https://daily.bandcamp.com/features/cuban-beat-and-fantasia-feature",
-          "license": "link only"
-        }
-      ]
+     "w": "crate-digger",
+     "en": "a collector who searches through old records for forgotten music, often to reissue or sample it",
+     "zh": "淘碟人；挖掘冷门老唱片的收藏者"
+    },
+    {
+     "w": "in-joke",
+     "en": "a joke understood only by members of a particular group",
+     "zh": "圈内笑话"
+    },
+    {
+     "w": "to advertise a debt",
+     "en": "to make an influence openly visible or acknowledge it publicly",
+     "zh": "公开承认所受的影响"
+    },
+    {
+     "w": "to be marked out as",
+     "en": "to be singled out and identified as a particular, often suspect, type of person",
+     "zh": "被认定为；被打上……标签"
+    },
+    {
+     "w": "to do double duty",
+     "en": "to serve two purposes at the same time",
+     "zh": "一举两得；身兼二职"
+    },
+    {
+     "w": "to rig",
+     "en": "to set up equipment in a makeshift or improvised way",
+     "zh": "临时搭建；拼装"
+    },
+    {
+     "w": "to bear someone out",
+     "en": "to confirm that what someone said is true",
+     "zh": "证实某人的说法"
+    },
+    {
+     "w": "to give cover",
+     "en": "to provide protection or a respectable excuse that hides something risky",
+     "zh": "提供掩护"
+    },
+    {
+     "w": "to recut",
+     "en": "to record a song again in a new version",
+     "zh": "重新录制"
+    },
+    {
+     "w": "to be squeezed from two directions",
+     "en": "to be under pressure from two opposing forces at once",
+     "zh": "腹背受压；两头受挤"
+    },
+    {
+     "w": "to harvest",
+     "en": "(figurative) to gather and profit from something produced by others",
+     "zh": "攫取；收割（他人成果）"
     }
-  ]
+   ],
+   "grammar": "Paragraph two says musicians hid their influences 'lest they be marked out as cultural dissidents'. 'Lest' is a formal conjunction meaning 'for fear that' or 'so as to avoid the risk that', and it is traditionally followed by the bare subjunctive ('they be', not 'they are'). British English also allows 'lest they should be'. The structure sounds literary, which suits analytical prose about danger and caution.",
+   "grammar_zh": "第二段写道，音乐人隐瞒所受的影响，“lest they be marked out as cultural dissidents”。lest 是正式的连词，意思是“以免、唯恐”，传统上后接虚拟语气的动词原形（they be，而不是 they are）。英式英语也可以说 lest they should be。这个结构带有书面色彩，适合用于谈论危险与谨慎的分析性文字。",
+   "questions": [
+    "Why, according to Garo, did Cuban musicians of the 1970s prefer the label 'beat' to 'funk'?",
+    "The piece argues Cuban musicians were squeezed from two directions. Which details support each side of that claim?",
+    "Is a name given to a music by outsiders necessarily a distortion, or can it also help a music travel? Use an example you know."
+   ],
+   "sources": [
+    {
+     "title": "Rebecca Bodenheimer, “'Cuban Funk' Is A Myth. 'Beat & Fantasia' Has the Receipts.” Bandcamp Daily, 1 December 2026",
+     "url": "https://daily.bandcamp.com/features/cuban-beat-and-fantasia-feature",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "feature",
+   "section": "Lugares e gente",
+   "title": "Lençóis no vale: a Chapada Diamantina",
+   "dek": "Serras altas, rios cor de chá e uma cachoeira que vira fumaça. E por que uma cidade tem nome de roupa de cama?",
+   "tags": [
+    "Bahia",
+    "Chapada Diamantina",
+    "serras e cachoeiras",
+    "preposições"
+   ],
+   "paragraphs": [
+    "A Chapada Diamantina fica no centro da Bahia, a uns 400 quilômetros de Salvador. É uma região de serras altas, rios e cachoeiras.",
+    "Os rios daqui têm cor de chá. Nas grutas, a água é azul, muito azul. De dia faz calor, mas as noites são frescas.",
+    "A Cachoeira da Fumaça é muito alta: tem mais de 300 metros. Em dias de vento forte, a água não chega ao chão. Ela vira fumaça branca no ar! Por isso o nome.",
+    "O nome Diamantina vem dos diamantes. No século 19, chegam muitos garimpeiros: pessoas que procuram diamantes nos rios. Hoje, muita gente trabalha com os turistas: como guia, em pousadas e em restaurantes. No Vale do Pati, as famílias recebem os viajantes nas casas delas.",
+    "Um detalhe bonito: a cidade de Lençóis. Do alto da serra, as barracas dos garimpeiros parecem lençóis em cima do vale. Por isso o nome da cidade é Lençóis!"
+   ],
+   "paragraphs_en": [
+    "The Chapada Diamantina lies in the centre of Bahia, about 400 kilometres from Salvador. It is a region of high mountains, rivers and waterfalls.",
+    "The rivers here are the colour of tea. In the caves, the water is blue, very blue. By day it is hot, but the nights are cool.",
+    "The Smoke Waterfall is very high: it is more than 300 metres. On days with strong wind, the water doesn't reach the ground. It turns into white smoke in the air! That's where the name comes from.",
+    "The name Diamantina comes from the diamonds. In the 19th century many garimpeiros arrive: people who look for diamonds in the rivers. Today many people work with the tourists: as guides, in guesthouses and in restaurants. In the Pati Valley, families take travellers into their homes.",
+    "A lovely detail: the town of Lençóis. From the top of the mountain, the miners' tents look like bedsheets spread over the valley. That's why the town is called Lençóis — 'Sheets'!"
+   ],
+   "paragraphs_zh": [
+    "迪亚曼蒂纳高原（Chapada Diamantina）位于巴伊亚州中部，离萨尔瓦多大约 400 公里。这是一个有高山、河流和瀑布的地区。",
+    "这里的河水是茶色的。在山洞里，水是蓝色的，非常蓝。白天很热，但是夜晚很凉爽。",
+    "“烟雾瀑布”（Cachoeira da Fumaça）非常高：有 300 多米。在风大的日子里，水落不到地面。它在空中变成白色的烟雾！名字就是这么来的。",
+    "“迪亚曼蒂纳”这个名字来自钻石。19 世纪，很多淘钻工人来到这里：他们是在河里找钻石的人。今天，很多人为游客工作：当向导，在民宿和餐馆里工作。在帕蒂山谷（Vale do Pati），一些家庭在自己家里接待旅行者。",
+    "一个美丽的细节：伦索伊斯（Lençóis）城。从山顶往下看，淘钻工人的帐篷就像铺在山谷上的床单。所以这座城叫“Lençóis”——“床单”！"
+   ],
+   "paragraphs_de": [
+    "Die Chapada Diamantina liegt in der Mitte von Bahia, etwa 400 Kilometer von Salvador entfernt. Sie ist eine Region mit hohen Bergen, Flüssen und Wasserfällen.",
+    "Die Flüsse hier haben die Farbe von Tee. In den Höhlen ist das Wasser blau, ganz blau. Tagsüber ist es heiß, aber die Nächte sind kühl.",
+    "Der „Rauch-Wasserfall“ (Cachoeira da Fumaça) ist sehr hoch: mehr als 300 Meter. An Tagen mit starkem Wind kommt das Wasser nicht am Boden an. Es wird in der Luft zu weißem Rauch! Daher der Name.",
+    "Der Name Diamantina kommt von den Diamanten. Im 19. Jahrhundert kommen viele Garimpeiros: Menschen, die in den Flüssen nach Diamanten suchen. Heute arbeiten viele Leute mit den Touristen: als Guides, in Pensionen und in Restaurants. Im Vale do Pati nehmen Familien Reisende bei sich zu Hause auf.",
+    "Ein schönes Detail: die Stadt Lençóis. Von oben auf dem Berg sehen die Zelte der Garimpeiros aus wie Bettlaken über dem Tal. Deshalb heißt die Stadt Lençóis – „Bettlaken“!"
+   ],
+   "glossary": [
+    {
+     "w": "a serra",
+     "en": "mountain range, mountains",
+     "zh": "山脉；山",
+     "de": "das Gebirge, die Berge",
+     "pt": "muitas montanhas juntas"
+    },
+    {
+     "w": "a cachoeira",
+     "en": "waterfall",
+     "zh": "瀑布",
+     "de": "der Wasserfall",
+     "pt": "um rio que cai do alto"
+    },
+    {
+     "w": "a fumaça",
+     "en": "smoke",
+     "zh": "烟",
+     "de": "der Rauch",
+     "pt": "uma nuvem cinza ou branca, do fogo"
+    },
+    {
+     "w": "o chá",
+     "en": "tea",
+     "zh": "茶",
+     "de": "der Tee",
+     "pt": "uma bebida quente, com folhas e água"
+    },
+    {
+     "w": "o garimpeiro",
+     "en": "prospector, (diamond or gold) miner",
+     "zh": "淘金者；淘钻工人",
+     "de": "der Goldsucher, der Diamantensucher",
+     "pt": "uma pessoa que procura ouro ou diamantes nos rios"
+    },
+    {
+     "w": "o lençol",
+     "en": "bedsheet (pl. os lençóis)",
+     "zh": "床单",
+     "de": "das Bettlaken",
+     "pt": "um pano grande na cama (plural: lençóis)"
+    }
+   ],
+   "grammar": "To say how far away something is, use a + distance + de: a 400 quilômetros de Salvador (400 km from Salvador). Em cima de means 'on top of / over', and its de joins the article: em cima do vale, em cima da mesa.",
+   "grammar_zh": "表示距离多远，用 a + 距离 + de：a 400 quilômetros de Salvador（离萨尔瓦多 400 公里）。em cima de 意思是“在……上面”，其中的 de 要和冠词合并：em cima do vale（在山谷上面），em cima da mesa（在桌子上）。",
+   "grammar_de": "Für eine Entfernung sagt man a + Strecke + de: a 400 quilômetros de Salvador (400 km von Salvador entfernt). Em cima de heißt „auf / über“, und das de verbindet sich mit dem Artikel: em cima do vale (über dem Tal), em cima da mesa (auf dem Tisch).",
+   "grammar_pt": "Para dizer a distância, use a + distância + de: a 400 quilômetros de Salvador. Em cima de quer dizer 'no alto de alguma coisa', e o de junta com o artigo: em cima do vale, em cima da mesa.",
+   "questions": [
+    "Onde fica a Chapada Diamantina? Fica perto de qual cidade grande?",
+    "Por que a cachoeira tem o nome de Fumaça?",
+    "E você? Tem um rio ou uma cachoeira perto da sua casa? Qual é a cor da água?"
+   ],
+   "sources": [
+    {
+     "title": "Com 152 mil hectares e três biomas, um parque nacional baiano… – Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-152-mil-hectares-e-tres-biomas-um-parque-nacional-baiano-que-abastece-salvador-de-agua-doce/",
+     "license": "link only"
+    },
+    {
+     "title": "Chapada Diamantina National Park (Wikivoyage)",
+     "url": "https://en.wikivoyage.org/wiki/Chapada_Diamantina_National_Park",
+     "license": "CC BY-SA 4.0"
+    }
+   ]
+  }
+ ]
 }

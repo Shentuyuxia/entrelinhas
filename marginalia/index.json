@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:20:42+00:00",
+ "updated": "2026-12-27T18:59:45+00:00",
  "days": [
   {
    "date": "2026-12-27",
@@ -10,6 +10,14 @@
      "title": "Call it beat, not funk",
      "kind": "feature",
      "level": "C2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "pt",
+     "title": "Lençóis no vale: a Chapada Diamantina",
+     "kind": "feature",
+     "level": "A1",
      "hour": null
     }
    ]
