@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-26T20:31:09+00:00",
+ "updated": "2026-12-27T05:20:42+00:00",
  "days": [
+  {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "i": 0,
+     "lang": "en",
+     "title": "Call it beat, not funk",
+     "kind": "feature",
+     "level": "C2",
+     "hour": null
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "items": [
