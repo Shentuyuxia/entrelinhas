@@ -89,6 +89,84 @@
           "license": "link only"
         }
       ]
+    },
+    {
+      "lang": "en",
+      "level": "A2",
+      "kind": "story",
+      "section": "Diary",
+      "series": {
+        "name": "Mia's Diary",
+        "episode": 9
+      },
+      "title": "Mia's Diary 9: Too much food in Hamburg",
+      "dek": "",
+      "paragraphs": [
+        "Monday, 28 December 2026. I'm in my old bedroom in Hamburg, and the whole house smells of cinnamon. It didn't snow, so we didn't make a snowman. We ate a lot of cake instead!",
+        "Mum always cooks too much food. On Christmas Eve we had potato salad and sausages, and there was enough for twenty people. “Have some more,” she said. “There isn't much left!” But the next day there were still a lot of sausages in the fridge.",
+        "Dad doesn't eat much sugar, but he ate five biscuits in one evening. I counted them! He says that isn't many. I say it's a lot.",
+        "I didn't bring many clothes, because I wanted to take a lot of books for my family. In the end I packed three books and my big boots. There wasn't much space, but at least my feet are warm.",
+        "Sam sent me a photo from Manchester. His bookmark is in a book about the sea, next to a cup of tea. “Three people asked about it,” he wrote. “How many can you make?” I don't know yet. I don't have much time, but I have a lot of ideas.",
+        "Mr Patel says the plant is fine. He sent a photo of Biscuit with a new toy. “He has a lot of toys,” he wrote, “but he only wants your sock!” I fly back to Bristol on Wednesday. I'm sad to leave Mum and Dad, but I'm happy to go home. Good night, diary!"
+      ],
+      "paragraphs_zh": [
+        "2026年12月28日，星期一。我在汉堡的旧卧室里，整座房子都飘着肉桂的香味。没有下雪，所以我们没堆成雪人。我们吃了很多蛋糕作为替代！",
+        "妈妈总是做太多吃的。平安夜那天我们吃了土豆沙拉和香肠，够二十个人吃。“再来一点吧，”她说，“剩下的不多了！”可是第二天冰箱里还有好多香肠。",
+        "爸爸不怎么吃糖，但他一个晚上吃了五块饼干。我数过了！他说这不算多。我说这很多。",
+        "我没带多少衣服，因为我想给家人带很多书。最后我装了三本书和我的大靴子。空间不大，但至少我的脚是暖的。",
+        "山姆从曼彻斯特给我发了一张照片。他的书签夹在一本关于大海的书里，旁边是一杯茶。“有三个人问起它，”他写道，“你能做多少个？”我还不知道。我没有多少时间，但我有很多点子。",
+        "帕特尔先生说那盆植物很好。他还发来一张比斯基特和新玩具的照片。“它有很多玩具，”他写道，“可它只想要你的袜子！”我星期三飞回布里斯托尔。离开爸爸妈妈我有点难过，但回家我很开心。晚安，日记！"
+      ],
+      "glossary": [
+        {
+          "w": "instead",
+          "en": "in place of something else",
+          "zh": "代替；而是"
+        },
+        {
+          "w": "enough",
+          "en": "as much as you need",
+          "zh": "足够"
+        },
+        {
+          "w": "be left",
+          "en": "to stay after the rest is used or gone",
+          "zh": "剩下"
+        },
+        {
+          "w": "pack",
+          "en": "to put things into a bag or suitcase",
+          "zh": "打包；装箱"
+        },
+        {
+          "w": "in the end",
+          "en": "after a long time or many ideas; finally",
+          "zh": "最后；终于"
+        },
+        {
+          "w": "at least",
+          "en": "not less than; at the minimum",
+          "zh": "至少"
+        },
+        {
+          "w": "a lot of",
+          "en": "a large number or amount of something",
+          "zh": "很多"
+        },
+        {
+          "w": "sock",
+          "en": "a soft cover for your foot, inside a shoe",
+          "zh": "袜子"
+        }
+      ],
+      "grammar": "Countable nouns are things we can count: one biscuit, three books. Uncountable nouns are things we cannot count: sugar, food, time, snow. Use many with countable nouns and much with uncountable nouns, mostly in questions and negatives: “How many can you make?” “I don't have much time.” In positive sentences, use a lot of with both: “a lot of books”, “a lot of ideas”.",
+      "grammar_zh": "可数名词是能数的东西：one biscuit, three books。不可数名词不能数：sugar, food, time, snow。many 用于可数名词，much 用于不可数名词，多见于疑问句和否定句：“How many can you make?”“I don't have much time.” 肯定句里两者都用 a lot of：“a lot of books”“a lot of ideas”。中文里“很多”一个词通用，英语要先判断名词能不能数。",
+      "questions": [
+        "Why does Mia take only three books to Hamburg?",
+        "Who sends Mia a photo of a bookmark, and what does he ask?",
+        "And you? Do you eat a lot of sweet food at the end of the year?"
+      ],
+      "sources": []
     }
   ]
 }
