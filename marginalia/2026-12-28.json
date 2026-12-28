@@ -1,172 +1,372 @@
 {
-  "date": "2026-12-28",
-  "createdBy": "claude",
-  "items": [
+ "date": "2026-12-28",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "C2",
+   "kind": "essay",
+   "section": "Architecture & Cities",
+   "title": "Five minutes down an unzoned road",
+   "dek": "In Places Journal, the Houston photographer Sebastien Boncy walks a two-mile street he usually drives, and finds in its jumble of warehouses, churches and drainage ditches a portrait of a city built by whoever gets there first.",
+   "tags": [
+    "architecture & cities",
+    "Places Journal",
+    "Houston",
+    "'no sooner … than'"
+   ],
+   "paragraphs": [
+    "Most writing about cities fixes on the monumental: the new museum, the contested tower, the waterfront scheme. Sebastien Boncy, a photographer and teacher in Houston, has chosen instead a road that almost nobody would think to describe. His essay \"Vectorville\", published in December as part of Places Journal's series An Unfinished Atlas, follows Hugh Road and its continuation, Rushcreek Drive, for roughly two and a quarter miles, from T.C. Jester Boulevard to the Gulf Freeway. By car the trip takes about five minutes; Boncy has made it for fifteen years, his wife Julie for more than thirty.",
+    "What he finds on foot reads less like a streetscape than an inventory compiled by chance. There are two petrol stations, several apartment complexes and some condos, two churches, a BMX park that is seldom open, a skate park he describes as the second largest in the country, a centre for training water rescuers, a soccer camp, a pumping station, an extended-stay hotel, an Islamic centre with a three-storey structure built from shipping containers, two vast unmarked warehouses, and a fenced concrete slab where a bank once stood. Boncy reaches for Borges and his imaginary Chinese encyclopaedia, whose categories mock the very idea of a rational order, and the comparison is apt.",
+    "The reason the road looks like this is no secret: Houston is famous among planners as the large American city that never adopted conventional zoning. Boncy's verdict is that land use there is settled by caprice and money, and his walk turns that abstraction into something you can see. Free-market enthusiasts have long held Houston up as proof that cities need no plan to stay affordable and dynamic. Seen from the verge of Rushcreek Drive, the absence of a plan does not abolish planning so much as hand it to whoever owns the next parcel, with the consequences left for neighbours to absorb.",
+    "Those consequences are most visible in the water. Along the way, roadside ditches give way to detention basins, and Boncy argues that every new building brings with it a fresh demand for drainage, since concrete sends rain where soil once held it. Flooding and mould, he notes, have not gone away. In a city repeatedly swamped by storms, the humble ditch is where the private gains of development are quietly converted into public risk.",
+    "The essay is also a work of memory. Boncy stops at a roadside marker for Miguel Zambrano, a high-school student killed in a crash on the road in March 2000, and records his wife's remark that the whole stretch used to be trees. The corridor, in his telling, was green until stop signs arrived; no sooner had the road been tamed for traffic than a haphazard wave of building followed. Now fencing put up opposite the warehouses has crept over the memorial itself.",
+    "Boncy does not romanticise the place, nor does he share the fear some visitors bring to it, associating it with crime and poverty; for him it is simply the ordinary route of his days. That double vision is the essay's quiet strength. The road ends against the Gulf Freeway, which he likens to a wall, and the image lingers: a city that refuses to plan still ends up drawing hard lines, only it lets traffic engineers and landowners draw them, and asks residents to live in the gaps."
+   ],
+   "glossary": [
     {
-      "lang": "en",
-      "level": "C2",
-      "kind": "essay",
-      "section": "Architecture & Cities",
-      "title": "Five minutes down an unzoned road",
-      "dek": "In Places Journal, the Houston photographer Sebastien Boncy walks a two-mile street he usually drives, and finds in its jumble of warehouses, churches and drainage ditches a portrait of a city built by whoever gets there first.",
-      "tags": [
-        "architecture & cities",
-        "Places Journal",
-        "Houston",
-        "'no sooner … than'"
-      ],
-      "paragraphs": [
-        "Most writing about cities fixes on the monumental: the new museum, the contested tower, the waterfront scheme. Sebastien Boncy, a photographer and teacher in Houston, has chosen instead a road that almost nobody would think to describe. His essay \"Vectorville\", published in December as part of Places Journal's series An Unfinished Atlas, follows Hugh Road and its continuation, Rushcreek Drive, for roughly two and a quarter miles, from T.C. Jester Boulevard to the Gulf Freeway. By car the trip takes about five minutes; Boncy has made it for fifteen years, his wife Julie for more than thirty.",
-        "What he finds on foot reads less like a streetscape than an inventory compiled by chance. There are two petrol stations, several apartment complexes and some condos, two churches, a BMX park that is seldom open, a skate park he describes as the second largest in the country, a centre for training water rescuers, a soccer camp, a pumping station, an extended-stay hotel, an Islamic centre with a three-storey structure built from shipping containers, two vast unmarked warehouses, and a fenced concrete slab where a bank once stood. Boncy reaches for Borges and his imaginary Chinese encyclopaedia, whose categories mock the very idea of a rational order, and the comparison is apt.",
-        "The reason the road looks like this is no secret: Houston is famous among planners as the large American city that never adopted conventional zoning. Boncy's verdict is that land use there is settled by caprice and money, and his walk turns that abstraction into something you can see. Free-market enthusiasts have long held Houston up as proof that cities need no plan to stay affordable and dynamic. Seen from the verge of Rushcreek Drive, the absence of a plan does not abolish planning so much as hand it to whoever owns the next parcel, with the consequences left for neighbours to absorb.",
-        "Those consequences are most visible in the water. Along the way, roadside ditches give way to detention basins, and Boncy argues that every new building brings with it a fresh demand for drainage, since concrete sends rain where soil once held it. Flooding and mould, he notes, have not gone away. In a city repeatedly swamped by storms, the humble ditch is where the private gains of development are quietly converted into public risk.",
-        "The essay is also a work of memory. Boncy stops at a roadside marker for Miguel Zambrano, a high-school student killed in a crash on the road in March 2000, and records his wife's remark that the whole stretch used to be trees. The corridor, in his telling, was green until stop signs arrived; no sooner had the road been tamed for traffic than a haphazard wave of building followed. Now fencing put up opposite the warehouses has crept over the memorial itself.",
-        "Boncy does not romanticise the place, nor does he share the fear some visitors bring to it, associating it with crime and poverty; for him it is simply the ordinary route of his days. That double vision is the essay's quiet strength. The road ends against the Gulf Freeway, which he likens to a wall, and the image lingers: a city that refuses to plan still ends up drawing hard lines, only it lets traffic engineers and landowners draw them, and asks residents to live in the gaps."
-      ],
-      "glossary": [
-        {
-          "w": "streetscape",
-          "en": "the visual character of a street as a whole: buildings, pavements, signs, trees",
-          "zh": "街景"
-        },
-        {
-          "w": "detention basin",
-          "en": "a shallow reservoir that temporarily holds stormwater to prevent flooding",
-          "zh": "滞洪池；雨水调蓄池"
-        },
-        {
-          "w": "verge",
-          "en": "the strip of ground at the edge of a road; also, the brink of something",
-          "zh": "路边草地；边缘"
-        },
-        {
-          "w": "parcel",
-          "en": "a defined piece of land, especially one that can be bought or developed",
-          "zh": "地块"
-        },
-        {
-          "w": "caprice",
-          "en": "a sudden, unaccountable change of mind or behaviour; whim",
-          "zh": "任性；一时兴起"
-        },
-        {
-          "w": "haphazard",
-          "en": "lacking any obvious principle of organisation; random",
-          "zh": "杂乱无章的"
-        },
-        {
-          "w": "hold something up as",
-          "en": "to present something publicly as an example or model",
-          "zh": "把……树立为（典范）"
-        },
-        {
-          "w": "double vision",
-          "en": "here, the ability to see a place from two perspectives at once",
-          "zh": "双重视角"
-        },
-        {
-          "w": "romanticise",
-          "en": "to present something as better or more appealing than it really is",
-          "zh": "美化；浪漫化"
-        },
-        {
-          "w": "absorb (consequences)",
-          "en": "to bear the cost or effects of something, often unwillingly",
-          "zh": "承担（后果）"
-        }
-      ],
-      "grammar": "Paragraph five says 'no sooner had the road been tamed for traffic than a haphazard wave of building followed'. 'No sooner … than' marks one event following another almost immediately, and when it opens the clause it triggers subject–auxiliary inversion (had the road been). Note that the partner word is 'than', not 'when' — 'no sooner … when' is a common error. The uninverted version, 'the road had no sooner been tamed than…', is correct but plainer.",
-      "grammar_zh": "第五段的 “no sooner had the road been tamed for traffic than a haphazard wave of building followed” 表示“一……就……”，强调两件事几乎紧接发生。No sooner 放在句首时，主语和助动词要倒装（had the road been）。注意与之搭配的是 than，而不是 when。也可以不倒装：the road had no sooner been tamed than…，但语气较平。",
-      "questions": [
-        "Boncy uses a list of what stands along the road instead of a description of its architecture. What does the inventory form reveal about an unzoned city that a conventional architectural account might miss?",
-        "The essay suggests that the absence of zoning shifts planning decisions rather than eliminating them. Who, on this road, ends up bearing the costs of those decisions?",
-        "Why might a photographer choose to walk a road he normally drives? What changes when the city is experienced at walking pace?"
-      ],
-      "sources": [
-        {
-          "title": "Sebastien Boncy, \"Vectorville\", Places Journal, December 2026",
-          "url": "https://placesjournal.org/article/vectorville-houston/",
-          "license": "link only"
-        }
-      ]
+     "w": "streetscape",
+     "en": "the visual character of a street as a whole: buildings, pavements, signs, trees",
+     "zh": "街景"
     },
     {
-      "lang": "en",
-      "level": "A2",
-      "kind": "story",
-      "section": "Diary",
-      "series": {
-        "name": "Mia's Diary",
-        "episode": 9
-      },
-      "title": "Mia's Diary 9: Too much food in Hamburg",
-      "dek": "",
-      "paragraphs": [
-        "Monday, 28 December 2026. I'm in my old bedroom in Hamburg, and the whole house smells of cinnamon. It didn't snow, so we didn't make a snowman. We ate a lot of cake instead!",
-        "Mum always cooks too much food. On Christmas Eve we had potato salad and sausages, and there was enough for twenty people. “Have some more,” she said. “There isn't much left!” But the next day there were still a lot of sausages in the fridge.",
-        "Dad doesn't eat much sugar, but he ate five biscuits in one evening. I counted them! He says that isn't many. I say it's a lot.",
-        "I didn't bring many clothes, because I wanted to take a lot of books for my family. In the end I packed three books and my big boots. There wasn't much space, but at least my feet are warm.",
-        "Sam sent me a photo from Manchester. His bookmark is in a book about the sea, next to a cup of tea. “Three people asked about it,” he wrote. “How many can you make?” I don't know yet. I don't have much time, but I have a lot of ideas.",
-        "Mr Patel says the plant is fine. He sent a photo of Biscuit with a new toy. “He has a lot of toys,” he wrote, “but he only wants your sock!” I fly back to Bristol on Wednesday. I'm sad to leave Mum and Dad, but I'm happy to go home. Good night, diary!"
-      ],
-      "paragraphs_zh": [
-        "2026年12月28日，星期一。我在汉堡的旧卧室里，整座房子都飘着肉桂的香味。没有下雪，所以我们没堆成雪人。我们吃了很多蛋糕作为替代！",
-        "妈妈总是做太多吃的。平安夜那天我们吃了土豆沙拉和香肠，够二十个人吃。“再来一点吧，”她说，“剩下的不多了！”可是第二天冰箱里还有好多香肠。",
-        "爸爸不怎么吃糖，但他一个晚上吃了五块饼干。我数过了！他说这不算多。我说这很多。",
-        "我没带多少衣服，因为我想给家人带很多书。最后我装了三本书和我的大靴子。空间不大，但至少我的脚是暖的。",
-        "山姆从曼彻斯特给我发了一张照片。他的书签夹在一本关于大海的书里，旁边是一杯茶。“有三个人问起它，”他写道，“你能做多少个？”我还不知道。我没有多少时间，但我有很多点子。",
-        "帕特尔先生说那盆植物很好。他还发来一张比斯基特和新玩具的照片。“它有很多玩具，”他写道，“可它只想要你的袜子！”我星期三飞回布里斯托尔。离开爸爸妈妈我有点难过，但回家我很开心。晚安，日记！"
-      ],
-      "glossary": [
-        {
-          "w": "instead",
-          "en": "in place of something else",
-          "zh": "代替；而是"
-        },
-        {
-          "w": "enough",
-          "en": "as much as you need",
-          "zh": "足够"
-        },
-        {
-          "w": "be left",
-          "en": "to stay after the rest is used or gone",
-          "zh": "剩下"
-        },
-        {
-          "w": "pack",
-          "en": "to put things into a bag or suitcase",
-          "zh": "打包；装箱"
-        },
-        {
-          "w": "in the end",
-          "en": "after a long time or many ideas; finally",
-          "zh": "最后；终于"
-        },
-        {
-          "w": "at least",
-          "en": "not less than; at the minimum",
-          "zh": "至少"
-        },
-        {
-          "w": "a lot of",
-          "en": "a large number or amount of something",
-          "zh": "很多"
-        },
-        {
-          "w": "sock",
-          "en": "a soft cover for your foot, inside a shoe",
-          "zh": "袜子"
-        }
-      ],
-      "grammar": "Countable nouns are things we can count: one biscuit, three books. Uncountable nouns are things we cannot count: sugar, food, time, snow. Use many with countable nouns and much with uncountable nouns, mostly in questions and negatives: “How many can you make?” “I don't have much time.” In positive sentences, use a lot of with both: “a lot of books”, “a lot of ideas”.",
-      "grammar_zh": "可数名词是能数的东西：one biscuit, three books。不可数名词不能数：sugar, food, time, snow。many 用于可数名词，much 用于不可数名词，多见于疑问句和否定句：“How many can you make?”“I don't have much time.” 肯定句里两者都用 a lot of：“a lot of books”“a lot of ideas”。中文里“很多”一个词通用，英语要先判断名词能不能数。",
-      "questions": [
-        "Why does Mia take only three books to Hamburg?",
-        "Who sends Mia a photo of a bookmark, and what does he ask?",
-        "And you? Do you eat a lot of sweet food at the end of the year?"
-      ],
-      "sources": []
+     "w": "detention basin",
+     "en": "a shallow reservoir that temporarily holds stormwater to prevent flooding",
+     "zh": "滞洪池；雨水调蓄池"
+    },
+    {
+     "w": "verge",
+     "en": "the strip of ground at the edge of a road; also, the brink of something",
+     "zh": "路边草地；边缘"
+    },
+    {
+     "w": "parcel",
+     "en": "a defined piece of land, especially one that can be bought or developed",
+     "zh": "地块"
+    },
+    {
+     "w": "caprice",
+     "en": "a sudden, unaccountable change of mind or behaviour; whim",
+     "zh": "任性；一时兴起"
+    },
+    {
+     "w": "haphazard",
+     "en": "lacking any obvious principle of organisation; random",
+     "zh": "杂乱无章的"
+    },
+    {
+     "w": "hold something up as",
+     "en": "to present something publicly as an example or model",
+     "zh": "把……树立为（典范）"
+    },
+    {
+     "w": "double vision",
+     "en": "here, the ability to see a place from two perspectives at once",
+     "zh": "双重视角"
+    },
+    {
+     "w": "romanticise",
+     "en": "to present something as better or more appealing than it really is",
+     "zh": "美化；浪漫化"
+    },
+    {
+     "w": "absorb (consequences)",
+     "en": "to bear the cost or effects of something, often unwillingly",
+     "zh": "承担（后果）"
     }
-  ]
+   ],
+   "grammar": "Paragraph five says 'no sooner had the road been tamed for traffic than a haphazard wave of building followed'. 'No sooner … than' marks one event following another almost immediately, and when it opens the clause it triggers subject–auxiliary inversion (had the road been). Note that the partner word is 'than', not 'when' — 'no sooner … when' is a common error. The uninverted version, 'the road had no sooner been tamed than…', is correct but plainer.",
+   "grammar_zh": "第五段的 “no sooner had the road been tamed for traffic than a haphazard wave of building followed” 表示“一……就……”，强调两件事几乎紧接发生。No sooner 放在句首时，主语和助动词要倒装（had the road been）。注意与之搭配的是 than，而不是 when。也可以不倒装：the road had no sooner been tamed than…，但语气较平。",
+   "questions": [
+    "Boncy uses a list of what stands along the road instead of a description of its architecture. What does the inventory form reveal about an unzoned city that a conventional architectural account might miss?",
+    "The essay suggests that the absence of zoning shifts planning decisions rather than eliminating them. Who, on this road, ends up bearing the costs of those decisions?",
+    "Why might a photographer choose to walk a road he normally drives? What changes when the city is experienced at walking pace?"
+   ],
+   "sources": [
+    {
+     "title": "Sebastien Boncy, \"Vectorville\", Places Journal, December 2026",
+     "url": "https://placesjournal.org/article/vectorville-houston/",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "level": "A2",
+   "kind": "story",
+   "section": "Diary",
+   "series": {
+    "name": "Mia's Diary",
+    "episode": 9
+   },
+   "title": "Mia's Diary 9: Too much food in Hamburg",
+   "dek": "",
+   "paragraphs": [
+    "Monday, 28 December 2026. I'm in my old bedroom in Hamburg, and the whole house smells of cinnamon. It didn't snow, so we didn't make a snowman. We ate a lot of cake instead!",
+    "Mum always cooks too much food. On Christmas Eve we had potato salad and sausages, and there was enough for twenty people. “Have some more,” she said. “There isn't much left!” But the next day there were still a lot of sausages in the fridge.",
+    "Dad doesn't eat much sugar, but he ate five biscuits in one evening. I counted them! He says that isn't many. I say it's a lot.",
+    "I didn't bring many clothes, because I wanted to take a lot of books for my family. In the end I packed three books and my big boots. There wasn't much space, but at least my feet are warm.",
+    "Sam sent me a photo from Manchester. His bookmark is in a book about the sea, next to a cup of tea. “Three people asked about it,” he wrote. “How many can you make?” I don't know yet. I don't have much time, but I have a lot of ideas.",
+    "Mr Patel says the plant is fine. He sent a photo of Biscuit with a new toy. “He has a lot of toys,” he wrote, “but he only wants your sock!” I fly back to Bristol on Wednesday. I'm sad to leave Mum and Dad, but I'm happy to go home. Good night, diary!"
+   ],
+   "paragraphs_zh": [
+    "2026年12月28日，星期一。我在汉堡的旧卧室里，整座房子都飘着肉桂的香味。没有下雪，所以我们没堆成雪人。我们吃了很多蛋糕作为替代！",
+    "妈妈总是做太多吃的。平安夜那天我们吃了土豆沙拉和香肠，够二十个人吃。“再来一点吧，”她说，“剩下的不多了！”可是第二天冰箱里还有好多香肠。",
+    "爸爸不怎么吃糖，但他一个晚上吃了五块饼干。我数过了！他说这不算多。我说这很多。",
+    "我没带多少衣服，因为我想给家人带很多书。最后我装了三本书和我的大靴子。空间不大，但至少我的脚是暖的。",
+    "山姆从曼彻斯特给我发了一张照片。他的书签夹在一本关于大海的书里，旁边是一杯茶。“有三个人问起它，”他写道，“你能做多少个？”我还不知道。我没有多少时间，但我有很多点子。",
+    "帕特尔先生说那盆植物很好。他还发来一张比斯基特和新玩具的照片。“它有很多玩具，”他写道，“可它只想要你的袜子！”我星期三飞回布里斯托尔。离开爸爸妈妈我有点难过，但回家我很开心。晚安，日记！"
+   ],
+   "glossary": [
+    {
+     "w": "instead",
+     "en": "in place of something else",
+     "zh": "代替；而是"
+    },
+    {
+     "w": "enough",
+     "en": "as much as you need",
+     "zh": "足够"
+    },
+    {
+     "w": "be left",
+     "en": "to stay after the rest is used or gone",
+     "zh": "剩下"
+    },
+    {
+     "w": "pack",
+     "en": "to put things into a bag or suitcase",
+     "zh": "打包；装箱"
+    },
+    {
+     "w": "in the end",
+     "en": "after a long time or many ideas; finally",
+     "zh": "最后；终于"
+    },
+    {
+     "w": "at least",
+     "en": "not less than; at the minimum",
+     "zh": "至少"
+    },
+    {
+     "w": "a lot of",
+     "en": "a large number or amount of something",
+     "zh": "很多"
+    },
+    {
+     "w": "sock",
+     "en": "a soft cover for your foot, inside a shoe",
+     "zh": "袜子"
+    }
+   ],
+   "grammar": "Countable nouns are things we can count: one biscuit, three books. Uncountable nouns are things we cannot count: sugar, food, time, snow. Use many with countable nouns and much with uncountable nouns, mostly in questions and negatives: “How many can you make?” “I don't have much time.” In positive sentences, use a lot of with both: “a lot of books”, “a lot of ideas”.",
+   "grammar_zh": "可数名词是能数的东西：one biscuit, three books。不可数名词不能数：sugar, food, time, snow。many 用于可数名词，much 用于不可数名词，多见于疑问句和否定句：“How many can you make?”“I don't have much time.” 肯定句里两者都用 a lot of：“a lot of books”“a lot of ideas”。中文里“很多”一个词通用，英语要先判断名词能不能数。",
+   "questions": [
+    "Why does Mia take only three books to Hamburg?",
+    "Who sends Mia a photo of a bookmark, and what does he ask?",
+    "And you? Do you eat a lot of sweet food at the end of the year?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "A1",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En una tienda de Mérida: busco una camisa",
+   "dek": "Ana busca un regalo para su papá en una tienda de ropa de Mérida, México.",
+   "tags": [
+    "Mérida",
+    "en la tienda",
+    "buscar y tener"
+   ],
+   "paragraphs": [
+    "Carmen: Buenas tardes. ¿En qué le puedo ayudar?",
+    "Ana: Hola. Busco una camisa para mi papá.",
+    "Carmen: ¿De qué color?",
+    "Ana: Blanca. ¿Tiene una guayabera?",
+    "Carmen: Sí, claro. Tengo guayaberas blancas y azules.",
+    "Ana: ¿Cuánto cuesta esta?",
+    "Carmen: Cuesta cuatrocientos pesos.",
+    "Ana: Está bien. ¿Tiene una talla grande?",
+    "Carmen: Sí, aquí está. Es muy fresca para el calor.",
+    "Ana: Perfecto. Me la llevo. ¿Puedo pagar con tarjeta?",
+    "Carmen: Sí, por favor. Gracias y que le vaya bien.",
+    "Dato curioso: la guayabera es una camisa ligera, con bolsillos, muy popular en Yucatán y en el Caribe."
+   ],
+   "paragraphs_en": [
+    "Carmen: Good afternoon. How can I help you?",
+    "Ana: Hello. I'm looking for a shirt for my dad.",
+    "Carmen: What color?",
+    "Ana: White. Do you have a guayabera?",
+    "Carmen: Yes, of course. I have white and blue guayaberas.",
+    "Ana: How much is this one?",
+    "Carmen: It costs four hundred pesos.",
+    "Ana: That's fine. Do you have a large size?",
+    "Carmen: Yes, here it is. It's very fresh (cool) for the heat.",
+    "Ana: Perfect. I'll take it. Can I pay by card?",
+    "Carmen: Yes, of course. Thank you, and take care.",
+    "Fun fact: the guayabera is a light shirt with pockets, very popular in Yucatán and in the Caribbean."
+   ],
+   "paragraphs_de": [
+    "Carmen: Guten Tag. Wie kann ich Ihnen helfen?",
+    "Ana: Hallo. Ich suche ein Hemd für meinen Vater.",
+    "Carmen: In welcher Farbe?",
+    "Ana: Weiß. Haben Sie eine Guayabera?",
+    "Carmen: Ja, natürlich. Ich habe weiße und blaue Guayaberas.",
+    "Ana: Wie viel kostet dieses hier?",
+    "Carmen: Es kostet vierhundert Pesos.",
+    "Ana: Gut. Haben Sie eine große Größe?",
+    "Carmen: Ja, hier ist es. Es ist sehr luftig bei der Hitze.",
+    "Ana: Perfekt. Ich nehme es. Kann ich mit Karte zahlen?",
+    "Carmen: Ja, bitte. Danke und alles Gute.",
+    "Wissenswertes: Die Guayabera ist ein leichtes Hemd mit Taschen und sehr beliebt in Yucatán und in der Karibik."
+   ],
+   "glossary": [
+    {
+     "w": "busco (buscar)",
+     "en": "I look for, I'm looking for",
+     "de": "ich suche (suchen)"
+    },
+    {
+     "w": "la camisa",
+     "en": "shirt",
+     "de": "das Hemd"
+    },
+    {
+     "w": "la guayabera",
+     "en": "light shirt with pockets, typical of the Caribbean and Yucatán",
+     "de": "das leichte Hemd mit Taschen"
+    },
+    {
+     "w": "la talla",
+     "en": "size (of clothes)",
+     "de": "die Kleidergröße"
+    },
+    {
+     "w": "fresca",
+     "en": "cool, light (for hot weather)",
+     "de": "luftig, kühl"
+    },
+    {
+     "w": "Me la llevo",
+     "en": "I'll take it (when buying)",
+     "de": "Ich nehme es"
+    },
+    {
+     "w": "la tarjeta",
+     "en": "card",
+     "de": "die Karte"
+    },
+    {
+     "w": "pagar",
+     "en": "to pay",
+     "de": "zahlen"
+    }
+   ],
+   "grammar": "To say what you need in a shop, two verbs are enough: buscar (“Busco una camisa”, I'm looking for a shirt) and tener (“¿Tiene una guayabera?”, Do you have one?). With a shop assistant or a stranger, use the usted form of the verb: tiene, not tienes. The assistant answers with tengo: “Tengo guayaberas blancas y azules.”",
+   "grammar_de": "Um im Geschäft zu sagen, was du brauchst, reichen zwei Verben: buscar („Busco una camisa“ = Ich suche ein Hemd) und tener („¿Tiene una guayabera?“ = Haben Sie eine?). Bei Verkäufern oder Fremden nimmst du die usted-Form: tiene, nicht tienes. Die Verkäuferin antwortet mit tengo: „Tengo guayaberas blancas y azules.“",
+   "questions": [
+    "¿Y tú? ¿De qué color es tu camisa o tu blusa favorita?",
+    "¿Dónde compras tu ropa: en una tienda, en un mercado o en internet?",
+    "¿Qué le dices a una vendedora cuando buscas algo?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "A2",
+   "kind": "feature",
+   "section": "Cultura",
+   "title": "Día de los Santos Inocentes: una fecha seria que terminó en broma",
+   "dek": "Cada 28 de diciembre, en México y en otros países, la gente hace bromas. Pero el origen del día es muy distinto.",
+   "tags": [
+    "México",
+    "Día de los Inocentes",
+    "antes de + infinitivo"
+   ],
+   "paragraphs": [
+    "Cada 28 de diciembre, en muchos países de habla hispana se celebra el Día de los Santos Inocentes. Es un día de bromas, parecido al 1 de abril en otros países. La gente dice cosas falsas y después se ríe con sus amigos o con su familia. Hoy es justo ese día.",
+    "Pero el origen de esta fecha es muy serio. Según el Evangelio de San Mateo, el rey Herodes tenía miedo de un niño recién nacido en Belén, porque pensaba que ese niño iba a ser un rey. Entonces Herodes mandó matar a los niños pequeños de la ciudad. La Iglesia católica recuerda a esos niños y los considera los primeros mártires del cristianismo. Durante siglos, el 28 de diciembre fue un día solemne.",
+    "En la Edad Media, esta fecha se mezcló con otras fiestas en las que la gente hacía bromas y cambiaba los papeles sociales. Con el tiempo, en España y en América Latina el día se volvió una fecha para jugar y reírse.",
+    "Hoy, en México, una broma típica es pedir prestada una cosa el 28 de diciembre. Después, la persona dice que no la devuelve, porque es el Día de los Inocentes. También los medios de comunicación y algunas marcas publican noticias falsas ese día. Por eso, antes de creer una noticia, hay que leerla con atención.",
+    "Dato curioso: en México, cuando alguien cae en una broma, los demás dicen: «¡Inocente palomita que te dejaste engañar!»"
+   ],
+   "paragraphs_en": [
+    "Every 28 December, the Día de los Santos Inocentes (Day of the Holy Innocents) is celebrated in many Spanish-speaking countries. It is a day of jokes, similar to 1 April in other countries. People say false things and then laugh with their friends or family. Today is exactly that day.",
+    "But the origin of this date is very serious. According to the Gospel of Matthew, King Herod was afraid of a newborn child in Bethlehem, because he thought this child would become a king. So Herod ordered the killing of the small boys of the city. The Catholic Church remembers those children and considers them the first martyrs of Christianity. For centuries, 28 December was a solemn day.",
+    "In the Middle Ages, this date mixed with other festivals in which people played jokes and swapped social roles. Over time, in Spain and in Latin America the day became a date for playing and laughing.",
+    "Today, in Mexico, a typical joke is to borrow something on 28 December. Afterwards, the person says they won't return it, because it's the Día de los Inocentes. Media outlets and some brands also publish fake news that day. So, before believing a news story, you have to read it carefully.",
+    "Fun fact: in Mexico, when someone falls for a joke, the others say: “Inocente palomita que te dejaste engañar!” (a traditional saying, roughly “Innocent little dove, you let yourself be fooled!”)"
+   ],
+   "paragraphs_de": [
+    "Jedes Jahr am 28. Dezember wird in vielen spanischsprachigen Ländern der Día de los Santos Inocentes gefeiert. Es ist ein Tag voller Scherze, ähnlich wie der 1. April in anderen Ländern. Die Leute erzählen falsche Dinge und lachen danach mit Freunden oder der Familie. Heute ist genau dieser Tag.",
+    "Der Ursprung dieses Datums ist jedoch sehr ernst. Nach dem Matthäusevangelium hatte König Herodes Angst vor einem neugeborenen Kind in Bethlehem, weil er glaubte, es würde ein König werden. Deshalb ließ Herodes die kleinen Jungen der Stadt töten. Die katholische Kirche erinnert an diese Kinder und betrachtet sie als die ersten Märtyrer des Christentums. Jahrhundertelang war der 28. Dezember ein feierlicher Tag.",
+    "Im Mittelalter vermischte sich dieses Datum mit anderen Festen, bei denen die Leute Scherze machten und die sozialen Rollen tauschten. Mit der Zeit wurde der Tag in Spanien und Lateinamerika zu einem Datum zum Spielen und Lachen.",
+    "Heute ist in Mexiko ein typischer Scherz, sich am 28. Dezember etwas auszuleihen. Danach sagt die Person, sie gebe es nicht zurück, weil Día de los Inocentes ist. Auch Medien und einige Marken veröffentlichen an diesem Tag falsche Nachrichten. Deshalb muss man eine Nachricht aufmerksam lesen, bevor man sie glaubt.",
+    "Wissenswertes: Wenn in Mexiko jemand auf einen Scherz hereinfällt, sagen die anderen: „¡Inocente palomita que te dejaste engañar!“ (ein traditioneller Spruch, etwa „Unschuldiges Täubchen, du hast dich täuschen lassen!“)"
+   ],
+   "glossary": [
+    {
+     "w": "la broma",
+     "en": "joke, prank",
+     "de": "der Scherz"
+    },
+    {
+     "w": "recién nacido",
+     "en": "newborn",
+     "de": "neugeboren"
+    },
+    {
+     "w": "el rey",
+     "en": "king",
+     "de": "der König"
+    },
+    {
+     "w": "la Edad Media",
+     "en": "the Middle Ages",
+     "de": "das Mittelalter"
+    },
+    {
+     "w": "pedir prestado",
+     "en": "to borrow",
+     "de": "ausleihen"
+    },
+    {
+     "w": "devolver",
+     "en": "to give back, to return",
+     "de": "zurückgeben"
+    },
+    {
+     "w": "las noticias falsas",
+     "en": "fake news",
+     "de": "die Falschnachrichten"
+    },
+    {
+     "w": "engañar",
+     "en": "to fool, to deceive",
+     "de": "täuschen"
+    }
+   ],
+   "grammar": "Antes de + infinitive means “before doing something” and keeps the verb in the infinitive, even when the subject is general: “Antes de creer una noticia, hay que leerla con atención.” You can put it at the start or the end of the sentence. It works just like después de + infinitive (after doing something).",
+   "grammar_de": "Antes de + Infinitiv bedeutet „bevor man etwas tut“ und bleibt im Infinitiv, auch wenn das Subjekt allgemein ist: „Antes de creer una noticia, hay que leerla con atención.“ Es steht am Satzanfang oder am Ende. Es funktioniert genau wie después de + Infinitiv (nachdem man etwas getan hat).",
+   "questions": [
+    "¿Hay un día de bromas en tu país? ¿Cuándo es?",
+    "¿Te gustan las bromas? ¿Por qué sí o por qué no?",
+    "¿Qué haces antes de creer una noticia en internet?"
+   ],
+   "sources": [
+    {
+     "title": "El Tiempo: Día de los Inocentes, ¿por qué se hacen bromas?",
+     "url": "https://www.eltiempo.com/cultura/gente/dia-de-los-inocentes-por-que-se-hacen-bromas-le-explicamos-728967",
+     "license": "link only"
+    },
+    {
+     "title": "Chilango: ¿De dónde viene el Día de los Inocentes y por qué hacemos bromas el 28 de diciembre?",
+     "url": "https://www.chilango.com/que-hacer/arte-y-cultura/de-donde-viene-el-dia-de-los-inocentes-y-por-que-hacemos-bromas-el-28-de-diciembre/",
+     "license": "link only"
+    }
+   ]
+  }
+ ]
 }

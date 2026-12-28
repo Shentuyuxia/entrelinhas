@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:22:51+00:00",
+ "updated": "2026-12-28T16:43:24+00:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -17,6 +17,22 @@
      "lang": "en",
      "title": "Mia's Diary 9: Too much food in Hamburg",
      "kind": "story",
+     "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En una tienda de Mérida: busco una camisa",
+     "kind": "dialogue",
+     "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "Día de los Santos Inocentes: una fecha seria que terminó en broma",
+     "kind": "feature",
      "level": "A2",
      "hour": null
     }
