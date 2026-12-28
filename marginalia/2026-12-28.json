@@ -367,6 +367,117 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "story",
+   "section": "Diário",
+   "series": {
+    "name": "O diário da Ana",
+    "episode": 24
+   },
+   "title": "Química de dia, poesia de noite",
+   "dek": "Segunda-feira de trocas na livraria: um veterinário que não quer gatos e uma estudante com dois livros muito diferentes.",
+   "tags": [
+    "segunda-feira",
+    "estudos e profissão",
+    "horas",
+    "troca de presentes"
+   ],
+   "paragraphs": [
+    "Segunda-feira, 28 de dezembro de 2026. Querido diário, hoje a livraria abre às nove em ponto.",
+    "Hoje é dia de troca. Um senhor tem um livro de gatos. — Por que o senhor quer trocar? — Porque eu sou veterinário de cachorros!",
+    "Às duas da tarde, uma moça pergunta: — Vocês têm livros de química? — Temos, sim. Você é professora? — Não, sou estudante. Eu estudo Química. Estou no terceiro ano.",
+    "— E você? Você só trabalha aqui? — Não, eu estudo Letras, à noite. — Que legal! Qual é o seu livro favorito? — Um livro de poesia, claro!",
+    "No caixa, ela tem dois livros: um de química e um de poesia. Ela ri: — Química de dia, poesia de noite!",
+    "Às seis, eu fecho a livraria e volto para a casa amarela. O Tito dorme em cima de um livro. Boa noite, diário."
+   ],
+   "paragraphs_en": [
+    "Monday, 28 December 2026. Dear diary, today the bookshop opens at nine sharp.",
+    "Today is exchange day. An older gentleman has a book about cats. “Why do you want to exchange it, sir?” “Because I'm a dog vet!”",
+    "At two in the afternoon, a young woman asks: “Do you have chemistry books?” “Yes, we do. Are you a teacher?” “No, I'm a student. I study Chemistry. I'm in my third year.”",
+    "“And you? Do you only work here?” “No, I study Languages and Literature, in the evening.” “How nice! What's your favourite book?” “A book of poetry, of course!”",
+    "At the till she has two books: one on chemistry and one of poetry. She laughs: “Chemistry by day, poetry by night!”",
+    "At six, I close the bookshop and go back to the yellow house. Tito is sleeping on top of a book. Good night, diary."
+   ],
+   "paragraphs_zh": [
+    "2026年12月28日，星期一。亲爱的日记，今天书店九点整开门。",
+    "今天是换礼物的日子。一位先生拿着一本关于猫的书。“您为什么想换？”“因为我是给狗看病的兽医！”",
+    "下午两点，一个年轻女孩问：“你们有化学书吗？”“有的。你是老师吗？”“不是，我是学生。我学化学，现在读三年级。”",
+    "“那你呢？你只在这里工作吗？”“不，我晚上学语言文学。”“真棒！你最喜欢的书是什么？”“一本诗集，当然啦！”",
+    "在收银台，她拿着两本书：一本化学书，一本诗集。她笑着说：“白天化学，晚上诗歌！”",
+    "六点，我关上书店，回到黄房子。蒂托睡在一本书上面。晚安，日记。"
+   ],
+   "paragraphs_de": [
+    "Montag, 28. Dezember 2026. Liebes Tagebuch, heute öffnet die Buchhandlung um Punkt neun.",
+    "Heute ist Umtauschtag. Ein älterer Herr hat ein Buch über Katzen. „Warum möchten Sie es umtauschen?“ – „Weil ich Tierarzt für Hunde bin!“",
+    "Um zwei Uhr nachmittags fragt eine junge Frau: „Habt ihr Chemiebücher?“ – „Ja, haben wir. Bist du Lehrerin?“ – „Nein, ich bin Studentin. Ich studiere Chemie. Ich bin im dritten Jahr.“",
+    "„Und du? Arbeitest du nur hier?“ – „Nein, ich studiere abends Sprach- und Literaturwissenschaft.“ – „Wie toll! Was ist dein Lieblingsbuch?“ – „Ein Gedichtband, natürlich!“",
+    "An der Kasse hat sie zwei Bücher: eins über Chemie und einen Gedichtband. Sie lacht: „Tagsüber Chemie, abends Poesie!“",
+    "Um sechs schließe ich die Buchhandlung und gehe zurück ins gelbe Haus. Tito schläft auf einem Buch. Gute Nacht, Tagebuch."
+   ],
+   "glossary": [
+    {
+     "w": "trocar (eu troco)",
+     "en": "to exchange, to swap",
+     "zh": "交换；换（东西）",
+     "de": "(um)tauschen",
+     "pt": "Dar uma coisa e receber outra. O senhor quer trocar o livro de gatos."
+    },
+    {
+     "w": "o veterinário / a veterinária",
+     "en": "vet, veterinarian",
+     "zh": "兽医",
+     "de": "der Tierarzt / die Tierärztin",
+     "pt": "O médico dos animais. O veterinário cuida de gatos e cachorros."
+    },
+    {
+     "w": "a Química",
+     "en": "chemistry",
+     "zh": "化学",
+     "de": "die Chemie",
+     "pt": "Uma ciência, como a Física e a Biologia. Ela estuda Química na universidade."
+    },
+    {
+     "w": "terceiro / terceira",
+     "en": "third",
+     "zh": "第三",
+     "de": "dritter / dritte",
+     "pt": "Depois do primeiro e do segundo. Estou no terceiro ano."
+    },
+    {
+     "w": "favorito / favorita",
+     "en": "favourite",
+     "zh": "最喜欢的",
+     "de": "Lieblings-",
+     "pt": "O número um para você. O meu livro favorito é um livro de poesia."
+    },
+    {
+     "w": "a poesia",
+     "en": "poetry",
+     "zh": "诗；诗歌",
+     "de": "die Poesie, die Lyrik",
+     "pt": "Textos bonitos, em versos. Um livro de poesia tem poemas."
+    },
+    {
+     "w": "fechar (eu fecho)",
+     "en": "to close",
+     "zh": "关；关门",
+     "de": "schließen, zumachen",
+     "pt": "O contrário de abrir. Às seis, eu fecho a livraria."
+    }
+   ],
+   "grammar": "To say which year of a course you are in, use no + ordinal + ano: Estou no terceiro ano (I'm in my third year), Ele está no primeiro ano. The subject you study comes after estudar without an article: Eu estudo Química, Ela estuda Letras.",
+   "grammar_zh": "说自己读几年级，用 no + 序数词 + ano：Estou no terceiro ano（我读三年级），Ele está no primeiro ano（他读一年级）。学的专业直接放在 estudar 后面，不加冠词：Eu estudo Química（我学化学），Ela estuda Letras（她学语言文学）。",
+   "grammar_de": "Um zu sagen, im wievielten Studienjahr man ist, benutzt man no + Ordinalzahl + ano: Estou no terceiro ano (Ich bin im dritten Jahr), Ele está no primeiro ano. Das Studienfach steht ohne Artikel nach estudar: Eu estudo Química (Ich studiere Chemie), Ela estuda Letras.",
+   "grammar_pt": "Para dizer o ano do curso, use no + primeiro, segundo, terceiro… + ano: Estou no terceiro ano. Ele está no primeiro ano. Depois de estudar, o curso vem sem artigo: Eu estudo Química. Ela estuda Letras.",
+   "questions": [
+    "Por que o senhor quer trocar o livro de gatos?",
+    "O que a moça estuda? Em que ano ela está?",
+    "E você? Qual é o seu livro favorito?"
+   ],
+   "sources": []
   }
  ]
 }

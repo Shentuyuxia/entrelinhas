@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:43:24+00:00",
+ "updated": "2026-12-28T18:54:18+00:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -34,6 +34,14 @@
      "title": "Día de los Santos Inocentes: una fecha seria que terminó en broma",
      "kind": "feature",
      "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "pt",
+     "title": "Química de dia, poesia de noite",
+     "kind": "story",
+     "level": "A1",
      "hour": null
     }
    ]
