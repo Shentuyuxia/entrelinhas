@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:14:52+00:00",
+ "updated": "2026-12-29T18:53:36+00:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -40,6 +40,14 @@
      "i": 4,
      "lang": "fr",
      "title": "Un croissant pour Pistache ?",
+     "kind": "dialogue",
+     "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 5,
+     "lang": "pt",
+     "title": "Pouca salada, muito pudim",
      "kind": "dialogue",
      "level": "A1",
      "hour": null

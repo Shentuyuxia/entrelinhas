@@ -560,6 +560,123 @@
     "Et vous ? Vous êtes gourmand ou gourmande ?"
    ],
    "sources": []
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "dialogue",
+   "section": "Diálogo",
+   "title": "Pouca salada, muito pudim",
+   "dek": "Terça, meio-dia: a Ana almoça num restaurante por quilo perto da livraria. Como funciona? E o pudim… também vai na balança?",
+   "paragraphs": [
+    "Ana: Oi, moça! Como funciona aqui?",
+    "Moça: É por quilo. O prato vai na balança.",
+    "Ana: E quanto custa o quilo?",
+    "Moça: Sessenta e nove reais.",
+    "Ana: O que é gostoso hoje?",
+    "Moça: O feijão preto e a salada verde.",
+    "Ana: E qual é a sobremesa?",
+    "Moça: Pudim de leite. É caseiro e muito gostoso!",
+    "Ana: Ótimo! Então pouca salada e muito pudim!",
+    "Moça: Cuidado: o pudim também vai na balança!"
+   ],
+   "paragraphs_en": [
+    "Ana: Hi! How does it work here?",
+    "Server: It's by the kilo. The plate goes on the scale.",
+    "Ana: And how much is a kilo?",
+    "Server: Sixty-nine reais.",
+    "Ana: What's good today?",
+    "Server: The black beans and the green salad.",
+    "Ana: And what's the dessert?",
+    "Server: Milk pudding. It's homemade and really delicious!",
+    "Ana: Great! Then a little salad and lots of pudding!",
+    "Server: Careful: the pudding goes on the scale too!"
+   ],
+   "paragraphs_zh": [
+    "安娜：你好！这里怎么吃？",
+    "服务员：按公斤算。盘子要放到秤上。",
+    "安娜：那一公斤多少钱？",
+    "服务员：六十九雷亚尔。",
+    "安娜：今天什么好吃？",
+    "服务员：黑豆和青菜沙拉。",
+    "安娜：那甜点是什么？",
+    "服务员：牛奶布丁。自家做的，特别好吃！",
+    "安娜：太好了！那就少点沙拉，多点布丁！",
+    "服务员：小心：布丁也要上秤哦！"
+   ],
+   "paragraphs_de": [
+    "Ana: Hallo! Wie funktioniert das hier?",
+    "Bedienung: Es geht nach Kilo. Der Teller kommt auf die Waage.",
+    "Ana: Und was kostet das Kilo?",
+    "Bedienung: Neunundsechzig Reais.",
+    "Ana: Was ist heute lecker?",
+    "Bedienung: Die schwarzen Bohnen und der grüne Salat.",
+    "Ana: Und was gibt es zum Nachtisch?",
+    "Bedienung: Milchpudding. Er ist hausgemacht und sehr lecker!",
+    "Ana: Super! Dann wenig Salat und viel Pudding!",
+    "Bedienung: Vorsicht: Der Pudding kommt auch auf die Waage!"
+   ],
+   "glossary": [
+    {
+     "w": "funcionar",
+     "en": "to work, to function",
+     "zh": "运作；（怎么）进行",
+     "de": "funktionieren",
+     "pt": "Como funciona? = Como é aqui? O que eu faço?"
+    },
+    {
+     "w": "a sobremesa",
+     "en": "dessert",
+     "zh": "甜点，饭后甜食",
+     "de": "der Nachtisch",
+     "pt": "Um doce depois do almoço ou do jantar."
+    },
+    {
+     "w": "o pudim de leite",
+     "en": "milk pudding (Brazilian flan)",
+     "zh": "牛奶布丁（巴西焦糖布丁）",
+     "de": "der Milchpudding (eine Art Karamellflan)",
+     "pt": "Uma sobremesa brasileira de leite, ovos e açúcar."
+    },
+    {
+     "w": "caseiro / caseira",
+     "en": "homemade",
+     "zh": "自家做的",
+     "de": "hausgemacht",
+     "pt": "Feito em casa, como a comida de mãe. Um pudim caseiro."
+    },
+    {
+     "w": "pouco / pouca",
+     "en": "little, not much",
+     "zh": "少的，一点点",
+     "de": "wenig",
+     "pt": "O contrário de muito: pouca salada, pouco arroz."
+    },
+    {
+     "w": "Cuidado!",
+     "en": "Careful! Watch out!",
+     "zh": "小心！",
+     "de": "Vorsicht!",
+     "pt": "Uma palavra para dizer: atenção, perigo!"
+    }
+   ],
+   "grammar": "Before a noun, muito (a lot of) and pouco (a little) work like adjectives and agree with it: muito pudim, muita salada; pouco arroz, pouca salada. Before an adjective, muito means “very” and never changes: muito gostoso, muito gostosa.",
+   "grammar_zh": "放在名词前面时，muito（很多）和 pouco（很少）像形容词一样要和名词配合阴阳性：muito pudim, muita salada；pouco arroz, pouca salada。放在形容词前面时，muito 意思是“很”，永远不变：muito gostoso, muito gostosa。",
+   "grammar_de": "Vor einem Nomen funktionieren muito (viel) und pouco (wenig) wie Adjektive und richten sich nach dem Nomen: muito pudim, muita salada; pouco arroz, pouca salada. Vor einem Adjektiv heißt muito „sehr“ und bleibt immer gleich: muito gostoso, muito gostosa.",
+   "grammar_pt": "Antes de um substantivo, muito e pouco mudam como um adjetivo: muito pudim, muita salada; pouco arroz, pouca salada. Antes de um adjetivo, muito não muda: muito gostoso, muito gostosa.",
+   "questions": [
+    "Quanto custa o quilo no restaurante?",
+    "Qual é a sobremesa hoje?",
+    "E você? Qual é a sua sobremesa favorita?"
+   ],
+   "sources": [],
+   "tags": [
+    "restaurante por quilo",
+    "almoço",
+    "perguntas",
+    "adjetivos",
+    "muito / pouco"
+   ]
   }
  ]
 }
