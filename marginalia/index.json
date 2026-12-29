@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:55:02+00:00",
+ "updated": "2026-12-29T16:48:41+00:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -18,6 +18,22 @@
      "title": "Am Fließband, mit dem Koffer im Kopf",
      "kind": "feature",
      "level": "C1",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En Cusco: ¿cómo llego a la Plaza de Armas?",
+     "kind": "dialogue",
+     "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "La Ciclovía de Bogotá: el domingo en que la ciudad es de la gente",
+     "kind": "feature",
+     "level": "B1",
      "hour": null
     }
    ]

@@ -1,210 +1,442 @@
 {
-  "date": "2026-12-29",
-  "createdBy": "claude",
-  "items": [
+ "date": "2026-12-29",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Dialogue",
+   "title": "How much cheese is a lot?",
+   "dek": "Ben is at the supermarket, Lucy is on the phone, and the shopping list keeps growing.",
+   "paragraphs": [
+    "Ben: Hi, Lucy. I'm at the supermarket. How many people are coming tomorrow night?",
+    "Lucy: About eight. So we need a lot of food!",
+    "Ben: OK. How much pasta do we need?",
+    "Lucy: Not much. Just one packet. But we need a lot of tomatoes.",
+    "Ben: How many? Five? Ten?",
+    "Lucy: Ten is fine. And please buy some cheese.",
+    "Ben: How much cheese?",
+    "Lucy: A lot! Everyone loves cheese.",
+    "Ben: Lucy, there are twenty kinds of cheese here. Do you want a lot of every kind?",
+    "Lucy: Ha! No. Just two or three kinds, about 500 grams of each.",
+    "Ben: Good. And drinks? How much juice do we have at home?",
+    "Lucy: We don't have much. Please get four bottles. And not too many fizzy drinks. They're expensive.",
+    "Ben: OK. I'm looking at the biscuits now. There are so many!",
+    "Lucy: Just one packet, please. We don't need many sweet things.",
+    "Ben: Too late. I have six packets in my basket.",
+    "Lucy: Six? Ben, that's too many! Please put five back.",
+    "Ben: OK, OK. But I'm keeping the chocolate ones. See you at home!"
+   ],
+   "paragraphs_zh": [
+    "Ben：嗨，露西。我在超市。明天晚上有多少人来？",
+    "Lucy：大约八个。所以我们需要很多食物！",
+    "Ben：好的。我们需要多少意大利面？",
+    "Lucy：不用多。只要一包。不过我们需要很多西红柿。",
+    "Ben：要多少个？五个？十个？",
+    "Lucy：十个就行。另外请买些奶酪。",
+    "Ben：要多少奶酪？",
+    "Lucy：很多！大家都爱奶酪。",
+    "Ben：露西，这里有二十种奶酪。你每种都要很多吗？",
+    "Lucy：哈！不是。只要两三种，每种大约五百克。",
+    "Ben：好。那饮料呢？家里有多少果汁？",
+    "Lucy：不多。请买四瓶。还有，别买太多汽水，它们很贵。",
+    "Ben：好。我正在看饼干。种类太多了！",
+    "Lucy：只要一包，拜托。我们不需要太多甜食。",
+    "Ben：晚了。我篮子里已经有六包了。",
+    "Lucy：六包？本，太多了！请放回去五包。",
+    "Ben：好啦好啦。不过巧克力的我要留着。家里见！"
+   ],
+   "glossary": [
     {
-      "lang": "en",
-      "level": "A2",
-      "kind": "dialogue",
-      "section": "Dialogue",
-      "title": "How much cheese is a lot?",
-      "dek": "Ben is at the supermarket, Lucy is on the phone, and the shopping list keeps growing.",
-      "paragraphs": [
-        "Ben: Hi, Lucy. I'm at the supermarket. How many people are coming tomorrow night?",
-        "Lucy: About eight. So we need a lot of food!",
-        "Ben: OK. How much pasta do we need?",
-        "Lucy: Not much. Just one packet. But we need a lot of tomatoes.",
-        "Ben: How many? Five? Ten?",
-        "Lucy: Ten is fine. And please buy some cheese.",
-        "Ben: How much cheese?",
-        "Lucy: A lot! Everyone loves cheese.",
-        "Ben: Lucy, there are twenty kinds of cheese here. Do you want a lot of every kind?",
-        "Lucy: Ha! No. Just two or three kinds, about 500 grams of each.",
-        "Ben: Good. And drinks? How much juice do we have at home?",
-        "Lucy: We don't have much. Please get four bottles. And not too many fizzy drinks. They're expensive.",
-        "Ben: OK. I'm looking at the biscuits now. There are so many!",
-        "Lucy: Just one packet, please. We don't need many sweet things.",
-        "Ben: Too late. I have six packets in my basket.",
-        "Lucy: Six? Ben, that's too many! Please put five back.",
-        "Ben: OK, OK. But I'm keeping the chocolate ones. See you at home!"
-      ],
-      "paragraphs_zh": [
-        "Ben：嗨，露西。我在超市。明天晚上有多少人来？",
-        "Lucy：大约八个。所以我们需要很多食物！",
-        "Ben：好的。我们需要多少意大利面？",
-        "Lucy：不用多。只要一包。不过我们需要很多西红柿。",
-        "Ben：要多少个？五个？十个？",
-        "Lucy：十个就行。另外请买些奶酪。",
-        "Ben：要多少奶酪？",
-        "Lucy：很多！大家都爱奶酪。",
-        "Ben：露西，这里有二十种奶酪。你每种都要很多吗？",
-        "Lucy：哈！不是。只要两三种，每种大约五百克。",
-        "Ben：好。那饮料呢？家里有多少果汁？",
-        "Lucy：不多。请买四瓶。还有，别买太多汽水，它们很贵。",
-        "Ben：好。我正在看饼干。种类太多了！",
-        "Lucy：只要一包，拜托。我们不需要太多甜食。",
-        "Ben：晚了。我篮子里已经有六包了。",
-        "Lucy：六包？本，太多了！请放回去五包。",
-        "Ben：好啦好啦。不过巧克力的我要留着。家里见！"
-      ],
-      "glossary": [
-        {
-          "w": "packet",
-          "en": "a small paper or plastic box or bag of food",
-          "zh": "包；袋；盒"
-        },
-        {
-          "w": "a lot of",
-          "en": "a large amount or number of something",
-          "zh": "很多"
-        },
-        {
-          "w": "kind",
-          "en": "a type of something",
-          "zh": "种类"
-        },
-        {
-          "w": "fizzy",
-          "en": "with small bubbles of gas, like cola",
-          "zh": "起泡的；带气的"
-        },
-        {
-          "w": "basket",
-          "en": "a container you carry things in when you shop",
-          "zh": "篮子"
-        },
-        {
-          "w": "put back",
-          "en": "to return something to where it was",
-          "zh": "放回去"
-        },
-        {
-          "w": "too many",
-          "en": "more than you need or want (for things you can count)",
-          "zh": "太多（可数）"
-        },
-        {
-          "w": "biscuit",
-          "en": "a small, flat, dry sweet cake",
-          "zh": "饼干"
-        }
-      ],
-      "grammar": "Countable nouns are things we can count: tomatoes, packets, bottles. Use many with them: \"How many people are coming?\" Uncountable nouns are things we cannot count one by one: cheese, juice, pasta. Use much with them: \"How much cheese?\" In positive sentences, a lot of works with both: \"a lot of food\", \"a lot of tomatoes\". Use much and many mostly in questions and negatives: \"We don't have much.\"",
-      "grammar_zh": "可数名词是能一个一个数的东西：tomatoes、packets、bottles，前面用 many，例如 \"How many people are coming?\"。不可数名词不能一个一个数：cheese、juice、pasta，前面用 much，例如 \"How much cheese?\"。在肯定句里，a lot of 对两种名词都可以用：\"a lot of food\"、\"a lot of tomatoes\"。much 和 many 多用于疑问句和否定句，例如 \"We don't have much.\"（中文都说“很多”，英语要先分清可数还是不可数。）",
-      "questions": [
-        "How many tomatoes does Lucy want?",
-        "Why does Ben ask about the twenty kinds of cheese?",
-        "And you? What do you buy a lot of when friends come to your home?"
-      ],
-      "sources": []
+     "w": "packet",
+     "en": "a small paper or plastic box or bag of food",
+     "zh": "包；袋；盒"
     },
     {
-      "lang": "de",
-      "level": "C1",
-      "kind": "feature",
-      "section": "Menschen & Migration",
-      "title": "Am Fließband, mit dem Koffer im Kopf",
-      "dek": "Sie kamen jung, allein und oft ganz allein: Eine kleine Ausstellung in Kreuzberg hat jugoslawischen Gastarbeiterinnen zugehört – und aus ihren Erinnerungen Collagen, Klang und Theater gemacht.",
-      "tags": [
-        "Jugoslawien",
-        "Gastarbeit",
-        "Frauen",
-        "Berlin"
-      ],
-      "paragraphs": [
-        "Wenn von den Gastarbeitern die Rede ist, sieht man meist Männer vor sich: am Bahnsteig, mit Pappkoffer, auf dem Weg ins Bergwerk oder zum Bau. Dass unter ihnen von Anfang an auch viele Frauen waren, wird gern übersehen. Genau dieser Lücke hat sich Ende November und Anfang Dezember eine Ausstellung im Kreuzberger Aquarium am Südblock gewidmet, gleich beim Kottbusser Tor. Ihr Titel, ‚Jugo-Frauen: Migration und Emanzipation‘, klingt bewusst ein wenig frech – und nimmt ein Wort, das lange abwertend gemeint war, selbstbewusst in Besitz.",
-        "Die Idee stammt von der Filmemacherin Tanja Brzaković, die in Belgrad geboren wurde und seit vielen Jahren in Deutschland lebt. Für das Projekt des Vereins StartArt hat sie mit zehn Frauen gesprochen, die einst aus Jugoslawien nach West-Berlin gekommen waren, und teils auch mit deren Töchtern. Die meisten waren bei ihrer Ankunft zwischen 18 und 23 Jahre alt; heute sind sie zwischen 70 und 80. Aus den Gesprächen, mal auf Deutsch, mal auf Serbokroatisch, wurden Hörstücke montiert, sodass die Besucherinnen und Besucher den Stimmen selbst lauschen konnten.",
-        "Was die Frauen erzählen, beginnt oft am Fließband. Sie arbeiteten in Fabriken wie Osram oder Siemens, Handgriff für Handgriff im Takt der Maschine. Bundesdeutsche Firmen suchten damals gezielt nach Arbeiterinnen für die Elektro- und Textilindustrie; wie die Bundeszentrale für politische Bildung beschreibt, mussten Bewerberinnen dafür sogar Tests für ihre Fingerfertigkeit oder ihre Sehschärfe bestehen. Bezahlt wurden sie trotzdem deutlich schlechter als die Männer in denselben Lohngruppen. Das offizielle Anwerbeabkommen mit Jugoslawien wurde zwar erst 1968 unterzeichnet, doch manche fanden auch auf eigene Faust einen Weg nach Deutschland, etwa mit einem Visum statt über eine Anwerbekommission.",
-        "Interessant wird die Geschichte dort, wo sie vom Klischee der stillen, fremden Arbeiterin abweicht. Ein großer Teil der ausländischen Arbeiterinnen war damals ledig oder lebte ohne den Ehemann in Deutschland; viele wohnten im Wohnheim, verdienten ihr eigenes Geld und trafen eigene Entscheidungen – für junge Frauen der Sechziger- und Siebzigerjahre keine Selbstverständlichkeit, weder in Jugoslawien noch in Deutschland. Später wechselten manche in Krankenhausküchen, andere eröffneten Restaurants, die gut liefen. Das Wort ‚Emanzipation‘ im Titel ist also kein Etikett von außen, sondern beschreibt, was viele von ihnen gelebt haben, ohne es so zu nennen.",
-        "Die Malerin Marija Stanković hat aus Fotos der Frauen Collagen gestaltet: alte Aufnahmen, neu zusammengesetzt zu Bildern, in denen sich Herkunft und Ankunft überlagern. Dazu kam Theater. Die Schauspielerin Jelena Bosanac zeigte an zwei Abenden die Performance ‚I’m Packing My Suitcase‘ – ein Titel, der an das Kinderspiel ‚Ich packe meinen Koffer‘ erinnert und zugleich an all die Koffer, die gepackt, ausgepackt und nie ganz weggeräumt wurden.",
-        "Die Ausstellung lief nur gut zehn Tage, und sie war klein. Gerade darin lag aber ihr Reiz: Sie wirkte weniger wie ein Museum als wie ein Wohnzimmer, in dem endlich jemand zuhört. Bei der Eröffnung waren die befragten Frauen selbst dabei – als Gäste ihrer eigenen Geschichte. Wer heute durch Kreuzberg geht und an einem Balkan-Grill oder einer kleinen Schneiderei vorbeikommt, kann daran denken, dass hinter manchem dieser Orte eine Frau steht, die einmal mit zwanzig und einem Koffer in Berlin angekommen ist."
-      ],
-      "glossary": [
-        {
-          "w": "übersehen",
-          "de": "etwas nicht bemerken, nicht beachten",
-          "zh": "忽视；没注意到"
-        },
-        {
-          "w": "sich einer Sache widmen",
-          "de": "sich intensiv mit etwas beschäftigen",
-          "zh": "致力于；专注于"
-        },
-        {
-          "w": "etwas in Besitz nehmen",
-          "de": "etwas für sich übernehmen; hier: ein Schimpfwort positiv neu benutzen",
-          "zh": "据为己有；（此处）把贬称变成自我认同"
-        },
-        {
-          "w": "auf eigene Faust",
-          "de": "selbstständig, ohne Hilfe oder Erlaubnis anderer",
-          "zh": "自作主张地；自己闯"
-        },
-        {
-          "w": "die Fingerfertigkeit",
-          "de": "Geschicklichkeit der Finger bei feiner Arbeit",
-          "zh": "手指灵巧"
-        },
-        {
-          "w": "die Lohngruppe",
-          "de": "Stufe in einem Tarif, die festlegt, wie viel man verdient",
-          "zh": "工资等级"
-        },
-        {
-          "w": "das Wohnheim",
-          "de": "Haus mit Zimmern für Arbeiter, Studierende usw., oft mit gemeinsamer Küche",
-          "zh": "宿舍"
-        },
-        {
-          "w": "die Selbstverständlichkeit",
-          "de": "etwas, das ganz normal ist und nicht erklärt werden muss",
-          "zh": "理所当然的事"
-        },
-        {
-          "w": "die Emanzipation",
-          "de": "Befreiung aus Abhängigkeit, besonders Gleichberechtigung von Frauen",
-          "zh": "解放；（妇女）独立自主"
-        },
-        {
-          "w": "lauschen",
-          "de": "aufmerksam und still zuhören",
-          "zh": "倾听"
-        },
-        {
-          "w": "sich überlagern",
-          "de": "übereinander liegen, sich mischen",
-          "zh": "相互叠加、交织"
-        },
-        {
-          "w": "die Schneiderei",
-          "de": "Werkstatt, in der Kleidung genäht oder geändert wird",
-          "zh": "裁缝店"
-        }
-      ],
-      "grammar": "Paragraph 1 uses a 'Dass'-clause as the subject of the sentence: \"Dass unter ihnen … viele Frauen waren, wird gern übersehen.\" The whole subordinate clause takes the place of a noun, and the main verb follows directly after the comma. This front-loaded structure is typical of essayistic German and puts the surprising fact first.",
-      "grammar_zh": "第一段用了以 dass 引导的从句作主语：„Dass unter ihnen … viele Frauen waren, wird gern übersehen.“ 整个从句相当于一个名词，逗号后紧接主句的谓语动词。这种把从句放在句首的结构在德语评论文章中很常见，可以先突出令人意外的事实。",
-      "questions": [
-        "Kennen Sie in Ihrer eigenen Familie oder Umgebung Frauen, die allein in ein anderes Land gegangen sind, um zu arbeiten? Was hat sie angetrieben?",
-        "Kann man ein abwertendes Wort wie ‚Jugo‘ wirklich positiv zurückerobern? Fallen Ihnen Beispiele aus anderen Sprachen ein?",
-        "Welche Form würden Sie wählen, um Lebensgeschichten zu erzählen: Ton, Bild, Theater – oder etwas ganz anderes?"
-      ],
-      "sources": [
-        {
-          "title": "Bezirksamt Friedrichshain-Kreuzberg: Unsichtbare Geschichten – Jugoslawische Gastarbeiterinnen in Berlin",
-          "url": "https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/bezirksticker/2026/jugoslawische-gastarbeiterinnen-in-berlin-1740532.php",
-          "license": "official"
-        },
-        {
-          "title": "visitBerlin: Jugo-Frauen – Migration und Emanzipation",
-          "url": "https://www.visitberlin.de/en/event/yugoslav-women-migration-and-emancipation",
-          "license": "link only"
-        },
-        {
-          "title": "bpb: Gastarbeiterinnen in der Bundesrepublik Deutschland (Monika Mattes)",
-          "url": "https://www.bpb.de/themen/migration-integration/kurzdossiers/289051/gastarbeiterinnen-in-der-bundesrepublik-deutschland/",
-          "license": "CC BY-NC-ND 3.0 DE"
-        }
-      ]
+     "w": "a lot of",
+     "en": "a large amount or number of something",
+     "zh": "很多"
+    },
+    {
+     "w": "kind",
+     "en": "a type of something",
+     "zh": "种类"
+    },
+    {
+     "w": "fizzy",
+     "en": "with small bubbles of gas, like cola",
+     "zh": "起泡的；带气的"
+    },
+    {
+     "w": "basket",
+     "en": "a container you carry things in when you shop",
+     "zh": "篮子"
+    },
+    {
+     "w": "put back",
+     "en": "to return something to where it was",
+     "zh": "放回去"
+    },
+    {
+     "w": "too many",
+     "en": "more than you need or want (for things you can count)",
+     "zh": "太多（可数）"
+    },
+    {
+     "w": "biscuit",
+     "en": "a small, flat, dry sweet cake",
+     "zh": "饼干"
     }
-  ]
+   ],
+   "grammar": "Countable nouns are things we can count: tomatoes, packets, bottles. Use many with them: \"How many people are coming?\" Uncountable nouns are things we cannot count one by one: cheese, juice, pasta. Use much with them: \"How much cheese?\" In positive sentences, a lot of works with both: \"a lot of food\", \"a lot of tomatoes\". Use much and many mostly in questions and negatives: \"We don't have much.\"",
+   "grammar_zh": "可数名词是能一个一个数的东西：tomatoes、packets、bottles，前面用 many，例如 \"How many people are coming?\"。不可数名词不能一个一个数：cheese、juice、pasta，前面用 much，例如 \"How much cheese?\"。在肯定句里，a lot of 对两种名词都可以用：\"a lot of food\"、\"a lot of tomatoes\"。much 和 many 多用于疑问句和否定句，例如 \"We don't have much.\"（中文都说“很多”，英语要先分清可数还是不可数。）",
+   "questions": [
+    "How many tomatoes does Lucy want?",
+    "Why does Ben ask about the twenty kinds of cheese?",
+    "And you? What do you buy a lot of when friends come to your home?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "de",
+   "level": "C1",
+   "kind": "feature",
+   "section": "Menschen & Migration",
+   "title": "Am Fließband, mit dem Koffer im Kopf",
+   "dek": "Sie kamen jung, allein und oft ganz allein: Eine kleine Ausstellung in Kreuzberg hat jugoslawischen Gastarbeiterinnen zugehört – und aus ihren Erinnerungen Collagen, Klang und Theater gemacht.",
+   "tags": [
+    "Jugoslawien",
+    "Gastarbeit",
+    "Frauen",
+    "Berlin"
+   ],
+   "paragraphs": [
+    "Wenn von den Gastarbeitern die Rede ist, sieht man meist Männer vor sich: am Bahnsteig, mit Pappkoffer, auf dem Weg ins Bergwerk oder zum Bau. Dass unter ihnen von Anfang an auch viele Frauen waren, wird gern übersehen. Genau dieser Lücke hat sich Ende November und Anfang Dezember eine Ausstellung im Kreuzberger Aquarium am Südblock gewidmet, gleich beim Kottbusser Tor. Ihr Titel, ‚Jugo-Frauen: Migration und Emanzipation‘, klingt bewusst ein wenig frech – und nimmt ein Wort, das lange abwertend gemeint war, selbstbewusst in Besitz.",
+    "Die Idee stammt von der Filmemacherin Tanja Brzaković, die in Belgrad geboren wurde und seit vielen Jahren in Deutschland lebt. Für das Projekt des Vereins StartArt hat sie mit zehn Frauen gesprochen, die einst aus Jugoslawien nach West-Berlin gekommen waren, und teils auch mit deren Töchtern. Die meisten waren bei ihrer Ankunft zwischen 18 und 23 Jahre alt; heute sind sie zwischen 70 und 80. Aus den Gesprächen, mal auf Deutsch, mal auf Serbokroatisch, wurden Hörstücke montiert, sodass die Besucherinnen und Besucher den Stimmen selbst lauschen konnten.",
+    "Was die Frauen erzählen, beginnt oft am Fließband. Sie arbeiteten in Fabriken wie Osram oder Siemens, Handgriff für Handgriff im Takt der Maschine. Bundesdeutsche Firmen suchten damals gezielt nach Arbeiterinnen für die Elektro- und Textilindustrie; wie die Bundeszentrale für politische Bildung beschreibt, mussten Bewerberinnen dafür sogar Tests für ihre Fingerfertigkeit oder ihre Sehschärfe bestehen. Bezahlt wurden sie trotzdem deutlich schlechter als die Männer in denselben Lohngruppen. Das offizielle Anwerbeabkommen mit Jugoslawien wurde zwar erst 1968 unterzeichnet, doch manche fanden auch auf eigene Faust einen Weg nach Deutschland, etwa mit einem Visum statt über eine Anwerbekommission.",
+    "Interessant wird die Geschichte dort, wo sie vom Klischee der stillen, fremden Arbeiterin abweicht. Ein großer Teil der ausländischen Arbeiterinnen war damals ledig oder lebte ohne den Ehemann in Deutschland; viele wohnten im Wohnheim, verdienten ihr eigenes Geld und trafen eigene Entscheidungen – für junge Frauen der Sechziger- und Siebzigerjahre keine Selbstverständlichkeit, weder in Jugoslawien noch in Deutschland. Später wechselten manche in Krankenhausküchen, andere eröffneten Restaurants, die gut liefen. Das Wort ‚Emanzipation‘ im Titel ist also kein Etikett von außen, sondern beschreibt, was viele von ihnen gelebt haben, ohne es so zu nennen.",
+    "Die Malerin Marija Stanković hat aus Fotos der Frauen Collagen gestaltet: alte Aufnahmen, neu zusammengesetzt zu Bildern, in denen sich Herkunft und Ankunft überlagern. Dazu kam Theater. Die Schauspielerin Jelena Bosanac zeigte an zwei Abenden die Performance ‚I’m Packing My Suitcase‘ – ein Titel, der an das Kinderspiel ‚Ich packe meinen Koffer‘ erinnert und zugleich an all die Koffer, die gepackt, ausgepackt und nie ganz weggeräumt wurden.",
+    "Die Ausstellung lief nur gut zehn Tage, und sie war klein. Gerade darin lag aber ihr Reiz: Sie wirkte weniger wie ein Museum als wie ein Wohnzimmer, in dem endlich jemand zuhört. Bei der Eröffnung waren die befragten Frauen selbst dabei – als Gäste ihrer eigenen Geschichte. Wer heute durch Kreuzberg geht und an einem Balkan-Grill oder einer kleinen Schneiderei vorbeikommt, kann daran denken, dass hinter manchem dieser Orte eine Frau steht, die einmal mit zwanzig und einem Koffer in Berlin angekommen ist."
+   ],
+   "glossary": [
+    {
+     "w": "übersehen",
+     "de": "etwas nicht bemerken, nicht beachten",
+     "zh": "忽视；没注意到"
+    },
+    {
+     "w": "sich einer Sache widmen",
+     "de": "sich intensiv mit etwas beschäftigen",
+     "zh": "致力于；专注于"
+    },
+    {
+     "w": "etwas in Besitz nehmen",
+     "de": "etwas für sich übernehmen; hier: ein Schimpfwort positiv neu benutzen",
+     "zh": "据为己有；（此处）把贬称变成自我认同"
+    },
+    {
+     "w": "auf eigene Faust",
+     "de": "selbstständig, ohne Hilfe oder Erlaubnis anderer",
+     "zh": "自作主张地；自己闯"
+    },
+    {
+     "w": "die Fingerfertigkeit",
+     "de": "Geschicklichkeit der Finger bei feiner Arbeit",
+     "zh": "手指灵巧"
+    },
+    {
+     "w": "die Lohngruppe",
+     "de": "Stufe in einem Tarif, die festlegt, wie viel man verdient",
+     "zh": "工资等级"
+    },
+    {
+     "w": "das Wohnheim",
+     "de": "Haus mit Zimmern für Arbeiter, Studierende usw., oft mit gemeinsamer Küche",
+     "zh": "宿舍"
+    },
+    {
+     "w": "die Selbstverständlichkeit",
+     "de": "etwas, das ganz normal ist und nicht erklärt werden muss",
+     "zh": "理所当然的事"
+    },
+    {
+     "w": "die Emanzipation",
+     "de": "Befreiung aus Abhängigkeit, besonders Gleichberechtigung von Frauen",
+     "zh": "解放；（妇女）独立自主"
+    },
+    {
+     "w": "lauschen",
+     "de": "aufmerksam und still zuhören",
+     "zh": "倾听"
+    },
+    {
+     "w": "sich überlagern",
+     "de": "übereinander liegen, sich mischen",
+     "zh": "相互叠加、交织"
+    },
+    {
+     "w": "die Schneiderei",
+     "de": "Werkstatt, in der Kleidung genäht oder geändert wird",
+     "zh": "裁缝店"
+    }
+   ],
+   "grammar": "Paragraph 1 uses a 'Dass'-clause as the subject of the sentence: \"Dass unter ihnen … viele Frauen waren, wird gern übersehen.\" The whole subordinate clause takes the place of a noun, and the main verb follows directly after the comma. This front-loaded structure is typical of essayistic German and puts the surprising fact first.",
+   "grammar_zh": "第一段用了以 dass 引导的从句作主语：„Dass unter ihnen … viele Frauen waren, wird gern übersehen.“ 整个从句相当于一个名词，逗号后紧接主句的谓语动词。这种把从句放在句首的结构在德语评论文章中很常见，可以先突出令人意外的事实。",
+   "questions": [
+    "Kennen Sie in Ihrer eigenen Familie oder Umgebung Frauen, die allein in ein anderes Land gegangen sind, um zu arbeiten? Was hat sie angetrieben?",
+    "Kann man ein abwertendes Wort wie ‚Jugo‘ wirklich positiv zurückerobern? Fallen Ihnen Beispiele aus anderen Sprachen ein?",
+    "Welche Form würden Sie wählen, um Lebensgeschichten zu erzählen: Ton, Bild, Theater – oder etwas ganz anderes?"
+   ],
+   "sources": [
+    {
+     "title": "Bezirksamt Friedrichshain-Kreuzberg: Unsichtbare Geschichten – Jugoslawische Gastarbeiterinnen in Berlin",
+     "url": "https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/bezirksticker/2026/jugoslawische-gastarbeiterinnen-in-berlin-1740532.php",
+     "license": "official"
+    },
+    {
+     "title": "visitBerlin: Jugo-Frauen – Migration und Emanzipation",
+     "url": "https://www.visitberlin.de/en/event/yugoslav-women-migration-and-emancipation",
+     "license": "link only"
+    },
+    {
+     "title": "bpb: Gastarbeiterinnen in der Bundesrepublik Deutschland (Monika Mattes)",
+     "url": "https://www.bpb.de/themen/migration-integration/kurzdossiers/289051/gastarbeiterinnen-in-der-bundesrepublik-deutschland/",
+     "license": "CC BY-NC-ND 3.0 DE"
+    }
+   ]
+  },
+  {
+   "lang": "es",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En Cusco: ¿cómo llego a la Plaza de Armas?",
+   "dek": "Camila, una turista alemana, pide direcciones a pie a un señor en Cusco, Perú.",
+   "tags": [
+    "Cusco",
+    "direcciones a pie",
+    "imperativo con usted"
+   ],
+   "paragraphs": [
+    "Camila: Disculpe, señor. ¿Me podría decir cómo llego a la Plaza de Armas?",
+    "Don Julio: Claro. ¿Va a pie?",
+    "Camila: Sí, voy a pie. Estoy en el mercado de San Pedro.",
+    "Don Julio: Entonces es fácil. Salga del mercado y siga derecho por esta calle.",
+    "Camila: ¿Cuántas cuadras?",
+    "Don Julio: Unas cuatro cuadras. Después doble a la izquierda, en la farmacia.",
+    "Camila: ¿Doble a la izquierda en la farmacia? Perdón, ¿puede repetir?",
+    "Don Julio: Sí, claro. Siga derecho cuatro cuadras y doble a la izquierda en la farmacia. Luego suba por la calle hasta la iglesia.",
+    "Camila: ¿Y la plaza queda lejos de la iglesia?",
+    "Don Julio: No, queda al frente. Pero camine despacio: en Cusco las calles suben y a veces falta el aire.",
+    "Camila: ¡Gracias por el consejo! Soy de Alemania y todavía no estoy acostumbrada a la altura.",
+    "Don Julio: No se preocupe. Tome agua y descanse un poco. ¡Y pruebe un mate de coca!",
+    "Camila: Buena idea. Muchas gracias, señor.",
+    "Don Julio: De nada. ¡Que le vaya bien!",
+    "Dato curioso: en Perú, Colombia y Argentina se dice «cuadra» para el tramo de calle entre dos esquinas. En España, en cambio, la palabra para el bloque de casas es «manzana»."
+   ],
+   "paragraphs_en": [
+    "Camila: Excuse me, sir. Could you tell me how I get to the Plaza de Armas?",
+    "Don Julio: Of course. Are you walking?",
+    "Camila: Yes, I'm walking. I'm at the San Pedro market.",
+    "Don Julio: Then it's easy. Leave the market and go straight along this street.",
+    "Camila: How many blocks?",
+    "Don Julio: About four blocks. Then turn left at the pharmacy.",
+    "Camila: Turn left at the pharmacy? Sorry, can you repeat that?",
+    "Don Julio: Yes, of course. Go straight for four blocks and turn left at the pharmacy. Then go up the street to the church.",
+    "Camila: And is the square far from the church?",
+    "Don Julio: No, it's right across from it. But walk slowly: in Cusco the streets go uphill and sometimes you run out of breath.",
+    "Camila: Thanks for the advice! I'm from Germany and I'm not used to the altitude yet.",
+    "Don Julio: Don't worry. Drink water and rest a little. And try a coca tea!",
+    "Camila: Good idea. Thank you very much, sir.",
+    "Don Julio: You're welcome. Take care!",
+    "Fun fact: in Peru, Colombia and Argentina, «cuadra» is the stretch of street between two corners. In Spain, by contrast, the word for a block of houses is «manzana»."
+   ],
+   "paragraphs_de": [
+    "Camila: Entschuldigen Sie, mein Herr. Könnten Sie mir sagen, wie ich zur Plaza de Armas komme?",
+    "Don Julio: Natürlich. Gehen Sie zu Fuß?",
+    "Camila: Ja, ich gehe zu Fuß. Ich bin am San-Pedro-Markt.",
+    "Don Julio: Dann ist es einfach. Verlassen Sie den Markt und gehen Sie diese Straße geradeaus.",
+    "Camila: Wie viele Straßenblöcke?",
+    "Don Julio: Ungefähr vier. Dann biegen Sie an der Apotheke links ab.",
+    "Camila: An der Apotheke links abbiegen? Entschuldigung, können Sie das wiederholen?",
+    "Don Julio: Ja, klar. Gehen Sie vier Blocks geradeaus und biegen Sie an der Apotheke links ab. Dann gehen Sie die Straße bergauf bis zur Kirche.",
+    "Camila: Und ist der Platz weit von der Kirche entfernt?",
+    "Don Julio: Nein, er liegt direkt gegenüber. Aber gehen Sie langsam: In Cusco gehen die Straßen bergauf, und manchmal fehlt einem die Luft.",
+    "Camila: Danke für den Rat! Ich komme aus Deutschland und bin die Höhe noch nicht gewohnt.",
+    "Don Julio: Keine Sorge. Trinken Sie Wasser und ruhen Sie sich ein bisschen aus. Und probieren Sie einen Cocatee!",
+    "Camila: Gute Idee. Vielen Dank, mein Herr.",
+    "Don Julio: Gern geschehen. Machen Sie's gut!",
+    "Kleine Kuriosität: In Peru, Kolumbien und Argentinien sagt man «cuadra» für das Straßenstück zwischen zwei Ecken. In Spanien heißt der Häuserblock dagegen «manzana»."
+   ],
+   "glossary": [
+    {
+     "w": "disculpe",
+     "en": "excuse me (formal)",
+     "de": "entschuldigen Sie"
+    },
+    {
+     "w": "siga derecho",
+     "en": "go straight",
+     "de": "gehen Sie geradeaus"
+    },
+    {
+     "w": "doble a la izquierda",
+     "en": "turn left",
+     "de": "biegen Sie links ab"
+    },
+    {
+     "w": "la cuadra",
+     "en": "block (stretch of street)",
+     "de": "der Straßenblock"
+    },
+    {
+     "w": "queda al frente",
+     "en": "it is across from / opposite",
+     "de": "es liegt gegenüber"
+    },
+    {
+     "w": "la farmacia",
+     "en": "pharmacy",
+     "de": "die Apotheke"
+    },
+    {
+     "w": "la altura",
+     "en": "altitude",
+     "de": "die Höhe"
+    },
+    {
+     "w": "descansar",
+     "en": "to rest",
+     "de": "sich ausruhen"
+    }
+   ],
+   "grammar": "To give directions politely to one person you address as usted, use the usted imperative: it takes the opposite vowel of the present tense. Hablar → hable, comer → coma, seguir → siga, doblar → doble, salir → salga. Example: “Siga derecho y doble a la izquierda.” With ustedes, add -n: sigan, doblen. Add no before the verb to say what not to do: “No se preocupe.”",
+   "grammar_de": "Um einer Person, die man siezt (usted), höflich den Weg zu erklären, benutzt man den Imperativ der usted-Form: Er hat den „gegenteiligen“ Vokal des Präsens. Hablar → hable, comer → coma, seguir → siga, doblar → doble, salir → salga. Beispiel: „Siga derecho y doble a la izquierda.“ Bei ustedes kommt ein -n dazu: sigan, doblen. Mit no davor sagt man, was man nicht tun soll: „No se preocupe.“",
+   "questions": [
+    "¿Por dónde tiene que ir Camila para llegar a la Plaza de Armas?",
+    "¿Qué consejo le da don Julio sobre la altura?",
+    "¿Y tú? Explica en español cómo llegar a un lugar cerca de tu casa (por ejemplo, un supermercado o una parada)."
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Día a día",
+   "title": "La Ciclovía de Bogotá: el domingo en que la ciudad es de la gente",
+   "dek": "Cada domingo, Bogotá cierra sus avenidas a los carros y las abre a bicicletas, patines y paseos.",
+   "tags": [
+    "Colombia",
+    "Bogotá",
+    "pretérito e imperfecto"
+   ],
+   "paragraphs": [
+    "Si estás en Bogotá un domingo por la mañana, vas a ver algo extraño: muchas calles grandes no tienen carros. En su lugar hay miles de personas en bicicleta, patines o a pie. Eso se llama la Ciclovía, y es una de las costumbres más queridas de la ciudad. Todos los domingos y días festivos, de siete de la mañana a dos de la tarde, ciertas avenidas se cierran al tráfico y se abren para la gente.",
+    "La historia empezó en 1974. El 15 de diciembre de ese año, un grupo de jóvenes del colectivo Procicla organizó una gran manifestación en bicicleta. Querían demostrar que las calles no eran solo para los carros. Uno de los organizadores, Jaime Ortiz, era arquitecto y quería que la ciudad fuera más humana. La idea gustó mucho a los vecinos, pero todavía era una prueba, no un programa de la ciudad.",
+    "En 1976 la alcaldía dio el siguiente paso. Con dos decretos, la Ciclovía quedó reconocida oficialmente, y ese mismo año empezó a funcionar con cuatro recorridos. Al principio la red era pequeña, pero con los años creció mucho. Hoy tiene más de cien kilómetros de calles, y según datos de la ciudad participan cerca de un millón y medio de personas cada domingo. Hay familias que pasean con niños, grupos de amigos que hacen deporte y personas mayores que caminan tranquilamente.",
+    "Un detalle interesante es que la Ciclovía no es solo deporte. Mientras la gente pasea, hay puestos donde se venden jugos, frutas y comida, y también puestos que arreglan bicicletas. Para mucha gente es el momento de la semana en que la ciudad se siente más tranquila y más abierta. Jaime Ortiz contó que la Ciclovía le parecía un espacio seguro y neutral, también para las mujeres, y por eso era un lugar donde casi todos se sentían cómodos.",
+    "Otras ciudades miraron el ejemplo de Bogotá. Según la prensa colombiana, el modelo se copió en más de doscientas ciudades del mundo. Si algún día viajas a Colombia, mi consejo es que no te quedes en el hotel el domingo: alquila una bicicleta o simplemente camina por la avenida. Así vas a conocer a los bogotanos en un momento en que no tienen prisa.",
+    "Dato curioso: en Bogotá, «Ciclovía» con mayúscula se usa para el evento del domingo, mientras que los caminos permanentes para bicicletas se llaman «ciclorrutas»."
+   ],
+   "paragraphs_en": [
+    "If you are in Bogotá on a Sunday morning, you will see something strange: many big streets have no cars. Instead there are thousands of people on bicycles, skates or on foot. This is called the Ciclovía, and it is one of the city's best-loved customs. Every Sunday and public holiday, from seven in the morning to two in the afternoon, certain avenues are closed to traffic and opened to people.",
+    "The story began in 1974. On 15 December of that year, a group of young people from the collective Procicla organized a big bicycle demonstration. They wanted to show that streets were not only for cars. One of the organizers, Jaime Ortiz, was an architect who wanted the city to be more human. Neighbors liked the idea a lot, but it was still a trial, not a city program.",
+    "In 1976 the city government took the next step. With two decrees, the Ciclovía was officially recognized, and that same year it began operating with four routes. At first the network was small, but over the years it grew a lot. Today it has more than a hundred kilometers of streets, and according to city data about one and a half million people take part every Sunday. There are families walking with children, groups of friends exercising and older people strolling calmly.",
+    "An interesting detail is that the Ciclovía is not only about sport. While people stroll, there are stands selling juice, fruit and food, and also stands that repair bicycles. For many people it is the moment of the week when the city feels calmest and most open. Jaime Ortiz said that the Ciclovía seemed to him a safe, neutral space, for women too, and that is why it was a place where almost everyone felt comfortable.",
+    "Other cities looked at Bogotá's example. According to the Colombian press, the model was copied in more than two hundred cities around the world. If you travel to Colombia one day, my advice is not to stay in the hotel on Sunday: rent a bicycle or simply walk along the avenue. That way you will get to know the people of Bogotá at a time when they are not in a hurry.",
+    "Fun fact: in Bogotá, «Ciclovía» with a capital letter is used for the Sunday event, while permanent paths for bicycles are called «ciclorrutas»."
+   ],
+   "paragraphs_de": [
+    "Wenn du an einem Sonntagmorgen in Bogotá bist, siehst du etwas Seltsames: Viele große Straßen haben keine Autos. Stattdessen sind dort Tausende Menschen auf Fahrrädern, Rollschuhen oder zu Fuß. Das nennt man die Ciclovía, und sie ist eine der beliebtesten Gewohnheiten der Stadt. Jeden Sonntag und Feiertag, von sieben Uhr morgens bis zwei Uhr nachmittags, werden bestimmte Avenidas für den Verkehr gesperrt und für die Menschen geöffnet.",
+    "Die Geschichte begann 1974. Am 15. Dezember jenes Jahres organisierte eine Gruppe junger Leute des Kollektivs Procicla eine große Fahrraddemonstration. Sie wollten zeigen, dass die Straßen nicht nur für Autos da sind. Einer der Organisatoren, Jaime Ortiz, war Architekt und wollte, dass die Stadt menschlicher wird. Den Nachbarn gefiel die Idee sehr, aber es war noch ein Versuch und kein städtisches Programm.",
+    "1976 machte die Stadtverwaltung den nächsten Schritt. Mit zwei Dekreten wurde die Ciclovía offiziell anerkannt, und noch im selben Jahr startete sie mit vier Strecken. Anfangs war das Netz klein, wuchs aber im Lauf der Jahre stark. Heute umfasst es mehr als hundert Kilometer Straßen, und laut Angaben der Stadt nehmen jeden Sonntag etwa anderthalb Millionen Menschen teil. Es gibt Familien, die mit Kindern spazieren gehen, Freundesgruppen, die Sport machen, und ältere Menschen, die gemütlich laufen.",
+    "Interessant ist, dass es bei der Ciclovía nicht nur um Sport geht. Während die Leute unterwegs sind, gibt es Stände, an denen Saft, Obst und Essen verkauft werden, und auch Stände, die Fahrräder reparieren. Für viele ist das der Moment der Woche, in dem sich die Stadt am ruhigsten und offensten anfühlt. Jaime Ortiz erzählte, die Ciclovía sei für ihn ein sicherer, neutraler Raum gewesen, auch für Frauen, und deshalb ein Ort, an dem sich fast alle wohlfühlten.",
+    "Andere Städte schauten sich Bogotá zum Vorbild. Laut der kolumbianischen Presse wurde das Modell in mehr als zweihundert Städten der Welt nachgemacht. Wenn du eines Tages nach Kolumbien reist, ist mein Rat, am Sonntag nicht im Hotel zu bleiben: Miete ein Fahrrad oder geh einfach zu Fuß die Avenida entlang. So lernst du die Bogotaner in einem Moment kennen, in dem sie keine Eile haben.",
+    "Kleine Kuriosität: In Bogotá steht «Ciclovía» mit großem Anfangsbuchstaben für die Sonntagsveranstaltung, während die dauerhaften Radwege «ciclorrutas» heißen."
+   ],
+   "glossary": [
+    {
+     "w": "la Ciclovía",
+     "en": "Sunday street closure for bikes and walkers in Bogotá",
+     "de": "die autofreie Sonntagsstraße in Bogotá"
+    },
+    {
+     "w": "el día festivo",
+     "en": "public holiday",
+     "de": "der Feiertag"
+    },
+    {
+     "w": "el recorrido",
+     "en": "route",
+     "de": "die Strecke"
+    },
+    {
+     "w": "el decreto",
+     "en": "decree",
+     "de": "das Dekret"
+    },
+    {
+     "w": "la alcaldía",
+     "en": "city government",
+     "de": "die Stadtverwaltung"
+    },
+    {
+     "w": "el puesto",
+     "en": "stand, stall",
+     "de": "der Stand"
+    },
+    {
+     "w": "arreglar",
+     "en": "to repair, fix",
+     "de": "reparieren"
+    },
+    {
+     "w": "pasear",
+     "en": "to go for a stroll",
+     "de": "spazieren gehen"
+    },
+    {
+     "w": "el vecino",
+     "en": "neighbor",
+     "de": "der Nachbar"
+    },
+    {
+     "w": "el tráfico",
+     "en": "traffic",
+     "de": "der Verkehr"
+    },
+    {
+     "w": "los patines",
+     "en": "roller skates",
+     "de": "die Rollschuhe"
+    },
+    {
+     "w": "tranquilo",
+     "en": "calm",
+     "de": "ruhig"
+    }
+   ],
+   "grammar": "Pretérito vs. imperfecto (B1). Use the pretérito for finished events that move a story forward: “El 15 de diciembre un grupo organizó una manifestación.” Use the imperfecto for background, descriptions and what people wanted or thought: “Querían demostrar que las calles no eran solo para los carros.” In a story the two work together: the pretérito says what happened, the imperfecto paints the scene around it.",
+   "grammar_de": "Pretérito oder imperfecto (B1). Das pretérito steht für abgeschlossene Ereignisse, die eine Geschichte vorantreiben: „El 15 de diciembre un grupo organizó una manifestación.“ Das imperfecto steht für Hintergrund, Beschreibungen und das, was Leute wollten oder dachten: „Querían demostrar que las calles no eran solo para los carros.“ In einer Erzählung arbeiten beide zusammen: Das pretérito sagt, was geschah, das imperfecto malt die Szene drumherum.",
+   "questions": [
+    "¿Qué pasa en Bogotá los domingos y días festivos?",
+    "¿Por qué querían los jóvenes de Procicla usar las calles en 1974?",
+    "¿Y tú? ¿Hay una calle o un parque en tu ciudad que te gustaría cerrar a los carros un día? ¿Por qué?"
+   ],
+   "sources": [
+    {
+     "title": "Historia de la Ciclovía de Bogotá (trivia) — Alcaldía de Bogotá",
+     "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/historia-de-la-ciclovia-de-bogota-trivia",
+     "license": "link only"
+    },
+    {
+     "title": "Hace 50 años, gracias a dos decretos, Bogotá bautizó a la Ciclovía — El Tiempo",
+     "url": "https://www.eltiempo.com/bogota/hace-50-anos-gracias-a-dos-decretos-bogota-bautizo-a-la-ciclovia-que-hoy-suma-141-46-kilometros-para-el-disfrute-de-la-ciudadania-3565549",
+     "license": "link only"
+    }
+   ]
+  }
+ ]
 }
