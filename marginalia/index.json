@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:23:42+00:00",
+ "updated": "2026-12-29T10:55:02+00:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -10,6 +10,14 @@
      "title": "How much cheese is a lot?",
      "kind": "dialogue",
      "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "de",
+     "title": "Am Fließband, mit dem Koffer im Kopf",
+     "kind": "feature",
+     "level": "C1",
      "hour": null
     }
    ]

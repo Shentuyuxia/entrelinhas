@@ -1,102 +1,210 @@
 {
- "date": "2026-12-29",
- "createdBy": "claude",
- "items": [
-  {
-   "lang": "en",
-   "level": "A2",
-   "kind": "dialogue",
-   "section": "Dialogue",
-   "title": "How much cheese is a lot?",
-   "dek": "Ben is at the supermarket, Lucy is on the phone, and the shopping list keeps growing.",
-   "paragraphs": [
-    "Ben: Hi, Lucy. I'm at the supermarket. How many people are coming tomorrow night?",
-    "Lucy: About eight. So we need a lot of food!",
-    "Ben: OK. How much pasta do we need?",
-    "Lucy: Not much. Just one packet. But we need a lot of tomatoes.",
-    "Ben: How many? Five? Ten?",
-    "Lucy: Ten is fine. And please buy some cheese.",
-    "Ben: How much cheese?",
-    "Lucy: A lot! Everyone loves cheese.",
-    "Ben: Lucy, there are twenty kinds of cheese here. Do you want a lot of every kind?",
-    "Lucy: Ha! No. Just two or three kinds, about 500 grams of each.",
-    "Ben: Good. And drinks? How much juice do we have at home?",
-    "Lucy: We don't have much. Please get four bottles. And not too many fizzy drinks. They're expensive.",
-    "Ben: OK. I'm looking at the biscuits now. There are so many!",
-    "Lucy: Just one packet, please. We don't need many sweet things.",
-    "Ben: Too late. I have six packets in my basket.",
-    "Lucy: Six? Ben, that's too many! Please put five back.",
-    "Ben: OK, OK. But I'm keeping the chocolate ones. See you at home!"
-   ],
-   "paragraphs_zh": [
-    "Ben：嗨，露西。我在超市。明天晚上有多少人来？",
-    "Lucy：大约八个。所以我们需要很多食物！",
-    "Ben：好的。我们需要多少意大利面？",
-    "Lucy：不用多。只要一包。不过我们需要很多西红柿。",
-    "Ben：要多少个？五个？十个？",
-    "Lucy：十个就行。另外请买些奶酪。",
-    "Ben：要多少奶酪？",
-    "Lucy：很多！大家都爱奶酪。",
-    "Ben：露西，这里有二十种奶酪。你每种都要很多吗？",
-    "Lucy：哈！不是。只要两三种，每种大约五百克。",
-    "Ben：好。那饮料呢？家里有多少果汁？",
-    "Lucy：不多。请买四瓶。还有，别买太多汽水，它们很贵。",
-    "Ben：好。我正在看饼干。种类太多了！",
-    "Lucy：只要一包，拜托。我们不需要太多甜食。",
-    "Ben：晚了。我篮子里已经有六包了。",
-    "Lucy：六包？本，太多了！请放回去五包。",
-    "Ben：好啦好啦。不过巧克力的我要留着。家里见！"
-   ],
-   "glossary": [
+  "date": "2026-12-29",
+  "createdBy": "claude",
+  "items": [
     {
-     "w": "packet",
-     "en": "a small paper or plastic box or bag of food",
-     "zh": "包；袋；盒"
+      "lang": "en",
+      "level": "A2",
+      "kind": "dialogue",
+      "section": "Dialogue",
+      "title": "How much cheese is a lot?",
+      "dek": "Ben is at the supermarket, Lucy is on the phone, and the shopping list keeps growing.",
+      "paragraphs": [
+        "Ben: Hi, Lucy. I'm at the supermarket. How many people are coming tomorrow night?",
+        "Lucy: About eight. So we need a lot of food!",
+        "Ben: OK. How much pasta do we need?",
+        "Lucy: Not much. Just one packet. But we need a lot of tomatoes.",
+        "Ben: How many? Five? Ten?",
+        "Lucy: Ten is fine. And please buy some cheese.",
+        "Ben: How much cheese?",
+        "Lucy: A lot! Everyone loves cheese.",
+        "Ben: Lucy, there are twenty kinds of cheese here. Do you want a lot of every kind?",
+        "Lucy: Ha! No. Just two or three kinds, about 500 grams of each.",
+        "Ben: Good. And drinks? How much juice do we have at home?",
+        "Lucy: We don't have much. Please get four bottles. And not too many fizzy drinks. They're expensive.",
+        "Ben: OK. I'm looking at the biscuits now. There are so many!",
+        "Lucy: Just one packet, please. We don't need many sweet things.",
+        "Ben: Too late. I have six packets in my basket.",
+        "Lucy: Six? Ben, that's too many! Please put five back.",
+        "Ben: OK, OK. But I'm keeping the chocolate ones. See you at home!"
+      ],
+      "paragraphs_zh": [
+        "Ben：嗨，露西。我在超市。明天晚上有多少人来？",
+        "Lucy：大约八个。所以我们需要很多食物！",
+        "Ben：好的。我们需要多少意大利面？",
+        "Lucy：不用多。只要一包。不过我们需要很多西红柿。",
+        "Ben：要多少个？五个？十个？",
+        "Lucy：十个就行。另外请买些奶酪。",
+        "Ben：要多少奶酪？",
+        "Lucy：很多！大家都爱奶酪。",
+        "Ben：露西，这里有二十种奶酪。你每种都要很多吗？",
+        "Lucy：哈！不是。只要两三种，每种大约五百克。",
+        "Ben：好。那饮料呢？家里有多少果汁？",
+        "Lucy：不多。请买四瓶。还有，别买太多汽水，它们很贵。",
+        "Ben：好。我正在看饼干。种类太多了！",
+        "Lucy：只要一包，拜托。我们不需要太多甜食。",
+        "Ben：晚了。我篮子里已经有六包了。",
+        "Lucy：六包？本，太多了！请放回去五包。",
+        "Ben：好啦好啦。不过巧克力的我要留着。家里见！"
+      ],
+      "glossary": [
+        {
+          "w": "packet",
+          "en": "a small paper or plastic box or bag of food",
+          "zh": "包；袋；盒"
+        },
+        {
+          "w": "a lot of",
+          "en": "a large amount or number of something",
+          "zh": "很多"
+        },
+        {
+          "w": "kind",
+          "en": "a type of something",
+          "zh": "种类"
+        },
+        {
+          "w": "fizzy",
+          "en": "with small bubbles of gas, like cola",
+          "zh": "起泡的；带气的"
+        },
+        {
+          "w": "basket",
+          "en": "a container you carry things in when you shop",
+          "zh": "篮子"
+        },
+        {
+          "w": "put back",
+          "en": "to return something to where it was",
+          "zh": "放回去"
+        },
+        {
+          "w": "too many",
+          "en": "more than you need or want (for things you can count)",
+          "zh": "太多（可数）"
+        },
+        {
+          "w": "biscuit",
+          "en": "a small, flat, dry sweet cake",
+          "zh": "饼干"
+        }
+      ],
+      "grammar": "Countable nouns are things we can count: tomatoes, packets, bottles. Use many with them: \"How many people are coming?\" Uncountable nouns are things we cannot count one by one: cheese, juice, pasta. Use much with them: \"How much cheese?\" In positive sentences, a lot of works with both: \"a lot of food\", \"a lot of tomatoes\". Use much and many mostly in questions and negatives: \"We don't have much.\"",
+      "grammar_zh": "可数名词是能一个一个数的东西：tomatoes、packets、bottles，前面用 many，例如 \"How many people are coming?\"。不可数名词不能一个一个数：cheese、juice、pasta，前面用 much，例如 \"How much cheese?\"。在肯定句里，a lot of 对两种名词都可以用：\"a lot of food\"、\"a lot of tomatoes\"。much 和 many 多用于疑问句和否定句，例如 \"We don't have much.\"（中文都说“很多”，英语要先分清可数还是不可数。）",
+      "questions": [
+        "How many tomatoes does Lucy want?",
+        "Why does Ben ask about the twenty kinds of cheese?",
+        "And you? What do you buy a lot of when friends come to your home?"
+      ],
+      "sources": []
     },
     {
-     "w": "a lot of",
-     "en": "a large amount or number of something",
-     "zh": "很多"
-    },
-    {
-     "w": "kind",
-     "en": "a type of something",
-     "zh": "种类"
-    },
-    {
-     "w": "fizzy",
-     "en": "with small bubbles of gas, like cola",
-     "zh": "起泡的；带气的"
-    },
-    {
-     "w": "basket",
-     "en": "a container you carry things in when you shop",
-     "zh": "篮子"
-    },
-    {
-     "w": "put back",
-     "en": "to return something to where it was",
-     "zh": "放回去"
-    },
-    {
-     "w": "too many",
-     "en": "more than you need or want (for things you can count)",
-     "zh": "太多（可数）"
-    },
-    {
-     "w": "biscuit",
-     "en": "a small, flat, dry sweet cake",
-     "zh": "饼干"
+      "lang": "de",
+      "level": "C1",
+      "kind": "feature",
+      "section": "Menschen & Migration",
+      "title": "Am Fließband, mit dem Koffer im Kopf",
+      "dek": "Sie kamen jung, allein und oft ganz allein: Eine kleine Ausstellung in Kreuzberg hat jugoslawischen Gastarbeiterinnen zugehört – und aus ihren Erinnerungen Collagen, Klang und Theater gemacht.",
+      "tags": [
+        "Jugoslawien",
+        "Gastarbeit",
+        "Frauen",
+        "Berlin"
+      ],
+      "paragraphs": [
+        "Wenn von den Gastarbeitern die Rede ist, sieht man meist Männer vor sich: am Bahnsteig, mit Pappkoffer, auf dem Weg ins Bergwerk oder zum Bau. Dass unter ihnen von Anfang an auch viele Frauen waren, wird gern übersehen. Genau dieser Lücke hat sich Ende November und Anfang Dezember eine Ausstellung im Kreuzberger Aquarium am Südblock gewidmet, gleich beim Kottbusser Tor. Ihr Titel, ‚Jugo-Frauen: Migration und Emanzipation‘, klingt bewusst ein wenig frech – und nimmt ein Wort, das lange abwertend gemeint war, selbstbewusst in Besitz.",
+        "Die Idee stammt von der Filmemacherin Tanja Brzaković, die in Belgrad geboren wurde und seit vielen Jahren in Deutschland lebt. Für das Projekt des Vereins StartArt hat sie mit zehn Frauen gesprochen, die einst aus Jugoslawien nach West-Berlin gekommen waren, und teils auch mit deren Töchtern. Die meisten waren bei ihrer Ankunft zwischen 18 und 23 Jahre alt; heute sind sie zwischen 70 und 80. Aus den Gesprächen, mal auf Deutsch, mal auf Serbokroatisch, wurden Hörstücke montiert, sodass die Besucherinnen und Besucher den Stimmen selbst lauschen konnten.",
+        "Was die Frauen erzählen, beginnt oft am Fließband. Sie arbeiteten in Fabriken wie Osram oder Siemens, Handgriff für Handgriff im Takt der Maschine. Bundesdeutsche Firmen suchten damals gezielt nach Arbeiterinnen für die Elektro- und Textilindustrie; wie die Bundeszentrale für politische Bildung beschreibt, mussten Bewerberinnen dafür sogar Tests für ihre Fingerfertigkeit oder ihre Sehschärfe bestehen. Bezahlt wurden sie trotzdem deutlich schlechter als die Männer in denselben Lohngruppen. Das offizielle Anwerbeabkommen mit Jugoslawien wurde zwar erst 1968 unterzeichnet, doch manche fanden auch auf eigene Faust einen Weg nach Deutschland, etwa mit einem Visum statt über eine Anwerbekommission.",
+        "Interessant wird die Geschichte dort, wo sie vom Klischee der stillen, fremden Arbeiterin abweicht. Ein großer Teil der ausländischen Arbeiterinnen war damals ledig oder lebte ohne den Ehemann in Deutschland; viele wohnten im Wohnheim, verdienten ihr eigenes Geld und trafen eigene Entscheidungen – für junge Frauen der Sechziger- und Siebzigerjahre keine Selbstverständlichkeit, weder in Jugoslawien noch in Deutschland. Später wechselten manche in Krankenhausküchen, andere eröffneten Restaurants, die gut liefen. Das Wort ‚Emanzipation‘ im Titel ist also kein Etikett von außen, sondern beschreibt, was viele von ihnen gelebt haben, ohne es so zu nennen.",
+        "Die Malerin Marija Stanković hat aus Fotos der Frauen Collagen gestaltet: alte Aufnahmen, neu zusammengesetzt zu Bildern, in denen sich Herkunft und Ankunft überlagern. Dazu kam Theater. Die Schauspielerin Jelena Bosanac zeigte an zwei Abenden die Performance ‚I’m Packing My Suitcase‘ – ein Titel, der an das Kinderspiel ‚Ich packe meinen Koffer‘ erinnert und zugleich an all die Koffer, die gepackt, ausgepackt und nie ganz weggeräumt wurden.",
+        "Die Ausstellung lief nur gut zehn Tage, und sie war klein. Gerade darin lag aber ihr Reiz: Sie wirkte weniger wie ein Museum als wie ein Wohnzimmer, in dem endlich jemand zuhört. Bei der Eröffnung waren die befragten Frauen selbst dabei – als Gäste ihrer eigenen Geschichte. Wer heute durch Kreuzberg geht und an einem Balkan-Grill oder einer kleinen Schneiderei vorbeikommt, kann daran denken, dass hinter manchem dieser Orte eine Frau steht, die einmal mit zwanzig und einem Koffer in Berlin angekommen ist."
+      ],
+      "glossary": [
+        {
+          "w": "übersehen",
+          "de": "etwas nicht bemerken, nicht beachten",
+          "zh": "忽视；没注意到"
+        },
+        {
+          "w": "sich einer Sache widmen",
+          "de": "sich intensiv mit etwas beschäftigen",
+          "zh": "致力于；专注于"
+        },
+        {
+          "w": "etwas in Besitz nehmen",
+          "de": "etwas für sich übernehmen; hier: ein Schimpfwort positiv neu benutzen",
+          "zh": "据为己有；（此处）把贬称变成自我认同"
+        },
+        {
+          "w": "auf eigene Faust",
+          "de": "selbstständig, ohne Hilfe oder Erlaubnis anderer",
+          "zh": "自作主张地；自己闯"
+        },
+        {
+          "w": "die Fingerfertigkeit",
+          "de": "Geschicklichkeit der Finger bei feiner Arbeit",
+          "zh": "手指灵巧"
+        },
+        {
+          "w": "die Lohngruppe",
+          "de": "Stufe in einem Tarif, die festlegt, wie viel man verdient",
+          "zh": "工资等级"
+        },
+        {
+          "w": "das Wohnheim",
+          "de": "Haus mit Zimmern für Arbeiter, Studierende usw., oft mit gemeinsamer Küche",
+          "zh": "宿舍"
+        },
+        {
+          "w": "die Selbstverständlichkeit",
+          "de": "etwas, das ganz normal ist und nicht erklärt werden muss",
+          "zh": "理所当然的事"
+        },
+        {
+          "w": "die Emanzipation",
+          "de": "Befreiung aus Abhängigkeit, besonders Gleichberechtigung von Frauen",
+          "zh": "解放；（妇女）独立自主"
+        },
+        {
+          "w": "lauschen",
+          "de": "aufmerksam und still zuhören",
+          "zh": "倾听"
+        },
+        {
+          "w": "sich überlagern",
+          "de": "übereinander liegen, sich mischen",
+          "zh": "相互叠加、交织"
+        },
+        {
+          "w": "die Schneiderei",
+          "de": "Werkstatt, in der Kleidung genäht oder geändert wird",
+          "zh": "裁缝店"
+        }
+      ],
+      "grammar": "Paragraph 1 uses a 'Dass'-clause as the subject of the sentence: \"Dass unter ihnen … viele Frauen waren, wird gern übersehen.\" The whole subordinate clause takes the place of a noun, and the main verb follows directly after the comma. This front-loaded structure is typical of essayistic German and puts the surprising fact first.",
+      "grammar_zh": "第一段用了以 dass 引导的从句作主语：„Dass unter ihnen … viele Frauen waren, wird gern übersehen.“ 整个从句相当于一个名词，逗号后紧接主句的谓语动词。这种把从句放在句首的结构在德语评论文章中很常见，可以先突出令人意外的事实。",
+      "questions": [
+        "Kennen Sie in Ihrer eigenen Familie oder Umgebung Frauen, die allein in ein anderes Land gegangen sind, um zu arbeiten? Was hat sie angetrieben?",
+        "Kann man ein abwertendes Wort wie ‚Jugo‘ wirklich positiv zurückerobern? Fallen Ihnen Beispiele aus anderen Sprachen ein?",
+        "Welche Form würden Sie wählen, um Lebensgeschichten zu erzählen: Ton, Bild, Theater – oder etwas ganz anderes?"
+      ],
+      "sources": [
+        {
+          "title": "Bezirksamt Friedrichshain-Kreuzberg: Unsichtbare Geschichten – Jugoslawische Gastarbeiterinnen in Berlin",
+          "url": "https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/bezirksticker/2026/jugoslawische-gastarbeiterinnen-in-berlin-1740532.php",
+          "license": "official"
+        },
+        {
+          "title": "visitBerlin: Jugo-Frauen – Migration und Emanzipation",
+          "url": "https://www.visitberlin.de/en/event/yugoslav-women-migration-and-emancipation",
+          "license": "link only"
+        },
+        {
+          "title": "bpb: Gastarbeiterinnen in der Bundesrepublik Deutschland (Monika Mattes)",
+          "url": "https://www.bpb.de/themen/migration-integration/kurzdossiers/289051/gastarbeiterinnen-in-der-bundesrepublik-deutschland/",
+          "license": "CC BY-NC-ND 3.0 DE"
+        }
+      ]
     }
-   ],
-   "grammar": "Countable nouns are things we can count: tomatoes, packets, bottles. Use many with them: \"How many people are coming?\" Uncountable nouns are things we cannot count one by one: cheese, juice, pasta. Use much with them: \"How much cheese?\" In positive sentences, a lot of works with both: \"a lot of food\", \"a lot of tomatoes\". Use much and many mostly in questions and negatives: \"We don't have much.\"",
-   "grammar_zh": "可数名词是能一个一个数的东西：tomatoes、packets、bottles，前面用 many，例如 \"How many people are coming?\"。不可数名词不能一个一个数：cheese、juice、pasta，前面用 much，例如 \"How much cheese?\"。在肯定句里，a lot of 对两种名词都可以用：\"a lot of food\"、\"a lot of tomatoes\"。much 和 many 多用于疑问句和否定句，例如 \"We don't have much.\"（中文都说“很多”，英语要先分清可数还是不可数。）",
-   "questions": [
-    "How many tomatoes does Lucy want?",
-    "Why does Ben ask about the twenty kinds of cheese?",
-    "And you? What do you buy a lot of when friends come to your home?"
-   ],
-   "sources": []
-  }
- ]
+  ]
 }
