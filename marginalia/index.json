@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:48:41+00:00",
+ "updated": "2026-12-29T17:14:52+00:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -34,6 +34,14 @@
      "title": "La Ciclovía de Bogotá: el domingo en que la ciudad es de la gente",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "fr",
+     "title": "Un croissant pour Pistache ?",
+     "kind": "dialogue",
+     "level": "A1",
      "hour": null
     }
    ]

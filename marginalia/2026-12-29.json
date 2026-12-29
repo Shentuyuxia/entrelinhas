@@ -437,6 +437,129 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "fr",
+   "level": "A1",
+   "kind": "dialogue",
+   "section": "Dialogue",
+   "title": "Un croissant pour Pistache ?",
+   "dek": "Marta est nouvelle à la boulangerie. Madame Girard arrive… avec un chat très gourmand.",
+   "tags": [
+    "boulangerie",
+    "voisins",
+    "être et avoir · il y a"
+   ],
+   "paragraphs": [
+    "Marta : Bonjour, madame ! Ça va ?",
+    "Madame Girard : Oui, ça va. Vous êtes nouvelle ici ?",
+    "Marta : Oui, je suis Marta. Je suis portugaise.",
+    "Madame Girard : Enchantée ! Moi, je suis Madame Girard.",
+    "Marta : Enchantée ! Oh, il y a un chat !",
+    "Madame Girard : Oui, c'est Pistache. Il est avec moi.",
+    "Marta : Il est beau ! Et pour vous, madame ?",
+    "Madame Girard : Il y a des croissants aujourd'hui ?",
+    "Marta : Oui, et il y a une tarte aux pommes.",
+    "Madame Girard : Alors, je voudrais un croissant, s'il vous plaît.",
+    "Marta : Et pour Pistache ? Un petit croissant ?",
+    "Madame Girard : Non ! Il est gourmand, mais il a un régime !"
+   ],
+   "paragraphs_en": [
+    "Marta: Good morning, madam! How are you?",
+    "Madame Girard: Yes, fine. Are you new here?",
+    "Marta: Yes, I'm Marta. I'm Portuguese.",
+    "Madame Girard: Nice to meet you! I'm Madame Girard.",
+    "Marta: Nice to meet you! Oh, there's a cat!",
+    "Madame Girard: Yes, that's Pistache. He's with me.",
+    "Marta: He's beautiful! And for you, madam?",
+    "Madame Girard: Are there croissants today?",
+    "Marta: Yes, and there's an apple tart.",
+    "Madame Girard: Then I'd like a croissant, please.",
+    "Marta: And for Pistache? A little croissant?",
+    "Madame Girard: No! He's greedy, but he's on a diet!"
+   ],
+   "paragraphs_zh": [
+    "Marta：您好，女士！您好吗？",
+    "Madame Girard：好，挺好的。您是这里新来的吗？",
+    "Marta：是的，我是 Marta。我是葡萄牙人。",
+    "Madame Girard：很高兴认识您！我是 Girard 太太。",
+    "Marta：很高兴认识您！哦，有一只猫！",
+    "Madame Girard：对，这是 Pistache。它跟我一起来的。",
+    "Marta：它真漂亮！那您要点什么，女士？",
+    "Madame Girard：今天有羊角面包吗？",
+    "Marta：有，还有一个苹果挞。",
+    "Madame Girard：那我想要一个羊角面包，谢谢。",
+    "Marta：那 Pistache 呢？来一个小羊角面包？",
+    "Madame Girard：不行！它很贪吃，可是它在节食！"
+   ],
+   "paragraphs_de": [
+    "Marta: Guten Morgen! Wie geht's?",
+    "Madame Girard: Ja, gut. Sind Sie neu hier?",
+    "Marta: Ja, ich bin Marta. Ich bin Portugiesin.",
+    "Madame Girard: Freut mich! Ich bin Madame Girard.",
+    "Marta: Freut mich! Oh, da ist eine Katze!",
+    "Madame Girard: Ja, das ist Pistache. Er ist mit mir hier.",
+    "Marta: Er ist schön! Und was darf es für Sie sein?",
+    "Madame Girard: Gibt es heute Croissants?",
+    "Marta: Ja, und es gibt einen Apfelkuchen.",
+    "Madame Girard: Dann hätte ich gern ein Croissant, bitte.",
+    "Marta: Und für Pistache? Ein kleines Croissant?",
+    "Madame Girard: Nein! Er ist ein Leckermaul, aber er macht Diät!"
+   ],
+   "glossary": [
+    {
+     "w": "nouvelle (nouveau)",
+     "en": "new",
+     "zh": "新的；新来的",
+     "de": "neu",
+     "fr": "pas ici avant ; elle arrive"
+    },
+    {
+     "w": "enchantée (enchanté)",
+     "en": "nice to meet you",
+     "zh": "很高兴认识您",
+     "de": "freut mich",
+     "fr": "on dit ça quand on est content de voir une personne pour la première fois"
+    },
+    {
+     "w": "il y a",
+     "en": "there is / there are",
+     "zh": "有",
+     "de": "es gibt; da ist",
+     "fr": "pour dire qu'une chose est là : il y a un chat"
+    },
+    {
+     "w": "la tarte aux pommes",
+     "en": "apple tart",
+     "zh": "苹果挞",
+     "de": "der Apfelkuchen",
+     "fr": "un gâteau plat avec des pommes"
+    },
+    {
+     "w": "gourmand",
+     "en": "greedy; loves good food",
+     "zh": "贪吃的；爱吃的",
+     "de": "naschhaft; verfressen",
+     "fr": "il aime beaucoup manger"
+    },
+    {
+     "w": "le régime",
+     "en": "diet",
+     "zh": "节食；减肥餐",
+     "de": "die Diät",
+     "fr": "on mange moins, pour être plus mince"
+    }
+   ],
+   "grammar": "Être (to be) and avoir (to have) are the two key verbs: je suis, vous êtes, il est — j'ai, vous avez, il a. In the text: « Je suis Marta » and « il a un régime ». « Il y a » means 'there is / there are' and never changes: « Il y a des croissants aujourd'hui ? »",
+   "grammar_zh": "être（是）和 avoir（有）是最重要的两个动词：je suis, vous êtes, il est —— j'ai, vous avez, il a。文中例子：« Je suis Marta »，« il a un régime »。« Il y a » 表示“有（某处存在某物）”，形式永远不变：« Il y a des croissants aujourd'hui ? »",
+   "grammar_de": "Être (sein) und avoir (haben) sind die zwei wichtigsten Verben: je suis, vous êtes, il est — j'ai, vous avez, il a. Im Text: « Je suis Marta » und « il a un régime ». « Il y a » bedeutet „es gibt / da ist“ und ändert sich nie: « Il y a des croissants aujourd'hui ? »",
+   "grammar_fr": "Être et avoir sont deux verbes très importants : je suis, vous êtes, il est — j'ai, vous avez, il a. Dans le texte : « Je suis Marta » et « il a un régime ». « Il y a » ne change pas : « Il y a des croissants aujourd'hui ? »",
+   "questions": [
+    "Qui est Pistache ?",
+    "Qu'est-ce qu'il y a à la boulangerie aujourd'hui ?",
+    "Et vous ? Vous êtes gourmand ou gourmande ?"
+   ],
+   "sources": []
   }
  ]
 }
