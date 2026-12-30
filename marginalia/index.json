@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:23:22+00:00",
+ "updated": "2026-12-30T15:53:48+00:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -8,6 +8,14 @@
      "i": 0,
      "lang": "en",
      "title": "Twelve grapes at midnight: how Spain says goodbye to the year",
+     "kind": "feature",
+     "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "fr",
+     "title": "Frantz Fanon, le psychiatre qui soignait aussi la société",
      "kind": "feature",
      "level": "B1",
      "hour": null
