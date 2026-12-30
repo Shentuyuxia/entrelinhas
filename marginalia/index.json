@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:43:47+00:00",
+ "updated": "2026-12-30T17:20:29+00:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -34,6 +34,14 @@
      "title": "Cábalas de Año Nuevo: amarillo, uvas y maletas para atraer la suerte",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "fr",
+     "title": "Haïti : la soupe joumou, la soupe de la liberté",
+     "kind": "feature",
+     "level": "A2",
      "hour": null
     }
    ]

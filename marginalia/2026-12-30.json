@@ -448,6 +448,130 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "fr",
+   "level": "A2",
+   "kind": "feature",
+   "section": "Culture",
+   "title": "Haïti : la soupe joumou, la soupe de la liberté",
+   "dek": "Le 1er janvier, en Haïti, il y a une soupe orange sur toutes les tables. C'est une soupe avec une grande histoire.",
+   "tags": [
+    "Haïti",
+    "Nouvel An · cuisine",
+    "être et avoir · il y a"
+   ],
+   "paragraphs": [
+    "Le 1er janvier, en Haïti, c'est un jour très important. C'est le Nouvel An, et c'est aussi la fête de l'Indépendance. Ce jour-là, dans les maisons, il y a une grande soupe sur la table : la soupe joumou.",
+    "Le joumou, c'est le giraumon, une courge orange. Dans la soupe, il y a aussi des légumes, des bananes plantains, des pâtes, de la viande et des épices. La soupe est épaisse, chaude et très parfumée.",
+    "Mais cette soupe a une histoire. Avant 1804, Haïti est une colonie française. Les esclaves préparent la soupe joumou, mais la soupe n'est pas pour eux : elle est seulement pour les maîtres.",
+    "Le 1er janvier 1804, Haïti proclame son indépendance. Les Haïtiens ont enfin la liberté… et ils ont aussi la soupe ! Depuis, chaque 1er janvier, on mange la soupe joumou. C'est le premier repas de l'année.",
+    "La soupe, c'est une fête de famille. Les femmes ont souvent le rôle principal, et les enfants aident avec les légumes. Il y a une grande marmite, des voisins, des amis et beaucoup de bols. On mange aussi la soupe joumou le dimanche matin, au petit déjeuner.",
+    "En 2021, l'UNESCO inscrit la soupe joumou au patrimoine culturel immatériel de l'humanité. Une soupe, un patrimoine ? Oui ! Pour les Haïtiens, c'est le goût de la liberté."
+   ],
+   "paragraphs_en": [
+    "On 1 January, in Haiti, it is a very important day. It is New Year's Day, and it is also Independence Day. That day, in homes, there is a big soup on the table: joumou soup.",
+    "Joumou is the giraumon, an orange squash. In the soup there are also vegetables, plantains, pasta, meat and spices. The soup is thick, hot and very fragrant.",
+    "But this soup has a history. Before 1804, Haiti is a French colony. The enslaved people make joumou soup, but the soup is not for them: it is only for the masters.",
+    "On 1 January 1804, Haiti proclaims its independence. Haitians finally have freedom… and they have the soup too! Since then, every 1 January, people eat joumou soup. It is the first meal of the year.",
+    "The soup is a family celebration. Women often have the main role, and children help with the vegetables. There is a big pot, neighbours, friends and lots of bowls. People also eat joumou soup on Sunday mornings, for breakfast.",
+    "In 2021, UNESCO inscribes joumou soup on the list of the Intangible Cultural Heritage of Humanity. A soup as heritage? Yes! For Haitians, it is the taste of freedom."
+   ],
+   "paragraphs_zh": [
+    "1月1日在海地是非常重要的一天。这天是新年，也是独立日。这一天，家家户户的桌上都有一大锅汤：joumou 汤（南瓜汤）。",
+    "Joumou 就是 giraumon，一种橙色的南瓜。汤里还有蔬菜、大蕉、面条、肉和香料。这汤很浓稠、热乎乎的，香气扑鼻。",
+    "可是这碗汤有一段历史。1804年以前，海地是法国的殖民地。奴隶们做 joumou 汤，但汤不是给他们喝的：只有主人才能喝。",
+    "1804年1月1日，海地宣布独立。海地人终于有了自由……也有了这碗汤！从那以后，每年1月1日大家都喝 joumou 汤。这是一年中的第一顿饭。",
+    "喝这碗汤是一家人的节日。女人们通常是主角，孩子们帮忙弄蔬菜。有一口大锅，有邻居、朋友，还有好多碗。星期天早上吃早饭的时候，人们也喝 joumou 汤。",
+    "2021年，联合国教科文组织把 joumou 汤列入人类非物质文化遗产名录。一碗汤也能成为遗产？是的！对海地人来说，这是自由的味道。"
+   ],
+   "paragraphs_de": [
+    "Der 1. Januar ist in Haiti ein sehr wichtiger Tag. Es ist Neujahr und auch der Unabhängigkeitstag. An diesem Tag steht in den Häusern eine große Suppe auf dem Tisch: die Joumou-Suppe.",
+    "Joumou ist der Giraumon, ein orangefarbener Kürbis. In der Suppe gibt es auch Gemüse, Kochbananen, Nudeln, Fleisch und Gewürze. Die Suppe ist dick, heiß und duftet sehr.",
+    "Aber diese Suppe hat eine Geschichte. Vor 1804 ist Haiti eine französische Kolonie. Die versklavten Menschen kochen die Joumou-Suppe, aber die Suppe ist nicht für sie: Sie ist nur für die Herren.",
+    "Am 1. Januar 1804 erklärt Haiti seine Unabhängigkeit. Die Haitianer haben endlich die Freiheit … und sie haben auch die Suppe! Seitdem isst man jeden 1. Januar Joumou-Suppe. Sie ist die erste Mahlzeit des Jahres.",
+    "Die Suppe ist ein Familienfest. Die Frauen haben oft die Hauptrolle, und die Kinder helfen beim Gemüse. Es gibt einen großen Topf, Nachbarn, Freunde und viele Schalen. Man isst die Joumou-Suppe auch sonntagmorgens zum Frühstück.",
+    "2021 nimmt die UNESCO die Joumou-Suppe in die Liste des immateriellen Kulturerbes der Menschheit auf. Eine Suppe als Kulturerbe? Ja! Für die Haitianer ist sie der Geschmack der Freiheit."
+   ],
+   "glossary": [
+    {
+     "w": "la courge",
+     "en": "squash; pumpkin",
+     "zh": "南瓜；倭瓜",
+     "de": "der Kürbis",
+     "fr": "un gros légume rond, souvent orange"
+    },
+    {
+     "w": "les légumes (le légume)",
+     "en": "vegetables",
+     "zh": "蔬菜",
+     "de": "das Gemüse",
+     "fr": "les carottes, les oignons, les choux… ce sont des légumes"
+    },
+    {
+     "w": "les épices (l'épice)",
+     "en": "spices",
+     "zh": "香料",
+     "de": "die Gewürze",
+     "fr": "une petite chose qui donne du goût : le poivre, le piment…"
+    },
+    {
+     "w": "épaisse (épais)",
+     "en": "thick",
+     "zh": "浓稠的；厚的",
+     "de": "dick; dickflüssig",
+     "fr": "pas liquide comme l'eau"
+    },
+    {
+     "w": "la colonie",
+     "en": "colony",
+     "zh": "殖民地",
+     "de": "die Kolonie",
+     "fr": "un pays dirigé par un autre pays, loin"
+    },
+    {
+     "w": "les esclaves (l'esclave)",
+     "en": "enslaved people; slaves",
+     "zh": "奴隶",
+     "de": "die Sklaven; versklavte Menschen",
+     "fr": "des personnes qui ne sont pas libres ; elles travaillent pour un maître"
+    },
+    {
+     "w": "l'indépendance",
+     "en": "independence",
+     "zh": "独立",
+     "de": "die Unabhängigkeit",
+     "fr": "un pays est libre : il décide pour lui"
+    },
+    {
+     "w": "la marmite",
+     "en": "big cooking pot",
+     "zh": "大锅；炖锅",
+     "de": "der Kochtopf",
+     "fr": "une grande casserole pour la soupe"
+    }
+   ],
+   "grammar": "Être (to be) and avoir (to have) describe things: « La soupe est épaisse », « Haïti est une colonie française », « cette soupe a une histoire », « les Haïtiens ont enfin la liberté ». « C'est » + noun says what something is (« C'est le Nouvel An »), and « il y a » (there is / there are) never changes: « il y a une grande marmite ».",
+   "grammar_zh": "être（是）和 avoir（有）用来描述事物：« La soupe est épaisse »（汤很浓），« cette soupe a une histoire »（这碗汤有一段历史），« les Haïtiens ont enfin la liberté »（海地人终于有了自由）。« C'est » + 名词说明“这是什么”：« C'est le Nouvel An »；« il y a »（有……）永远不变：« il y a une grande marmite »。",
+   "grammar_de": "Être (sein) und avoir (haben) beschreiben Dinge: « La soupe est épaisse » (Die Suppe ist dick), « cette soupe a une histoire » (diese Suppe hat eine Geschichte), « les Haïtiens ont enfin la liberté ». « C'est » + Nomen sagt, was etwas ist: « C'est le Nouvel An ». « Il y a » (es gibt) bleibt immer gleich: « il y a une grande marmite ».",
+   "grammar_fr": "Avec être et avoir, on décrit les choses : « La soupe est épaisse », « cette soupe a une histoire », « les Haïtiens ont enfin la liberté ». « C'est » + nom dit ce qu'est une chose : « C'est le Nouvel An ». « Il y a » ne change pas : « il y a une grande marmite ».",
+   "questions": [
+    "Quand est-ce qu'on mange la soupe joumou en Haïti ?",
+    "Qu'est-ce qu'il y a dans la soupe joumou ?",
+    "Et vous ? Il y a un plat spécial chez vous le 1er janvier ?"
+   ],
+   "sources": [
+    {
+     "title": "UNESCO – La soupe joumou (patrimoine culturel immatériel, 2021)",
+     "url": "https://ich.unesco.org/fr/RL/la-soupe-joumou-01853",
+     "license": "link only"
+    },
+    {
+     "title": "Al Jazeera – UNESCO adds Haiti's 'freedom soup' to cultural heritage list",
+     "url": "https://www.aljazeera.com/news/2021/12/16/unesco-adds-haiti-freedom-soup-joumou-heritage-list",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
