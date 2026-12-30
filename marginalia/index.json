@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:20:29+00:00",
+ "updated": "2026-12-30T18:59:33+00:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -42,6 +42,14 @@
      "title": "Haïti : la soupe joumou, la soupe de la liberté",
      "kind": "feature",
      "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 5,
+     "lang": "pt",
+     "title": "Uma corda de 400 metros: o Círio de Nazaré",
+     "kind": "feature",
+     "level": "A1",
      "hour": null
     }
    ]

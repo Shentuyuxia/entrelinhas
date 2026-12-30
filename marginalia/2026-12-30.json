@@ -572,6 +572,113 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "feature",
+   "section": "Cultura",
+   "title": "Uma corda de 400 metros: o Círio de Nazaré",
+   "dek": "Em outubro, Belém anda junta: dois milhões de pessoas, uma santa pequena e uma corda muito, muito comprida.",
+   "tags": [
+    "Círio de Nazaré",
+    "Belém",
+    "Pará",
+    "números"
+   ],
+   "paragraphs": [
+    "Em Belém, no Pará, o segundo domingo de outubro é especial. A cidade tem uma festa enorme: o Círio de Nazaré.",
+    "O que é o Círio? É uma procissão. Mais de dois milhões de pessoas andam pelas ruas com a imagem de Nossa Senhora de Nazaré. Ela vai na berlinda, uma casinha de madeira e ouro.",
+    "E a corda? A corda tem quatrocentos metros e pesa uns setecentos quilos! Muitas pessoas andam com a mão nela. Algumas andam descalças.",
+    "Onde começa? Na Catedral da Sé. Onde termina? Na Basílica de Nazaré. São só três vírgula seis quilômetros, mas com tanta gente, a procissão é muito lenta.",
+    "E a comida? Nos dias do Círio, Belém tem cheiro de maniçoba, um prato de folhas de mandioca. As folhas cozinham durante sete dias! A primeira procissão é de 1793: são mais de duzentos anos de fé."
+   ],
+   "paragraphs_en": [
+    "In Belém, in Pará, the second Sunday of October is special. The city has a huge festival: the Círio de Nazaré.",
+    "What is the Círio? It is a procession. More than two million people walk through the streets with the image of Our Lady of Nazareth. She rides in the berlinda, a little house of wood and gold.",
+    "And the rope? The rope is four hundred metres long and weighs about seven hundred kilos! Many people walk with a hand on it. Some walk barefoot.",
+    "Where does it start? At the Catedral da Sé. Where does it end? At the Basílica de Nazaré. It's only three point six kilometres, but with so many people the procession is very slow.",
+    "And the food? During the Círio days, Belém smells of maniçoba, a dish of cassava leaves. The leaves cook for seven days! The first procession dates from 1793: that's more than two hundred years of faith."
+   ],
+   "paragraphs_zh": [
+    "在帕拉州的贝伦，十月的第二个星期天很特别。城里有一个盛大的节日：拿撒勒圣母大游行（Círio de Nazaré）。",
+    "Círio 是什么？它是一场宗教游行。两百多万人抬着拿撒勒圣母像走上街头。圣母坐在 berlinda 里——一座用木头和金子做的小房子。",
+    "那绳子呢？这根绳子长四百米，重约七百公斤！很多人一边走一边把手放在绳子上。有些人光着脚走。",
+    "从哪里开始？从主教座堂（Catedral da Sé）。到哪里结束？到拿撒勒圣殿（Basílica de Nazaré）。只有三点六公里，可是人这么多，游行走得非常慢。",
+    "那吃的呢？Círio 那几天，贝伦满城都是 maniçoba 的香味，这是一道用木薯叶做的菜。叶子要煮七天！第一次游行是在 1793 年：两百多年的信仰。"
+   ],
+   "paragraphs_de": [
+    "In Belém, in Pará, ist der zweite Sonntag im Oktober besonders. Die Stadt feiert ein riesiges Fest: den Círio de Nazaré.",
+    "Was ist der Círio? Eine Prozession. Mehr als zwei Millionen Menschen gehen mit dem Bild der Nossa Senhora de Nazaré durch die Straßen. Sie fährt in der Berlinda, einem kleinen Häuschen aus Holz und Gold.",
+    "Und das Seil? Das Seil ist vierhundert Meter lang und wiegt etwa siebenhundert Kilo! Viele Leute gehen mit der Hand daran. Manche gehen barfuß.",
+    "Wo beginnt sie? An der Catedral da Sé. Wo endet sie? An der Basílica de Nazaré. Es sind nur drei Komma sechs Kilometer, aber bei so vielen Menschen ist die Prozession sehr langsam.",
+    "Und das Essen? In den Tagen des Círio riecht Belém nach Maniçoba, einem Gericht aus Maniokblättern. Die Blätter kochen sieben Tage lang! Die erste Prozession stammt von 1793: Das sind mehr als zweihundert Jahre Glaube."
+   ],
+   "glossary": [
+    {
+     "w": "a procissão",
+     "en": "procession",
+     "zh": "（宗教）游行",
+     "de": "die Prozession",
+     "pt": "muitas pessoas andam juntas na rua, com uma santa"
+    },
+    {
+     "w": "a corda",
+     "en": "rope",
+     "zh": "绳子",
+     "de": "das Seil",
+     "pt": "uma coisa longa e forte; a gente segura na mão"
+    },
+    {
+     "w": "pesar",
+     "en": "to weigh",
+     "zh": "重（多少）；称重",
+     "de": "wiegen",
+     "pt": "ter quilos: a corda pesa setecentos quilos"
+    },
+    {
+     "w": "descalço / descalça",
+     "en": "barefoot",
+     "zh": "光着脚的",
+     "de": "barfuß",
+     "pt": "sem sapatos nos pés"
+    },
+    {
+     "w": "a berlinda",
+     "en": "small decorated carriage that carries the saint's image",
+     "zh": "（游行中）载圣像的小亭车",
+     "de": "geschmückter Wagen für die Heiligenfigur",
+     "pt": "uma casinha de madeira com a imagem da santa"
+    },
+    {
+     "w": "a maniçoba",
+     "en": "Pará dish of cassava leaves cooked for days with meat",
+     "zh": "木薯叶炖肉（帕拉州菜）",
+     "de": "Gericht aus Maniokblättern mit Fleisch (Pará)",
+     "pt": "um prato do Pará, de folhas de mandioca, escuro e forte"
+    }
+   ],
+   "grammar": "Milhão (million) is a noun, so it needs de before the next noun: dois milhões de pessoas (two million people), um milhão de flores. Hundreds don't: quatrocentos metros (400 metres), setecentos quilos (700 kilos).",
+   "grammar_zh": "milhão（百万）是名词，后面接名词要加 de：dois milhões de pessoas（两百万人），um milhão de flores（一百万朵花）。整百数不用加 de：quatrocentos metros（四百米），setecentos quilos（七百公斤）。",
+   "grammar_de": "Milhão (Million) ist ein Substantiv und braucht de vor dem nächsten Nomen: dois milhões de pessoas (zwei Millionen Menschen), um milhão de flores. Hunderter nicht: quatrocentos metros (400 Meter), setecentos quilos (700 Kilo).",
+   "grammar_pt": "Milhão é um substantivo, por isso vem com de: dois milhões de pessoas, um milhão de flores. Com as centenas, não tem de: quatrocentos metros, setecentos quilos.",
+   "questions": [
+    "Quando é o Círio de Nazaré, e em que cidade?",
+    "Quantos metros tem a corda? E quantos quilos ela pesa?",
+    "E você? Qual é a festa mais bonita da sua cidade?"
+   ],
+   "sources": [
+    {
+     "title": "Toda Matéria — Círio de Nazaré: a maior festa religiosa do Brasil",
+     "url": "https://www.todamateria.com.br/cirio-nazare/",
+     "license": "link only"
+    },
+    {
+     "title": "O Liberal — Berlinda e corda do Círio: conheça a história dos símbolos da festa de Nazaré",
+     "url": "https://www.oliberal.com/cirio/berlinda-e-corda-do-cirio-conheca-a-historia-dos-simbolos-da-festa-de-nazare-1.1027306",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
