@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:59:33+00:00",
+ "updated": "2026-12-30T20:24:55+00:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -50,6 +50,14 @@
      "title": "Uma corda de 400 metros: o Círio de Nazaré",
      "kind": "feature",
      "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 6,
+     "lang": "pt",
+     "title": "Sete pulos na varanda",
+     "kind": "essay",
+     "level": "B1",
      "hour": null
     }
    ]
