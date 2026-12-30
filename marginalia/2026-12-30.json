@@ -222,6 +222,232 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "es",
+   "level": "A1",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En un taxi de Ciudad de Guatemala: quiero ir al Parque Central",
+   "dek": "Marta, una turista alemana, toma un taxi en la zona 1 y habla un poco con el taxista.",
+   "tags": [
+    "Ciudad de Guatemala",
+    "en el taxi",
+    "querer + infinitivo"
+   ],
+   "paragraphs": [
+    "Marta: Buenas tardes. ¿Está libre?",
+    "Don Raúl: Sí, pase. ¿A dónde quiere ir?",
+    "Marta: Quiero ir al Parque Central, en la zona 1.",
+    "Don Raúl: Muy bien. ¿Usted es turista?",
+    "Marta: Sí, soy de Alemania. Hablo un poco de español.",
+    "Don Raúl: ¡Habla muy bien! ¿Cuánto tiempo está en Guatemala?",
+    "Marta: Una semana. Quiero ver el lago de Atitlán.",
+    "Don Raúl: Es muy bonito. Mi familia y yo queremos ir en enero. ¡Mire, aquí está el parque!",
+    "Marta: ¡Qué rápido! ¿Cuánto es?",
+    "Don Raúl: Son treinta quetzales.",
+    "Marta: Aquí tiene. Muchas gracias.",
+    "Don Raúl: De nada. ¡Que le vaya bien!",
+    "Dato curioso: la moneda de Guatemala se llama quetzal, igual que el ave nacional del país. Y a los guatemaltecos muchas veces se les dice «chapines»."
+   ],
+   "paragraphs_en": [
+    "Marta: Good afternoon. Are you free?",
+    "Don Raúl: Yes, get in. Where do you want to go?",
+    "Marta: I want to go to the Central Park, in zone 1.",
+    "Don Raúl: Very well. Are you a tourist?",
+    "Marta: Yes, I'm from Germany. I speak a little Spanish.",
+    "Don Raúl: You speak very well! How long are you in Guatemala?",
+    "Marta: One week. I want to see Lake Atitlán.",
+    "Don Raúl: It's very beautiful. My family and I want to go in January. Look, here is the park!",
+    "Marta: How fast! How much is it?",
+    "Don Raúl: It's thirty quetzales.",
+    "Marta: Here you are. Thank you very much.",
+    "Don Raúl: You're welcome. Have a good one!",
+    "Fun fact: Guatemala's currency is called the quetzal, like the country's national bird. And Guatemalans are often called “chapines”."
+   ],
+   "paragraphs_de": [
+    "Marta: Guten Tag. Sind Sie frei?",
+    "Don Raúl: Ja, steigen Sie ein. Wohin möchten Sie fahren?",
+    "Marta: Ich möchte zum Parque Central in Zone 1.",
+    "Don Raúl: Sehr gut. Sind Sie Touristin?",
+    "Marta: Ja, ich komme aus Deutschland. Ich spreche ein bisschen Spanisch.",
+    "Don Raúl: Sie sprechen sehr gut! Wie lange sind Sie in Guatemala?",
+    "Marta: Eine Woche. Ich möchte den Atitlán-See sehen.",
+    "Don Raúl: Er ist sehr schön. Meine Familie und ich wollen im Januar hinfahren. Schauen Sie, da ist der Park!",
+    "Marta: Wie schnell! Was macht das?",
+    "Don Raúl: Das macht dreißig Quetzales.",
+    "Marta: Bitte schön. Vielen Dank.",
+    "Don Raúl: Gern geschehen. Alles Gute!",
+    "Kleine Besonderheit: Guatemalas Währung heißt Quetzal, genau wie der Nationalvogel des Landes. Und Guatemalteken nennt man oft „chapines“."
+   ],
+   "glossary": [
+    {
+     "w": "libre",
+     "en": "free, available",
+     "de": "frei"
+    },
+    {
+     "w": "¿A dónde quiere ir?",
+     "en": "Where do you want to go?",
+     "de": "Wohin möchten Sie fahren?"
+    },
+    {
+     "w": "querer",
+     "en": "to want",
+     "de": "wollen, möchten"
+    },
+    {
+     "w": "el/la turista",
+     "en": "tourist",
+     "de": "der Tourist / die Touristin"
+    },
+    {
+     "w": "un poco de",
+     "en": "a little (of)",
+     "de": "ein bisschen"
+    },
+    {
+     "w": "¿Cuánto es?",
+     "en": "How much is it?",
+     "de": "Was macht das?"
+    },
+    {
+     "w": "Aquí tiene.",
+     "en": "Here you are.",
+     "de": "Bitte schön."
+    },
+    {
+     "w": "¡Que le vaya bien!",
+     "en": "Have a good one! (polite)",
+     "de": "Alles Gute!"
+    }
+   ],
+   "grammar": "Querer + infinitive says what you want to do: “Quiero ir al Parque Central.” The verb changes its stem (e becomes ie) in most forms: quiero, quieres, quiere, queremos, quieren. Only the first verb changes; the second stays in the infinitive: “Queremos ir en enero.”",
+   "grammar_de": "Querer + Infinitiv sagt, was man tun möchte: „Quiero ir al Parque Central.“ Das Verb ändert in den meisten Formen den Stamm (e wird ie): quiero, quieres, quiere, queremos, quieren. Nur das erste Verb ändert sich, das zweite bleibt im Infinitiv: „Queremos ir en enero.“",
+   "questions": [
+    "¿Adónde quiere ir Marta?",
+    "¿Y tú? ¿Hablas un poco de español? ¿Qué quieres hacer hoy?",
+    "¿Cómo se llama la moneda de tu país?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Cultura",
+   "title": "Cábalas de Año Nuevo: amarillo, uvas y maletas para atraer la suerte",
+   "dek": "Ropa interior de colores, doce uvas y una maleta en la mano: así se pide suerte para el año nuevo en Latinoamérica.",
+   "tags": [
+    "Latinoamérica",
+    "Año Nuevo",
+    "para que + subjuntivo"
+   ],
+   "paragraphs": [
+    "Cuando termina diciembre, en muchos países de Latinoamérica la noche del 31 no es solo una fiesta con cena, familia y música. También es el momento de las cábalas: pequeños rituales que se hacen para que el año nuevo traiga buena suerte. Algunas personas creen en ellos de verdad; otras los practican por tradición o simplemente por diversión.",
+    "Una de las cábalas más conocidas usa la ropa interior de color. Según la prensa de la región, en México, Perú y Ecuador se lleva ropa interior amarilla para atraer la prosperidad, y roja si se busca el amor. En Chile, además, se dice que la prenda amarilla tiene que ser un regalo: no vale comprarla para uno mismo. En Venezuela, en cambio, lo importante es estrenar, y se espera que todo lo que llevas puesto a medianoche sea nuevo.",
+    "Otro ritual clásico son las uvas. Cuando suenan las doce campanadas, se come una uva con cada una y se pide un deseo por cada mes del año. Esta costumbre también existe en España y en muchos países latinoamericanos. En varios lugares, además, se comen lentejas en la cena de fin de año.",
+    "Las personas que sueñan con viajar tienen su propia cábala: salen a caminar con una maleta, justo a la medianoche, por la casa o alrededor de la cuadra. Así, dicen, el año nuevo traerá viajes. Quien lo hace no se preocupa si los vecinos se ríen: lo importante es que el año esté lleno de aventuras.",
+    "Otras costumbres sirven para dejar atrás lo malo. En Ecuador se hacen monigotes de paja o de papel de periódico; a medianoche, la gente los saca a la calle, los golpea con un cinturón para que se vaya la mala suerte y después los quema. En Uruguay, según los reportajes, algunas personas tiran un balde de agua a la calle para limpiar el camino del año que empieza.",
+    "Dato curioso: la palabra «cábala» viene del hebreo y nombra una tradición mística judía, pero en el español de hoy se usa para cualquier ritual o truco de suerte. Los hinchas de fútbol, por ejemplo, también hablan de cábalas antes de un partido."
+   ],
+   "paragraphs_en": [
+    "When December ends, in many Latin American countries the night of the 31st is not only a party with dinner, family and music. It is also the time for “cábalas”: small rituals done so that the new year brings good luck. Some people truly believe in them; others do them out of tradition or just for fun.",
+    "One of the best-known cábalas uses colored underwear. According to the regional press, in Mexico, Peru and Ecuador people wear yellow underwear to attract prosperity, and red if they are looking for love. In Chile, it is also said that the yellow garment has to be a gift: buying it for yourself doesn't count. In Venezuela, on the other hand, what matters is wearing something new, and everything you have on at midnight is supposed to be new.",
+    "Another classic ritual is the grapes. When the twelve chimes sound, you eat one grape with each chime and make a wish for each month of the year. This custom also exists in Spain and in many Latin American countries. In several places people also eat lentils at the New Year's dinner.",
+    "People who dream of traveling have their own cábala: they go for a walk with a suitcase, right at midnight, through the house or around the block. That way, they say, the new year will bring trips. Whoever does it doesn't worry if the neighbors laugh: what matters is that the year is full of adventures.",
+    "Other customs are meant to leave the bad behind. In Ecuador people make monigotes from straw or newspaper; at midnight they take them into the street, hit them with a belt so that bad luck goes away, and then burn them. In Uruguay, according to reports, some people throw a bucket of water into the street to clean the path of the year that is beginning.",
+    "Fun fact: the word “cábala” comes from Hebrew and names a Jewish mystical tradition, but in today's Spanish it is used for any ritual or trick for luck. Football fans, for example, also talk about cábalas before a match."
+   ],
+   "paragraphs_de": [
+    "Wenn der Dezember zu Ende geht, ist die Nacht des 31. in vielen Ländern Lateinamerikas nicht nur ein Fest mit Essen, Familie und Musik. Es ist auch die Zeit der „cábalas“: kleine Rituale, die man macht, damit das neue Jahr Glück bringt. Manche glauben wirklich daran; andere machen es aus Tradition oder einfach zum Spaß.",
+    "Eine der bekanntesten Cábalas benutzt farbige Unterwäsche. Laut der regionalen Presse trägt man in Mexiko, Peru und Ecuador gelbe Unterwäsche, um Wohlstand anzuziehen, und rote, wenn man die Liebe sucht. In Chile heißt es außerdem, das gelbe Stück müsse ein Geschenk sein: Man darf es sich nicht selbst kaufen. In Venezuela dagegen kommt es darauf an, etwas Neues zu tragen: Alles, was man um Mitternacht anhat, soll neu sein.",
+    "Ein weiteres klassisches Ritual sind die Trauben. Wenn die zwölf Glockenschläge ertönen, isst man bei jedem eine Traube und wünscht sich etwas, eines für jeden Monat des Jahres. Dieser Brauch existiert auch in Spanien und in vielen lateinamerikanischen Ländern. An manchen Orten isst man außerdem Linsen beim Silvesteressen.",
+    "Wer vom Reisen träumt, hat seine eigene Cábala: Man geht genau um Mitternacht mit einem Koffer spazieren, durchs Haus oder um den Block. So, sagt man, bringt das neue Jahr Reisen. Wer das tut, macht sich keine Sorgen, wenn die Nachbarn lachen: Wichtig ist, dass das Jahr voller Abenteuer ist.",
+    "Andere Bräuche sollen das Schlechte hinter sich lassen. In Ecuador baut man „monigotes“ aus Stroh oder Zeitungspapier; um Mitternacht bringt man sie auf die Straße, schlägt sie mit einem Gürtel, damit das Pech verschwindet, und verbrennt sie dann. In Uruguay schütten manche laut Berichten einen Eimer Wasser auf die Straße, um den Weg für das beginnende Jahr zu reinigen.",
+    "Kleine Besonderheit: Das Wort „cábala“ kommt aus dem Hebräischen und bezeichnet eine jüdische mystische Tradition, doch im heutigen Spanisch benutzt man es für jedes Glücksritual oder jeden Glückstrick. Fußballfans sprechen zum Beispiel auch vor einem Spiel von Cábalas."
+   ],
+   "glossary": [
+    {
+     "w": "la cábala",
+     "en": "lucky ritual, superstition",
+     "de": "das Glücksritual"
+    },
+    {
+     "w": "la suerte",
+     "en": "luck",
+     "de": "das Glück"
+    },
+    {
+     "w": "estrenar",
+     "en": "to wear or use for the first time",
+     "de": "zum ersten Mal tragen/benutzen"
+    },
+    {
+     "w": "la prenda",
+     "en": "garment",
+     "de": "das Kleidungsstück"
+    },
+    {
+     "w": "la uva",
+     "en": "grape",
+     "de": "die Traube"
+    },
+    {
+     "w": "la campanada",
+     "en": "chime, stroke of a bell",
+     "de": "der Glockenschlag"
+    },
+    {
+     "w": "la lenteja",
+     "en": "lentil",
+     "de": "die Linse"
+    },
+    {
+     "w": "la maleta",
+     "en": "suitcase",
+     "de": "der Koffer"
+    },
+    {
+     "w": "la cuadra",
+     "en": "block (of houses)",
+     "de": "der Häuserblock"
+    },
+    {
+     "w": "el monigote",
+     "en": "effigy, doll made of straw or paper",
+     "de": "die Strohpuppe, Puppe"
+    },
+    {
+     "w": "el balde",
+     "en": "bucket",
+     "de": "der Eimer"
+    },
+    {
+     "w": "tirar",
+     "en": "to throw, to pour out",
+     "de": "werfen, schütten"
+    }
+   ],
+   "grammar": "Para que + subjunctive (B1). Use para + infinitive when the same person acts and has the goal: “Compro uvas para comerlas.” Use para que + subjunctive when the purpose concerns someone or something else: “rituales que se hacen para que el año nuevo traiga buena suerte.” Note the subjunctive form: traiga, not trae.",
+   "grammar_de": "Para que + Subjuntivo (B1). Para + Infinitiv benutzt man, wenn dieselbe Person handelt und das Ziel hat: „Compro uvas para comerlas.“ Para que + Subjuntivo benutzt man, wenn der Zweck jemand anderen oder etwas anderes betrifft: „rituales que se hacen para que el año nuevo traiga buena suerte.“ Achte auf die Subjuntivo-Form: traiga, nicht trae.",
+   "questions": [
+    "¿Qué cábala te parece más interesante o más divertida? ¿Por qué?",
+    "¿Qué se hace en tu país para que el año nuevo sea bueno?",
+    "¿Y tú? ¿Qué quieres que traiga el año nuevo?"
+   ],
+   "sources": [
+    {
+     "title": "Ropa interior amarilla, uvas y lentejas para recibir el año en América Latina (El Comercio)",
+     "url": "https://www.elcomercio.com/sociedad/tradiciones-cabalas-anonuevo-americalatina-ecuador/",
+     "license": "link only"
+    },
+    {
+     "title": "Tradiciones de año nuevo: Ropa interior amarilla, uvas y lentejas (La Nación)",
+     "url": "https://www.nacion.com/ciencia/tradiciones-de-ano-nuevo-ropa-interior-amarilla-uvas-y-lentejas/RQZUZARI7VANTL4OK3RST5BIVY/story/",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
