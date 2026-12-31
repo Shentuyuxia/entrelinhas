@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:48:46+00:00",
+ "updated": "2026-12-31T17:14:37+00:00",
  "days": [
   {
    "date": "2026-12-31",
@@ -34,6 +34,14 @@
      "title": "Gabriela Mistral: la maestra que llegó al Nobel",
      "kind": "feature",
      "level": "B2",
+     "hour": null
+    },
+    {
+     "i": 4,
+     "lang": "fr",
+     "title": "Une fête chez Madame Girard",
+     "kind": "brief",
+     "level": "A1",
      "hour": null
     }
    ]

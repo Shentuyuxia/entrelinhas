@@ -427,6 +427,116 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "fr",
+   "level": "A1",
+   "kind": "brief",
+   "section": "Petit texte",
+   "title": "Une fête chez Madame Girard",
+   "dek": "Le 31 décembre, un petit papier est sur la porte de l'immeuble. C'est une invitation !",
+   "tags": [
+    "immeuble",
+    "Saint-Sylvestre",
+    "être et avoir · il y a"
+   ],
+   "paragraphs": [
+    "Chers voisins, chères voisines,",
+    "Ce soir, c'est la Saint-Sylvestre ! Il y a une petite fête chez moi.",
+    "Il y a des crêpes, une tarte aux pommes et une bouteille de champagne.",
+    "Vous avez une chaise ? C'est parfait ! Vous avez une guitare ? C'est super !",
+    "Pistache est là aussi. Il est gentil… et il est gourmand !",
+    "À ce soir, à 21 heures ! Bonne année !",
+    "Madame Girard (3e étage, porte B)"
+   ],
+   "paragraphs_en": [
+    "Dear neighbours,",
+    "Tonight is New Year's Eve! There's a little party at my place.",
+    "There are crêpes, an apple tart and a bottle of champagne.",
+    "Do you have a chair? Perfect! Do you have a guitar? Great!",
+    "Pistache is there too. He's nice… and he's greedy!",
+    "See you tonight, at 9 p.m.! Happy New Year!",
+    "Madame Girard (3rd floor, door B)"
+   ],
+   "paragraphs_zh": [
+    "亲爱的邻居们：",
+    "今晚是跨年夜（圣西尔维斯特节）！我家有一个小聚会。",
+    "有可丽饼、一个苹果挞和一瓶香槟。",
+    "您有椅子吗？太好了！您有吉他吗？太棒了！",
+    "Pistache 也在。它很乖……而且它很贪吃！",
+    "今晚见，晚上 9 点！新年快乐！",
+    "Girard 太太（4 楼，B 门）"
+   ],
+   "paragraphs_de": [
+    "Liebe Nachbarn, liebe Nachbarinnen,",
+    "Heute Abend ist Silvester! Bei mir gibt es eine kleine Party.",
+    "Es gibt Crêpes, einen Apfelkuchen und eine Flasche Champagner.",
+    "Haben Sie einen Stuhl? Perfekt! Haben Sie eine Gitarre? Super!",
+    "Pistache ist auch da. Er ist lieb… und er ist verfressen!",
+    "Bis heute Abend, um 21 Uhr! Frohes neues Jahr!",
+    "Madame Girard (3. Stock, Tür B)"
+   ],
+   "glossary": [
+    {
+     "w": "la Saint-Sylvestre",
+     "en": "New Year's Eve (31 December)",
+     "zh": "跨年夜（12月31日）",
+     "de": "das Silvester",
+     "fr": "le 31 décembre, le dernier soir de l'année"
+    },
+    {
+     "w": "la fête",
+     "en": "party",
+     "zh": "聚会；派对",
+     "de": "die Party; das Fest",
+     "fr": "des amis sont ensemble, il y a de la musique et on mange"
+    },
+    {
+     "w": "chez moi",
+     "en": "at my place",
+     "zh": "在我家",
+     "de": "bei mir (zu Hause)",
+     "fr": "dans ma maison, dans mon appartement"
+    },
+    {
+     "w": "la bouteille de champagne",
+     "en": "bottle of champagne",
+     "zh": "一瓶香槟",
+     "de": "die Flasche Champagner",
+     "fr": "un vin blanc avec des bulles, pour une fête"
+    },
+    {
+     "w": "la chaise",
+     "en": "chair",
+     "zh": "椅子",
+     "de": "der Stuhl",
+     "fr": "on est assis sur une chaise"
+    },
+    {
+     "w": "Bonne année !",
+     "en": "Happy New Year!",
+     "zh": "新年快乐！",
+     "de": "Frohes neues Jahr!",
+     "fr": "on dit ça le 1er janvier (et le 31 décembre à minuit)"
+    },
+    {
+     "w": "l'étage (m)",
+     "en": "floor, storey",
+     "zh": "楼层",
+     "de": "der Stock; die Etage",
+     "fr": "le niveau d'un immeuble : le 1er, le 2e, le 3e étage…"
+    }
+   ],
+   "grammar": "Être (to be) and avoir (to have) are the key verbs: il est, vous avez. In the note: « Pistache est là aussi » and « Vous avez une chaise ? ». « C'est » and « il y a » never change: « c'est la Saint-Sylvestre », « il y a des crêpes ». Une = 'a' (feminine), des = 'some' (plural).",
+   "grammar_zh": "être（是）和 avoir（有）是最核心的两个动词：il est, vous avez。便条里的例子：« Pistache est là aussi »，« Vous avez une chaise ? »。« C'est »（这是）和 « il y a »（有）形式永远不变：« c'est la Saint-Sylvestre »，« il y a des crêpes »。une 是阴性的“一个”，des 是复数的“一些”。",
+   "grammar_de": "Être (sein) und avoir (haben) sind die wichtigsten Verben: il est, vous avez. Im Zettel: « Pistache est là aussi » und « Vous avez une chaise ? ». « C'est » (das ist) und « il y a » (es gibt) ändern sich nie: « c'est la Saint-Sylvestre », « il y a des crêpes ». Une = „eine“ (feminin), des = „einige“ (Plural).",
+   "grammar_fr": "Être et avoir sont deux verbes très importants : il est, vous avez. Dans le texte : « Pistache est là aussi » et « Vous avez une chaise ? ». « C'est » et « il y a » ne changent pas : « c'est la Saint-Sylvestre », « il y a des crêpes ». Une = une chose (féminin) ; des = plusieurs choses.",
+   "questions": [
+    "Qu'est-ce qu'il y a à la fête ?",
+    "Qui est gourmand ?",
+    "Et vous ? Il y a une fête chez vous ce soir ?"
+   ],
+   "sources": []
   }
  ]
 }
