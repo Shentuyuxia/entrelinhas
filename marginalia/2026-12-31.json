@@ -1,95 +1,187 @@
 {
-  "date": "2026-12-31",
-  "createdBy": "claude",
-  "items": [
+ "date": "2026-12-31",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "C2",
+   "kind": "essay",
+   "section": "Books & Ideas",
+   "title": "A memoir for the years after defeat",
+   "dek": "A new abridged translation of Alexander Herzen's sprawling memoir prompts the historian Greg Afinogenov, in Boston Review, to ask what a disappointed nineteenth-century radical can teach a left that keeps losing.",
+   "tags": [
+    "books & ideas",
+    "Boston Review",
+    "Herzen",
+    "'whatever else it is'"
+   ],
+   "paragraphs": [
+    "Some books are admired far more often than they are finished, and Alexander Herzen's memoir belongs near the top of that list. Known in English mostly as My Past and Thoughts, it runs, by Greg Afinogenov's reckoning, to roughly the length of War and Peace, and its complete text did not appear in print until 1920, half a century after its author's death. This year Harvard University Press has issued a 488-page abridgment, translated by Robert N. Harris and Kathleen F. Parthe, alongside Parthe's separate study of Herzen's correspondence. Reviewing both for Boston Review, Afinogenov, a historian of Russia at Georgetown, calls the memoir vast, messy, sentimental and politically questionable, and insists that it is a masterpiece all the same.",
+    "The life the book records reads like a compressed history of European radicalism. Herzen was born in Moscow in 1812, the illegitimate son of a rich landowner, and as a teenager, in the shadow of the failed Decembrist revolt, he swore a lifelong political oath with his friend Nikolai Ogarev on the Sparrow Hills above the city. Arrest came in 1834, followed by years of exile in the provinces, where he served, with obvious irony, in the local bureaucracy. When he finally left Russia, he carried his convictions into the revolutionary ferment of the West and watched them collide with the counter-revolution that followed.",
+    "What makes the memoir more than a political chronicle is that private catastrophe arrives on the same pages as public defeat. Afinogenov traces how Herzen's marriage to Natalie, with whom he had eloped in 1838, was strained by her affair with the German poet Georg Herwegh; how his mother and one of his sons drowned in a shipwreck; and how Natalie herself died in 1852. It was in England that same year that Herzen began to write, working from earlier fragments and letters, and the book carries the marks of a man trying to make sense of a world that had taken almost everything from him at once.",
+    "Herzen did not, however, retreat into grief. In 1853 he founded the Free Russian Press in London, and in 1857 it began to publish The Bell, which Afinogenov describes as the first uncensored Russian newspaper, an exile's paper written for readers back home. Its authority did not survive his support for the Polish uprising of 1863, a stand of principle that cost him much of his Russian readership and, by Afinogenov's account, a political standing he never regained. Whatever else he was, Herzen was a writer who chose solidarity over influence when the two came apart.",
+    "Afinogenov is candid about the shortcomings of the new edition. In his view the cuts fall precisely on what makes Herzen irreplaceable: the acid portraits of fellow exiles, several of the romantic entanglements and most of the political reflection. Readers who want the whole sprawl, he advises, should go back to Constance Garnett's complete translation or to Dwight Macdonald's 1973 abridgment. The complaint is not pedantic, because the digressions are where Herzen thinks aloud, and a tidier Herzen is a less useful one.",
+    "The review also maps the rival uses to which Herzen has been put. Soviet writers following Lenin enrolled him as a forerunner of revolution; historians such as E. H. Carr and Martin Malia took a cooler, deflationary view; and liberals from Isaiah Berlin to Aileen Kelly prized him as an enemy of all systems that sacrifice living people to abstract futures. Afinogenov does not simply choose among these portraits, and that restraint is part of his point.",
+    "His own wager is that Herzen matters now precisely because he wrote from inside defeat, in an age when reaction seemed to have closed off every opening. The pessimism of From the Other Shore, Herzen's bleak dialogue on the failed revolutions of 1848, is in Afinogenov's reading not a counsel of despair but something a left facing its own losses can usefully think with. One may doubt whether a nineteenth-century aristocrat's disillusion translates neatly into present strategy. Yet the larger claim is persuasive: a movement that cannot look clearly at its defeats is unlikely to understand the next opening when it comes."
+   ],
+   "glossary": [
     {
-      "lang": "en",
-      "level": "C2",
-      "kind": "essay",
-      "section": "Books & Ideas",
-      "title": "A memoir for the years after defeat",
-      "dek": "A new abridged translation of Alexander Herzen's sprawling memoir prompts the historian Greg Afinogenov, in Boston Review, to ask what a disappointed nineteenth-century radical can teach a left that keeps losing.",
-      "tags": [
-        "books & ideas",
-        "Boston Review",
-        "Herzen",
-        "'whatever else it is'"
-      ],
-      "paragraphs": [
-        "Some books are admired far more often than they are finished, and Alexander Herzen's memoir belongs near the top of that list. Known in English mostly as My Past and Thoughts, it runs, by Greg Afinogenov's reckoning, to roughly the length of War and Peace, and its complete text did not appear in print until 1920, half a century after its author's death. This year Harvard University Press has issued a 488-page abridgment, translated by Robert N. Harris and Kathleen F. Parthe, alongside Parthe's separate study of Herzen's correspondence. Reviewing both for Boston Review, Afinogenov, a historian of Russia at Georgetown, calls the memoir vast, messy, sentimental and politically questionable, and insists that it is a masterpiece all the same.",
-        "The life the book records reads like a compressed history of European radicalism. Herzen was born in Moscow in 1812, the illegitimate son of a rich landowner, and as a teenager, in the shadow of the failed Decembrist revolt, he swore a lifelong political oath with his friend Nikolai Ogarev on the Sparrow Hills above the city. Arrest came in 1834, followed by years of exile in the provinces, where he served, with obvious irony, in the local bureaucracy. When he finally left Russia, he carried his convictions into the revolutionary ferment of the West and watched them collide with the counter-revolution that followed.",
-        "What makes the memoir more than a political chronicle is that private catastrophe arrives on the same pages as public defeat. Afinogenov traces how Herzen's marriage to Natalie, with whom he had eloped in 1838, was strained by her affair with the German poet Georg Herwegh; how his mother and one of his sons drowned in a shipwreck; and how Natalie herself died in 1852. It was in England that same year that Herzen began to write, working from earlier fragments and letters, and the book carries the marks of a man trying to make sense of a world that had taken almost everything from him at once.",
-        "Herzen did not, however, retreat into grief. In 1853 he founded the Free Russian Press in London, and in 1857 it began to publish The Bell, which Afinogenov describes as the first uncensored Russian newspaper, an exile's paper written for readers back home. Its authority did not survive his support for the Polish uprising of 1863, a stand of principle that cost him much of his Russian readership and, by Afinogenov's account, a political standing he never regained. Whatever else he was, Herzen was a writer who chose solidarity over influence when the two came apart.",
-        "Afinogenov is candid about the shortcomings of the new edition. In his view the cuts fall precisely on what makes Herzen irreplaceable: the acid portraits of fellow exiles, several of the romantic entanglements and most of the political reflection. Readers who want the whole sprawl, he advises, should go back to Constance Garnett's complete translation or to Dwight Macdonald's 1973 abridgment. The complaint is not pedantic, because the digressions are where Herzen thinks aloud, and a tidier Herzen is a less useful one.",
-        "The review also maps the rival uses to which Herzen has been put. Soviet writers following Lenin enrolled him as a forerunner of revolution; historians such as E. H. Carr and Martin Malia took a cooler, deflationary view; and liberals from Isaiah Berlin to Aileen Kelly prized him as an enemy of all systems that sacrifice living people to abstract futures. Afinogenov does not simply choose among these portraits, and that restraint is part of his point.",
-        "His own wager is that Herzen matters now precisely because he wrote from inside defeat, in an age when reaction seemed to have closed off every opening. The pessimism of From the Other Shore, Herzen's bleak dialogue on the failed revolutions of 1848, is in Afinogenov's reading not a counsel of despair but something a left facing its own losses can usefully think with. One may doubt whether a nineteenth-century aristocrat's disillusion translates neatly into present strategy. Yet the larger claim is persuasive: a movement that cannot look clearly at its defeats is unlikely to understand the next opening when it comes."
-      ],
-      "glossary": [
-        {
-          "w": "abridgment",
-          "en": "a shortened version of a longer text that keeps its essentials",
-          "zh": "节本；删节本"
-        },
-        {
-          "w": "by someone's reckoning",
-          "en": "according to someone's calculation or estimate",
-          "zh": "据某人估算"
-        },
-        {
-          "w": "revolutionary ferment",
-          "en": "a state of widespread political agitation and excitement",
-          "zh": "革命风潮；革命骚动"
-        },
-        {
-          "w": "to elope",
-          "en": "to run away secretly in order to marry",
-          "zh": "私奔"
-        },
-        {
-          "w": "to retreat into",
-          "en": "to withdraw into a state or place for comfort or protection",
-          "zh": "躲进；退缩到"
-        },
-        {
-          "w": "a stand of principle",
-          "en": "a public position taken on moral grounds, whatever the cost",
-          "zh": "原则性立场"
-        },
-        {
-          "w": "acid portrait",
-          "en": "a sharply critical, biting description of a person",
-          "zh": "尖刻的人物素描"
-        },
-        {
-          "w": "deflationary",
-          "en": "(of an interpretation) reducing exaggerated claims about importance",
-          "zh": "降温式的；去神化的"
-        },
-        {
-          "w": "a counsel of despair",
-          "en": "advice or a view that assumes nothing can be done",
-          "zh": "绝望之言；消极的主张"
-        },
-        {
-          "w": "to enrol someone as",
-          "en": "to claim someone as a member or ally of one's own cause",
-          "zh": "把某人纳入为……"
-        }
-      ],
-      "grammar": "Paragraph four ends with 'Whatever else he was, Herzen was a writer who…'. The fronted clause 'whatever else X is/was' concedes that a subject is complicated or open to dispute, and then isolates one quality the writer considers beyond argument. It is a favourite move in essay prose for narrowing a contested figure down to a single firm claim.",
-      "grammar_zh": "第四段结尾的 'Whatever else he was, Herzen was a writer who…' 意思是「不管他还是别的什么样的人，他至少是……」。前置的 'whatever else X is/was' 先承认对象复杂、有争议，再挑出作者认为毋庸置疑的一点。评论文章常用这种句式，把一个有争议的人物收束到一个确定的判断上。",
-      "questions": [
-        "Why does Afinogenov think the cuts in the new abridgment matter more than a matter of length?",
-        "How do the Soviet, deflationary and liberal readings of Herzen differ, and why might each tradition have wanted him?",
-        "Can the pessimism of someone writing after 1848 really serve a present-day left, or is the analogy too convenient?"
-      ],
-      "sources": [
-        {
-          "title": "Greg Afinogenov, “A Vast, Messy, Self-Indulgent, Sentimental, Politically Questionable Masterpiece”, Boston Review (28 Dec 2026)",
-          "url": "https://www.bostonreview.net/articles/a-vast-messy-masterpiece/",
-          "license": "link only"
-        }
-      ]
+     "w": "abridgment",
+     "en": "a shortened version of a longer text that keeps its essentials",
+     "zh": "节本；删节本"
+    },
+    {
+     "w": "by someone's reckoning",
+     "en": "according to someone's calculation or estimate",
+     "zh": "据某人估算"
+    },
+    {
+     "w": "revolutionary ferment",
+     "en": "a state of widespread political agitation and excitement",
+     "zh": "革命风潮；革命骚动"
+    },
+    {
+     "w": "to elope",
+     "en": "to run away secretly in order to marry",
+     "zh": "私奔"
+    },
+    {
+     "w": "to retreat into",
+     "en": "to withdraw into a state or place for comfort or protection",
+     "zh": "躲进；退缩到"
+    },
+    {
+     "w": "a stand of principle",
+     "en": "a public position taken on moral grounds, whatever the cost",
+     "zh": "原则性立场"
+    },
+    {
+     "w": "acid portrait",
+     "en": "a sharply critical, biting description of a person",
+     "zh": "尖刻的人物素描"
+    },
+    {
+     "w": "deflationary",
+     "en": "(of an interpretation) reducing exaggerated claims about importance",
+     "zh": "降温式的；去神化的"
+    },
+    {
+     "w": "a counsel of despair",
+     "en": "advice or a view that assumes nothing can be done",
+     "zh": "绝望之言；消极的主张"
+    },
+    {
+     "w": "to enrol someone as",
+     "en": "to claim someone as a member or ally of one's own cause",
+     "zh": "把某人纳入为……"
     }
-  ]
+   ],
+   "grammar": "Paragraph four ends with 'Whatever else he was, Herzen was a writer who…'. The fronted clause 'whatever else X is/was' concedes that a subject is complicated or open to dispute, and then isolates one quality the writer considers beyond argument. It is a favourite move in essay prose for narrowing a contested figure down to a single firm claim.",
+   "grammar_zh": "第四段结尾的 'Whatever else he was, Herzen was a writer who…' 意思是「不管他还是别的什么样的人，他至少是……」。前置的 'whatever else X is/was' 先承认对象复杂、有争议，再挑出作者认为毋庸置疑的一点。评论文章常用这种句式，把一个有争议的人物收束到一个确定的判断上。",
+   "questions": [
+    "Why does Afinogenov think the cuts in the new abridgment matter more than a matter of length?",
+    "How do the Soviet, deflationary and liberal readings of Herzen differ, and why might each tradition have wanted him?",
+    "Can the pessimism of someone writing after 1848 really serve a present-day left, or is the analogy too convenient?"
+   ],
+   "sources": [
+    {
+     "title": "Greg Afinogenov, “A Vast, Messy, Self-Indulgent, Sentimental, Politically Questionable Masterpiece”, Boston Review (28 Dec 2026)",
+     "url": "https://www.bostonreview.net/articles/a-vast-messy-masterpiece/",
+     "license": "link only"
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Music",
+   "title": "The ukulele: a small guitar that crossed the sea",
+   "dek": "A few Portuguese instruments arrived in Hawaii in 1879. Today, millions of people play the ukulele.",
+   "paragraphs": [
+    "Many people think the ukulele is a very Hawaiian instrument, and they are right. But the story starts far away, on the island of Madeira, in Portugal. In 1879 a ship called the Ravenscrag brought a lot of workers from Madeira, the Azores and Cape Verde to Hawaii. They came to work on the sugar farms, and some of them had small guitar-like instruments in their bags.",
+    "These instruments had Portuguese names: the machete, the cavaquinho and the rajão. They were small, light and easy to carry. After the long journey, the newcomers played music in the streets of Honolulu. A newspaper at the time said the Madeira islanders were delighting people with nightly street concerts. The local people loved the bright, happy sound.",
+    "Three cabinet makers from Madeira, Manuel Nunes, José do Espírito Santo and Augusto Dias, are usually named as the first ukulele makers. They did not have much money, but they had a lot of skill. Soon the new instrument became popular, and King Kalākaua supported it strongly. He liked music and used the ukulele at royal parties, so a foreign instrument slowly became a Hawaiian one.",
+    "The name is also interesting. In the Hawaiian language, ukulele can mean “jumping flea”. Maybe the name comes from the way the player’s fingers jump quickly over the strings. There is also a story about a British officer at the king’s court, but experts do not agree about it, so nobody can be completely sure.",
+    "The ukulele has four nylon strings, and the most common tuning is G-C-E-A. Many learners remember it with the sentence “My dog has fleas”. It is quite easy to play, because you do not need much strength in your hands, and you can learn a few chords in one afternoon. There are four main sizes: soprano, concert, tenor and baritone. The soprano is the original, and it is the smallest. The bigger ones have more volume and a deeper sound.",
+    "In 1915 the instrument crossed the ocean again. At a big exhibition in San Francisco, Hawaiian musicians played for thousands of visitors, and many people in America wanted a ukulele of their own. Songwriters wrote a lot of Hawaiian-style songs, and the fashion spread. A hundred years later, you can find ukuleles in schools, bands and living rooms all over the world.",
+    "It is a nice example of how music travels. A few small instruments, a ship and some homesick workers: not much luggage, but a lot of music."
+   ],
+   "paragraphs_zh": [
+    "很多人认为尤克里里是一种非常夏威夷的乐器，这没错。但它的故事要从很远的地方说起：葡萄牙的马德拉岛。1879年，一艘名为“拉文斯克拉格”（Ravenscrag）号的船把很多来自马德拉、亚速尔和佛得角的工人带到了夏威夷。他们去糖料农场干活，有些人的包里带着像吉他一样的小乐器。",
+    "这些乐器有葡萄牙语的名字：machete、cavaquinho 和 rajão。它们小巧、轻便，便于携带。长途旅行之后，新来的人在檀香山的街头演奏音乐。当时的一份报纸说，马德拉岛民每晚的街头音乐会让人们十分愉快。当地人喜欢这种明亮、欢快的声音。",
+    "三位来自马德拉的细木工匠——曼努埃尔·努内斯、若泽·多·埃斯皮里图·桑托和奥古斯托·迪亚斯——通常被认为是最早的尤克里里制作者。他们没有多少钱，但技术很高。这种新乐器很快流行起来，卡拉卡瓦国王也大力支持。他喜欢音乐，在王室聚会上使用尤克里里，于是一件外来乐器慢慢变成了夏威夷的乐器。",
+    "这个名字也很有意思。在夏威夷语里，ukulele 可以意为“跳跃的跳蚤”。也许这个名字来自演奏者的手指在琴弦上快速跳动的样子。还有一个关于国王宫廷里一位英国军官的故事，但专家们意见不一，所以没人能完全确定。",
+    "尤克里里有四根尼龙弦，最常见的定音是 G-C-E-A。很多学习者用一句话来记它：“My dog has fleas”（我的狗有跳蚤）。它很容易上手，因为手上不需要太大力气，一个下午就能学会几个和弦。主要有四种尺寸：soprano（高音）、concert（音乐会型）、tenor（次中音）和 baritone（上低音）。soprano 是最初的尺寸，也是最小的。更大的琴音量更大，声音更低沉。",
+    "1915年，这种乐器再次跨越大洋。在旧金山的一场大型博览会上，夏威夷音乐家为成千上万的游客演奏，很多美国人也想拥有一把自己的尤克里里。词曲作者写了许多夏威夷风格的歌曲，这股风潮传开了。一百年后，在世界各地的学校、乐队和客厅里都能见到尤克里里。",
+    "这是音乐如何旅行的一个好例子：几把小乐器、一艘船和一些想家的工人——行李不多，音乐却很多。"
+   ],
+   "glossary": [
+    {
+     "w": "sugar farm",
+     "en": "a farm where people grow sugar plants",
+     "zh": "糖料农场"
+    },
+    {
+     "w": "cabinet maker",
+     "en": "a person who makes fine wooden furniture",
+     "zh": "细木工匠"
+    },
+    {
+     "w": "delight",
+     "en": "to make someone very happy",
+     "zh": "使……高兴"
+    },
+    {
+     "w": "string",
+     "en": "a thin cord on a guitar or violin that makes sound",
+     "zh": "琴弦"
+    },
+    {
+     "w": "tuning",
+     "en": "the way the strings of an instrument are set to certain notes",
+     "zh": "定音；调弦"
+    },
+    {
+     "w": "volume",
+     "en": "how loud a sound is",
+     "zh": "音量"
+    },
+    {
+     "w": "fashion",
+     "en": "something that is popular for a short time",
+     "zh": "风潮；流行"
+    },
+    {
+     "w": "homesick",
+     "en": "sad because you miss your home",
+     "zh": "想家的"
+    },
+    {
+     "w": "a lot of",
+     "en": "a large number or amount (used in positive sentences)",
+     "zh": "很多"
+    },
+    {
+     "w": "not much",
+     "en": "only a small amount",
+     "zh": "不多"
+    }
+   ],
+   "grammar": "Countable nouns are things we can count (one string, two ships, many people). Uncountable nouns are not counted one by one (music, sugar, money, luggage). Use many with countable nouns and much with uncountable nouns, mostly in questions and negatives: “You do not need much strength”, “not much luggage”. In positive sentences, a lot of works with both: “a lot of workers”, “a lot of music”.",
+   "grammar_zh": "可数名词可以一个一个地数（one string、two ships、many people）；不可数名词不能逐个数（music、sugar、money、luggage）。many 用于可数名词，much 用于不可数名词，多见于疑问句和否定句：“You do not need much strength”“not much luggage”。肯定句中用 a lot of，可数、不可数都可以：“a lot of workers”“a lot of music”。中文里“很多”通用，而英语要区分。",
+   "questions": [
+    "Which three Portuguese instruments came to Hawaii in 1879?",
+    "Why do many learners remember the sentence “My dog has fleas”?",
+    "And you? Do you play an instrument, or would you like to learn one? Which one?"
+   ],
+   "sources": [
+    {
+     "title": "Ukulele – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ukulele",
+     "license": "CC BY-SA 4.0"
+    }
+   ]
+  }
+ ]
 }

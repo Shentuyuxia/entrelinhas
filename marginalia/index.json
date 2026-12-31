@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:15:01+00:00",
+ "updated": "2026-12-31T05:23:23+00:00",
  "days": [
   {
    "date": "2026-12-31",
@@ -10,6 +10,14 @@
      "title": "A memoir for the years after defeat",
      "kind": "essay",
      "level": "C2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "en",
+     "title": "The ukulele: a small guitar that crossed the sea",
+     "kind": "feature",
+     "level": "B1",
      "hour": null
     }
    ]
