@@ -537,6 +537,112 @@
     "Et vous ? Il y a une fête chez vous ce soir ?"
    ],
    "sources": []
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "brief",
+   "section": "Textinho",
+   "title": "Convite: Réveillon no quintal da Ana",
+   "dek": "Último dia do ano. Na porta da Dona Rosa e na padaria do Seu João, um convite de papel — com um código de cores muito brasileiro.",
+   "paragraphs": [
+    "🥂 CONVITE 🥂",
+    "Réveillon na casa amarela!",
+    "Quando? 31 de dezembro, às dez da noite.",
+    "Onde? No quintal da minha casa.",
+    "A sua roupa: branca, para a paz. Ou amarela, para o dinheiro – como a minha casa! 😉",
+    "O seu prato: doce ou salgado. O meu: lentilha, para dar sorte.",
+    "À meia-noite: fogos e abraços! 🎆",
+    "Beijos, Ana",
+    "P.S.: E o Tito? A roupa dele é laranja. 🐱"
+   ],
+   "paragraphs_en": [
+    "🥂 INVITATION 🥂",
+    "New Year's Eve at the yellow house!",
+    "When? 31 December, at ten in the evening.",
+    "Where? In my house's backyard.",
+    "Your clothes: white, for peace. Or yellow, for money – like my house! 😉",
+    "Your dish: sweet or savoury. Mine: lentils, for good luck.",
+    "At midnight: fireworks and hugs! 🎆",
+    "Kisses, Ana",
+    "P.S.: And Tito? His outfit is orange. 🐱"
+   ],
+   "paragraphs_zh": [
+    "🥂 邀请 🥂",
+    "黄房子里的跨年夜！",
+    "什么时候？12月31日，晚上十点。",
+    "在哪里？在我家的院子里。",
+    "你的衣服：白色，代表和平。或者黄色，代表财富——就像我的房子！😉",
+    "你带的菜：甜的或咸的都行。我的：扁豆，图个好运。",
+    "午夜：烟花和拥抱！🎆",
+    "亲亲，安娜",
+    "附言：那蒂托呢？他的“衣服”是橙色的。🐱"
+   ],
+   "paragraphs_de": [
+    "🥂 EINLADUNG 🥂",
+    "Silvester im gelben Haus!",
+    "Wann? Am 31. Dezember, um zehn Uhr abends.",
+    "Wo? Im Garten hinter meinem Haus.",
+    "Deine Kleidung: weiß, für den Frieden. Oder gelb, für das Geld – wie mein Haus! 😉",
+    "Dein Gericht: süß oder herzhaft. Meins: Linsen, die bringen Glück.",
+    "Um Mitternacht: Feuerwerk und Umarmungen! 🎆",
+    "Küsschen, Ana",
+    "P.S.: Und Tito? Seine Kleidung ist orange. 🐱"
+   ],
+   "glossary": [
+    {
+     "w": "o Réveillon",
+     "en": "New Year's Eve (the party on 31 December)",
+     "zh": "跨年夜（12月31日晚的庆祝）",
+     "de": "Silvester (die Feier am 31. Dezember)",
+     "pt": "A festa da noite de 31 de dezembro. À meia-noite, começa o ano novo."
+    },
+    {
+     "w": "a lentilha",
+     "en": "lentil(s)",
+     "zh": "扁豆，小扁豆",
+     "de": "die Linse",
+     "pt": "Um grão pequeno e redondo. No Réveillon, muitos brasileiros comem lentilha."
+    },
+    {
+     "w": "dar sorte",
+     "en": "to bring (good) luck",
+     "zh": "带来好运",
+     "de": "Glück bringen",
+     "pt": "Fazer a vida boa, com coisas boas. A lentilha dá sorte!"
+    },
+    {
+     "w": "os fogos (de artifício)",
+     "en": "fireworks",
+     "zh": "烟花",
+     "de": "das Feuerwerk",
+     "pt": "Luzes de muitas cores no céu, com barulho. No Réveillon, à meia-noite."
+    },
+    {
+     "w": "Beijos!",
+     "en": "\"Kisses!\" – a friendly way to end a message",
+     "zh": "“亲亲！”——朋友之间信息结尾的问候",
+     "de": "„Küsschen!“ – freundlicher Gruß am Ende einer Nachricht",
+     "pt": "No fim de uma mensagem para amigos: Beijos! ou Um beijo!"
+    }
+   ],
+   "grammar": "In Brazil, seu / sua usually means \"your\" (a sua roupa = your clothes). For \"his\" and \"her\", put dele / dela after the noun: a roupa dele (his clothes), a casa dela (her house).",
+   "grammar_zh": "在巴西，seu / sua 通常表示“你的”（a sua roupa = 你的衣服）。表示“他的”“她的”时，把 dele / dela 放在名词后面：a roupa dele（他的衣服），a casa dela（她的房子）。",
+   "grammar_de": "In Brasilien heißt seu / sua meistens „dein / Ihr“ (a sua roupa = deine Kleidung). Für „sein“ und „ihr“ stellt man dele / dela hinter das Nomen: a roupa dele (seine Kleidung), a casa dela (ihr Haus).",
+   "grammar_pt": "No Brasil, seu e sua são para você: a sua roupa. Para ele e ela, use dele e dela depois da palavra: a roupa dele, a casa dela.",
+   "questions": [
+    "Onde é o Réveillon? A que horas?",
+    "Qual é o prato da Ana? Por que lentilha?",
+    "E você? Qual é a cor da sua roupa no Réveillon?"
+   ],
+   "tags": [
+    "convite",
+    "Réveillon",
+    "cores",
+    "possessivos",
+    "dele / dela"
+   ],
+   "sources": []
   }
  ]
 }

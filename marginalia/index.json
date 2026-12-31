@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:14:37+00:00",
+ "updated": "2026-12-31T18:53:28+00:00",
  "days": [
   {
    "date": "2026-12-31",
@@ -40,6 +40,14 @@
      "i": 4,
      "lang": "fr",
      "title": "Une fête chez Madame Girard",
+     "kind": "brief",
+     "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 5,
+     "lang": "pt",
+     "title": "Convite: Réveillon no quintal da Ana",
      "kind": "brief",
      "level": "A1",
      "hour": null
