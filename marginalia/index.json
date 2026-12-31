@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:23:23+00:00",
+ "updated": "2026-12-31T16:48:46+00:00",
  "days": [
   {
    "date": "2026-12-31",
@@ -18,6 +18,22 @@
      "title": "The ukulele: a small guitar that crossed the sea",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En un hostal de Salta: ¿dónde queda la plaza?",
+     "kind": "dialogue",
+     "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "Gabriela Mistral: la maestra que llegó al Nobel",
+     "kind": "feature",
+     "level": "B2",
      "hour": null
     }
    ]

@@ -182,6 +182,251 @@
      "license": "CC BY-SA 4.0"
     }
    ]
+  },
+  {
+   "lang": "es",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En un hostal de Salta: ¿dónde queda la plaza?",
+   "dek": "Ana llega a un hostal en Salta, Argentina. Pregunta por una cama, el desayuno y cómo llegar a la plaza.",
+   "tags": [
+    "Salta",
+    "en el hostal",
+    "quedar y quedarse"
+   ],
+   "paragraphs": [
+    "Marta: Buenas tardes y bienvenida. ¿En qué puedo ayudarla?",
+    "Ana: Buenas tardes. ¿Tienen una cama libre para esta noche?",
+    "Marta: Sí, tenemos una en un cuarto para seis personas. ¿Cuántas noches se queda?",
+    "Ana: Me quedo tres noches, hasta el domingo. ¿El desayuno está incluido?",
+    "Marta: Sí, se sirve de siete a diez de la mañana en la cocina.",
+    "Ana: Perfecto. Otra pregunta: ¿dónde queda la Plaza 9 de Julio?",
+    "Marta: Queda a diez minutos a pie. Siga derecho por esta calle y doble a la izquierda en la segunda esquina.",
+    "Ana: ¿Me lo puede repetir, por favor? Todavía estoy aprendiendo español.",
+    "Marta: Claro. Siga derecho dos cuadras y doble a la izquierda. La plaza queda enfrente de la catedral.",
+    "Ana: Muchas gracias. ¿Hay un lugar para dejar la mochila?",
+    "Marta: Sí, hay casilleros en el pasillo. Necesita un candado, pero yo se lo presto.",
+    "Ana: Qué amable. ¿Y a qué hora tengo que dejar la habitación el domingo?",
+    "Marta: A las once. Después puede dejar la mochila aquí en la recepción.",
+    "Ana: Genial, gracias. ¿Me da la llave?",
+    "Marta: Aquí tiene. ¡Disfrute Salta!",
+    "Dato curioso: en Argentina mucha gente dice «vos» en lugar de «tú», por ejemplo «¿Vos de dónde sos?». Con «usted», como en este diálogo, te entienden en todos los países."
+   ],
+   "paragraphs_en": [
+    "Marta: Good afternoon and welcome. How can I help you?",
+    "Ana: Good afternoon. Do you have a free bed for tonight?",
+    "Marta: Yes, we have one in a room for six people. How many nights are you staying?",
+    "Ana: I'm staying three nights, until Sunday. Is breakfast included?",
+    "Marta: Yes, it's served from seven to ten in the morning in the kitchen.",
+    "Ana: Perfect. Another question: where is the Plaza 9 de Julio?",
+    "Marta: It's ten minutes away on foot. Go straight along this street and turn left at the second corner.",
+    "Ana: Can you repeat that for me, please? I'm still learning Spanish.",
+    "Marta: Of course. Go straight for two blocks and turn left. The square is across from the cathedral.",
+    "Ana: Thank you very much. Is there a place to leave my backpack?",
+    "Marta: Yes, there are lockers in the hallway. You need a padlock, but I'll lend you one.",
+    "Ana: How kind. And what time do I have to leave the room on Sunday?",
+    "Marta: At eleven. After that you can leave your backpack here at reception.",
+    "Ana: Great, thanks. Can you give me the key?",
+    "Marta: Here you are. Enjoy Salta!",
+    "Fun fact: in Argentina many people say “vos” instead of “tú”, for example “Where are you from?” as “¿Vos de dónde sos?”. With “usted”, as in this dialogue, you are understood in every country."
+   ],
+   "paragraphs_de": [
+    "Marta: Guten Tag und willkommen. Wie kann ich Ihnen helfen?",
+    "Ana: Guten Tag. Haben Sie heute Nacht ein freies Bett?",
+    "Marta: Ja, wir haben eines in einem Sechserzimmer. Wie viele Nächte bleiben Sie?",
+    "Ana: Ich bleibe drei Nächte, bis Sonntag. Ist das Frühstück inklusive?",
+    "Marta: Ja, es gibt es von sieben bis zehn Uhr morgens in der Küche.",
+    "Ana: Perfekt. Noch eine Frage: Wo liegt die Plaza 9 de Julio?",
+    "Marta: Sie liegt zehn Minuten zu Fuß entfernt. Gehen Sie diese Straße geradeaus und biegen Sie an der zweiten Ecke links ab.",
+    "Ana: Können Sie mir das bitte wiederholen? Ich lerne noch Spanisch.",
+    "Marta: Klar. Gehen Sie zwei Häuserblocks geradeaus und biegen Sie links ab. Der Platz liegt gegenüber der Kathedrale.",
+    "Ana: Vielen Dank. Gibt es einen Platz für meinen Rucksack?",
+    "Marta: Ja, im Flur gibt es Schließfächer. Sie brauchen ein Vorhängeschloss, aber ich leihe Ihnen eines.",
+    "Ana: Wie nett. Und um wie viel Uhr muss ich am Sonntag das Zimmer verlassen?",
+    "Marta: Um elf Uhr. Danach können Sie Ihren Rucksack hier an der Rezeption lassen.",
+    "Ana: Super, danke. Geben Sie mir den Schlüssel?",
+    "Marta: Bitte sehr. Genießen Sie Salta!",
+    "Wissenswert: In Argentinien sagen viele Leute „vos“ statt „tú“, zum Beispiel „¿Vos de dónde sos?“ (Woher kommst du?). Mit „usted“, wie in diesem Dialog, wird man in allen Ländern verstanden."
+   ],
+   "glossary": [
+    {
+     "w": "la cama",
+     "en": "bed",
+     "de": "das Bett"
+    },
+    {
+     "w": "el cuarto",
+     "en": "room",
+     "de": "das Zimmer"
+    },
+    {
+     "w": "quedarse",
+     "en": "to stay (somewhere)",
+     "de": "bleiben"
+    },
+    {
+     "w": "quedar",
+     "en": "to be located",
+     "de": "liegen, sich befinden"
+    },
+    {
+     "w": "incluido",
+     "en": "included",
+     "de": "inklusive"
+    },
+    {
+     "w": "la cuadra",
+     "en": "block (of a street)",
+     "de": "der Häuserblock"
+    },
+    {
+     "w": "doblar",
+     "en": "to turn",
+     "de": "abbiegen"
+    },
+    {
+     "w": "seguir derecho",
+     "en": "to go straight",
+     "de": "geradeaus gehen"
+    },
+    {
+     "w": "enfrente de",
+     "en": "across from",
+     "de": "gegenüber von"
+    },
+    {
+     "w": "el casillero",
+     "en": "locker",
+     "de": "das Schließfach"
+    },
+    {
+     "w": "el candado",
+     "en": "padlock",
+     "de": "das Vorhängeschloss"
+    }
+   ],
+   "grammar": "Quedar or quedarse? Quedar says where something is: “¿Dónde queda la plaza?” and “Queda a diez minutos a pie.” Quedarse (with me, te, se…) means to stay in a place: “Me quedo tres noches.” “¿Cuántas noches se queda?” Watch the small pronoun: without it, the verb is about location, with it, about staying.",
+   "grammar_de": "Quedar oder quedarse? Quedar sagt, wo etwas liegt: „¿Dónde queda la plaza?“ und „Queda a diez minutos a pie.“ Quedarse (mit me, te, se…) heißt an einem Ort bleiben: „Me quedo tres noches.“ „¿Cuántas noches se queda?“ Achte auf das kleine Pronomen: ohne es geht es um die Lage, mit ihm ums Bleiben.",
+   "questions": [
+    "¿Cuántas noches se queda Ana en el hostal?",
+    "¿Dónde queda la Plaza 9 de Julio, según Marta?",
+    "¿Y tú? ¿Dónde te quedas cuando viajas: en un hotel, en un hostal o con amigos?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B2",
+   "kind": "feature",
+   "section": "Mujeres y feminismo",
+   "title": "Gabriela Mistral: la maestra que llegó al Nobel",
+   "dek": "Una maestra chilena de origen sencillo se convirtió en la primera persona latinoamericana con un Nobel de Literatura.",
+   "tags": [
+    "Chile",
+    "mujeres escritoras",
+    "aunque + subjuntivo"
+   ],
+   "paragraphs": [
+    "Cuando se habla de las grandes voces de la literatura latinoamericana, el nombre de Gabriela Mistral aparece casi siempre entre los primeros. Nació el 7 de abril de 1889 en Vicuña, un pequeño pueblo de los Andes chilenos, y se llamaba en realidad Lucila Godoy Alcayaga. El nombre con el que el mundo la conoce lo eligió ella misma más tarde, como seudónimo. Antes de ser famosa por sus poemas, fue sobre todo una maestra, y su vida muestra cuánto pesó la educación en su camino.",
+    "De niña creció en la aldea de Monte Grande y, a los once años más o menos, se mudó a Vicuña para seguir estudiando. Muy joven empezó a trabajar como ayudante de maestra para ayudar a su madre, y al mismo tiempo mandaba textos a los periódicos. En 1906 publicó un artículo sobre las limitaciones que tenían las mujeres para estudiar. Aunque no siguió el camino habitual, en 1910 consiguió su título de maestra: estudió por su cuenta y aprobó el examen.",
+    "Después enseñó en varias regiones de Chile. Fue directora del Liceo de Niñas de Punta Arenas y más tarde del de Temuco, y en esa época escribió sobre el mal trato que recibían los pueblos indígenas. Hacia 1921 ya dirigía un colegio de prestigio en Santiago. Al año siguiente apareció su primer libro, «Desolación», y con él su nombre empezó a conocerse mucho más allá de Chile. Es importante que no se piense en ella solo como poeta: para Mistral, enseñar y escribir iban de la mano.",
+    "Poco después viajó a México, donde colaboró en la reconstrucción del sistema educativo tras la Revolución. En 1925 pasó a ser secretaria de la sección latinoamericana de la Sociedad de Naciones, en París. Durante años dio conferencias por varios países y fue profesora en universidades de los Estados Unidos, como Columbia, Barnard y Middlebury. Quizá parezca raro que una maestra de pueblo llegara tan lejos, pero precisamente su experiencia en las aulas le dio una mirada práctica sobre lo que las sociedades necesitan.",
+    "El 15 de noviembre de 1945 recibió el Premio Nobel de Literatura y se convirtió en la primera persona latinoamericana en conseguirlo. Más tarde Chile le entregó también su Premio Nacional de Literatura. En sus últimos años vivió en Nueva York, donde estaba enferma de cáncer de páncreas, y murió el 10 de enero de 1957, a los 67 años. Aunque no conozcas todos sus libros, su historia deja una idea clara: una mujer de origen sencillo, con estudios hechos casi sola, cambió la manera de mirar la educación y la poesía en nuestro continente.",
+    "Dato curioso: la palabra «liceo» se usa para la escuela secundaria en Chile, pero en otros países se dice distinto: en México se habla de «secundaria» y «preparatoria», y en Colombia, muchas veces, de «colegio»."
+   ],
+   "paragraphs_en": [
+    "When people talk about the great voices of Latin American literature, Gabriela Mistral's name almost always comes up among the first. She was born on 7 April 1889 in Vicuña, a small town in the Chilean Andes, and her real name was Lucila Godoy Alcayaga. The name the world knows her by was one she chose herself later, as a pen name. Before she was famous for her poems, she was above all a teacher, and her life shows how much education mattered on her path.",
+    "As a girl she grew up in the village of Monte Grande and, at around eleven years old, moved to Vicuña to keep studying. Very young, she started working as a teacher's assistant to help her mother, and at the same time she sent texts to newspapers. In 1906 she published an article about the limits women faced when trying to study. Although she did not follow the usual path, in 1910 she got her teaching certificate: she studied on her own and passed the exam.",
+    "After that she taught in several regions of Chile. She was principal of the girls' liceo in Punta Arenas and later of the one in Temuco, and in that period she wrote about the mistreatment of Indigenous peoples. Around 1921 she was already running a prestigious school in Santiago. The following year her first book, “Desolación”, appeared, and with it her name began to be known far beyond Chile. It matters that we don't think of her only as a poet: for Mistral, teaching and writing went hand in hand.",
+    "Soon afterwards she traveled to Mexico, where she helped rebuild the education system after the Revolution. In 1925 she became secretary of the Latin American section of the League of Nations in Paris. For years she gave lectures in several countries and taught at universities in the United States, such as Columbia, Barnard and Middlebury. It may seem strange that a village teacher got so far, but it was precisely her classroom experience that gave her a practical view of what societies need.",
+    "On 15 November 1945 she received the Nobel Prize in Literature and became the first Latin American to win it. Later Chile also gave her its National Prize for Literature. In her last years she lived in New York, where she was ill with pancreatic cancer, and she died on 10 January 1957, aged 67. Even if you don't know all her books, her story leaves a clear idea: a woman of simple origins, who largely studied on her own, changed the way education and poetry are seen on our continent.",
+    "Fun fact: the word “liceo” is used for secondary school in Chile, but other countries say it differently: in Mexico people speak of “secundaria” and “preparatoria”, and in Colombia often of “colegio”."
+   ],
+   "paragraphs_de": [
+    "Wenn man von den großen Stimmen der lateinamerikanischen Literatur spricht, taucht der Name Gabriela Mistral fast immer unter den ersten auf. Sie wurde am 7. April 1889 in Vicuña geboren, einem kleinen Ort in den chilenischen Anden, und hieß eigentlich Lucila Godoy Alcayaga. Den Namen, unter dem die Welt sie kennt, wählte sie später selbst als Pseudonym. Bevor sie wegen ihrer Gedichte berühmt wurde, war sie vor allem Lehrerin, und ihr Leben zeigt, wie wichtig Bildung auf ihrem Weg war.",
+    "Als Kind wuchs sie im Dorf Monte Grande auf und zog mit etwa elf Jahren nach Vicuña, um weiter zu lernen. Sehr jung begann sie, als Hilfslehrerin zu arbeiten, um ihrer Mutter zu helfen, und schickte nebenbei Texte an Zeitungen. 1906 veröffentlichte sie einen Artikel über die Grenzen, die Frauen beim Studieren gesetzt waren. Obwohl sie nicht den üblichen Weg ging, erhielt sie 1910 ihr Lehrerinnendiplom: Sie lernte auf eigene Faust und bestand die Prüfung.",
+    "Danach unterrichtete sie in mehreren Regionen Chiles. Sie leitete das Mädchenlyzeum in Punta Arenas und später das in Temuco, und in dieser Zeit schrieb sie über die schlechte Behandlung der indigenen Völker. Um 1921 leitete sie bereits eine angesehene Schule in Santiago. Im Jahr darauf erschien ihr erstes Buch, „Desolación“, und damit wurde ihr Name weit über Chile hinaus bekannt. Es ist wichtig, nicht nur an die Dichterin zu denken: Für Mistral gehörten Unterrichten und Schreiben zusammen.",
+    "Kurz darauf reiste sie nach Mexiko, wo sie beim Wiederaufbau des Bildungssystems nach der Revolution mithalf. 1925 wurde sie Sekretärin der lateinamerikanischen Abteilung des Völkerbunds in Paris. Jahrelang hielt sie Vorträge in mehreren Ländern und lehrte an Universitäten in den USA, etwa an der Columbia, am Barnard College und am Middlebury College. Es mag seltsam erscheinen, dass eine Dorflehrerin so weit kam, aber gerade ihre Erfahrung im Klassenzimmer gab ihr einen praktischen Blick dafür, was Gesellschaften brauchen.",
+    "Am 15. November 1945 erhielt sie den Nobelpreis für Literatur und war die erste Person aus Lateinamerika, die ihn bekam. Später verlieh ihr Chile außerdem den Nationalpreis für Literatur. In ihren letzten Jahren lebte sie in New York, wo sie an Bauchspeicheldrüsenkrebs erkrankt war, und starb am 10. Januar 1957 im Alter von 67 Jahren. Auch wenn du nicht alle ihre Bücher kennst, bleibt ihre Geschichte eindrücklich: Eine Frau einfacher Herkunft, die sich vieles selbst beigebracht hatte, veränderte, wie man auf unserem Kontinent über Bildung und Poesie denkt.",
+    "Wissenswert: Das Wort „liceo“ bezeichnet in Chile die weiterführende Schule, in anderen Ländern sagt man es anders: In Mexiko spricht man von „secundaria“ und „preparatoria“, in Kolumbien oft von „colegio“."
+   ],
+   "glossary": [
+    {
+     "w": "el seudónimo",
+     "en": "pen name",
+     "de": "das Pseudonym"
+    },
+    {
+     "w": "la maestra",
+     "en": "(school) teacher",
+     "de": "die Lehrerin"
+    },
+    {
+     "w": "el título",
+     "en": "degree, certificate",
+     "de": "der Abschluss, das Diplom"
+    },
+    {
+     "w": "por su cuenta",
+     "en": "on one's own",
+     "de": "auf eigene Faust"
+    },
+    {
+     "w": "la directora",
+     "en": "principal, head",
+     "de": "die Schulleiterin"
+    },
+    {
+     "w": "el mal trato",
+     "en": "mistreatment",
+     "de": "die schlechte Behandlung"
+    },
+    {
+     "w": "el prestigio",
+     "en": "prestige",
+     "de": "das Ansehen"
+    },
+    {
+     "w": "la reconstrucción",
+     "en": "rebuilding",
+     "de": "der Wiederaufbau"
+    },
+    {
+     "w": "la Sociedad de Naciones",
+     "en": "League of Nations",
+     "de": "der Völkerbund"
+    },
+    {
+     "w": "la conferencia",
+     "en": "lecture, talk",
+     "de": "der Vortrag"
+    },
+    {
+     "w": "aprobar un examen",
+     "en": "to pass an exam",
+     "de": "eine Prüfung bestehen"
+    },
+    {
+     "w": "ir de la mano",
+     "en": "to go hand in hand",
+     "de": "Hand in Hand gehen"
+    }
+   ],
+   "grammar": "Aunque (although, even if) takes the indicative for a fact you accept as true: “Aunque no siguió el camino habitual, consiguió su título.” It takes the subjunctive when the idea is hypothetical, unknown or not important: “Aunque no conozcas todos sus libros, su historia deja una idea clara.” Ask yourself: is it a known fact (indicative) or an ‘even if it were so’ idea (subjunctive)?",
+   "grammar_de": "Aunque (obwohl, selbst wenn) steht mit dem Indikativ bei einer Tatsache, die man als wahr akzeptiert: „Aunque no siguió el camino habitual, consiguió su título.“ Es steht mit dem Subjuntivo, wenn der Gedanke hypothetisch, unbekannt oder unwichtig ist: „Aunque no conozcas todos sus libros, su historia deja una idea clara.“ Frag dich: Ist es eine bekannte Tatsache (Indikativ) oder ein „auch wenn es so wäre“-Gedanke (Subjuntivo)?",
+   "questions": [
+    "¿Cómo consiguió Gabriela Mistral su título de maestra?",
+    "¿Por qué dice el texto que para ella enseñar y escribir «iban de la mano»?",
+    "¿Conoces a otra mujer que haya cambiado la educación o la literatura en su país? ¿Qué hizo?"
+   ],
+   "sources": [
+    {
+     "title": "Gabriela Mistral — National Women's History Museum",
+     "url": "https://www.womenshistory.org/stories/biographies/gabriela-mistral",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
