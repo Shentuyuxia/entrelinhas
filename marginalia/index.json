@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:23:20+00:00",
+ "updated": "2027-01-01T10:53:44+00:00",
  "days": [
   {
    "date": "2027-01-01",
@@ -10,6 +10,14 @@
      "title": "The Loony Dook: a New Year swim in fancy dress",
      "kind": "feature",
      "level": "B1",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "de",
+     "title": "Warum rutschen wir ins neue Jahr?",
+     "kind": "brief",
+     "level": "B2",
      "hour": null
     }
    ]

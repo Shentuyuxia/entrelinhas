@@ -91,6 +91,97 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "de",
+   "level": "B2",
+   "kind": "brief",
+   "section": "Deutschland kurios",
+   "title": "Warum rutschen wir ins neue Jahr?",
+   "dek": "Ein Neujahrsgruß, über den Sprachforscher seit Jahrzehnten streiten – mit Eis und Glätte hat er jedenfalls nichts zu tun.",
+   "tags": [
+    "Silvester",
+    "Sprache",
+    "Redewendungen",
+    "sich lassen + Infinitiv"
+   ],
+   "paragraphs": [
+    "Wer in den letzten Dezembertagen jemanden verabschiedet, sagt fast automatisch: „Guten Rutsch!“ In der Schweiz heißt es sogar „Rutsch guet übere!“. Viele stellen sich dabei vereiste Gehwege in der Silvesternacht vor. Doch mit Schnee und Glätte hat der Gruß nichts zu tun – und woher er wirklich kommt, lässt sich bis heute nicht eindeutig sagen.",
+    "Die bekannteste Erklärung führt ins Hebräische: Rosch ha-Schana ist das jüdische Neujahrsfest, und „Rosch“ bedeutet so viel wie Kopf oder Anfang. Aus einem „guten Rosch“ sei über das Jiddische der „gute Rutsch“ geworden, argumentierte der Sprachforscher Siegmund A. Wolf 1956 in seinem Wörterbuch des Rotwelschen. Andere Fachleute sind skeptisch: Im Westjiddischen sprach man das Fest eher „Rausch haschono“ aus, der Lautwandel zu „Rutsch“ lässt sich schwer erklären, und ein jiddischer Gruß zum christlichen Jahreswechsel ist nicht belegt. Der Jiddist Walter Röll hat diese Herleitung 2002 ausführlich in Frage gestellt.",
+    "Die zweite Spur ist älter und liegt mitten im Deutschen. Schon 1836 notierte Johann Andreas Schmeller in seinem Bayerischen Wörterbuch, „rutschen“ könne scherzhaft „fahren“ bedeuten, und im 19. Jahrhundert war „einen Rutsch machen“ eine kurze Reise. 1865 sammelte Hermann Frischbier in Ostpreußen den scherzhaften Reisewunsch „Glöckliche Rutsch“. Der Duden nennt für das umgangssprachliche, inzwischen seltene Wort „Rutsch“ noch heute Synonyme wie Abstecher oder Spritztour. Ein „guter Rutsch“ wäre dann schlicht eine gute Reise – hinüber ins neue Jahr.",
+    "Als fester Neujahrsgruß taucht die Wendung erst um 1900 auf; Goethe und Schiller haben ihn sich also nie gewünscht. Forscher vermuten, dass bebilderte Neujahrskarten ihn populär gemacht haben, auf denen oft Menschen auf Skiern ins neue Jahr gleiten. Beweisen lässt sich auch das nicht. Vielleicht ist genau das das Schöne an diesem Gruß: Man benutzt ihn jedes Jahr, und niemand weiß so ganz genau, was man sich da eigentlich wünscht."
+   ],
+   "glossary": [
+    {
+     "w": "der Rutsch (ugs.)",
+     "de": "veraltend: kurze Fahrt, kleiner Ausflug; heute fast nur noch im Gruß „Guten Rutsch!“",
+     "zh": "（口语，旧）短途旅行；“新年快乐”的祝福语里"
+    },
+    {
+     "w": "die Glätte",
+     "de": "wenn der Boden durch Eis oder Schnee rutschig ist",
+     "zh": "路面结冰湿滑"
+    },
+    {
+     "w": "die Herleitung",
+     "de": "die Erklärung, woher ein Wort oder eine Idee kommt",
+     "zh": "推导；词源解释"
+    },
+    {
+     "w": "der Lautwandel",
+     "de": "die Veränderung, wie ein Wort ausgesprochen wird, über lange Zeit",
+     "zh": "语音演变"
+    },
+    {
+     "w": "belegt sein",
+     "de": "durch einen Text oder ein Dokument nachgewiesen sein",
+     "zh": "有文献证据"
+    },
+    {
+     "w": "in Frage stellen",
+     "de": "bezweifeln, kritisch prüfen",
+     "zh": "质疑"
+    },
+    {
+     "w": "der Abstecher",
+     "de": "ein kurzer Umweg oder kleiner Ausflug zu einem Ort",
+     "zh": "顺路短游；绕道去一趟"
+    },
+    {
+     "w": "die Spritztour (ugs.)",
+     "de": "eine kurze Fahrt zum Spaß, meist mit dem Auto",
+     "zh": "兜风"
+    },
+    {
+     "w": "gleiten",
+     "de": "sich leicht und ruhig über eine Fläche bewegen (z. B. auf Skiern)",
+     "zh": "滑行"
+    },
+    {
+     "w": "eindeutig",
+     "de": "klar, ohne Zweifel; Achtung: nicht „einzigartig“",
+     "zh": "明确的（≠独一无二）"
+    }
+   ],
+   "grammar": "The text uses \"sich lassen + infinitive\" several times: \"woher er kommt, lässt sich nicht eindeutig sagen\", \"der Lautwandel lässt sich schwer erklären\", \"Beweisen lässt sich auch das nicht.\" It expresses that something can (or cannot) be done, like a passive with \"können\": \"lässt sich erklären\" = \"kann erklärt werden\". It is very common in essays and news when the person doing the action doesn't matter.",
+   "grammar_zh": "文中多次用到“sich lassen + 不定式”：如 „lässt sich nicht eindeutig sagen“、„lässt sich schwer erklären“。它表示“某事能（或不能）被做”，相当于带 können 的被动态：„lässt sich erklären“ = „kann erklärt werden“。当动作执行者不重要时，这种结构在书面语中很常见。",
+   "questions": [
+    "Welche der beiden Erklärungen findest du überzeugender – und warum?",
+    "Wie wünscht man sich in deinen Sprachen ein gutes neues Jahr, und gibt es dazu auch eine Geschichte?",
+    "Kennst du andere Redewendungen, deren Herkunft niemand sicher kennt?"
+   ],
+   "sources": [
+    {
+     "title": "Warum wünschen wir uns zu Neujahr einen guten Rutsch? (Sonntagsblatt)",
+     "url": "https://www.sonntagsblatt.de/artikel/gesellschaft/warum-wuenschen-wir-uns-zu-neujahr-einen-guten-rutsch",
+     "license": "link only"
+    },
+    {
+     "title": "Guten Rutsch! – ein Streitfall für Sprachforscher (Volksstimme/dpa)",
+     "url": "https://www.volksstimme.de/deutschland-und-welt/guten-rutsch-ein-streitfall-fur-sprachforscher-711902",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
