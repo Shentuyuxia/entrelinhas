@@ -407,6 +407,112 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "fr",
+   "level": "A1",
+   "kind": "story",
+   "section": "Journal",
+   "series": {
+    "name": "Le journal de Marta",
+    "episode": 1
+   },
+   "title": "Bonne année, Lyon !",
+   "dek": "Le 1er janvier, Marta ouvre un cahier. C'est le premier jour de son journal… en français !",
+   "tags": [
+    "Lyon",
+    "nouvelle vie",
+    "être et avoir · il y a"
+   ],
+   "paragraphs": [
+    "Vendredi 1er janvier 2027. Bonne année ! Je suis Marta. J'ai trente ans. Je suis portugaise, de Porto.",
+    "J'habite à Lyon. L'appartement est petit, mais il y a une grande fenêtre et une vue sur les toits. C'est joli !",
+    "La voisine, c'est Madame Girard. Elle a soixante-douze ans et elle a un chat, Pistache. Ce matin, il y a des crêpes devant la porte : un cadeau de Madame Girard !",
+    "J'ai un travail dans une boulangerie-café, « Le Petit Canut ». Le patron, c'est Monsieur Duval. Il y a aussi Karim, un collègue. Il est de Marseille. Il est drôle !",
+    "Un petit problème : je ne parle pas bien français. Mais j'ai un cours le mardi et j'ai un cahier : le journal de Marta. Bonne année, Lyon !"
+   ],
+   "paragraphs_en": [
+    "Friday 1 January 2027. Happy New Year! I'm Marta. I'm thirty. I'm Portuguese, from Porto.",
+    "I live in Lyon. The flat is small, but there's a big window and a view over the roofs. It's pretty!",
+    "The neighbour is Madame Girard. She's seventy-two and she has a cat, Pistache. This morning there are crêpes in front of the door: a present from Madame Girard!",
+    "I have a job in a bakery-café, « Le Petit Canut ». The boss is Monsieur Duval. There's also Karim, a colleague. He's from Marseille. He's funny!",
+    "One small problem: I don't speak French well. But I have a class on Tuesdays, and I have a notebook: Marta's diary. Happy New Year, Lyon!"
+   ],
+   "paragraphs_zh": [
+    "2027年1月1日，星期五。新年快乐！我是 Marta。我三十岁。我是葡萄牙人，来自波尔图。",
+    "我住在里昂。公寓很小，但有一扇大窗户，能看到一片屋顶。真漂亮！",
+    "邻居是 Girard 太太。她七十二岁，有一只猫，叫 Pistache。今天早上，门口有可丽饼：是 Girard 太太送的礼物！",
+    "我在一家面包咖啡馆工作，叫 «Le Petit Canut»。老板是 Duval 先生。还有 Karim，一位同事。他来自马赛。他很有趣！",
+    "一个小问题：我法语说得不好。不过我每周二有课，而且我有一个本子：Marta 的日记。新年快乐，里昂！"
+   ],
+   "paragraphs_de": [
+    "Freitag, 1. Januar 2027. Frohes neues Jahr! Ich bin Marta. Ich bin dreißig. Ich bin Portugiesin, aus Porto.",
+    "Ich wohne in Lyon. Die Wohnung ist klein, aber es gibt ein großes Fenster und einen Blick über die Dächer. Das ist hübsch!",
+    "Die Nachbarin ist Madame Girard. Sie ist zweiundsiebzig und hat eine Katze, Pistache. Heute Morgen gibt es Crêpes vor der Tür: ein Geschenk von Madame Girard!",
+    "Ich habe eine Arbeit in einem Bäckerei-Café, « Le Petit Canut ». Der Chef ist Monsieur Duval. Es gibt auch Karim, einen Kollegen. Er ist aus Marseille. Er ist lustig!",
+    "Ein kleines Problem: Ich spreche nicht gut Französisch. Aber ich habe dienstags einen Kurs, und ich habe ein Heft: das Tagebuch von Marta. Frohes neues Jahr, Lyon!"
+   ],
+   "glossary": [
+    {
+     "w": "portugaise (portugais)",
+     "en": "Portuguese",
+     "zh": "葡萄牙的；葡萄牙人",
+     "de": "portugiesisch; Portugiesin",
+     "fr": "du Portugal ; une femme de Lisbonne ou de Porto est portugaise"
+    },
+    {
+     "w": "j'habite (habiter)",
+     "en": "I live",
+     "zh": "我住在",
+     "de": "ich wohne (wohnen)",
+     "fr": "ma maison est là : j'habite à Lyon"
+    },
+    {
+     "w": "la vue",
+     "en": "view",
+     "zh": "景色；视野",
+     "de": "der Blick; die Aussicht",
+     "fr": "ce que je vois par la fenêtre"
+    },
+    {
+     "w": "le toit",
+     "en": "roof",
+     "zh": "屋顶",
+     "de": "das Dach",
+     "fr": "le haut d'une maison"
+    },
+    {
+     "w": "la voisine",
+     "en": "(female) neighbour",
+     "zh": "（女）邻居",
+     "de": "die Nachbarin",
+     "fr": "une femme qui habite à côté de moi"
+    },
+    {
+     "w": "le problème",
+     "en": "problem",
+     "zh": "问题；麻烦",
+     "de": "das Problem",
+     "fr": "une chose difficile"
+    },
+    {
+     "w": "je ne parle pas (parler)",
+     "en": "I don't speak",
+     "zh": "我不说",
+     "de": "ich spreche nicht (sprechen)",
+     "fr": "« ne … pas » : le contraire de « je parle »"
+    }
+   ],
+   "grammar": "Être (to be) and avoir (to have) are the first two verbs: je suis, j'ai, elle a, il est. Marta uses them to present herself: « Je suis Marta », « J'ai trente ans » (in French you 'have' your age). « C'est » and « il y a » never change: « C'est joli ! », « il y a des crêpes ». Aperçu : « j'habite » and « je ne parle pas » show next week's point — -er verbs and the negation ne … pas.",
+   "grammar_zh": "être（是）和 avoir（有）是最先学的两个动词：je suis、j'ai、elle a、il est。Marta 用它们介绍自己：« Je suis Marta »、« J'ai trente ans »（法语里年龄用“有”来表达）。« C'est » 和 « il y a » 不变形：« C'est joli ! »、« il y a des crêpes »。Aperçu（预告）：« j'habite » 和 « je ne parle pas » 是下周的语法点——-er 结尾的动词和否定 ne … pas。",
+   "grammar_de": "Être (sein) und avoir (haben) sind die ersten zwei Verben: je suis, j'ai, elle a, il est. Marta stellt sich damit vor: « Je suis Marta », « J'ai trente ans » (auf Französisch „hat“ man sein Alter). « C'est » und « il y a » ändern sich nie: « C'est joli ! », « il y a des crêpes ». Aperçu (Vorschau): « j'habite » und « je ne parle pas » zeigen den Punkt der nächsten Woche – Verben auf -er und die Verneinung ne … pas.",
+   "grammar_fr": "Être et avoir sont les deux premiers verbes : je suis, j'ai, elle a, il est. Marta dit : « Je suis Marta » et « J'ai trente ans » (en français, on « a » un âge). « C'est » et « il y a » ne changent pas : « C'est joli ! », « il y a des crêpes ». Aperçu : « j'habite » et « je ne parle pas » montrent le point de la semaine prochaine : les verbes en -er et ne … pas.",
+   "questions": [
+    "Marta a quel âge ?",
+    "Qui est Pistache ?",
+    "Et vous ? Vous avez un cahier pour le français ?"
+   ],
+   "sources": []
   }
  ]
 }
