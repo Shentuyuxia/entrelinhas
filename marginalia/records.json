@@ -200,6 +200,28 @@
    "pt": "Uma música alegre da Bahia, boa para dançar."
   },
   {
+   "kind": "song",
+   "artist": "Toquinho",
+   "title": "Aquarela",
+   "tag": "MPB · música infantil · 1983",
+   "url": "https://www.youtube.com/results?search_query=Toquinho+Aquarela",
+   "en": "Toquinho's 'Aquarela' was first recorded in Italy in 1983 under the title 'Acquarello', where it became a hit and made him the first Brazilian musician to earn an Italian gold record. He then recorded the Portuguese version that Brazilians know by heart, and an animated video for it later won a prize at a children's film festival in Chicago. It is slow, clear and easy to sing along to, so it is a lovely song for a beginner.",
+   "zh": "Toquinho 的《Aquarela》1983 年先在意大利以《Acquarello》之名录制，在那里成了热门金曲，他也因此成为第一位获得意大利金唱片的巴西音乐人。随后他录了葡萄牙语版，也就是巴西人耳熟能详的版本；这首歌的动画短片后来还在芝加哥的儿童电影节上获奖。旋律舒缓、咬字清楚、很适合跟着哼唱，对初学者非常友好。",
+   "de": "Toquinhos „Aquarela“ wurde 1983 zuerst in Italien als „Acquarello“ aufgenommen, wurde dort ein Hit und machte ihn zum ersten brasilianischen Musiker mit einer italienischen Goldenen Schallplatte. Danach nahm er die portugiesische Fassung auf, die in Brasilien jeder kennt; ein Animationsvideo dazu gewann später einen Preis bei einem Kinderfilmfestival in Chicago. Ruhig, klar und leicht mitzusingen – ein schönes Lied für Anfänger.",
+   "pt": "Uma canção calma e fácil de cantar, famosa no Brasil e na Itália."
+  },
+  {
+   "kind": "song",
+   "artist": "Tim Maia",
+   "title": "Azul da Cor do Mar",
+   "tag": "MPB · 1970",
+   "url": "https://www.youtube.com/results?search_query=Tim+Maia+Azul+da+Cor+do+Mar",
+   "en": "Tim Maia wrote 'Azul da Cor do Mar' himself for his first solo album, released in 1970, which sold more than 200,000 copies, earned a gold record and is still ranked among the best Brazilian albums ever by Brazilian Rolling Stone. Tim Maia's big, warm voice carries the song at an easy pace. The title alone is a nice, simple phrase for a beginner: a colour and the sea.",
+   "zh": "《Azul da Cor do Mar》由 Tim Maia 亲自创作，收录在他 1970 年的首张个人专辑中；这张专辑销量超过 20 万张，获得金唱片，至今仍被巴西版《滚石》列为巴西史上最佳专辑之一。Tim Maia 浑厚温暖的嗓音以从容的节奏唱着这首歌。光是歌名就是个简单好记的短语：一种颜色加上大海，很适合初学者。",
+   "de": "Tim Maia schrieb „Azul da Cor do Mar“ selbst für sein erstes Soloalbum von 1970; es verkaufte sich über 200.000 Mal, erhielt Gold und gilt beim brasilianischen Rolling Stone bis heute als eines der besten brasilianischen Alben. Maias große, warme Stimme trägt das Lied in ruhigem Tempo. Schon der Titel ist für Anfänger ein schöner einfacher Ausdruck: eine Farbe und das Meer.",
+   "pt": "Tim Maia canta com voz grande e quente, num disco de 1970."
+  },
+  {
    "kind": "podcast",
    "artist": "Carioca Connection",
    "title": "Carioca Connection",
@@ -365,6 +387,86 @@
     "zh": "周日很多家庭会烤肉（churrasco）。朋友们陆续来，有人专门负责烤肉，午饭吃一整个下午，有音乐、电视里的足球和聊不完的天。烤肉更像是聚会，而不只是吃饭。",
     "de": "Sonntags machen viele Familien churrasco. Freunde kommen, einer kümmert sich ums Fleisch, und das Mittagessen dauert den ganzen Nachmittag – mit Musik, Fußball und vielen Gesprächen. Mehr Treffen als Essen.",
     "batch": 1
+   },
+   {
+    "title": "Dia de Reis",
+    "tag": "Festas",
+    "emoji": "👑",
+    "pt": "No dia 6 de janeiro é o Dia de Reis. Grupos de música, a folia de reis, visitam as casas e cantam. Eles tocam viola, pandeiro e sanfona e levam uma bandeira. Para muita gente, a festa de Natal termina nesse dia.",
+    "en": "On 6 January it is Dia de Reis (Three Kings' Day). Music groups called folias de reis visit houses and sing, playing viola, pandeiro and accordion and carrying a flag. For many people, the Christmas season ends on that day.",
+    "zh": "1 月 6 日是“三王节”（Dia de Reis）。叫作 folia de reis 的音乐队会挨家挨户去唱歌，他们弹维奥拉琴、打铃鼓、拉手风琴，还带着一面旗。对很多人来说，圣诞节庆在这一天结束。",
+    "de": "Am 6. Januar ist Dia de Reis (Dreikönigstag). Musikgruppen, die folias de reis, besuchen Häuser und singen, mit viola, pandeiro und Akkordeon und einer Fahne. Für viele endet an diesem Tag die Weihnachtszeit.",
+    "batch": 2
+   },
+   {
+    "title": "Mandioca, aipim ou macaxeira?",
+    "tag": "Regiões",
+    "emoji": "🥔",
+    "pt": "É a mesma comida, mas com três nomes! Em São Paulo e Minas Gerais, se diz mandioca. No Rio de Janeiro e na Bahia, muita gente diz aipim. No Nordeste, se diz macaxeira. Onde você está, qual é a palavra?",
+    "en": "It is the same food with three names! In São Paulo and Minas Gerais people say mandioca. In Rio de Janeiro and Bahia many people say aipim. In much of the Northeast they say macaxeira. Where you are, which word is it?",
+    "zh": "这是同一种食物，却有三个名字！在圣保罗和米纳斯吉拉斯说 mandioca；在里约热内卢和巴伊亚，很多人说 aipim；在东北部很多地方说 macaxeira。你在的地方，用的是哪个词？",
+    "de": "Es ist dasselbe Essen mit drei Namen! In São Paulo und Minas Gerais sagt man mandioca. In Rio de Janeiro und Bahia sagen viele aipim. Im Nordosten sagt man meist macaxeira. Welches Wort gilt bei dir?",
+    "batch": 2
+   },
+   {
+    "title": "Pão de queijo",
+    "tag": "Comida",
+    "emoji": "🧀",
+    "pt": "O pão de queijo é de Minas Gerais. Ele leva polvilho de mandioca, queijo, ovos e leite. Não tem farinha de trigo, então não tem glúten. Muita gente come pão de queijo no café da manhã ou no lanche da tarde.",
+    "en": "Pão de queijo comes from Minas Gerais. It is made with cassava starch, cheese, eggs and milk. There is no wheat flour, so it has no gluten. Many people eat it at breakfast or as an afternoon snack.",
+    "zh": "奶酪面包（pão de queijo）来自米纳斯吉拉斯州，用木薯淀粉、奶酪、鸡蛋和牛奶制成。里面没有小麦粉，所以不含麸质。很多人早餐或下午加餐时吃它。",
+    "de": "Pão de queijo kommt aus Minas Gerais. Es besteht aus Maniokstärke, Käse, Eiern und Milch. Es enthält kein Weizenmehl, also auch kein Gluten. Viele essen es zum Frühstück oder als Nachmittagssnack.",
+    "batch": 2
+   },
+   {
+    "title": "O boto cor-de-rosa",
+    "tag": "Natureza",
+    "emoji": "🐬",
+    "pt": "O boto vive nos rios da Amazônia. O boto jovem é cinza, e o adulto fica rosa. Os machos são mais rosa que as fêmeas. Na lenda, à noite o boto vira um homem bonito e vai à festa.",
+    "en": "The boto lives in the rivers of the Amazon. Young botos are grey and adults turn pink, with males pinker than females. In the legend, at night the boto turns into a handsome man and goes to the party.",
+    "zh": "粉红河豚（boto）生活在亚马孙的河流里。幼年的是灰色，成年后变成粉红色，雄性比雌性更粉。传说里，到了晚上，河豚会变成一个英俊的男人去参加舞会。",
+    "de": "Der Boto lebt in den Flüssen des Amazonas. Junge Botos sind grau, erwachsene werden rosa, Männchen rosafarbener als Weibchen. In der Legende verwandelt sich der Boto nachts in einen schönen Mann und geht zum Fest.",
+    "batch": 2
+   },
+   {
+    "title": "Brasília, a capital",
+    "tag": "História",
+    "emoji": "🏛️",
+    "pt": "Brasília é a capital do Brasil. Ela foi inaugurada no dia 21 de abril de 1960. O presidente era Juscelino Kubitschek. Lúcio Costa fez o plano da cidade e Oscar Niemeyer fez os prédios. Hoje Brasília é Patrimônio Mundial da UNESCO, desde 1987.",
+    "en": "Brasília is the capital of Brazil. It was inaugurated on 21 April 1960. The president was Juscelino Kubitschek; Lúcio Costa made the city plan and Oscar Niemeyer designed the buildings. Today Brasília is a UNESCO World Heritage Site, since 1987.",
+    "zh": "巴西利亚是巴西的首都，1960 年 4 月 21 日落成启用。当时的总统是儒塞利诺·库比契克；卢西奥·科斯塔做了城市规划，奥斯卡·尼迈耶设计了建筑。1987 年起，巴西利亚被列为联合国教科文组织世界遗产。",
+    "de": "Brasília ist die Hauptstadt Brasiliens. Sie wurde am 21. April 1960 eingeweiht. Präsident war Juscelino Kubitschek; Lúcio Costa entwarf den Stadtplan, Oscar Niemeyer die Gebäude. Seit 1987 ist Brasília UNESCO-Welterbe.",
+    "batch": 2
+   },
+   {
+    "title": "Pãozinho na padaria",
+    "tag": "Dia a dia",
+    "emoji": "🥖",
+    "pt": "De manhã, muita gente vai à padaria. Lá tem pão francês, café e leite. O pão francês é pequeno, quente e crocante. Em cada região ele tem um nome: pãozinho, pão de sal, cacetinho… O dia do pão francês é 21 de março.",
+    "en": "In the morning many people go to the padaria (bakery). There is pão francês, coffee and milk. Pão francês is a small, warm, crusty roll. Each region has its own name for it: pãozinho, pão de sal, cacetinho… Pão francês day is 21 March.",
+    "zh": "早上很多人会去面包店（padaria），那里有法式面包（pão francês）、咖啡和牛奶。pão francês 是小小的、热乎乎的脆皮面包，各地叫法不同：pãozinho、pão de sal、cacetinho……法式面包日是 3 月 21 日。",
+    "de": "Morgens gehen viele Menschen zur padaria (Bäckerei). Dort gibt es pão francês, Kaffee und Milch. Pão francês ist ein kleines, warmes Brötchen mit knuspriger Kruste. Jede Region hat einen eigenen Namen dafür: pãozinho, pão de sal, cacetinho … Der Tag des pão francês ist der 21. März.",
+    "batch": 2
+   },
+   {
+    "title": "Havaianas",
+    "tag": "Costumes",
+    "emoji": "🩴",
+    "pt": "As Havaianas são chinelos brasileiros. Elas nasceram em 1962 e têm a ideia dos sapatos japoneses zori. O nome vem da palavra \"havaianas\", mulheres do Havaí. No calor, muitos brasileiros usam chinelo em casa e na praia.",
+    "en": "Havaianas are Brazilian flip-flops. They appeared in 1962, inspired by Japanese zori sandals. The name comes from the word for Hawaiian women. In hot weather many Brazilians wear flip-flops at home and at the beach.",
+    "zh": "Havaianas 是巴西的人字拖，1962 年问世，灵感来自日本的草履（zori）。名字来自“夏威夷女性”这个词。天气热的时候，很多巴西人在家里和海滩都穿拖鞋。",
+    "de": "Havaianas sind brasilianische Flip-Flops. Sie entstanden 1962, inspiriert von japanischen Zori-Sandalen. Der Name kommt vom Wort für „Hawaiianerinnen“. Bei Hitze tragen viele Brasilianer zu Hause und am Strand Flip-Flops.",
+    "batch": 2
+   },
+   {
+    "title": "Bom dia, boa tarde, boa noite",
+    "tag": "Língua",
+    "emoji": "👋",
+    "pt": "No Brasil, a saudação muda com a hora. De manhã se diz \"bom dia\". Depois do meio-dia se diz \"boa tarde\". À noite se diz \"boa noite\". \"Boa noite\" também é \"good night\" antes de dormir.",
+    "en": "In Brazil the greeting changes with the time of day. In the morning you say \"bom dia\". After noon you say \"boa tarde\". In the evening you say \"boa noite\", which also means \"good night\" before sleep.",
+    "zh": "在巴西，问候语会随时间变化。早上说 “bom dia”，中午以后说 “boa tarde”，晚上说 “boa noite”；“boa noite” 睡前也可以表示“晚安”。",
+    "de": "In Brasilien ändert sich der Gruß mit der Tageszeit. Morgens sagt man „bom dia“, nach dem Mittag „boa tarde“, abends „boa noite“ – das bedeutet auch „gute Nacht“ vor dem Schlafen.",
+    "batch": 2
    }
   ],
   "es": [
@@ -467,6 +569,86 @@
     "de": "In Venezuela und Kolumbien isst man Arepas – runde Maisfladen – zum Frühstück, Mittag- oder Abendessen, gefüllt mit Käse, Bohnen, Fleisch oder Avocado. Was ist deine Lieblingsfüllung?",
     "pt": "Na Venezuela e na Colômbia se comem arepas: um pão redondo de milho, recheado com queijo, feijão, carne ou abacate.",
     "batch": 1
+   },
+   {
+    "title": "Los Reyes Magos en Puerto Rico",
+    "tag": "Fiestas",
+    "emoji": "👑",
+    "es": "En Puerto Rico, el 6 de enero es el Día de Reyes. La noche anterior, los niños ponen una caja con hierba fresca debajo de la cama. La hierba es para los animales de los Reyes. Por la mañana, la hierba ya no está y hay regalos.",
+    "en": "In Puerto Rico, 6 January is Three Kings' Day. The night before, children put a box of fresh grass under the bed, for the Kings' animals. In the morning the grass is gone and there are presents.",
+    "de": "In Puerto Rico ist der 6. Januar der Dreikönigstag. In der Nacht davor stellen Kinder eine Schachtel mit frischem Gras unter das Bett, für die Tiere der Könige. Am Morgen ist das Gras weg und es liegen Geschenke da.",
+    "pt": "Em Porto Rico, 6 de janeiro é o Dia de Reis. Na noite anterior, as crianças põem uma caixa com grama fresca debaixo da cama, para os animais dos Reis. De manhã, a grama não está mais lá e há presentes.",
+    "batch": 2
+   },
+   {
+    "title": "Gabriela Mistral",
+    "tag": "Mujeres",
+    "emoji": "📚",
+    "es": "Gabriela Mistral nació en 1889 en Vicuña, Chile. Primero fue maestra y después poeta. Escribió libros como \"Desolación\" y \"Ternura\", con poemas de cuna para niños. En 1945 ganó el Premio Nobel de Literatura. Fue la primera persona latinoamericana con este premio.",
+    "en": "Gabriela Mistral was born in 1889 in Vicuña, Chile. She was first a teacher and then a poet. She wrote books such as 'Desolación' and 'Ternura', which includes lullabies for children. In 1945 she won the Nobel Prize in Literature, the first Latin American to do so.",
+    "de": "Gabriela Mistral wurde 1889 in Vicuña, Chile, geboren. Sie war zuerst Lehrerin, dann Dichterin. Sie schrieb Bücher wie „Desolación“ und „Ternura“, mit Wiegenliedern für Kinder. 1945 gewann sie den Literaturnobelpreis – als erster Mensch aus Lateinamerika.",
+    "pt": "Gabriela Mistral nasceu em 1889 em Vicuña, no Chile. Primeiro foi professora, depois poeta. Escreveu livros como \"Desolación\" e \"Ternura\", com canções de ninar para crianças. Em 1945 ganhou o Prêmio Nobel de Literatura, a primeira pessoa latino-americana a consegui-lo.",
+    "batch": 2
+   },
+   {
+    "title": "¿Palta o aguacate?",
+    "tag": "Lengua",
+    "emoji": "🥑",
+    "es": "La misma fruta tiene dos nombres. En Argentina, Chile, Perú, Bolivia y Uruguay se dice palta. En México, Colombia y Venezuela se dice aguacate. \"Palta\" viene del quechua y \"aguacate\" viene del náhuatl. ¿Cuál dices tú?",
+    "en": "The same fruit has two names. In Argentina, Chile, Peru, Bolivia and Uruguay people say palta. In Mexico, Colombia and Venezuela they say aguacate. 'Palta' comes from Quechua and 'aguacate' from Nahuatl. Which do you say?",
+    "de": "Dieselbe Frucht hat zwei Namen. In Argentinien, Chile, Peru, Bolivien und Uruguay sagt man palta. In Mexiko, Kolumbien und Venezuela sagt man aguacate. „Palta“ kommt aus dem Quechua, „aguacate“ aus dem Nahuatl. Was sagst du?",
+    "pt": "A mesma fruta tem dois nomes. Na Argentina, no Chile, no Peru, na Bolívia e no Uruguai se diz palta. No México, na Colômbia e na Venezuela se diz aguacate. \"Palta\" vem do quéchua e \"aguacate\" vem do náuatle. Qual você diz?",
+    "batch": 2
+   },
+   {
+    "title": "El cebiche peruano",
+    "tag": "Comida",
+    "emoji": "🐟",
+    "es": "El cebiche es un plato muy famoso de Perú. Lleva pescado fresco, limón, sal, cebolla y ají. El 28 de junio es el Día del Cebiche. En 2023 la UNESCO lo incluyó en su lista de patrimonio cultural inmaterial.",
+    "en": "Ceviche is a very famous dish from Peru. It has fresh fish, lime, salt, onion and chili. 28 June is Ceviche Day. In 2023 UNESCO added it to its list of intangible cultural heritage.",
+    "de": "Ceviche ist ein sehr berühmtes Gericht aus Peru. Es besteht aus frischem Fisch, Limette, Salz, Zwiebel und Chili. Der 28. Juni ist der Tag des Ceviche. 2023 nahm die UNESCO es in ihre Liste des immateriellen Kulturerbes auf.",
+    "pt": "O cebiche é um prato muito famoso do Peru. Leva peixe fresco, limão, sal, cebola e pimenta. O dia 28 de junho é o Dia do Cebiche. Em 2023, a UNESCO o incluiu na sua lista de patrimônio cultural imaterial.",
+    "batch": 2
+   },
+   {
+    "title": "El Salar de Uyuni",
+    "tag": "Naturaleza",
+    "emoji": "🪞",
+    "es": "El Salar de Uyuni está en Bolivia, a 3656 metros de altura. Tiene unos 10 500 kilómetros cuadrados. Cuando llueve, una capa de agua cubre la sal. Si no hay viento, el cielo se ve en el suelo como en un espejo gigante.",
+    "en": "The Salar de Uyuni is in Bolivia, at 3,656 metres above sea level, and covers about 10,500 square kilometres. When it rains, a thin layer of water covers the salt. If there is no wind, the sky shows on the ground like a giant mirror.",
+    "de": "Der Salar de Uyuni liegt in Bolivien auf 3656 Metern Höhe und ist etwa 10 500 Quadratkilometer groß. Wenn es regnet, bedeckt eine Wasserschicht das Salz. Ohne Wind spiegelt sich der Himmel am Boden wie in einem riesigen Spiegel.",
+    "pt": "O Salar de Uyuni fica na Bolívia, a 3.656 metros de altitude, e tem cerca de 10.500 quilômetros quadrados. Quando chove, uma camada de água cobre o sal. Se não há vento, o céu aparece no chão como num espelho gigante.",
+    "batch": 2
+   },
+   {
+    "title": "Pura vida",
+    "tag": "Lengua",
+    "emoji": "🌴",
+    "es": "En Costa Rica, la gente dice \"¡pura vida!\" todos los días. Es un saludo: si te preguntan \"¿cómo estás?\", puedes responder \"pura vida\". También puede significar \"sí\" o \"hasta luego\". Para muchos ticos, esta frase es parte de su identidad.",
+    "en": "In Costa Rica people say 'pura vida!' every day. It is a greeting: if someone asks 'how are you?', you can answer 'pura vida'. It can also mean 'yes' or 'see you later'. For many Costa Ricans this phrase is part of their identity.",
+    "de": "In Costa Rica sagen die Leute jeden Tag „¡pura vida!“. Es ist ein Gruß: Auf „¿cómo estás?“ kannst du „pura vida“ antworten. Es kann auch „ja“ oder „bis später“ bedeuten. Für viele Ticos ist der Ausdruck Teil ihrer Identität.",
+    "pt": "Na Costa Rica, as pessoas dizem \"¡pura vida!\" todos os dias. É uma saudação: se alguém pergunta \"¿cómo estás?\", você pode responder \"pura vida\". Também pode significar \"sim\" ou \"até logo\". Para muitos costa-riquenhos, essa frase faz parte da identidade deles.",
+    "batch": 2
+   },
+   {
+    "title": "Rigoberta Menchú",
+    "tag": "Mujeres",
+    "emoji": "🕊️",
+    "es": "Rigoberta Menchú nació en 1959 en Guatemala. Es una mujer indígena que defiende los derechos de los pueblos indígenas. En 1992 recibió el Premio Nobel de la Paz. El premio reconoció su lucha por la justicia social y la reconciliación.",
+    "en": "Rigoberta Menchú was born in 1959 in Guatemala. She is an Indigenous woman who defends the rights of Indigenous peoples. In 1992 she received the Nobel Peace Prize, which honoured her struggle for social justice and reconciliation.",
+    "de": "Rigoberta Menchú wurde 1959 in Guatemala geboren. Sie ist eine indigene Frau, die sich für die Rechte indigener Völker einsetzt. 1992 erhielt sie den Friedensnobelpreis für ihren Einsatz für soziale Gerechtigkeit und Versöhnung.",
+    "pt": "Rigoberta Menchú nasceu em 1959 na Guatemala. É uma mulher indígena que defende os direitos dos povos indígenas. Em 1992 recebeu o Prêmio Nobel da Paz, que reconheceu sua luta por justiça social e reconciliação.",
+    "batch": 2
+   },
+   {
+    "title": "La Mitad del Mundo",
+    "tag": "Historia",
+    "emoji": "🌍",
+    "es": "Ecuador se llama así por la línea del ecuador. Cerca de Quito hay un lugar turístico llamado Mitad del Mundo, con un monumento grande. Abrió en 1992. La línea exacta está cerca, pero no justo en el monumento. ¡Los científicos del siglo XVIII ya la midieron aquí!",
+    "en": "Ecuador is named after the equator. Near Quito there is a tourist site called Mitad del Mundo ('Middle of the World') with a big monument. It opened in 1992. The exact line is close by, but not right at the monument. Scientists already measured it here in the 18th century!",
+    "de": "Ecuador heißt so wegen des Äquators („ecuador“). Bei Quito gibt es eine Touristenanlage namens Mitad del Mundo („Mitte der Welt“) mit einem großen Monument. Sie öffnete 1992. Die genaue Linie liegt in der Nähe, aber nicht direkt am Monument. Schon im 18. Jahrhundert haben Wissenschaftler sie hier vermessen!",
+    "pt": "O Equador tem esse nome por causa da linha do equador. Perto de Quito há um lugar turístico chamado Mitad del Mundo (\"Metade do Mundo\"), com um grande monumento. Abriu em 1992. A linha exata fica perto, mas não bem no monumento. Já no século XVIII, cientistas a mediram aqui!",
+    "batch": 2
    }
   ]
  },
@@ -600,6 +782,26 @@
    "en": "A love song by Juan Luis Guerra from the Dominican Republic, the third single from the album Bachata Rosa (1990). It was marketed as bachata, though its musical form is closer to a bolero. It was Billboard's Latin Song of the Year for 1990 and reached number 2 on the US Hot Latin Songs chart. Slow and romantic, so easy to follow for an A2 learner.",
    "de": "Ein Liebeslied von Juan Luis Guerra aus der Dominikanischen Republik, dritte Single des Albums Bachata Rosa (1990). Es wurde als Bachata vermarktet, hat aber musikalisch eher die Form eines Boleros. Billboard kürte es zum Latin Song of the Year 1990; in den US Hot Latin Songs erreichte es Platz 2. Langsam und romantisch, also gut zu verstehen auf A2.",
    "pt": "Uma canção de amor de Juan Luis Guerra, da República Dominicana, terceiro single do álbum Bachata Rosa (1990). Foi vendida como bachata, mas a forma musical é mais de bolero. Foi a Canção Latina do Ano da Billboard em 1990 e chegou ao 2º lugar nas Hot Latin Songs dos EUA. Lenta e romântica, fácil de acompanhar no nível A2."
+  },
+  {
+   "kind": "song",
+   "artist": "Mon Laferte",
+   "title": "Tu falta de querer",
+   "tag": "Balada pop · Chile · 2015",
+   "url": "https://www.youtube.com/results?search_query=Mon+Laferte+Tu+falta+de+querer",
+   "en": "Chilean singer Mon Laferte wrote this ballad after a painful break-up; in 2014 she posted a simple acoustic home video of it on YouTube, and it became her most-watched clip. The studio version came out in 2015 on 'Mon Laferte Vol.1', and the song later won Latin Video of the Year at the 2016 MTV Millennial Awards. The pace is slow and the voice is clear, so it suits an A2 learner well.",
+   "de": "Die chilenische Sängerin Mon Laferte schrieb diese Ballade nach einer schmerzhaften Trennung; 2014 stellte sie ein schlichtes akustisches Heimvideo davon auf YouTube, das ihr meistgesehener Clip wurde. Die Studioversion erschien 2015 auf „Mon Laferte Vol.1“, und das Lied gewann später bei den MTV Millennial Awards 2016 den Preis „Latin Video of the Year“. Langsames Tempo und klare Stimme – gut für A2.",
+   "pt": "A cantora chilena Mon Laferte escreveu esta balada depois de uma separação dolorosa; em 2014 ela postou um vídeo acústico simples no YouTube, que virou seu clipe mais visto. A versão de estúdio saiu em 2015, no álbum \"Mon Laferte Vol.1\", e a canção ganhou o prêmio de Vídeo Latino do Ano no MTV Millennial Awards de 2016. O ritmo é lento e a voz é clara, ótima para o nível A2."
+  },
+  {
+   "kind": "song",
+   "artist": "Carlos Vives",
+   "title": "La gota fría",
+   "tag": "Vallenato · Colombia · 1938 / 1993",
+   "url": "https://www.youtube.com/results?search_query=Carlos+Vives+La+gota+fr%C3%ADa",
+   "en": "Emiliano Zuleta wrote this vallenato around 1938 after an improvised accordion duel with Lorenzo Morales in the Colombian town of Urumita; the song tells the story from his side. Carlos Vives recorded his version on the album 'Clásicos de la Provincia' (1993), and it became a big hit across Latin America. It has a lively accordion rhythm but fairly fast lyrics, so it is more of a listening challenge for A2.",
+   "de": "Emiliano Zuleta schrieb diesen Vallenato um 1938 nach einem improvisierten Akkordeon-Duell mit Lorenzo Morales in der kolumbianischen Stadt Urumita; das Lied erzählt die Geschichte aus seiner Sicht. Carlos Vives nahm seine Version auf dem Album „Clásicos de la Provincia“ (1993) auf, und sie wurde in ganz Lateinamerika ein Hit. Lebendiger Akkordeon-Rhythmus, aber recht schneller Text – für A2 eher eine Hörübung.",
+   "pt": "Emiliano Zuleta escreveu este vallenato por volta de 1938, depois de um duelo improvisado de acordeão com Lorenzo Morales, na cidade colombiana de Urumita. Carlos Vives gravou sua versão no álbum \"Clásicos de la Provincia\" (1993), e ela virou um grande sucesso na América Latina. O ritmo do acordeão é animado, mas a letra é rápida: é mais um desafio de escuta para o nível A2."
   },
   {
    "kind": "podcast",
