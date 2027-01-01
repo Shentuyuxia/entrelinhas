@@ -513,6 +513,110 @@
     "Et vous ? Vous avez un cahier pour le français ?"
    ],
    "sources": []
+  },
+  {
+   "lang": "pt",
+   "level": "A1",
+   "kind": "story",
+   "section": "Diário",
+   "series": {
+    "name": "O diário da Ana",
+    "episode": 25
+   },
+   "title": "Quem come a lentilha?",
+   "dek": "Primeiro dia do ano: copos no chão, uma panela vazia e um mistério na casa amarela. Quem é o culpado?",
+   "tags": [
+    "sexta-feira",
+    "perguntas",
+    "Ano Novo",
+    "ser / estar"
+   ],
+   "paragraphs": [
+    "Sexta-feira, 1º de janeiro de 2027. Feliz Ano Novo, diário! Hoje é feriado. São onze e meia da manhã, e eu estou muito cansada.",
+    "No quintal, tem copos e pratos no chão. E o resto da minha lentilha? A panela está vazia! Quem come lentilha de manhã?",
+    "O Tito? Não, ele dorme na cadeira. E lentilha não é comida de gato!",
+    "Ao meio-dia, a Dona Rosa bate na porta. — Feliz Ano Novo, Ana! Onde está o Bolinha? — Não sei… Eu olho embaixo da mesa.",
+    "Embaixo da mesa: o Bolinha, com lentilha no nariz! Ele balança o rabo, muito feliz. Quem é o culpado? Agora a gente sabe!",
+    "A Dona Rosa ri: — A lentilha dá sorte, né? Qual é o seu desejo para 2027, Ana? — Um ano com livros, amigos… e lentilha na panela! Boa noite, diário."
+   ],
+   "paragraphs_en": [
+    "Friday, 1 January 2027. Happy New Year, diary! Today is a holiday. It's half past eleven in the morning, and I am very tired.",
+    "In the backyard there are glasses and plates on the ground. And the rest of my lentils? The pot is empty! Who eats lentils in the morning?",
+    "Tito? No, he's sleeping on the chair. And lentils aren't cat food!",
+    "At noon, Dona Rosa knocks on the door. \"Happy New Year, Ana! Where is Bolinha?\" \"I don't know… I look under the table.\"",
+    "Under the table: Bolinha, with lentils on his nose! He wags his tail, very happy. Who is the culprit? Now we know!",
+    "Dona Rosa laughs: \"Lentils bring luck, right? What's your wish for 2027, Ana?\" \"A year with books, friends… and lentils in the pot!\" Good night, diary."
+   ],
+   "paragraphs_zh": [
+    "2027年1月1日，星期五。新年快乐，日记！今天是节假日。现在是上午十一点半，我非常累。",
+    "院子里，地上有杯子和盘子。我剩下的扁豆呢？锅是空的！谁早上吃扁豆啊？",
+    "蒂托？不是，他在椅子上睡觉。再说扁豆也不是猫粮！",
+    "中午十二点，罗莎太太来敲门。——新年快乐，安娜！波林纽在哪儿？——我不知道……我看看桌子底下。",
+    "桌子底下：波林纽，鼻子上还沾着扁豆！他摇着尾巴，非常开心。谁是“罪魁祸首”？现在我们知道了！",
+    "罗莎太太笑着说：——扁豆带来好运，对吧？安娜，你2027年的愿望是什么？——一年里有书、有朋友……锅里还有扁豆！晚安，日记。"
+   ],
+   "paragraphs_de": [
+    "Freitag, 1. Januar 2027. Frohes neues Jahr, liebes Tagebuch! Heute ist Feiertag. Es ist halb zwölf am Vormittag, und ich bin sehr müde.",
+    "Im Garten stehen Gläser und Teller auf dem Boden. Und der Rest von meinen Linsen? Der Topf ist leer! Wer isst morgens Linsen?",
+    "Tito? Nein, er schläft auf dem Stuhl. Und Linsen sind kein Katzenfutter!",
+    "Um zwölf Uhr mittags klopft Dona Rosa an die Tür. – Frohes neues Jahr, Ana! Wo ist Bolinha? – Ich weiß nicht … Ich schaue unter den Tisch.",
+    "Unter dem Tisch: Bolinha, mit Linsen auf der Nase! Er wedelt mit dem Schwanz, sehr glücklich. Wer ist der Schuldige? Jetzt wissen wir es!",
+    "Dona Rosa lacht: – Linsen bringen Glück, oder? Was ist dein Wunsch für 2027, Ana? – Ein Jahr mit Büchern, Freunden … und Linsen im Topf! Gute Nacht, Tagebuch."
+   ],
+   "glossary": [
+    {
+     "w": "o Ano Novo",
+     "en": "New Year",
+     "zh": "新年",
+     "de": "das neue Jahr, Neujahr",
+     "pt": "O primeiro dia do ano, 1º de janeiro. A gente diz: Feliz Ano Novo!"
+    },
+    {
+     "w": "cansado / cansada (estou cansada)",
+     "en": "tired",
+     "zh": "累的，疲倦的",
+     "de": "müde",
+     "pt": "Quando a gente precisa dormir. Depois de uma festa, eu estou cansada."
+    },
+    {
+     "w": "o resto",
+     "en": "the rest, the leftovers",
+     "zh": "剩下的部分，剩余",
+     "de": "der Rest",
+     "pt": "O que fica depois. O resto da lentilha está na panela."
+    },
+    {
+     "w": "vazio / vazia",
+     "en": "empty",
+     "zh": "空的",
+     "de": "leer",
+     "pt": "Sem nada dentro. A panela está vazia: não tem lentilha."
+    },
+    {
+     "w": "embaixo de (embaixo da mesa)",
+     "en": "under, underneath",
+     "zh": "在……下面",
+     "de": "unter",
+     "pt": "O contrário de em cima de. O Bolinha está embaixo da mesa."
+    },
+    {
+     "w": "o culpado / a culpada",
+     "en": "the culprit, the one to blame",
+     "zh": "罪魁祸首，犯错的人",
+     "de": "der / die Schuldige",
+     "pt": "A pessoa (ou o animal!) que faz uma coisa errada. Quem come a lentilha? O Bolinha é o culpado."
+    }
+   ],
+   "grammar": "Quem (who) asks about a person or animal, and the verb stays in the ele / ela form: Quem come a lentilha? — O Bolinha. Onde (where) asks for a place: Onde está o Bolinha? — Embaixo da mesa. Prévia: next you will learn ser vs estar — notice “estou cansada” and “a panela está vazia” (how things are now), but “hoje é feriado” and “o Bolinha é o culpado” (what something is).",
+   "grammar_zh": "Quem（谁）问人或动物，动词用 ele / ela 的形式：Quem come a lentilha?（谁吃了扁豆？）—— O Bolinha。Onde（哪里）问地点：Onde está o Bolinha?（波林纽在哪儿？）—— Embaixo da mesa（在桌子底下）。预告：接下来你会学 ser 和 estar —— 注意 “estou cansada”“a panela está vazia”（现在的状态），但是 “hoje é feriado”“o Bolinha é o culpado”（是什么）。",
+   "grammar_de": "Quem (wer) fragt nach einer Person oder einem Tier, und das Verb steht in der ele / ela-Form: Quem come a lentilha? (Wer isst die Linsen?) – O Bolinha. Onde (wo) fragt nach dem Ort: Onde está o Bolinha? (Wo ist Bolinha?) – Embaixo da mesa (Unter dem Tisch). Vorschau: Als Nächstes lernst du ser und estar – achte auf „estou cansada“ und „a panela está vazia“ (wie etwas gerade ist), aber „hoje é feriado“ und „o Bolinha é o culpado“ (was etwas ist).",
+   "grammar_pt": "Quem pergunta por uma pessoa ou um animal, e o verbo fica na forma de ele / ela: Quem come a lentilha? — O Bolinha. Onde pergunta pelo lugar: Onde está o Bolinha? — Embaixo da mesa. Prévia: depois você vai aprender ser e estar — veja “estou cansada” e “a panela está vazia” (como está agora), mas “hoje é feriado” e “o Bolinha é o culpado” (o que é).",
+   "questions": [
+    "Quem come a lentilha?",
+    "Onde está o Bolinha? E onde dorme o Tito?",
+    "E você? Qual é o seu desejo para 2027?"
+   ],
+   "sources": []
   }
  ]
 }

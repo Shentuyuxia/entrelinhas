@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:15:00+00:00",
+ "updated": "2027-01-01T18:54:04+00:00",
  "days": [
   {
    "date": "2027-01-01",
@@ -40,6 +40,14 @@
      "i": 4,
      "lang": "fr",
      "title": "Bonne année, Lyon !",
+     "kind": "story",
+     "level": "A1",
+     "hour": null
+    },
+    {
+     "i": 5,
+     "lang": "pt",
+     "title": "Quem come a lentilha?",
      "kind": "story",
      "level": "A1",
      "hour": null
