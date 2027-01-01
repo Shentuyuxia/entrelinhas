@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:53:44+00:00",
+ "updated": "2027-01-01T16:43:25+00:00",
  "days": [
   {
    "date": "2027-01-01",
@@ -18,6 +18,22 @@
      "title": "Warum rutschen wir ins neue Jahr?",
      "kind": "brief",
      "level": "B2",
+     "hour": null
+    },
+    {
+     "i": 2,
+     "lang": "es",
+     "title": "En Santiago de Chile: ¿qué vas a hacer este año?",
+     "kind": "dialogue",
+     "level": "A2",
+     "hour": null
+    },
+    {
+     "i": 3,
+     "lang": "es",
+     "title": "Rosca de Reyes: el pan que esconde un muñeco y una deuda de tamales",
+     "kind": "feature",
+     "level": "B1",
      "hour": null
     }
    ]

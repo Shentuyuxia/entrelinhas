@@ -182,6 +182,231 @@
      "license": "link only"
     }
    ]
+  },
+  {
+   "lang": "es",
+   "level": "A2",
+   "kind": "dialogue",
+   "section": "Conversación",
+   "title": "En Santiago de Chile: ¿qué vas a hacer este año?",
+   "dek": "Es 1 de enero. Camila y Tomás, dos amigos de Santiago, hablan de la noche de Año Nuevo y de sus planes para el año.",
+   "tags": [
+    "Santiago de Chile",
+    "small talk: Año Nuevo",
+    "ir a + infinitivo"
+   ],
+   "paragraphs": [
+    "Camila: ¡Feliz Año Nuevo, Tomás! ¿Qué tal la noche?",
+    "Tomás: ¡Feliz Año, Camila! Bien, pero estoy cansado. ¡Llegué a casa a las cinco de la mañana!",
+    "Camila: ¡Qué carrete! Yo cené en casa con mi familia y vimos los fuegos artificiales por la tele.",
+    "Tomás: ¿Y ahora? ¿Tienes propósitos para este año?",
+    "Camila: Sí, tengo dos. Primero, voy a aprender a cocinar mejor.",
+    "Tomás: ¡Qué buena idea! ¿Y el segundo?",
+    "Camila: Voy a viajar a Perú con mi hermana en el invierno. Vamos a visitar Cusco.",
+    "Tomás: ¡Qué bueno! ¿Van a ir en avión o en bus?",
+    "Camila: Vamos a ir en avión, porque es más rápido. ¿Y tú? ¿Qué vas a hacer este año?",
+    "Tomás: Voy a hacer más deporte. Mi propósito es correr todos los domingos en el parque.",
+    "Camila: ¿Vas a empezar hoy?",
+    "Tomás: ¡No, hoy no! Hoy voy a dormir todo el día.",
+    "Camila: Jaja. Entonces mañana voy a llamarte y vamos a correr juntos.",
+    "Tomás: ¡Perfecto! Pero no me vas a llamar muy temprano, ¿verdad?",
+    "Dato curioso: en Chile una fiesta entre amigos se llama «carrete». En México muchas personas dicen «reventón» y en Argentina, «joda»."
+   ],
+   "paragraphs_en": [
+    "Camila: Happy New Year, Tomás! How was the night?",
+    "Tomás: Happy New Year, Camila! Good, but I'm tired. I got home at five in the morning!",
+    "Camila: What a party! I had dinner at home with my family and we watched the fireworks on TV.",
+    "Tomás: And now? Do you have resolutions for this year?",
+    "Camila: Yes, I have two. First, I'm going to learn to cook better.",
+    "Tomás: Great idea! And the second one?",
+    "Camila: I'm going to travel to Peru with my sister in the winter. We're going to visit Cusco.",
+    "Tomás: How nice! Are you going to go by plane or by bus?",
+    "Camila: We're going to go by plane, because it's faster. And you? What are you going to do this year?",
+    "Tomás: I'm going to do more sport. My resolution is to run every Sunday in the park.",
+    "Camila: Are you going to start today?",
+    "Tomás: No, not today! Today I'm going to sleep all day.",
+    "Camila: Haha. Then tomorrow I'm going to call you and we're going to run together.",
+    "Tomás: Perfect! But you're not going to call me too early, right?",
+    "Fun fact: in Chile a party with friends is called a “carrete”. In Mexico many people say “reventón” and in Argentina, “joda”."
+   ],
+   "paragraphs_de": [
+    "Camila: Frohes neues Jahr, Tomás! Wie war die Nacht?",
+    "Tomás: Frohes neues Jahr, Camila! Gut, aber ich bin müde. Ich war um fünf Uhr morgens zu Hause!",
+    "Camila: Was für eine Party! Ich habe zu Hause mit meiner Familie zu Abend gegessen und wir haben das Feuerwerk im Fernsehen gesehen.",
+    "Tomás: Und jetzt? Hast du Vorsätze für dieses Jahr?",
+    "Camila: Ja, ich habe zwei. Erstens werde ich lernen, besser zu kochen.",
+    "Tomás: Tolle Idee! Und der zweite?",
+    "Camila: Ich werde im Winter mit meiner Schwester nach Peru reisen. Wir werden Cusco besuchen.",
+    "Tomás: Wie schön! Fliegt ihr oder fahrt ihr mit dem Bus?",
+    "Camila: Wir fliegen, weil es schneller ist. Und du? Was hast du dieses Jahr vor?",
+    "Tomás: Ich werde mehr Sport machen. Mein Vorsatz ist, jeden Sonntag im Park zu laufen.",
+    "Camila: Fängst du heute an?",
+    "Tomás: Nein, heute nicht! Heute schlafe ich den ganzen Tag.",
+    "Camila: Haha. Dann rufe ich dich morgen an und wir laufen zusammen.",
+    "Tomás: Perfekt! Aber du rufst mich nicht zu früh an, oder?",
+    "Wissenswert: In Chile nennt man eine Party unter Freunden „carrete“. In Mexiko sagen viele „reventón“ und in Argentinien „joda“."
+   ],
+   "glossary": [
+    {
+     "w": "el propósito",
+     "en": "resolution, goal",
+     "de": "der Vorsatz"
+    },
+    {
+     "w": "el carrete",
+     "en": "party (Chile, informal)",
+     "de": "die Party (Chile, umgangssprachlich)"
+    },
+    {
+     "w": "cansado",
+     "en": "tired",
+     "de": "müde"
+    },
+    {
+     "w": "los fuegos artificiales",
+     "en": "fireworks",
+     "de": "das Feuerwerk"
+    },
+    {
+     "w": "el invierno",
+     "en": "winter",
+     "de": "der Winter"
+    },
+    {
+     "w": "correr",
+     "en": "to run",
+     "de": "laufen, rennen"
+    },
+    {
+     "w": "todo el día",
+     "en": "all day",
+     "de": "den ganzen Tag"
+    },
+    {
+     "w": "temprano",
+     "en": "early",
+     "de": "früh"
+    }
+   ],
+   "grammar": "Ir a + infinitive says what you are going to do: voy, vas, va, vamos, van + a + verb. It is the easiest way to talk about plans, and the verb after a never changes. Example from the text: “Voy a aprender a cocinar mejor.” With object pronouns you can put the pronoun before ir or attach it to the infinitive: “Voy a llamarte” = “Te voy a llamar”.",
+   "grammar_de": "Ir a + Infinitiv drückt aus, was du vorhast: voy, vas, va, vamos, van + a + Verb. So sprichst du am einfachsten über Pläne; das Verb nach a bleibt immer im Infinitiv. Beispiel aus dem Text: „Voy a aprender a cocinar mejor.“ Objektpronomen stehen vor ir oder hängen am Infinitiv: „Voy a llamarte“ = „Te voy a llamar“.",
+   "questions": [
+    "¿Tienes propósitos para este año? ¿Cuáles son?",
+    "¿Y tú? ¿Qué vas a hacer este fin de semana?",
+    "¿Vas a viajar este año? ¿Adónde?"
+   ],
+   "sources": []
+  },
+  {
+   "lang": "es",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Comida",
+   "title": "Rosca de Reyes: el pan que esconde un muñeco y una deuda de tamales",
+   "dek": "En México, un pan dulce del 6 de enero decide quién va a invitar a tamales el 2 de febrero.",
+   "tags": [
+    "México",
+    "rosca de Reyes y Candelaria",
+    "subjuntivo con quien"
+   ],
+   "paragraphs": [
+    "Cada año, el 6 de enero, muchas familias mexicanas se reúnen alrededor de una rosca de Reyes. Es un pan dulce en forma de círculo que se come el Día de Reyes, cuando se recuerda la visita de los Reyes Magos al niño Jesús. La rosca no se come sola: normalmente se comparte con familiares y amigos, y se corta en muchos pedazos.",
+    "La parte más divertida es un secreto. Dentro de la rosca hay escondido un muñeco pequeño que representa al Niño Dios. Por eso todos cortan su pedazo con mucho cuidado y con un poco de nervios. Quien encuentre el muñeco se convierte en el padrino o la madrina del niño, y ese «honor» trae una tarea.",
+    "El padrino tiene que cuidar al niño hasta el 2 de febrero, el Día de la Candelaria. Algunas personas incluso le ponen ropa especial. Ese día lo llevan a la iglesia para «presentarlo», y se elige un nuevo padrino para el niño. Además, el padrino debe invitar a tamales a los invitados, que en teoría son las mismas personas que estaban el día de Reyes. Por eso mucha gente intenta cortar un pedazo pequeño.",
+    "La Candelaria es uno de los nombres de la Virgen María, y el 2 de febrero se considera el verdadero final de las fiestas de Navidad en México. En el calendario popular, la temporada empieza con la Virgen de Guadalupe el 12 de diciembre, sigue con los Reyes y termina con la Candelaria. En la mesa de ese día hay tamales, y muchas veces también atole, una bebida caliente.",
+    "Los tamales tienen raíces muy antiguas, anteriores a la llegada de los españoles. La palabra viene del náhuatl, tamalli, y el atole también: atolli. Originalmente era una bebida de maíz con agua, a veces con cacao o chile. Algunas explicaciones relacionan la fecha de la Candelaria con antiguas fiestas en las que se compartía comida para pedir buenas cosechas. Es una mezcla curiosa de tradición católica y tradición indígena.",
+    "Así, un simple pan dulce conecta dos fechas y a las mismas personas durante casi un mes. Si alguna vez estás en México en enero, ojalá te inviten a una rosca. Y si te sale el muñeco, ya sabes qué vas a hacer el 2 de febrero.",
+    "Dato curioso: en español, el singular es «tamal», no «tamale». La forma «tamale» viene del inglés, que adoptó la palabra en plural."
+   ],
+   "paragraphs_en": [
+    "Every year on 6 January, many Mexican families gather around a rosca de Reyes. It is a sweet bread in the shape of a circle that is eaten on Día de Reyes, when people remember the Three Kings visiting the baby Jesus. The rosca is not eaten alone: it is usually shared with family and friends and cut into many pieces.",
+    "The most fun part is a secret. Inside the rosca there is a small figurine hidden, representing the baby Jesus (the Niño Dios). So everyone cuts their piece very carefully and a little nervously. Whoever finds the figurine becomes the godfather or godmother of the child, and that “honor” comes with a task.",
+    "The godparent has to look after the child until 2 February, Candlemas (Día de la Candelaria). Some people even dress it in special clothes. On that day they take it to church to “present” it, and a new godparent is chosen for the child. In addition, the godparent must treat the guests to tamales, in theory the same people who were there on Día de Reyes. That is why many people try to cut a small piece.",
+    "La Candelaria is one of the names of the Virgin Mary, and 2 February is considered the true end of the Christmas festivities in Mexico. In the popular calendar the season starts with the Virgin of Guadalupe on 12 December, continues with the Kings and ends with Candelaria. On the table that day there are tamales, and often atole too, a hot drink.",
+    "Tamales have very old roots, from before the Spanish arrived. The word comes from Nahuatl, tamalli, and so does atole: atolli. Originally it was a maize drink made with water, sometimes with cacao or chili. Some explanations link the date of Candelaria with ancient festivals at which food was shared to ask for good harvests. It is a curious mix of Catholic and indigenous tradition.",
+    "So one simple sweet bread connects two dates and the same people for almost a month. If you are ever in Mexico in January, I hope they invite you to a rosca. And if you get the figurine, you already know what you're going to do on 2 February.",
+    "Fun fact: in Spanish the singular is “tamal”, not “tamale”. The form “tamale” comes from English, which took the word over in the plural."
+   ],
+   "paragraphs_de": [
+    "Jedes Jahr am 6. Januar versammeln sich viele mexikanische Familien um eine rosca de Reyes. Das ist ein süßes Hefegebäck in Kreisform, das am Dreikönigstag gegessen wird, wenn man an den Besuch der Heiligen Drei Könige beim Jesuskind erinnert. Die rosca isst man nicht allein: Man teilt sie meist mit Familie und Freunden und schneidet sie in viele Stücke.",
+    "Der lustigste Teil ist ein Geheimnis. In der rosca ist eine kleine Figur versteckt, die das Jesuskind (el Niño Dios) darstellt. Deshalb schneidet jeder sein Stück mit viel Vorsicht und ein bisschen nervös ab. Wer die Figur findet, wird Pate oder Patin des Kindes, und diese „Ehre“ bringt eine Aufgabe mit sich.",
+    "Der Pate muss sich bis zum 2. Februar, dem Tag der Candelaria (Lichtmess), um das Kind kümmern. Manche ziehen ihm sogar besondere Kleidung an. An diesem Tag bringt man es in die Kirche, um es zu „präsentieren“, und ein neuer Pate für das Kind wird gewählt. Außerdem muss der Pate die Gäste zu Tamales einladen, theoretisch dieselben Personen, die am Dreikönigstag dabei waren. Deshalb versuchen viele, ein kleines Stück abzuschneiden.",
+    "La Candelaria ist einer der Namen der Jungfrau Maria, und der 2. Februar gilt in Mexiko als das eigentliche Ende der Weihnachtsfeiern. Im Volkskalender beginnt die Zeit am 12. Dezember mit der Jungfrau von Guadalupe, geht mit den Königen weiter und endet mit der Candelaria. An diesem Tag gibt es Tamales und oft auch atole, ein warmes Getränk.",
+    "Tamales haben sehr alte Wurzeln, aus der Zeit vor der Ankunft der Spanier. Das Wort kommt aus dem Nahuatl, tamalli, und atole ebenso: atolli. Ursprünglich war es ein Maisgetränk aus Wasser, manchmal mit Kakao oder Chili. Manche Erklärungen verbinden das Datum der Candelaria mit alten Festen, bei denen man Essen teilte, um um gute Ernten zu bitten. Es ist eine kuriose Mischung aus katholischer und indigener Tradition.",
+    "So verbindet ein einfaches süßes Brot zwei Daten und dieselben Menschen fast einen Monat lang. Wenn du im Januar einmal in Mexiko bist, hoffentlich lädt man dich zu einer rosca ein. Und wenn du die Figur findest, weißt du schon, was du am 2. Februar tun wirst.",
+    "Wissenswert: Im Spanischen heißt der Singular „tamal“, nicht „tamale“. Die Form „tamale“ kommt aus dem Englischen, das das Wort im Plural übernommen hat."
+   ],
+   "glossary": [
+    {
+     "w": "la rosca",
+     "en": "ring-shaped sweet bread",
+     "de": "das Ringbrot, der Hefekranz"
+    },
+    {
+     "w": "el Día de Reyes",
+     "en": "Epiphany, 6 January",
+     "de": "der Dreikönigstag"
+    },
+    {
+     "w": "escondido",
+     "en": "hidden",
+     "de": "versteckt"
+    },
+    {
+     "w": "el muñeco",
+     "en": "figurine, small doll",
+     "de": "die Figur, die Puppe"
+    },
+    {
+     "w": "el padrino / la madrina",
+     "en": "godfather / godmother",
+     "de": "der Pate / die Patin"
+    },
+    {
+     "w": "el pedazo",
+     "en": "piece, slice",
+     "de": "das Stück"
+    },
+    {
+     "w": "presentar",
+     "en": "to present, to introduce",
+     "de": "vorstellen, darbringen"
+    },
+    {
+     "w": "los tamales",
+     "en": "steamed maize-dough parcels",
+     "de": "die Tamales (gedämpfte Maisteigtaschen)"
+    },
+    {
+     "w": "el atole",
+     "en": "hot maize drink",
+     "de": "das Maisgetränk (warm)"
+    },
+    {
+     "w": "la cosecha",
+     "en": "harvest",
+     "de": "die Ernte"
+    },
+    {
+     "w": "la iglesia",
+     "en": "church",
+     "de": "die Kirche"
+    }
+   ],
+   "grammar": "Quien / el que + subjunctive (B1). Use the subjunctive after quien when you mean “whoever” – a person who is not known yet: “Quien encuentre el muñeco se convierte en el padrino.” If the person is known or the fact has happened, use the indicative: “Quien encontró el muñeco es mi hermana.” Same idea: “El que quiera, puede venir.”",
+   "grammar_de": "Quien / el que + Subjuntivo (B1). Nach quien steht der Subjuntivo, wenn du „wer auch immer“ meinst, also eine noch unbekannte Person: „Quien encuentre el muñeco se convierte en el padrino.“ Ist die Person bekannt oder ist es schon passiert, steht der Indikativ: „Quien encontró el muñeco es mi hermana.“ Ähnlich: „El que quiera, puede venir.“",
+   "questions": [
+    "¿Qué pasa si encuentras el muñeco en la rosca?",
+    "¿Qué comen los mexicanos el 2 de febrero?",
+    "¿Hay un pan o un postre especial en tu país para una fiesta? ¿Cuál?"
+   ],
+   "sources": [
+    {
+     "title": "Directo al Paladar: En México celebran La Candelaria comiendo tamales con atole",
+     "url": "https://www.directoalpaladar.com/cultura-gastronomica/mexico-celebran-candelaria-comiendo-tamales-atole-muneco-rosca-reyes-tiene-papel-clave",
+     "license": "link only"
+    }
+   ]
   }
  ]
 }
