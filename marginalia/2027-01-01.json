@@ -1,0 +1,96 @@
+{
+ "date": "2027-01-01",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "en",
+   "level": "B1",
+   "kind": "feature",
+   "section": "Outdoors",
+   "title": "The Loony Dook: a New Year swim in fancy dress",
+   "dek": "On 1 January, a lot of people in a small Scottish town put on costumes and run into the freezing sea. It started as a joke.",
+   "paragraphs": [
+    "On New Year's Day, many people in Britain stay in bed or go for a slow walk. In South Queensferry, a small town near Edinburgh, a lot of people do something very different. They put on a costume and jump into the cold water of the Firth of Forth. The tradition is called the Loony Dook. “Loony” means a little bit crazy, and after one look at the swimmers you will understand why.",
+    "The idea began in 1986 as a joke. According to Wikipedia, three local people suggested a swim as a cure for a New Year's Day hangover, the headache and tired feeling after too much drink the night before. Nobody knows if the cold water really helped. Atlas Obscura says that it is unclear. The next year the swim was repeated to raise money for charity, and in the 1990s more and more people joined in.",
+    "Today the day begins on land. Swimmers, who are called dookers, take part in a fancy dress parade and walk from a car park called the Hawes to the old mole, a long stone wall that reaches into the water. Some costumes are very bright and very silly. Before the plunge, pipers play the bagpipes, and there is a bowl of hot porridge for anyone who wants some energy. The exact time changes from year to year because it depends on the tide.",
+    "The water is freezing, so there is not much time for a long swim. People run in, shout, laugh and run out again. Behind them stands the famous red Forth Rail Bridge, so there is a lot of beautiful scenery for the photographs. It is not a race and nobody needs to be a good swimmer. You just need a little courage and a few warm towels.",
+    "The money matters too. Wikipedia says that the event helps RNLI Queensferry, the local lifeboat charity, and other local charities. Since 2011 the Dook has also been part of Edinburgh's New Year festival. The swim did not take place in 2021 and 2022 because of Covid, but it came back afterwards.",
+    "Other towns on the south-east coast of Scotland now have their own dooks, for example North Berwick, Dunbar, Portobello and Kirkcaldy. A very cold swim can be risky for some people, so it is sensible to get advice and to stay in the water for only a moment. Then, with a little luck, you will get a lot of fun and a big story to tell."
+   ],
+   "paragraphs_zh": [
+    "元旦那天，英国很多人会赖在床上，或者慢悠悠地散个步。但在爱丁堡附近的小镇南昆斯费里（South Queensferry），很多人做的事情完全不同：他们换上奇装异服，跳进福斯湾（Firth of Forth）冰冷的海水里。这个传统叫做“Loony Dook”。“Loony”的意思是有点疯狂，你看一眼那些游泳的人就明白为什么了。",
+    "这个主意1986年起源于一个玩笑。据维基百科介绍，当地三个人提议在元旦下水，当作宿醉的“解药”——宿醉就是前一晚喝多了之后头疼、没精神的感觉。没人知道冷水是不是真的有用，Atlas Obscura 也说这一点并不清楚。第二年，这项活动又为慈善募款而举行，到了20世纪90年代，参加的人越来越多。",
+    "如今，这一天从岸上开始。参加者（叫做 dookers）先参加化装游行，从一个叫 Hawes 的停车场走到老防波堤，那是一道伸进水里的长石墙。有些服装非常鲜艳、非常搞笑。下水之前，风笛手会吹奏风笛，想补充能量的人还能喝一碗热燕麦粥。具体时间每年都不同，因为要看潮水。",
+    "海水冰冷刺骨，所以不会游很久。人们冲进去，大喊大笑，然后又跑出来。他们身后是著名的红色福斯铁路桥，拍照的风景非常美。这不是比赛，也不需要游得好，只要有一点勇气，再准备几条暖和的毛巾就行。",
+    "这项活动也很有意义。维基百科说，它为当地的皇家救生艇协会昆斯费里分会（RNLI Queensferry）和其他本地慈善机构提供帮助。2011年起，它还成为爱丁堡新年节庆的一部分。2021年和2022年因为新冠疫情没有举行，之后又恢复了。",
+    "苏格兰东南海岸的其他城镇现在也有自己的 dook，例如北贝里克、邓巴、波多贝罗和柯科迪。冷水游泳对某些人可能有风险，所以最好先听取建议，而且只在水里待一会儿。这样，再加一点运气，你就会收获很多乐趣，还有一个精彩的故事可以讲。"
+   ],
+   "glossary": [
+    {
+     "w": "hangover",
+     "en": "the headache and tired feeling after drinking too much",
+     "zh": "宿醉"
+    },
+    {
+     "w": "cure",
+     "en": "something that makes an illness or a problem go away",
+     "zh": "疗法；解药"
+    },
+    {
+     "w": "fancy dress",
+     "en": "funny or special clothes, for example for a party",
+     "zh": "化装服；奇装异服"
+    },
+    {
+     "w": "parade",
+     "en": "a group of people walking together in a public place to celebrate",
+     "zh": "游行"
+    },
+    {
+     "w": "plunge",
+     "en": "a sudden jump into water",
+     "zh": "跳入；猛扎入水"
+    },
+    {
+     "w": "bagpipes",
+     "en": "a Scottish musical instrument with a bag and pipes",
+     "zh": "风笛"
+    },
+    {
+     "w": "porridge",
+     "en": "a soft hot breakfast made from oats and milk or water",
+     "zh": "燕麦粥"
+    },
+    {
+     "w": "dip",
+     "en": "a short swim or a quick jump into water",
+     "zh": "下水游一小会儿；浸一下"
+    },
+    {
+     "w": "charity",
+     "en": "an organisation that raises money to help people",
+     "zh": "慈善机构"
+    }
+   ],
+   "grammar": "Countable nouns are things we can count (a costume, a swimmer, two towels); uncountable nouns are not (water, porridge, advice, fun). Use many and a few with countable nouns: “many people”, “a few warm towels”. Use much and a little with uncountable nouns: “not much time”, “a little courage”. A lot of works with both: “a lot of people”, “a lot of fun”. We often say a bowl of / a piece of to count an uncountable thing.",
+   "grammar_zh": "可数名词可以数（a costume, a swimmer, two towels）；不可数名词不能直接数（water, porridge, advice, fun）。many 和 a few 用于可数名词：“many people”“a few warm towels”；much 和 a little 用于不可数名词：“not much time”“a little courage”。a lot of 两者都可以：“a lot of people”“a lot of fun”。不可数名词要“数”时常用 a bowl of / a piece of 等量词。",
+   "questions": [
+    "Why did three people start the Loony Dook in 1986?",
+    "Why is it not a good idea to stay in the cold water for a long time?",
+    "And you? Would you jump into the sea on New Year's Day? Why, or why not?"
+   ],
+   "sources": [
+    {
+     "title": "Loony Dook – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Loony_Dook",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "The Loony Dook – Atlas Obscura",
+     "url": "https://www.atlasobscura.com/places/the-loony-dook",
+     "license": "link only"
+    }
+   ]
+  }
+ ]
+}
