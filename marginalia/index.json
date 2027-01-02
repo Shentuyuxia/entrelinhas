@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:54:22+00:00",
+ "updated": "2027-01-02T17:21:14+00:00",
  "days": [
   {
    "date": "2027-01-02",
@@ -10,6 +10,14 @@
      "title": "Emprunter plus, payer plus, garder moins : la dette du Sud en 2025",
      "kind": "feature",
      "level": "B2",
+     "hour": null
+    },
+    {
+     "i": 1,
+     "lang": "fr",
+     "title": "« Amélie » : une serveuse, un secret et un nain de jardin",
+     "kind": "feature",
+     "level": "A2",
      "hour": null
     }
    ]
